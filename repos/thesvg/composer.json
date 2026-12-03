@@ -1,0 +1,18 @@
+{
+	"name": "thesvg/thesvg",
+	"description": "8,000+ brand SVG icons and flags for developers and designers",
+	"homepage": "https://thesvg.org/",
+	"keywords": [
+		"svg",
+		"icons",
+		"brand",
+		"logos",
+		"brand-icons"
+	],
+	"support": {
+		"issues": "https://github.com/glincker/thesvg/issues",
+		"source": "https://github.com/glincker/thesvg",
+		"docs": "https://github.com/glincker/thesvg#api"
+	},
+	"license": "MIT"
+}

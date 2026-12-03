@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/@changesets/config@3.1.3/schema.json",
+  "changelog": [
+    "@changesets/changelog-github",
+    { "repo": "glincker/thesvg" }
+  ],
+  "commit": false,
+  "fixed": [],
+  "linked": [
+    ["@thesvg/icons", "thesvg", "@thesvg/react", "@thesvg/vue", "@thesvg/svelte", "@thesvg/react-native", "@thesvg/solid", "@thesvg/preact", "@thesvg/astro", "@thesvg/web", "@thesvg/static"],
+    ["@thesvg/ui", "@thesvg/ui-react", "@thesvg/ui-vue", "@thesvg/ui-svelte", "@thesvg/ui-react-native"]
+  ],
+  "access": "public",
+  "baseBranch": "main",
+  "updateInternalDependencies": "patch",
+  "ignore": [],
+  "privatePackages": {
+    "version": false,
+    "tag": false
+  }
+}
