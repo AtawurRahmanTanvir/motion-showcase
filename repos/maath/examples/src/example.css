@@ -1,0 +1,68 @@
+@import "./theme.css";
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--mc-base);
+    font-family: var(--mc-mono);
+    overflow: hidden;
+}
+
+#root {
+    width: 100vw;
+    height: 100vh;
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+}
+
+/* Interaction hints stay quiet at the edge of the study. */
+.mc-stack {
+    position: absolute;
+    bottom: 18px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: min(440px, calc(100vw - 40px));
+    pointer-events: none;
+    box-sizing: border-box;
+}
+
+.mc-info {
+    margin: 0;
+    font-family: var(--mc-mono);
+    font-size: 12px;
+    line-height: 1.65;
+    letter-spacing: 0.02em;
+    color: var(--mc-dim);
+    text-shadow: 0 1px 3px var(--mc-base);
+}
+
+.mc-dim {
+    color: var(--mc-dim);
+}
+
+/* dashcat panels in the brand palette. `body` lifts these over the injected defaults */
+body .dashcat {
+    --dc-desktop: var(--mc-base);
+    --dc-surface: var(--mc-page);
+    --dc-surface-muted: #221f19;
+    --dc-fg: var(--mc-ink);
+    --dc-fg-muted: var(--mc-dim);
+    --dc-border: var(--mc-line);
+    --dc-border-subtle: #2a2721;
+    --dc-accent: var(--mc-accent);
+    --dc-on-accent: var(--mc-base);
+    --dc-fill: var(--mc-faint);
+    --dc-danger: #ff4980;
+    --dc-success: #00f7a3;
+    --dc-warn: #ffc043;
+    --dc-font: var(--mc-mono);
+}
+
+body .dc-panel {
+    box-shadow: none;
+}

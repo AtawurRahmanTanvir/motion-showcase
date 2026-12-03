@@ -1,0 +1,9 @@
+packages:
+  - 'benches'
+  - 'docs'
+  - 'examples'
+  - 'website'
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@pmndrs/labs@0.12.0'

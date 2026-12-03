@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-*
+examples/dist
+website/dist
+website/build
+*.tsbuildinfo
+tmp
+.DS_Store
+.pnpm-store
+
+# labs bench results
+.labs
+llm/
