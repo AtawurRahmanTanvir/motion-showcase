@@ -2,7 +2,7 @@
 
 A complete working library for producing professional motion-graphics videos entirely with code (Remotion + React + Three.js). Built for a motion-graphics YouTube channel: templates, ready components, 3D engines, 3D models, logos & icons, music, sound effects, fonts, textures, website templates and research — collected, verified, de-duplicated, converted and organised in one place.
 
-**Total size:** ~27 GB · **Repos:** 55 (slimmed — only the usable parts kept) · **3D models:** 15,279 files, almost all GLB · **Logos & icons:** 21,570 mapped files + 590,165 Iconify icons · **Music:** 1,070 tracks (~32.5 hours, CC0) · **Ready components/templates:** ~2,450 + 1,000 video templates + ~440 website templates/pages · **Status:** production-ready
+**Total size:** ~27 GB · **Repos:** 55 (slimmed — only the usable parts kept) · **3D models:** 15,262 files — 14,436 GLB + 760 glTF + 66 archives, zero unconverted leftovers · **Logos & icons:** 21,570 mapped files + 590,165 Iconify icons · **Music:** 1,070 tracks (~32.5 hours, CC0) · **Ready components/templates:** ~2,450 + 1,000 video templates + ~440 website templates/pages · **Status:** production-ready
 
 **Looking for something? Start with `mapping/`** — a master index (`library-map.csv`) plus per-category CSVs (models, logos-icons, audio, repos, assets-misc) covering every item in the library, and a plain-language `MAPPING-GUIDE.md`.
 
@@ -13,7 +13,7 @@ A complete working library for producing professional motion-graphics videos ent
 | Folder | Contents |
 |---|---|
 | `repos/` | 55 open-source codebases, slimmed to their usable parts (components, templates, examples, docs) — see `mapping/repos.csv` |
-| `assets/models/` | 15,279 3D model files — 14,325 GLB (almost everything converted to GLB with Blender for direct use in three.js), 760 glTF, plus 128 kept originals (DAE/FBX that could not be converted). Sources: Poly Haven (521, CC0), NASA (329, public domain), Kenney (38 packs, CC0), base-meshes (900, CC0), Polygonal Mind (991, CC0), retro3d, Khronos glTF samples, BMW car (CC BY) |
+| `assets/models/` | 15,262 3D model files — 14,436 GLB + 760 glTF + 66 NASA zip archives. Every model was converted to GLB (Blender; FBX2glTF for ASCII FBX; trimesh for DAE) for direct use in three.js — no unconverted DAE/FBX/OBJ/STL/Blend files remain. Sources: Poly Haven (521, CC0), NASA (329, public domain), Kenney (38 packs, CC0), base-meshes (900, CC0), Polygonal Mind (991, CC0), retro3d, Khronos glTF samples, BMW car (CC BY) |
 | `assets/logos/` | Brand logos: thesvg (11,698), simple-icons (3,477, CC0), gilbarbara (2,098, CC0), country flags (542), Iconify data (289 sets, 590,165 icons as JSON) |
 | `assets/icons/` | UI icons — Lucide (2,177) and Heroicons (1,289) as ready SVG files |
 | `assets/music/` | 1,070 CC0 tracks, ~32.5 hours — SoundSafari CC0 collection (905) + open-lofi (166) |
@@ -33,7 +33,7 @@ A complete working library for producing professional motion-graphics videos ent
 ## Library hygiene (all logged in `research/`)
 
 - **De-duplicated:** 7,092 duplicate files removed across two passes (hash-verified); referenced model parts (textures, .mtl/.bin) deliberately kept — see `dedupe-log-*.csv` and `dedupe-notes-assets.csv`.
-- **Converted:** 8,867 models converted to GLB (Blender + FBX2glTF for ASCII FBX); 128 failures kept in original format — see `conversion-log.csv` / `conversion-report.md`.
+- **Converted:** 8,978 models converted to GLB (Blender, plus FBX2glTF for 834 ASCII FBX and a trimesh rescue for 111 DAE that Blender could not parse); the 128 original files of the initially-failed set were then deleted along with 17 empty FBX shells — no unconverted model remains — see `conversion-log.csv`, `dae-rescue-results.csv`, `garbage-removal-log.csv`.
 - **Slimmed:** repos cut from 11.1 GB to 6.6 GB — nested `.git` folders, test/CI machinery, framework engine source (npm-recoverable) and demo preview media removed — see `trim-log.csv` / `trim-report.md`.
 
 ## Key research files
