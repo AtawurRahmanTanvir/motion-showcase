@@ -1,0 +1,442 @@
+entries:
+  - name: Emu Video (Meta)
+    url: https://emu-video.metademolab.com/
+    added_at: '2026-05-21T18:41:53.000Z'
+    description: Meta's text-to-video research model. Factorized generation, image-then-video. Demos and paper.
+    license: Free
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Text-to-Video
+      - Research
+  - name: Stable Diffusion KLMC2 Animation (forked)
+    url: https://colab.research.google.com/github/dmarx/notebooks/blob/main/Stable_Diffusion_KLMC2_Animation.ipynb
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Colab notebook for Stable Diffusion animation, forked by @DigThatData.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - creative-coding
+      platform:
+        - web
+  - name: Stable Diffusion KLMC2 Animation
+    url: https://colab.research.google.com/drive/1m8ovBpO2QilE2o4O-p2PONSwqGn4_x2G
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Colab notebook by @RiversHaveWings generating animation from scripted prompts via KLMC2 discretization of underdamped Langevin dynamics.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - creative-coding
+      platform:
+        - web
+  - name: Deforum Notebook v0.5 (Stable Diffusion animation)
+    url: https://www.reddit.com/r/StableDiffusion/comments/xuytx5/deforum_notebook_v05_for_stable_diffusion/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Deforum v0.5 notebook for Stable Diffusion animation with math automation, perspective flips, prompt weights, and video masking.
+    license: Free
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+  - name: Deforum Stable Diffusion Animation (Artificial Selections)
+    url: https://www.youtube.com/@ArtificialSelections
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel covering Deforum Stable Diffusion animation techniques.
+    license: Free
+    entry_type: channel
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Stable Animation SDK
+    url: https://stability.ai/news-updates/stable-animation-sdk
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Text-to-animation SDK for developers by Stability AI.
+    license: Paid
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+  - name: pitchboom.io
+    url: https://pitchboom.io
+    added_at: '2026-10-21T14:32:41Z'
+    description: Web app that turns a product URL or a short brief into motion-design video ads with script, storyboard, voice-over and music, exported as MP4 in 16:9, 9:16, 1:1, 4:5 and 3:4 (1080p, 4K on Pro and up).
+    license: Freemium
+    entry_type: tool
+    pricing: 875 free credits at sign-up; Starter €30/mo, Pro €99/mo, Premium €300/mo, Cinema €999/mo (excl. VAT)
+    tags:
+      tech:
+        - ai-generative
+        - subscription
+      workflow:
+        - storyboard
+        - animation
+      output:
+        - motion-graphics
+      platform:
+        - web
+    readme_tags:
+      - Video Ads
+      - Motion Design
+    best_for: Motion-design video ads from a product URL
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing_last_verified: '2026-10-31'
+  - name: Imagera
+    url: https://imagera.ai
+    added_at: '2026-11-08T20:00:00Z'
+    description: Web studio that runs many image and video models side by side; Character IDs keep one face, product or place consistent across shots, and AI Smart Director turns one prompt into an edited multi-shot video with music and voice-over.
+    license: Paid
+    entry_type: tool
+    pricing: Plans from $19.99/mo, credit packs from $39.99
+    tags:
+      tech:
+        - ai-generative
+        - subscription
+      workflow:
+        - storyboard
+        - previs
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - web
+    readme_tags:
+      - Video
+      - Consistent Characters
+    best_for: Keeping one character or product consistent across AI video shots
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pika H3 Flex
+    url: https://huggingface.co/Pika-Labs/Pika-H3-Flex
+    description: Post-trained MiniMax H3 video model from Pika that generates video with synced audio in six steps and takes up to 12 reference inputs; native 480p/768p.
+    pricing: Free weights (MiniMax H3 Community License); 1080p to 4K via paid Pika API
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - previs
+        - concept
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Image-to-Video
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/open-source-models-hf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.385Z'
+  - name: Viggle Remake
+    url: https://huggingface.co/Viggle/Viggle-Remake
+    description: Open-weights video-to-video model on MiniMax H3 that recasts people and edits objects, backgrounds, weather and light in existing footage; ships with an MCP agent.
+    pricing: Free weights (MiniMax H3 Community License)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - compositing
+        - editing
+      output:
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+        - mcp
+    readme_tags:
+      - Video-to-Video
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/open-source-models-hf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.386Z'
+  - name: Meridian (Viggle)
+    url: https://huggingface.co/Viggle/Meridian
+    description: Geometry-guided video model that re-films a recorded event from a new camera path, with slow motion or frozen time; also makes camera moves from one image.
+    pricing: Free weights (MiniMax H3 Community License)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - previs
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Novel View Video
+      - Open Weights
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.387Z'
+  - name: Open-H3-Regenerate-2K (NVIDIA)
+    url: https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K
+    description: Three-step MiniMax H3 refinement pass that regenerates 768p H3 video drafts at 2560x1440; open replacement for the closed H3-Regenerate-2K API.
+    pricing: Free weights (MiniMax H3 Community License)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Video Upscaling
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/open-source-models-hf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.388Z'
+  - name: LTX-2.5 Creative Lab (IC-LoRAs)
+    url: https://huggingface.co/collections/Lightricks/ltx-25-creative-lab
+    description: 'Lightricks collection of LTX-2.5 IC-LoRAs for VFX tasks: layout-to-render from 3D blockouts, SDR-to-HDR, water simulation, detail refine and pixel upscaling.'
+    pricing: Free weights (LTX-2.x Community License; paid above $10M revenue)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - rendering
+        - compositing
+        - fx
+      output:
+        - film-vfx
+      platform:
+        - linux
+        - win
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - IC-LoRA
+      - VFX
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.402Z'
+  - name: AInVFX Fluid IC-LoRA
+    url: https://huggingface.co/AInVFX/ainvfx-fluid
+    description: IC-LoRA for LTX-2.5 that replaces flat color blobs painted on keyframes with animated smoke, fire, explosions, water, dust or clouds.
+    pricing: Free weights (LTX-2.x Community License)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - fx
+        - simulation
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - linux
+        - win
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - FX Generation
+      - IC-LoRA
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.403Z'
+  - name: Kandinsky S2V
+    url: https://github.com/kandinskylab/kandinsky-s2v
+    description: Speech-to-video model that animates the whole figure in a reference frame to match a speech track; Pro, Lite and 16-step distilled checkpoints.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+        - face-capture
+      output:
+        - broadcast
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Speech-to-Video
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/open-source-models-hf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.407Z'
+  - name: FramePack
+    url: https://github.com/lllyasviel/FramePack
+    description: Next-frame-prediction video diffusion structure and desktop app that generates long image-to-video clips progressively with 13B models on laptop GPUs.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+        - previs
+      output:
+        - motion-graphics
+        - generalist
+      platform:
+        - win
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+    readme_tags:
+      - Image-to-Video
+      - Local AI
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.430Z'
+  - name: Wan-Animate-2
+    url: https://github.com/Wan-Video/Wan-Animate-2
+    description: Apache 2.0 character animation model from the Wan team that animates a reference character image from a driving video while keeping identity.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+        - mocap
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Character Animation
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/open-source-models-hf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.457Z'
+  - name: Hy-Nomas (Tencent)
+    url: https://github.com/Tencent-Hunyuan/Hy-Nomas
+    description: Interactive video world model that generates a scene segment by segment from text instructions and camera control, letting you add objects or change style mid-stream.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - previs
+        - concept
+      output:
+        - games
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - World Model
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/open-source-models-hf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.458Z'
+  - name: MiniMax-H3-Fun ControlNet Union
+    url: https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0
+    description: ControlNet for MiniMax H3 that steers video generation with canny, depth, HED, MLSD, pose, scribble, layout or gray maps, e.g. from 3D render passes.
+    pricing: Free weights (MiniMax H3 Community License)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - previs
+        - rendering
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - ControlNet
+      - Video
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.460Z'

@@ -1,0 +1,237 @@
+entries:
+  - name: 2D Tutorials. Draw a Box
+    url: https://drawabox.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free drawing fundamentals course.
+    license: Free
+    entry_type: tutorial
+    tags:
+      skill:
+        - beginner
+        - intermediate
+      workflow:
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+    readme_tags:
+      - Fundamentals
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Saint11 Pixel Art
+    url: https://www.patreon.com/saint11
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Patreon of Pedro Medeiros (Saint11) with pixel art tutorials.
+    license: Paid
+    entry_type: channel
+    tags:
+      output:
+        - games
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Pixel Art
+      - Tutorials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Dimensions.com
+    url: https://www.dimensions.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Dimensioned drawings database.
+    license: Free
+    entry_type: reference
+    tags:
+      workflow:
+        - reference
+        - modeling
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - web
+    readme_tags:
+      - Dimensions
+      - Reference Data
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Anatomy 360, Free Reference
+    url: https://anatomy360.info/anatomy-scan-reference-dump/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 3D scanned human reference images.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+  - name: National Gallery of Art (NGA)
+    url: https://www.nga.gov/
+    added_at: '2026-05-04T10:36:50.000Z'
+    description: Open-access collection of historical paintings, drawings, and prints. High-res downloads for reference.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Open Access
+      - Art History
+    tags:
+      platform:
+        - web
+      workflow:
+        - reference
+      output:
+        - illustration
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: WikiArt
+    url: https://www.wikiart.org/
+    description: Visual art encyclopedia browsable by artist, movement, school, genre, style and medium, with chronology and advanced search.
+    entry_type: reference
+    tags:
+      workflow:
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Art History
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.507Z'
+  - name: Google Arts & Culture
+    url: https://artsandculture.google.com/
+    description: Google's portal to partner museum collections with high-zoom artwork views, browsable by artist, medium, art movement and era.
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      workflow:
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.508Z'
+  - name: PoseMy.Art
+    url: https://posemy.art/
+    description: Browser 3D figure poser for drawing reference with IK posing, hand library, props, premade poses and OpenPose, depth or OBJ export.
+    pricing: Free; Pro $15/mo, $150/yr or $99.99 lifetime
+    license: Freemium
+    entry_type: tool
+    tags:
+      workflow:
+        - reference
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Pose Reference
+    dual_listed_in:
+      - art-design-visual-storytelling/drawing-painting-3d
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.528Z'
+  - name: DesignDoll
+    url: https://terawell.net/en/
+    description: Windows sketch-doll app for posing and morphing 3D figures, building compositions and exporting reference images; free, $79 Pro adds OBJ export.
+    pricing: Free; Pro $79 one-time
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - reference
+        - concept
+      output:
+        - illustration
+      platform:
+        - win
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Pose Reference
+    dual_listed_in:
+      - art-design-visual-storytelling/drawing-painting-3d
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.529Z'
+  - name: Magic Poser
+    url: https://magicposer.com/
+    description: '3D pose reference app: drag control points to pose morphable figures, add props and lights, use premade poses and export OBJ.'
+    entry_type: software
+    tags:
+      workflow:
+        - reference
+        - concept
+      output:
+        - illustration
+      skill:
+        - beginner
+    readme_tags:
+      - Pose Reference
+    dual_listed_in:
+      - art-design-visual-storytelling/drawing-painting-3d
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.530Z'
+  - name: Living Lines Library
+    url: https://livlily.blogspot.com/
+    description: Archive blog of drawings from classic animated films, organised by artist incl. Disney's Nine Old Men.
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      workflow:
+        - reference
+        - animation
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - Animation Drawings
+    dual_listed_in:
+      - art-design-visual-storytelling/animation-principles
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.531Z'
+  - name: Lines and Colors
+    url: https://www.linesandcolors.com/
+    description: Art blog running since 2005 on painting, drawing, illustration, comics, concept art and art history.
+    pricing: Free
+    license: Free
+    entry_type: inspiration
+    tags:
+      workflow:
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.533Z'

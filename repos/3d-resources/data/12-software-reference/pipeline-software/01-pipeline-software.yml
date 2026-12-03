@@ -1,0 +1,1082 @@
+entries:
+  - name: Frame.io
+    url: https://frame.io/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Adobe-owned review and collaboration platform for video and motion teams.
+    pricing: Free / from $15/mo
+    license: Freemium
+    entry_type: software
+    best_for: Cloud review/approval
+    tags:
+      output:
+        - film-vfx
+        - broadcast
+        - motion-graphics
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Adobe
+      - Cloud Review
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SyncSketch
+    url: https://syncsketch.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Autodesk browser-based review and annotation for animation and VFX.
+    pricing: Free / from $17/mo
+    license: Freemium
+    entry_type: software
+    best_for: Browser review/annotate
+    tags:
+      output:
+        - film-vfx
+        - games
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Autodesk
+      - Browser Review
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cinesync
+    url: https://www.cinesync.online/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Backlight synced remote review for distributed teams.
+    license: Paid
+    entry_type: software
+    best_for: Synced remote review
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Backlight
+      - Synced Review
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Filestage
+    url: https://filestage.io/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Generic creative review and approval workflow.
+    license: Paid
+    entry_type: software
+    best_for: Multi-format creative review
+    tags:
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Review Workflow
+      - Generic
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: RV (Autodesk/Tweak)
+    url: https://www.autodesk.com/products/flow-production-tracking/rv
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Standard playback and review tool, free for personal use; paid for studios.
+    license: Freemium
+    entry_type: software
+    best_for: Pro image-sequence review/playback
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Pro Playback
+      - Tweak/Autodesk
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 5th Kind CORE
+    url: https://www.5thkind.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Secure media and production management used on major features. Asset sharing + tracking.
+    license: Paid
+    entry_type: software
+    best_for: Secure feature-film production mgmt
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Secure Media
+      - Feature Films
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: 5th Kind acquired by Sohonet; product page gone.
+    deprecated: true
+  - name: Cerebro
+    url: https://cerebrohq.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Russian-origin production tracker with built-in messenger and review.
+    license: Paid
+    entry_type: software
+    best_for: Tracker + messenger combo
+    tags:
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Tracker + Chat
+      - Studio Tool
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Autodesk Flow Capture
+    url: https://www.autodesk.com/products/flow-capture
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Live on-set dailies platform (formerly Moxion).
+    license: Paid
+    entry_type: software
+    best_for: On-set dailies
+    tags:
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - ios
+        - cloud
+    readme_tags:
+      - On-Set Dailies
+      - Was Moxion
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Hansoft (Perforce)
+    url: https://www.perforce.com/products/p4/p4-plan
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Agile PM for games and VFX studios.
+    license: Paid
+    entry_type: software
+    best_for: Agile PM for games/VFX
+    tags:
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Perforce
+      - Agile PM
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Anchorpoint
+    url: https://www.anchorpoint.app/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Git/Perforce GUI built for artists. Handles large binary assets cleanly.
+    pricing: Free / from $14/mo
+    license: Freemium
+    entry_type: software
+    best_for: Artist-friendly VCS frontend
+    tags:
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Git/Perforce GUI
+      - Artist VCS
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Diversion
+    url: https://www.diversion.dev/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Cloud version control built for large binary art repositories.
+    pricing: Free tier / paid plans
+    license: Freemium
+    entry_type: software
+    best_for: Cloud binary VCS
+    tags:
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+        - cloud
+    readme_tags:
+      - Cloud VCS
+      - Large Binaries
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Snowtrack
+    url: https://www.snowtrack.dev/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Git-like version control aimed at artists.
+    license: Free
+    entry_type: software
+    best_for: Lightweight artist VCS
+    tags:
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Beta
+      - Artist VCS
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    deprecated: true
+  - name: Colorfront
+    url: https://colorfront.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: On-set dailies and transcode platform used on major features.
+    license: Paid
+    entry_type: software
+    best_for: On-set dailies + transcode
+    tags:
+      workflow:
+        - color-grading
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - On-Set Dailies
+      - Feature Films
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: FilmLight Daylight
+    url: https://www.filmlight.ltd.uk/products/daylight/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Dailies and conform sibling of Baselight, from FilmLight.
+    license: Paid
+    entry_type: software
+    best_for: Dailies + conform
+    tags:
+      workflow:
+        - color-grading
+        - editing
+      output:
+        - film-vfx
+      platform:
+        - mac
+        - linux
+    readme_tags:
+      - FilmLight
+      - Dailies/Conform
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Sohonet ClearView Flex
+    url: https://www.sohonet.com/product/clearview-flex
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Low-latency remote color/review streaming for distributed post.
+    license: Paid
+    entry_type: software
+    best_for: Remote color/review streaming
+    tags:
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Remote Color
+      - Streaming
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Deadline (AWS Thinkbox)
+    url: https://aws.amazon.com/thinkbox-deadline/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Render farm manager. Free since v10.1.23. Deadline 10 in maintenance mode (Nov 2025); AWS pushing managed Deadline Cloud.
+    license: Free
+    entry_type: software
+    best_for: On-prem render farm management
+    tags:
+      tech:
+        - render-farm
+      output:
+        - film-vfx
+        - broadcast
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Render Farm
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    notes: Maintenance mode since 2025-11-07. Successor is AWS Deadline Cloud (usage-based).
+  - name: Flow Production Tracking (Autodesk)
+    url: https://www.autodesk.com/products/flow-production-tracking
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Production tracking and review for film/TV/games. Renamed from ShotGrid in March 2024.
+    license: Paid
+    entry_type: software
+    best_for: Studio production tracking and review
+    tags:
+      tech:
+        - cloud
+      output:
+        - film-vfx
+        - broadcast
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Industry Standard
+      - Production Tracking
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    notes: Formerly ShotGrid (renamed 2024-03-26).
+  - name: AYON (Ynput)
+    url: https://ayon.app/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Open-source VFX/animation pipeline platform; successor to OpenPype (archived).
+    license: Open Source
+    entry_type: software
+    best_for: Open-source studio pipeline
+    tags:
+      tech:
+        - opensource-alt
+        - pipeline
+      output:
+        - film-vfx
+        - broadcast
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Open Pipeline
+      - VFX Studio
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    notes: OpenPype is EOL/archived; AYON is the active successor.
+  - name: Royal Render
+    url: https://royalrender.de/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Per-node render farm manager for VFX/animation pipelines.
+    license: Paid
+    entry_type: software
+    best_for: Studio render farm management
+    tags:
+      tech:
+        - render-farm
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Render Farm
+      - Studio
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Tractor (Pixar)
+    url: https://renderman.pixar.com/tractor
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Pixar's render queue/dispatch system, bundled with RenderMan licensing.
+    license: Paid
+    entry_type: software
+    best_for: RenderMan-centric farm dispatch
+    tags:
+      tech:
+        - render-farm
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - RenderMan
+      - Render Farm
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Fox Renderfarm
+    url: https://www.foxrenderfarm.com/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: TPN-accredited CPU + GPU cloud farm. Supports Blender, Maya, 3ds Max, C4D, Houdini with V-Ray, Arnold, Corona, Redshift, Octane, Karma. 24/7 support. $25 free trial.
+    license: Paid
+    entry_type: tool
+    best_for: Multi-engine production rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - film-vfx
+        - broadcast
+        - archviz
+        - generalist
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Cloud Render Farm
+      - TPN Certified
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: RebusFarm
+    url: https://rebusfarm.net/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: German cloud farm supporting 20+ apps including Blender, 3ds Max, Maya, C4D, SketchUp. CPU 1.33 cents/GHz-hr, GPU 0.50 cents/OB-hr.
+    license: Paid
+    entry_type: tool
+    best_for: Archviz and animation cloud rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - archviz
+        - film-vfx
+        - broadcast
+        - product-viz
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Cloud Render Farm
+      - Multi-Host
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GarageFarm.NET
+    url: https://garagefarm.net/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: SaaS render farm with automated workflow. Supports Maya, 3ds Max, C4D, Blender, Houdini, Modo. Three pricing tiers based on speed vs budget.
+    license: Paid
+    entry_type: tool
+    best_for: Automated SaaS cloud rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - film-vfx
+        - broadcast
+        - archviz
+        - generalist
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Cloud Render Farm
+      - SaaS
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ranch Computing
+    url: https://www.ranchcomputing.com/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: French managed farm focused on Blender, C4D, Maya, 3ds Max, Houdini including Karma XPU. Predictable per-frame pricing.
+    license: Paid
+    entry_type: tool
+    best_for: European archviz and animation farm
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - archviz
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Cloud Render Farm
+      - Karma XPU
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Super Renders Farm
+    url: https://superrendersfarm.com/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: Multi-engine farm with 20k+ Xeon cores and RTX 5090 GPU nodes. Supports V-Ray, Corona, Arnold, Redshift, Octane, Cycles across Blender, Maya, 3ds Max, C4D, Houdini.
+    license: Paid
+    entry_type: tool
+    best_for: GPU-heavy multi-engine rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - film-vfx
+        - broadcast
+        - archviz
+        - generalist
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Cloud Render Farm
+      - RTX 5090
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pixel Plow
+    url: https://pixelplow.net/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: 3ds Max, After Effects, Blender, and Cinema 4D render farm.
+    license: Paid
+    entry_type: tool
+    best_for: Mograph and archviz rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - motion-graphics
+        - archviz
+        - generalist
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Cloud Render Farm
+      - Mograph
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GridMarkets
+    url: https://www.gridmarkets.com/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: Houdini-first cloud farm with Mantra, Karma CPU/XPU, PDG/TOP support. Also Maya, C4D, Blender, 3ds Max, Nuke + Arnold, V-Ray, Redshift, RenderMan.
+    license: Paid
+    entry_type: tool
+    best_for: Houdini VFX and PDG distributed jobs
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Houdini Farm
+      - PDG/TOP
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Conductor Technologies
+    url: https://www.conductortech.com/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: API-driven render orchestration. Supports 3ds Max, AE, Blender, C4D, Houdini, Maya, Nuke with Arnold, Corona, Cycles, Mantra, Redshift, RenderMan, V-Ray.
+    license: Paid
+    entry_type: tool
+    best_for: API-driven studio render orchestration
+    tags:
+      tech:
+        - render-farm
+        - cloud
+        - pipeline
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Render Orchestration
+      - Studio Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: iRender
+    url: https://irendering.net/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: IaaS dedicated RTX 4090 nodes from ~$8.20/hr. Optimized for Redshift, Octane, Blender, V-Ray, Iray, Maxwell, Houdini, C4D, Maya via remote desktop.
+    license: Paid
+    entry_type: tool
+    best_for: Dedicated GPU server rental
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - film-vfx
+        - archviz
+        - generalist
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - IaaS Render
+      - RTX 4090
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Chaos Cloud
+    url: https://www.chaos.com/cloud
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: V-Ray native cloud rendering from 3ds Max, Maya, SketchUp, Rhino, C4D. Credits bundled with V-Ray subscription.
+    license: Paid
+    entry_type: tool
+    best_for: V-Ray one-click cloud rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - archviz
+        - product-viz
+        - film-vfx
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - V-Ray Native
+      - One-Click
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Maxon One Cloud
+    url: https://www.maxon.net/en/cinema-4d/features/cloud-rendering
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: Integrated C4D cloud rendering for Standard, Physical, and Redshift engines. Bundled with Maxon One subscription.
+    license: Paid
+    entry_type: tool
+    best_for: C4D-native cloud rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - motion-graphics
+        - broadcast
+        - archviz
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - C4D Native
+      - Maxon One
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    deprecated: true
+  - name: AWS Deadline Cloud
+    url: https://aws.amazon.com/deadline-cloud/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: Managed successor to on-prem Deadline. Usage-based pricing on AWS infrastructure with Deadline submitter compatibility.
+    license: Paid
+    entry_type: tool
+    best_for: Managed cloud farm for Deadline shops
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - film-vfx
+        - broadcast
+        - generalist
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - AWS Managed
+      - Deadline Successor
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Drop & Render
+    url: https://dropandrender.com/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: Official Redshift and SideFX Karma partner farm. C4D and Blender focus with AOV, Cryptomatte, Redshift proxy, tiled renders.
+    license: Paid
+    entry_type: tool
+    best_for: C4D Redshift and Houdini Karma rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - motion-graphics
+        - broadcast
+        - film-vfx
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Redshift Partner
+      - Karma Partner
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OTOY Render Cloud (ORC)
+    url: https://home.otoy.com/render/orc/
+    added_at: '2026-05-20T14:47:05.000Z'
+    description: OTOY cloud rendering for Octane scenes. Pay-as-you-go GPU rendering with ORBX scene packaging.
+    license: Paid
+    entry_type: tool
+    best_for: Octane GPU cloud rendering
+    tags:
+      tech:
+        - render-farm
+        - cloud
+      output:
+        - film-vfx
+        - motion-graphics
+        - archviz
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Octane Native
+      - GPU Cloud
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Yeti (Peregrine Labs)
+    url: https://peregrinelabs.com/products/yeti
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Maya plugin for fur, feathers, and procedural instancing.
+    license: Paid
+    entry_type: software
+    best_for: Hero grooms and procedural instancing in Maya
+    tags:
+      workflow:
+        - simulation
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Grooming
+      - Maya Plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ornatrix (Ephere)
+    url: https://ephere.com/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Hair, fur, and feather plugin for 3ds Max, Maya, C4D, and Unreal.
+    license: Paid
+    entry_type: software
+    best_for: Cross-host grooming
+    tags:
+      workflow:
+        - simulation
+      output:
+        - film-vfx
+        - games
+        - broadcast
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Grooming
+      - Multi-Host
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/cinema-4d-plugins
+      - modeling-sculpting-texturing/3ds-max-plugins
+  - name: Massive
+    url: https://www.massivesoftware.com/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: AI-driven crowd simulation pioneered on Lord of the Rings; Massive Prime + plugins for Maya/Max.
+    license: Paid
+    entry_type: software
+    best_for: Feature-film crowd simulation
+    tags:
+      workflow:
+        - simulation
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Industry Standard
+      - Crowd Sim
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/misc-3d-utilities
+  - name: Golaem (Autodesk)
+    url: https://www.autodesk.com/solutions/golaem
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Crowd simulation for Maya. Now bundled into Autodesk Media & Entertainment Collection; built into Maya 2026.
+    pricing: Bundled in Autodesk M&E Collection ($335/mo or $2,700/yr)
+    license: Paid
+    entry_type: software
+    best_for: Maya crowd simulation
+    tags:
+      workflow:
+        - simulation
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Crowd Sim
+      - Maya
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    notes: Standalone purchase removed; only via Autodesk M&E Collection.
+  - name: Houdini Engine (SideFX product)
+    url: https://www.sidefx.com/products/houdini-engine/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Procedural generation pipeline for Unreal/Unity/Godot.
+    license: Paid
+    entry_type: software
+    best_for: Procedural pipeline in-engine
+    tags:
+      tech:
+        - procedural
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Procedural Pipeline
+      - Multi-Engine
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-ai-procedural
+  - name: Articy:draft
+    url: https://www.articy.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Professional narrative design middleware.
+    license: Paid
+    entry_type: software
+    best_for: Professional narrative middleware
+    tags:
+      output:
+        - games
+      platform:
+        - win
+    readme_tags:
+      - Middleware
+      - Pro
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - game-development/game-dev-dialogue-narrative
+  - name: Photon Engine
+    url: https://www.photonengine.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cloud multiplayer (PUN, Fusion, Quantum SDKs).
+    license: Freemium
+    entry_type: software
+    best_for: Cloud multiplayer
+    tags:
+      output:
+        - games
+      tech:
+        - cloud
+      platform:
+        - cloud
+    readme_tags:
+      - Cloud Multiplayer
+      - Unity/Unreal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-networking
+  - name: Nakama
+    url: https://heroiclabs.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source game server (social, matchmaking, leaderboards).
+    license: Open Source
+    entry_type: software
+    best_for: Social game server
+    tags:
+      output:
+        - games
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+        - cloud
+    readme_tags:
+      - Social Server
+      - Matchmaking
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-networking
+  - name: Epic Online Services
+    url: https://dev.epicgames.com/en-US/services
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free multiplayer, matchmaking, voice chat.
+    license: Free
+    entry_type: software
+    best_for: Free multiplayer services
+    tags:
+      output:
+        - games
+      platform:
+        - cloud
+    readme_tags:
+      - Free EOS
+      - Matchmaking/Voice
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - game-development/game-dev-networking
+  - name: SmartFoxServer 2X
+    url: https://docs2x.smartfoxserver.com/ExamplesUnity/introduction
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: A SDK for rapidly developing multiplayer games and applications with Adobe Flash/Flex/Air, Unity, HTML5, iOS, Windows Phone 8, Android, Java, Windows 8, C++.
+    license: Freemium
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - game-development/game-dev-networking
+  - name: Perforce Helix Core
+    url: https://www.perforce.com/products/p4
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry standard for large assets (free ≤5 users).
+    license: Freemium
+    entry_type: software
+    best_for: Large-asset VCS
+    notes: 'FLAG: entry_type=software but project demotes software; candidate for §12 software table relocation.'
+    tags:
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Industry Standard
+      - Free ≤5 users
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-version-control
+  - name: Plastic SCM / Unity Version Control
+    url: https://unity.com/features/version-control
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Artist-friendly binary version control.
+    license: Freemium
+    entry_type: software
+    best_for: Artist-friendly VCS
+    notes: 'FLAG: entry_type=software but project demotes software; candidate for §12 software table relocation.'
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - cloud
+    readme_tags:
+      - Artist-Friendly
+      - Unity-Integrated
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-version-control
+  - name: Visual Studio (Windows)
+    url: https://visualstudio.microsoft.com/es/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Official supported IDE for Unity in Windows platform. Mac version here.
+    entry_type: software
+    license: Freemium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+      tech:
+        - unity-plugin
+    readme_tags:
+      - unity-plugin
+    dual_listed_in:
+      - game-development/unity-engine-resources
+  - name: Prism Pipeline
+    url: https://prism-pipeline.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Animation and VFX pipeline.
+    license: Freemium
+    entry_type: software
+    best_for: Indie/small studio pipeline
+    tags:
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Pipeline
+      - Free Core
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/scene-pipeline-tools
+  - name: OpenCue (docs)
+    url: https://docs.opencue.io/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source render management.
+    license: Open Source
+    entry_type: software
+    best_for: Render farm management
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Render Farm
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/scene-pipeline-tools
+  - name: ftrack
+    url: https://www.ftrack.com/en/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Production tracking and review software for managing tasks, schedules and media in VFX and animation studios.
+    license: Paid
+    entry_type: software
+    best_for: Production tracking
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Production Tracking
+      - Pro
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/scene-pipeline-tools

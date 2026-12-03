@@ -1,0 +1,321 @@
+entries:
+  - name: MaterialX (site)
+    url: https://materialx.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Material interchange format (Lucasfilm). Supported by USD, Blender, Maya, Houdini, Arnold, RenderMan, Substance.
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - Material Interchange
+      - Lucasfilm
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - material-authoring
+        - look-dev
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - opensource-alt
+  - name: OpenPBR
+    url: https://github.com/AcademySoftwareFoundation/OpenPBR
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Standardized uber-shader for PBR (Autodesk + Adobe).
+    license: Open Source
+    entry_type: reference
+    tags:
+      workflow:
+        - material-authoring
+        - look-dev
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - pbr
+        - opensource-alt
+    readme_tags:
+      - PBR Standard
+      - Adobe + Autodesk
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ACES 2.0
+    url: https://acescentral.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Academy Color Encoding System. Widely adopted in film/TV, growing in games.
+    license: Open Source
+    entry_type: reference
+    tags:
+      workflow:
+        - color-grading
+      output:
+        - film-vfx
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Color Encoding
+      - Academy
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OpenTimelineIO (GitHub)
+    url: https://github.com/AcademySoftwareFoundation/OpenTimelineIO
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Editorial timeline interchange (Pixar).
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - Timeline Interchange
+      - Pixar
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - editing
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: Alembic
+    url: https://www.alembic.io/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Geometry/animation interchange format (Sony + ILM).
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - Geo/Anim Cache
+      - Sony + ILM
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - opensource-alt
+  - name: MaterialX (GitHub)
+    url: https://github.com/AcademySoftwareFoundation/MaterialX
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Source repo for the MaterialX material and look-dev interchange standard.
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - Material Interchange
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - material-authoring
+        - look-dev
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: OpenDCX
+    url: http://www.opendcx.org/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: C++ extensions for OpenEXR's "deep" file format (DreamWorks).
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - EXR Deep
+      - DreamWorks
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Project site gone; redirects to dreamworks.com home.
+    deprecated: true
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - opensource-alt
+  - name: VFX Reference Platform
+    url: https://vfxplatform.com/
+    added_at: '2026-06-03T15:01:11.000Z'
+    description: Annual spec of library versions (Python, Qt, OpenEXR, USD) that VFX apps build against for cross-tool compatibility.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Library Versions
+      - Industry Spec
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+  - name: MDL
+    url: https://github.com/NVIDIA/MDL-SDK
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Material Definition Language SDK (NVIDIA).
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - Material Standard
+      - NVIDIA
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - material-authoring
+        - look-dev
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: OpenEXR
+    url: https://www.openexr.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: High dynamic range image format for visual effects, from ILM.
+    license: Open Source
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: Open Color IO
+    url: https://opencolorio.org/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Color management solution for motion picture production. Open source.
+    license: Open Source
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: OpenCue
+    url: https://opencue.io
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Render management system from Sony Imageworks. Open source.
+    license: Open Source
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - opensource-alt
+  - name: OpenAssetIO
+    url: https://docs.openassetio.org/
+    description: Open API that connects DCC tools to asset management systems through one interface.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.415Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Pipeline
+    best_for: DCC asset system integration
+  - name: SPZ (Gaussian Splat Format)
+    url: https://github.com/nianticlabs/spz
+    description: Open file format and library for 3D Gaussian splats from Niantic, about 10x smaller than the equivalent PLY with little visible quality loss.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+        - xr
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - File Format
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2024
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.868Z'
+  - name: KHR_gaussian_splatting (glTF)
+    url: https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_gaussian_splatting
+    description: Ratified Khronos glTF 2.0 extension for storing 3D Gaussian splats in glTF, written with Cesium, Niantic Spatial, Esri, NVIDIA, Autodesk and others.
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+        - xr
+      skill:
+        - advanced
+      tech:
+        - gaussian-splatting
+        - glb
+    readme_tags:
+      - glTF
+      - Khronos
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.869Z'
+  - name: QOI (Quite OK Image Format)
+    url: https://qoiformat.org/
+    description: Lossless image format with PNG-like file sizes, 20x to 50x faster encoding and a one-page specification.
+    license: Open Source
+    entry_type: reference
+    pricing: Free
+    tags:
+      output:
+        - games
+    added_at: '2026-11-10T11:10:44.280Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

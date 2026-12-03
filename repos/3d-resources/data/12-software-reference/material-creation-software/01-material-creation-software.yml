@@ -1,0 +1,553 @@
+entries:
+  - name: Mari
+    url: https://www.foundry.com/products/mari
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Foundry's high-resolution 3D texture painting app, film-VFX standard for hero assets.
+    pricing: Indie perpetual $149; Individual $299/yr; Studio $1,289/yr
+    license: Paid
+    entry_type: software
+    best_for: Film-VFX texture painting at hero resolution
+    tags:
+      workflow:
+        - texturing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - udim
+    readme_tags:
+      - Industry Standard
+      - Hero Texturing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Materialize
+    url: https://www.boundingboxsoftware.com/materialize/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free texture map generation from a single image.
+    license: Free
+    entry_type: software
+    best_for: Generating normal/height/AO maps
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+    readme_tags:
+      - Free
+      - Map Generation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Substance Designer
+    url: https://www.adobe.com/products/substance3d/apps/designer.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Node-based procedural texturing.
+    license: Paid
+    entry_type: software
+    best_for: Procedural PBR materials
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      tech:
+        - procedural
+        - node-based
+        - pbr
+        - subscription
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Procedural
+      - Industry Standard
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Substance Painter
+    url: https://www.adobe.com/products/substance3d/apps/painter.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry-standard 3D texture painting with smart materials.
+    license: Paid
+    entry_type: software
+    best_for: 3D texture painting
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - pbr
+        - smart-materials
+        - subscription
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Industry Standard
+      - PBR Painter
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: ArmorPaint
+    url: https://armorpaint.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source texture painting.
+    license: Open Source
+    entry_type: software
+    best_for: OSS texture painting
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - opensource-alt
+        - gpu
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Open Source
+      - Painter-alt
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Material Maker
+    url: https://www.materialmaker.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source procedural texture generator (Substance Designer alternative).
+    license: Open Source
+    entry_type: software
+    best_for: Procedural PBR materials, free
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      tech:
+        - procedural
+        - node-based
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Open Source
+      - SD Alternative
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Texelpaint3D
+    url: https://texelpaint3d.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Paint directly on 3D model faces without UV unwrapping. 1-pixel-per-triangle workflow.
+    license: Free
+    entry_type: software
+    best_for: UV-free 3D painting
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+    readme_tags:
+      - No-UV
+      - Early Access
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: xNormal
+    url: https://xnormal.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free high-poly to low-poly baking (normals, AO, cavity).
+    license: Free
+    entry_type: software
+    best_for: Texture baking
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+    readme_tags:
+      - Baking
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Filter Forge
+    url: https://filterforge.com/
+    added_at: '2026-05-01T13:15:24.000Z'
+    description: Node-based filter editor with library of thousands of textures and photo effects; standalone or Photoshop/Affinity plugin.
+    license: Paid
+    entry_type: software
+    best_for: Procedural textures and photo filters
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - procedural
+        - node-based
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Procedural
+      - PS Plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Live Normal
+    url: https://tenebrislab.github.io/livenormal/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: An Android and iOS app for generating materials on the go. You take a photo, and Live Normal creates a tile-able texture and generates texture maps ready for a PBR engine of your choice.
+    license: Freemium
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - ios
+        - android
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Agama Materials
+    url: https://agama.itch.io/agama-materials
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Software for creating PBR materials and painting 3d models. You can create materials and use them for painting models, or you can use pre-made textures.
+    license: Paid
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Game Texture Viewer
+    url: https://jangafx.com/software/gametextureviewer/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Fast, reliable, and simple tool for viewing PBR texture sets.
+    entry_type: software
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: TextureLab
+    url: https://njbrown.itch.io/texturelab
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Tool designed to make procedural texture generation.
+    entry_type: software
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: AwesomeBump
+    url: https://github.com/kmkolasinski/AwesomeBump
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Generate normal, height, specular or ambient occlusion textures from a single image.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2023-01-11'
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Quixel Mixer
+    url: https://quixel.com/mixer
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Create photorealistic, tileable, materials in seconds with mixing and painting.
+    license: Free
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Quixel Mixer discontinued; page redirects to quixel.com.
+    deprecated: true
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - pbr
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: Mixos
+    url: https://www.mixos.io/
+    added_at: '2026-06-30T17:20:36.000Z'
+    description: Browser-based 3D texture painting and PBR material authoring with AI auto-texturing and a pre-made material library.
+    pricing: Free tier (watermarked beta); Pro $9/mo; Studio $19/mo
+    license: Freemium
+    entry_type: software
+    best_for: Browser-based PBR texture painting
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - pbr
+        - ai-generative
+    readme_tags:
+      - Browser PBR
+      - AI Texturing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+  - name: ShaderMap
+    url: https://shadermap.com/
+    description: Windows tool that generates normal, displacement and PBR maps from textures and models.
+    pricing: Free non-commercial, Pro $29
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - pbr
+    added_at: '2026-10-05T08:51:07.103Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    readme_tags:
+      - Freemium
+      - Windows
+    best_for: Generating PBR texture maps
+    pricing_last_verified: '2026-10-05'
+  - name: PixPlant
+    url: https://www.pixplant.com/
+    description: Windows tool that turns photos into tileable PBR materials.
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      output:
+        - archviz
+        - games
+      platform:
+        - win
+      tech:
+        - pbr
+    added_at: '2026-10-05T08:51:07.105Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Windows
+    best_for: Photo to tileable material
+  - name: Substance 3D Sampler
+    url: https://www.adobe.com/products/substance3d/apps/sampler.html
+    description: Adobe app that turns photos and scans into tiling materials, meshes and HDR lights.
+    pricing: Substance 3D Collection $59.99/mo
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - material-authoring
+      output:
+        - games
+        - film-vfx
+        - product-viz
+      tech:
+        - pbr
+        - photogrammetry
+      platform:
+        - win
+        - mac
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+    added_at: '2026-10-05T08:51:07.106Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Subscription
+      - Adobe
+    best_for: Photo to material
+    pricing_last_verified: '2026-10-05'
+  - name: MeshCoat
+    url: https://stuyk.github.io/meshcoat/
+    description: Offline desktop 3D texture painter that paints base color, roughness, metalness and normal at once and exports packed ORM sets for UE5, Unity and Godot.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - pbr
+        - opensource-alt
+    readme_tags:
+      - Texture Painting
+      - PBR
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.575Z'
+  - name: Wafer
+    url: https://sparseal.com/wafer/
+    description: 3D texture painting app for stylized, hand-painted and NPR assets, with layers, masks, PBR channel painting and pattern-guided strokes.
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+        - illustration
+      platform:
+        - ipad
+        - win
+      skill:
+        - intermediate
+    readme_tags:
+      - Hand-Painted
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.606Z'
+  - name: Material Creator
+    url: https://www.bitethebytes.com/products/material-creator
+    description: Node-based procedural material authoring app from the World Creator team; 281 nodes, up to 10 PBR channels, runs .sbsar files and rebuilds .sbs graphs.
+    pricing: Perpetual or yearly subscription
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+      skill:
+        - intermediate
+      tech:
+        - node-based
+        - procedural
+        - pbr
+        - mcp
+    readme_tags:
+      - Designer Alt
+    dual_listed_in:
+      - modeling-sculpting-texturing/material-creation-tools
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.644Z'
+  - name: Matelume
+    url: https://matelume.com/
+    description: Windows app that turns flat swatches, catalogue photos or artwork into true-scale PBR materials for fabric, marble, wood veneer and wall finishes, with Blender and 3ds Max bridges.
+    pricing: $15/mo or $150/yr; 14-day trial
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+      skill:
+        - beginner
+      tech:
+        - pbr
+        - subscription
+    readme_tags:
+      - Interior Materials
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.651Z'
+  - name: MechaPaint
+    url: https://mechapaint.com/
+    description: Standalone 3D painting app with full PBR channels, weathering, fur and scale generators, scan repair and quad remesh; exports FBX, GLB, OBJ and STL.
+    pricing: $79 perpetual (1 yr updates); watermarked free version
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - texturing
+        - retopo
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - mac
+      skill:
+        - beginner
+      tech:
+        - pbr
+        - perpetual
+    readme_tags:
+      - 3D Painting
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.667Z'

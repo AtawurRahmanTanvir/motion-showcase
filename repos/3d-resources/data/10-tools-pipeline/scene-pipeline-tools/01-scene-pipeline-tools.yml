@@ -1,0 +1,575 @@
+entries:
+  - name: Dailies
+    url: https://github.com/vfxpaco85/dailies/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Wraps ffmpeg, Nuke, or RV to process video files and image sequences. Integrates with Shotgun, Ftrack, Kitsu.
+    license: Open Source
+    entry_type: tool
+    best_for: Dailies processing automation
+    tags:
+      workflow:
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Dailies
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Prisma
+    url: https://github.com/patriciogonzalezvivo/prisma
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Computational photography pipeline tool that performs multiple inferences (masks, depth, motionvectors) from any image or video.
+    license: Open Source
+    entry_type: tool
+    best_for: AI image/video inference (depth, masks)
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - ai-ml
+    readme_tags:
+      - Computational Photo
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2024-02-04'
+  - name: Pipeline Developer Forum
+    url: https://pipedev.org
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Forum for pipeline TDs and studio tool developers.
+    license: Free
+    entry_type: community
+    best_for: Pipeline TD community
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Community
+      - Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Field3D
+    url: https://magnuswrenninge.com/field3d
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Open-source library for storing voxel data.
+    entry_type: reference
+    license: Open Source
+    best_for: Voxel data storage
+    readme_tags:
+      - Voxel Lib
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: OD CopyPasteExternal
+    url: https://github.com/heimlich1024/OD_CopyPasteExternal
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Tool to easily copy/paste a geometry across 3D application like Blender <> 3DS Max <> Maya <>.. <>.
+    license: Open Source
+    entry_type: tool
+    best_for: Cross-DCC geometry transfer
+    tags:
+      output:
+        - generalist
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - DCC Bridge
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2022-05-02'
+  - name: CGCmake
+    url: https://github.com/chadmv/cgcmake
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: CMake modules for CG apps.
+    license: Open Source
+    entry_type: tool
+    best_for: CG plugin build systems
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Build
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2021-06-08'
+  - name: Cortex
+    url: https://github.com/ImageEngine/cortex
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Libraries for VFX software development.
+    license: Open Source
+    entry_type: tool
+    best_for: VFX dev libraries
+    tags:
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+      output:
+        - film-vfx
+    readme_tags:
+      - VFX Libs
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cross3D
+    url: https://github.com/blurstudio/cross3d
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Scene and node management abstraction.
+    license: Open Source
+    entry_type: tool
+    best_for: Cross-DCC scene abstraction
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - DCC Bridge
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2017-10-28'
+  - name: mGui
+    url: https://github.com/theodox/mGui
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Portable pure-python GUI library for Maya.
+    license: Open Source
+    entry_type: tool
+    best_for: Maya Python UI dev
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - maya
+    readme_tags:
+      - Maya
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2021-04-27'
+  - name: minq
+    url: https://github.com/theodox/minq
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Maya query language for speeding up common scene operations.
+    license: Open Source
+    entry_type: tool
+    best_for: Maya scene queries
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - maya
+    readme_tags:
+      - Maya
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2023-05-20'
+  - name: Py3dsMax
+    url: https://github.com/blurstudio/Py3dsMax
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Blur Studio library that exposes the 3ds Max SDK to Python for scripting and pipeline tools.
+    license: Open Source
+    entry_type: tool
+    best_for: 3ds Max Python bindings
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+      tech:
+        - opensource-alt
+    readme_tags:
+      - 3ds Max
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2018-10-27'
+  - name: PyMEL
+    url: https://github.com/LumaPictures/pymel
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Python in Maya Done Right.
+    license: Open Source
+    entry_type: tool
+    best_for: Maya Python wrapper
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - maya
+    readme_tags:
+      - Maya
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2024-10-28'
+  - name: Easy3D
+    url: https://github.com/LiangliangNan/Easy3D
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A lightweight, easy-to-use, and efficient C++ library for processing and rendering 3D data.
+    license: Open Source
+    entry_type: tool
+    best_for: 3D data processing C++ lib
+    tags:
+      output:
+        - scientific-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - 3D Lib
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ramses
+    url: https://github.com/RxLaboratory/Ramses
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Asset Management System for motion picture production (by Rainbox Laboratory).
+    license: Open Source
+    entry_type: tool
+    best_for: Studio asset management
+    tags:
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+      output:
+        - film-vfx
+    readme_tags:
+      - Asset Mgmt
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    archived: true
+    stale: true
+    last_pushed: '2024-10-16'
+  - name: Stalker
+    url: https://github.com/eoyilmaz/stalker
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Open Source Production Asset Management (ProdAM) Library designed specifically for Animation and VFX Studios.
+    license: Open Source
+    entry_type: tool
+    best_for: Studio production asset mgmt
+    tags:
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+      output:
+        - film-vfx
+    readme_tags:
+      - Asset Mgmt
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Example of Python scripts for 3D Studio Max, Maya and Blender
+    url: https://github.com/p4vv37/3D_Software_and_Python/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Sample Python scripts for 3ds Max, Maya, and Blender automation.
+    license: Open Source
+    entry_type: reference
+    best_for: DCC Python script examples
+    tags:
+      output:
+        - generalist
+      workflow:
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Examples
+      - Python
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2018-07-02'
+  - name: BlenderProc
+    url: https://github.com/DLR-RM/BlenderProc
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: A procedural Blender pipeline for photorealistic training image generation.
+    license: Open Source
+    entry_type: tool
+    best_for: Synthetic training data via Blender
+    tags:
+      output:
+        - scientific-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - ai-ml
+        - blender-addon
+    readme_tags:
+      - Blender
+      - Synthetic Data
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: MayaCharm
+    url: https://github.com/cmcpasserby/MayaCharm
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Run and edit Maya scripts directly from PyCharm.
+    license: Open Source
+    entry_type: tool
+    best_for: Maya scripting in PyCharm
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - maya
+    readme_tags:
+      - Maya
+      - IDE
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2023-09-22'
+  - name: MayaSublime
+    url: https://github.com/justinfx/MayaSublime
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Run and edit Maya scripts directly from SublimeText.
+    license: Open Source
+    entry_type: tool
+    best_for: Maya scripting in Sublime
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - maya
+    readme_tags:
+      - Maya
+      - IDE
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: VEX
+    url: https://github.com/teared/VEX
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Houdini add-on for Sublime Text.
+    license: Open Source
+    entry_type: tool
+    best_for: Houdini VEX in Sublime
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - houdini
+    readme_tags:
+      - Houdini
+      - IDE
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: nuke.vim
+    url: https://github.com/heavyimage/nuke.vim
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Run and edit Nuke scripts directly from vim.
+    license: Open Source
+    entry_type: tool
+    best_for: Nuke scripting in vim
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Nuke
+      - IDE
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2018-10-29'
+  - name: Media Plane
+    url: https://www.gizmify.ca/mediaplane
+    description: Maya plugin that plays and scrubs video reference on an in-scene plane and adds a nonlinear editor for cutting reference sequences or animatics.
+    pricing: Free non-commercial; from $14
+    license: Freemium
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+        - reference
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+      tech:
+        - maya
+    readme_tags:
+      - Video Reference
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.617Z'
+  - name: Kiosk Library
+    url: https://kiosk-library.com/
+    description: Visual asset library that indexes texture, model and HDRI folders and exports assets with renderer-ready materials to Houdini, Blender, Maya, Cinema 4D and Unreal.
+    pricing: Free; Pro $56.20; Studio $147.95 (3 seats)
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - look-dev
+        - texturing
+      output:
+        - film-vfx
+        - generalist
+      platform:
+        - win
+      skill:
+        - beginner
+      tech:
+        - houdini
+        - maya
+        - cinema-4d
+        - unreal
+    readme_tags:
+      - Asset Manager
+    dual_listed_in:
+      - software-reference/pipeline-software
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.658Z'
+  - name: dwencode
+    url: https://github.com/DreamWall-Animation/dwencode
+    description: Python wrapper around FFmpeg that encodes image sequences to movies with overlay text, from DreamWall Animation.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - film-vfx
+      skill:
+        - advanced
+    added_at: '2026-11-10T11:10:44.270Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Plumber Manager
+    url: https://github.com/hasielhassan/PlumberManager
+    description: Web-based node editor for planning and documenting CG pipeline data flows and DCC connections.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - node-based
+    added_at: '2026-11-10T11:10:44.278Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: MayaReCharm
+    url: https://github.com/mathbou/MayaReCharm
+    description: PyCharm plugin that sends code to Maya and attaches the debugger to a running Maya instance. Continues the original MayaCharm.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      skill:
+        - advanced
+    added_at: '2026-11-10T11:10:44.282Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

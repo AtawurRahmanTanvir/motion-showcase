@@ -1,0 +1,270 @@
+entries:
+  - name: ArtStation Marketplace
+    url: https://www.artstation.com/marketplace
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: ArtStation storefront where artists sell 3D models, brushes, tutorials and other assets.
+    entry_type: marketplace
+    license: Paid
+    readme_tags:
+      - Professional
+      - Creator-Direct
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Unity Asset Store
+    url: https://assetstore.unity.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Unity's official store for 3D models, tools, scripts and other game assets.
+    entry_type: marketplace
+    license: Freemium
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - unity-plugin
+    readme_tags:
+      - Unity-Ready
+      - Games
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Unreal Marketplace
+    url: https://www.unrealengine.com/marketplace
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Epic's former Unreal Engine asset store, now merged into Fab, with UE-ready assets.
+    entry_type: marketplace
+    license: Freemium
+    tags:
+      output:
+        - games
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - unreal-plugin
+    readme_tags:
+      - UE-Optimized
+      - Games
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    deprecated: true
+  - name: Blender Market
+    url: https://superhivemarket.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Blender-specific assets and addons.
+    entry_type: marketplace
+    license: Paid
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+        - blender
+      platform:
+        - web
+    readme_tags:
+      - Blender-Specific
+      - Addons + Assets
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cubebrush
+    url: https://cubebrush.co/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Marketplace for game art assets, brushes, textures and tutorials sold by artists.
+    entry_type: marketplace
+    license: Paid
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Art Assets
+      - Games
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Fab (Epic)
+    url: https://www.fab.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Unified marketplace (UE, Sketchfab, ArtStation).
+    entry_type: marketplace
+    license: Freemium
+    readme_tags:
+      - Unified
+      - Epic-backed
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Julio Sillet (Gumroad)
+    url: https://juliosillet.gumroad.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free and paid PBR texture sets and material packs.
+    license: Freemium
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: RenderHub Free
+    url: https://www.renderhub.com/free-3d-models
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Daz Content, 3D models, textures and materials.
+    entry_type: marketplace
+    license: Freemium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+  - name: SplatMart
+    url: https://www.splatmart.com
+    added_at: '2026-06-28T01:53:53.000Z'
+    description: Marketplace for buying and selling Gaussian splat scenes (PLY, SOGS, SPZ).
+    entry_type: marketplace
+    license: Paid
+    readme_tags:
+      - Gaussian Splatting
+      - 3D Scans
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+  - name: Quixel Bridge
+    url: https://quixel.com/bridge
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Desktop app linking Megascans to Blender and other DCC tools.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    deprecated: true
+    notes: Being folded into Fab by Epic.
+    tags:
+      workflow:
+        - texturing
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Envato
+    url: https://elements.envato.com/
+    description: Subscription with unlimited downloads of stock video, music, sound effects, 3D, graphics, fonts, LUTs and video templates.
+    license: Paid
+    entry_type: asset-source
+    pricing: From $16.50/mo (Core), $39/mo (Plus), $168/mo (Ultimate)
+    tags:
+      workflow:
+        - editing
+        - audio-design
+        - compositing
+      output:
+        - motion-graphics
+        - broadcast
+      platform:
+        - web
+      tech:
+        - subscription
+    readme_tags:
+      - Stock
+      - Subscription
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.389Z'
+  - name: Renderosity
+    url: https://www.renderosity.com/
+    description: Long-running marketplace and community for 3D models and Poser content, with a Free Stuff section, galleries and forums.
+    license: Mixed
+    entry_type: marketplace
+    tags:
+      workflow:
+        - modeling
+      output:
+        - illustration
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Poser
+      - Freebies
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.474Z'
+  - name: BOOTH
+    url: https://booth.pm/en
+    description: pixiv's creator marketplace; its 3D section is a major source of VRChat avatars, clothing and VRoid assets.
+    license: Mixed
+    entry_type: marketplace
+    tags:
+      output:
+        - xr
+        - games
+      platform:
+        - web
+    readme_tags:
+      - VRChat Avatars
+      - Japan
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.587Z'
+  - name: Jinxxy
+    url: https://jinxxy.com/
+    description: 'Creator marketplace for VR and VTubing goods: avatars, clothing, worlds, scripts and tools.'
+    license: Mixed
+    entry_type: marketplace
+    tags:
+      output:
+        - xr
+      platform:
+        - web
+    readme_tags:
+      - VR Avatars
+      - VTubing
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.588Z'
+  - name: MotionElements
+    url: https://www.motionelements.com/
+    description: Royalty-free stock marketplace for video, After Effects templates and music, sold per item or by subscription.
+    license: Paid
+    entry_type: marketplace
+    pricing: From $1 per item, subscription from $16.50/mo
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+        - broadcast
+      platform:
+        - web
+      tech:
+        - subscription
+    added_at: '2026-11-10T11:10:44.469Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

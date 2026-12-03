@@ -1,0 +1,24 @@
+slug: lighting-rendering-shaders
+title: Lighting, Rendering & Shaders
+description: 3D lighting, rendering theory, shader theory, and renderer-specific learning. Render engine software is listed under Software Reference.
+subsections:
+  - slug: lighting-fundamentals
+    title: "3D Lighting: Fundamentals"
+    description: Core lighting tutorials for beginners and generalists.
+    chunks: 1
+  - slug: lighting-redshift
+    title: "3D Lighting: Redshift-Specific"
+    description: Redshift lighting tutorials, primarily in C4D.
+    chunks: 1
+  - slug: lighting-production
+    title: "3D Lighting: Production"
+    description: Production-focused lighting talks.
+    chunks: 1
+  - slug: rendering-shader-theory
+    title: Rendering & Shader Theory
+    description: Foundational rendering and shader theory references.
+    chunks: 5
+  - slug: renderer-specific-learning
+    title: Renderer-Specific Learning
+    description: Deep-dives for specific render engines.
+    chunks: 1

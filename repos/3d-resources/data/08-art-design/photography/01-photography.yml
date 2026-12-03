@@ -1,0 +1,317 @@
+entries:
+  - name: Cambridge in Colour
+    url: https://www.cambridgeincolour.com/tutorials.htm
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Photography tutorials on exposure, color, and composition.
+    entry_type: reference
+    readme_tags:
+      - Fundamentals
+      - Deep Dives
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    notes: Cloudflare bot challenge returns 403 to scripted fetches; site is alive. Do not auto-deprecate.
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Strobist Lighting 101
+    url: https://strobist.blogspot.com/2006/03/lighting-101.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Definitive free course on shaping light (directly applicable to 3D lighting).
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Lighting 101
+      - Classic
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Workphlo
+    url: https://www.youtube.com/@workphlo
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Studio product photography lighting breakdowns with placement diagrams.
+    entry_type: channel
+    tags:
+      output:
+        - product-viz
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - Studio
+      - Placement Diagrams
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Fstoppers Education
+    url: https://fstoppers.com/category/education
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Studio lighting, portrait ratios, product photography.
+    entry_type: reference
+    readme_tags:
+      - Studio Lighting
+      - Ratios
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: B&H Explora Photography
+    url: https://www.bhphotovideo.com/explora/photography
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Deep technical articles on lighting modifiers and color temperature.
+    entry_type: reference
+    readme_tags:
+      - Technical
+      - Modifiers
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Gavin Hoey (Adorama)
+    url: https://www.youtube.com/@GavinHoey
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Studio lighting tutorials with setup diagrams.
+    entry_type: channel
+    readme_tags:
+      - Studio Diagrams
+      - Adorama
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: PIXLS.US
+    url: https://pixls.us
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Community for tutorials and workflows on high-quality photography with free-software tools.
+    entry_type: community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+  - name: Open Source Photography Community on Google+
+    url: https://plus.google.com/u/0/communities/110647644928874455108
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open-source photography community on Google+.
+    entry_type: community
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    deprecated: true
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+    notes: Google+ shut down in 2019. Link is dead platform; flagged for review.
+  - name: /r/FOSSPhotography
+    url: https://reddit.com/r/fossphotography
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Reddit community on free open-source software for photography.
+    entry_type: community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+  - name: |-
+      Femto-Photography: Visualizing Photons in Motion at a
+      Trillion Frames Per Second
+    url: https://web.media.mit.edu/~raskar/trillionfps/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Raskar et al., SIGGRAPH 2012.
+    entry_type: reference
+    year: 2012
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - advanced
+  - name: The Art of Photography (Ted Forbes)
+    url: https://www.youtube.com/@theartofphotography
+    description: Ted Forbes's YouTube channel on photography history, famous photographers, composition and technique.
+    pricing: Free
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.491Z'
+  - name: CameraSim
+    url: https://camerasim.com/
+    description: Free interactive camera simulators for learning photography in the browser, including a 3D version.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Exposure Sim
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.492Z'
+  - name: set.a.light 3D
+    url: https://www.elixxier.com/
+    description: Virtual photo studio for planning and testing lighting setups and cameras; exports lighting diagrams and storyboards.
+    pricing: Paid; free demo
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - lighting
+        - previs
+      output:
+        - generalist
+        - film-vfx
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Lighting Planner
+    dual_listed_in:
+      - art-design-visual-storytelling/cinematography-camera
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.493Z'
+  - name: Digital Photography School
+    url: https://digital-photography-school.com/
+    description: Free photography tutorials on exposure, portrait and landscape technique, gear and post-processing in Lightroom, Photoshop and GIMP.
+    pricing: Free articles; paid courses
+    license: Free
+    entry_type: tutorial
+    tags:
+      workflow:
+        - reference
+        - lighting
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.514Z'
+  - name: Magnum Photos
+    url: https://www.magnumphotos.com/
+    description: Photo agency site with portfolios from Magnum photographers plus Theory and Practice features on visual literacy and documentary work.
+    entry_type: inspiration
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.515Z'
+  - name: LightWindow
+    url: https://www.lightwindow.app/
+    description: Web planner for photographers showing golden and blue hour, sunrise and sunset bearings, sun elevation and moon times per city.
+    entry_type: tool
+    tags:
+      workflow:
+        - lighting
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Golden Hour
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.519Z'
+  - name: DOF Simulator
+    url: https://dofsimulator.net/en/
+    description: Depth of field calculator that simulates background blur and bokeh on a photo for any camera, lens, aperture and distance combo.
+    entry_type: tool
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Bokeh Sim
+    dual_listed_in:
+      - art-design-visual-storytelling/cinematography-camera
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.537Z'
+  - name: Online Lighting Diagram Creator
+    url: https://www.lightingdiagrams.com/
+    description: Drag-and-drop editor for photography lighting diagrams that exports the finished setup.
+    entry_type: tool
+    tags:
+      workflow:
+        - lighting
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Lighting Diagrams
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.538Z'

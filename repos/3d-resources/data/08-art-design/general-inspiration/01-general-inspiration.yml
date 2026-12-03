@@ -1,0 +1,527 @@
+entries:
+  - name: H.R. Giger (Artnet)
+    url: https://www.artnet.com/artists/hans-rudolf-giger/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: H.R. Giger gallery archive.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Giger
+      - Dark Sci-Fi
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Geometric Design (Canva)
+    url: https://designschool.canva.com/blog/geometric-design/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Geometric design article.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Geometric
+      - Design Article
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      platform:
+        - web
+  - name: Movie Scenes Inspired by Art
+    url: https://x.com/JamesLucasIT/status/1795507471693320546
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Thread on movie scenes mirroring paintings.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Film + Art
+      - Thread
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - film-vfx
+      platform:
+        - web
+  - name: Mech Blog
+    url: https://mechblog.tumblr.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Mecha design inspiration.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Mecha
+      - Tumblr
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+  - name: The Black Workshop
+    url: https://theblackworkshop.tumblr.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Tumblr blog posting design and visual inspiration.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Design Blog
+      - Tumblr
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      platform:
+        - web
+  - name: Activation Ideas
+    url: https://activationideas.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Brand activation inspiration.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Brand Activations
+      - Ideas
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - event-experiential
+      platform:
+        - web
+  - name: OTAKU GANGSTA
+    url: https://otakugangsta.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Blog featuring anime and otaku-related visual art.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Anime
+      - Visual
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Mr Cup
+    url: https://www.mr-cup.com/blog.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Graphic design inspiration blog by Fabien Barral.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Graphic Design
+      - Blog
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      platform:
+        - web
+  - name: DETHJUNKIE
+    url: https://www.dethjunkie.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Blog posting dark-themed creative and visual art.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Dark
+      - Creative
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    tags:
+      workflow:
+        - concept
+      platform:
+        - web
+  - name: Truchet's Tiles
+    url: https://arearugscarpet.blogspot.com/2014/04/the-curse-of-truchets-tiles.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: On Truchet tiles and patterns.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Tiles
+      - Patterns
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+  - name: But Does It Float
+    url: https://butdoesitfloat.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Contemporary design and art feed.
+    entry_type: inspiration
+    license: Free
+    readme_tags:
+      - Contemporary
+      - Design
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      platform:
+        - web
+  - name: Designspiration
+    url: https://designspiration.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Site for discovering and saving design inspiration images.
+    entry_type: inspiration
+    license: Freemium
+    readme_tags:
+      - Feed
+      - Curated
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      platform:
+        - web
+  - name: Muddycolors
+    url: https://www.muddycolors.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Blog run by professional illustrators sharing art process and advice.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Illustration
+      - Pro Blog
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Sakuga Booru
+    url: https://sakugabooru.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Animation clip archive (non-www mirror).
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Animation Archive
+      - Mirror
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+        - reference
+      platform:
+        - web
+  - name: FYFD
+    url: https://fyfluiddynamics.com/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Fluid dynamics blog with reference imagery for FX.
+    license: Free
+    entry_type: inspiration
+    readme_tags:
+      - Fluid Dynamics
+      - Reference
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Houdini on Dribbble
+    url: https://dribbble.com/tags/houdini
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Houdini work tagged on Dribbble for inspiration.
+    license: Free
+    entry_type: inspiration
+    readme_tags:
+      - Houdini
+      - Gallery
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Instagram
+    url: https://www.instagram.com/explore/tags/xuxoe/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Motion and 3D work under the xuxoe hashtag.
+    license: Free
+    entry_type: inspiration
+    readme_tags:
+      - Motion
+      - Gallery
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: FX References (Sylvain Nouveau)
+    url: http://www.sylvain-nouveau.com/reffx/misc/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Collected real-world FX reference footage.
+    license: Free
+    entry_type: inspiration
+    readme_tags:
+      - FX Reference
+    tags:
+      workflow:
+        - fx
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    deprecated: true
+  - name: mr5ivethou5and
+    url: https://mr5ivethou5and.tumblr.com/archive
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Tumblr archive of motion and abstract visual inspiration.
+    license: Free
+    entry_type: inspiration
+    readme_tags:
+      - Gallery
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Generative Art Timeline
+    url: https://timeline.lerandom.art/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Interactive timeline of generative art history.
+    license: Free
+    entry_type: inspiration
+    readme_tags:
+      - Generative
+      - History
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 5 Decades of Digital Art History
+    url: https://www.youtube.com/playlist?list=PLyzOQqMHGyYTsz7-jlj-SeOm6iC0v-7B3
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: YouTube playlist surveying 50 years of digital art.
+    license: Free
+    entry_type: inspiration
+    readme_tags:
+      - History
+      - Playlist
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Awwwards
+    url: https://www.awwwards.com/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Web design and interaction awards gallery.
+    license: Freemium
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Web Design
+      - Awards
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+  - name: Behance
+    url: https://www.behance.net/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Adobe portfolio network for creative work.
+    license: Free
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Portfolios
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: coverjunkie
+    url: https://coverjunkie.com/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Magazine cover design showcase.
+    license: Free
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Editorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Creative Boom
+    url: https://www.creativeboom.com/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Art and design news and inspiration.
+    license: Free
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Design News
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: D&AD Archive
+    url: https://www.dandad.org/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Archive of D&AD award-winning design and advertising.
+    license: Free
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Awards
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Dribbble
+    url: https://dribbble.com/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Design portfolio showcase community.
+    license: Freemium
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Portfolios
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Supahero
+    url: https://www.supahero.io/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Library of website hero section designs.
+    license: Freemium
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Web Design
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: The Brand Identity
+    url: https://the-brandidentity.com/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Graphic design and branding showcase.
+    license: Free
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Branding
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Vimeo Staff Picks
+    url: https://vimeo.com/channels/staffpicks
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Curated short films picked by Vimeo staff.
+    license: Free
+    entry_type: inspiration
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Short Films
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: deck.gallery
+    url: https://deck.gallery/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Gallery of well-designed pitch and brand decks.
+    license: Free
+    entry_type: inspiration
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Decks
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Inspora
+    url: https://www.inspora.design/
+    added_at: '2026-08-31T17:04:12.000Z'
+    description: Design inspiration gallery updated hourly, split into web, branding, product, motion, illustration, 3D, and print.
+    license: Free
+    entry_type: inspiration
+    tags:
+      workflow:
+        - concept
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Gallery
+      - Curated
+    url_last_verified: '2026-12-02'
+    url_status: ok

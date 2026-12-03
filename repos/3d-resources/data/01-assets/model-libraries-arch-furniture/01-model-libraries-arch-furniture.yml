@@ -1,0 +1,322 @@
+entries:
+  - name: 3D Warehouse
+    url: https://3dwarehouse.sketchup.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: SketchUp's online library of user-made and manufacturer 3D models, free to download.
+    entry_type: asset-source
+    tags:
+      output:
+        - archviz
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - SketchUp
+      - Community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 3ddd
+    url: https://3ddd.ru/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Design and architecture models.
+    entry_type: marketplace
+    tags:
+      output:
+        - archviz
+        - product-viz
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Arch/Design
+      - Mixed Free/Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Design Connected
+    url: https://www.designconnected.com/catalog/3D-Models/all/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Marketplace for high-end 3D models of designer furniture, lighting and decor for archviz.
+    entry_type: marketplace
+    tags:
+      output:
+        - archviz
+        - product-viz
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Furniture
+      - Premium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Syncronia
+    url: https://www.syncronia.com/en
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Portal for manufacturer CAD and BIM objects used in architecture and interior design.
+    entry_type: asset-source
+    tags:
+      output:
+        - archviz
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - BIM
+      - CAD
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Evermotion
+    url: https://evermotion.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Archviz publisher selling Archmodels collections of 3D models and ready-made interior scenes.
+    entry_type: marketplace
+    tags:
+      output:
+        - archviz
+        - product-viz
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Scenes
+      - Arch-Viz Classic
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: BIMobject
+    url: https://www.bimobject.com/en-us
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Library of manufacturer BIM and CAD objects for Revit, ArchiCAD and other architecture tools.
+    entry_type: asset-source
+    tags:
+      output:
+        - archviz
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - BIM
+      - Manufacturer Data
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 3asky
+    url: https://3asky.net/?lang=en
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 3DS Max and general library.
+    entry_type: asset-source
+    readme_tags:
+      - 3ds Max
+      - General
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - archviz
+      workflow:
+        - modeling
+      platform:
+        - web
+  - name: 3DSky
+    url: https://3dsky.org
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Large marketplace of 3D models for architecture and interior visualization, mostly 3ds Max.
+    entry_type: marketplace
+    tags:
+      output:
+        - archviz
+        - product-viz
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Arch-Viz
+      - Large Library
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Dimensiva
+    url: https://dimensiva.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Library of 3D models of real designer furniture and decor for archviz.
+    entry_type: marketplace
+    tags:
+      output:
+        - archviz
+        - product-viz
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Furniture
+      - Product Design
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Viz-People
+    url: https://www.viz-people.com
+    added_at: '2026-05-05T09:26:54.000Z'
+    description: Archviz scenes, 3D people, vegetation, HDRIs.
+    entry_type: asset-source
+    tags:
+      output:
+        - archviz
+      workflow:
+        - modeling
+        - lighting
+      platform:
+        - web
+    readme_tags:
+      - Arch-Viz
+      - 3D People
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CG Mood
+    url: https://cgmood.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Marketplace for 3D models, materials and scenes aimed at architectural visualization.
+    entry_type: marketplace
+    readme_tags:
+      - CG Assets
+      - Mixed
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - archviz
+        - product-viz
+      workflow:
+        - modeling
+      platform:
+        - web
+  - name: Maxtree
+    url: https://www.maxtree.org/
+    description: Store of 3D plant and tree model collections for archviz, compatible with 3ds Max, Blender, C4D, Unreal, Maya and Twinmotion.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      platform:
+        - web
+    readme_tags:
+      - Vegetation
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.379Z'
+  - name: Globe Plants
+    url: https://www.globeplants.com/
+    description: Photoreal 3D plant and tree models sold per species for 3ds Max, SketchUp and other CG tools, with custom model requests.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - xr
+      platform:
+        - web
+    readme_tags:
+      - Vegetation
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.381Z'
+  - name: XfrogPlants
+    url: https://xfrog.com/
+    description: Library of about 8,000 3D plant models for archviz.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      platform:
+        - web
+    readme_tags:
+      - Vegetation
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.382Z'
+  - name: CADMAPPER
+    url: https://cadmapper.com/
+    description: Web tool that exports map data for any area as CAD files for AutoCAD, SketchUp, Rhino and Illustrator, with free whole-city road files.
+    license: Freemium
+    entry_type: tool
+    pricing: Free whole-city files; areas up to 100 km2 for a small fee
+    tags:
+      workflow:
+        - modeling
+        - previs
+      output:
+        - archviz
+      platform:
+        - web
+    readme_tags:
+      - City Context
+      - CAD
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.384Z'
+  - name: Archibase Planet
+    url: https://archibase.co/
+    description: Long-running archviz site with free furniture and interior 3D models, textures and a daily-updated model feed.
+    license: Free
+    entry_type: asset-source
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      platform:
+        - web
+    readme_tags:
+      - Furniture Models
+      - Free
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.583Z'
+  - name: BIMsmith
+    url: https://bimsmith.com/
+    description: Free platform for configuring and downloading manufacturer building products as Revit, AutoCAD and SketchUp files from hundreds of brands.
+    pricing: Free
+    license: Free
+    entry_type: asset-source
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      platform:
+        - web
+    readme_tags:
+      - BIM Objects
+      - Manufacturer Data
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.602Z'
+  - name: RevitCity
+    url: https://www.revitcity.com/
+    description: Community download library of 23,000+ user-made Revit families and objects, with gallery and forums.
+    license: Free
+    entry_type: community
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      platform:
+        - web
+    readme_tags:
+      - Revit Families
+      - Community
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.603Z'

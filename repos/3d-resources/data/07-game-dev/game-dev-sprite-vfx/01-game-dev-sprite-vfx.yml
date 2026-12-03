@@ -1,0 +1,744 @@
+entries:
+  - name: Laigter
+    url: https://azagaya.itch.io/laigter
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free normal/specular/AO map generator for 2D.
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - texturing
+        - fx
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - 2D Normals
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Stitches
+    url: https://draeton.github.io/stitches/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: An HTML5 sprite sheet generator.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      workflow:
+        - fx
+      tech:
+        - opensource-alt
+  - name: Ez Sprite Sheet
+    url: https://github.com/z64me/EzSpriteSheet
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Creates sprite sheets from animated GIFs.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - win
+      tech:
+        - opensource-alt
+  - name: pixelfx
+    url: https://github.com/patch-gg/pixelfx
+    added_at: '2026-11-29T12:00:00.000Z'
+    description: MIT library of 244 code-driven pixel art effects (fire, explosions, magic, weather, pickups) with a browser gallery, recolor and mirror controls, sprite sheet export and a Claude Code skill for making new ones.
+    license: Open Source
+    entry_type: asset-source
+    url_last_verified: '2026-11-29'
+    url_status: ok
+    notes: Gallery at patch-gg.github.io/pixelfx. pixelfx.io is a third-party mirror that funnels to paid VfxSmith packs (PR #74 declined).
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      workflow:
+        - fx
+        - animation
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Pixel VFX
+      - Sprites
+  - name: Sprite Sheet Maker
+    url: https://isometric8.itch.io/sprite-sheet-maker
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Sprite Sheet Maker is a handy no fuss utility to pack sprites.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - win
+  - name: Sprite Sheet Slicer
+    url: https://isometric8.itch.io/sprite-sheet-slicer
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Sprite Sheet Slicer is a handy no fuss utility to slice sprites.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - win
+  - name: Talos VFX
+    url: https://github.com/rockbite/talos
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Node based, open source VFX Editor with interface and a ready to use libGDX runtime.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - node-based
+  - name: Kavex's Spritesheet Maker
+    url: https://github.com/Kavex/Spritesheet-Maker
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Free spritesheet maker to replace GlueIT. Has much newer export formats.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - win
+      tech:
+        - opensource-alt
+  - name: Walking animation cycle in games
+    url: https://finalbossblues.com/walk-cycles-p1/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Tutorial series on 2D walk-cycle animation for games.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - animation
+      skill:
+        - beginner
+      platform:
+        - web
+  - name: Wobblepaint
+    url: https://www.lexaloffle.com/bbs/?tid=40058
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Pico8 editor that give life to pixel art with a little wobble.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - web
+  - name: Make Your Own Pixel Art
+    url: https://nostarch.com/pixelart
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Walks you step-by-step through the available tools, pixel art techniques, the importance of shapes, colors, shading, and how to turn your art into animation.
+    license: Paid
+    entry_type: book
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      skill:
+        - beginner
+      platform:
+        - web
+  - name: Owlboy
+    url: https://www.owlboygame.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Explore a detailed steampunk world in the clouds. With it's range of endearing animations and expressions the world and it's characters come to life.
+    entry_type: inspiration
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - web
+  - name: Starbound
+    url: https://playstarbound.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Travel across vibrant, colorful and expansive galaxies, including creative dynamic animations.
+    entry_type: inspiration
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - web
+  - name: Paul Robertson
+    url: https://probertson.tumblr.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Australian, creating cute, sometimes cosmic and psychedelic, and sometimes weird nightmarish pixel art.
+    entry_type: inspiration
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - web
+  - name: PixelCraft
+    url: https://rgab1508.github.io/PixelCraft/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open source and free, works in the browser. Easy to try out in the browser and as a PWA offline.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      workflow:
+        - fx
+      tech:
+        - opensource-alt
+  - name: SpriteLib
+    url: https://www.widgetworx.com/projects/sl.html
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Collection of static and animated graphic objects (also commonly known as sprites).
+    entry_type: asset-source
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - web
+  - name: ShoeBox
+    url: https://renderhjs.net/shoebox/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Adobe Air based app with game and ui related tools.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - fx
+      output:
+        - games
+      platform:
+        - win
+        - mac
+  - name: GlueIT
+    url: https://github.com/Kavex/GlueIT
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Free Simple Spritesheet Tool.
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - win
+      tech:
+        - opensource-alt
+    archived: true
+  - name: Fusion Character Animator
+    url: http://loopengo.free.fr/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Small tool for Clickteam Fusion 2.5 to facilitate the animation of 2D character sprites for developers.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - win
+  - name: Cheetah Texture Packer
+    url: https://github.com/scriptum/Cheetah-Texture-Packer
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: High efficient and fast 2D bin packing tool.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    stale: true
+    last_pushed: '2016-11-05'
+  - name: Libgdx Texture Packer
+    url: https://github.com/libgdx/libgdx/wiki/Texture-packer
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Texture Packer built into Libgdx.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - opensource-alt
+  - name: Tilesplit
+    url: https://github.com/AlexPoulsen/tilesplit
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: CLI text-based tilesheet splitter and namer. Turn a spritesheet into many separate files with names you pick, or not if you don't care. Support templates and textures that are not all the same size.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    stale: true
+    last_pushed: '2022-02-27'
+  - name: Leshy SpriteSheet Tool
+    url: https://www.leshylabs.com/apps/sstool/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: HTML5 tool for creating, packing, and modifying sprite sheets and texture atlases.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - web
+  - name: SpriteUV2
+    url: https://www.spriteuv.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Tool for creating optimal meshes for textures/sprites and packing them into an atlas.
+    license: Paid
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - win
+  - name: Sprite Fusion Sprite Normals
+    url: https://github.com/Hugo-Dz/spritefusion-sprite-normals
+    added_at: '2026-10-22T06:49:22Z'
+    description: Rust CLI and browser tool that generates normal maps from pixel art sprites and animated sprite sheets.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+        - win
+        - mac
+        - linux
+    notes: Browser version at spritefusion.com/sprite-normals; the CLI builds from source with Cargo.
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Sprite Fusion Pixel Snapper
+    url: https://www.spritefusion.com/pixel-snapper
+    description: Tool that snaps messy or AI-generated pixel art onto a consistent pixel grid, online or as a desktop build.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+        - illustration
+      platform:
+        - web
+        - win
+        - mac
+      tech:
+        - ai-generative
+    readme_tags:
+      - Pixel Art
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.542Z'
+  - name: Top Down Sprite Maker
+    url: https://flinkerflitzer.itch.io/tdsm
+    description: Desktop app that builds customizable top-down pixel art characters and exports animated sprite sheets without drawing.
+    license: Paid
+    entry_type: software
+    pricing: $10
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Pixel Art
+      - Sprites
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.544Z'
+  - name: Coolifier
+    url: https://polyshades.itch.io/coolifier
+    description: Stylization tool that applies chains of 30+ non-AI filters to OBJ, GLB or FBX models, sprites and UI with real-time preview, plus texture ripping and tiling.
+    license: Paid
+    entry_type: software
+    pricing: EUR 20
+    tags:
+      workflow:
+        - look-dev
+        - texturing
+      output:
+        - games
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Stylization
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.620Z'
+  - name: Pixor
+    url: https://frakassets.itch.io/pixor
+    description: Renderer that turns animated 3D models into pixel-art sprite sheets in 4, 8 or 16 directions with fixed pixel scale, palettes, outlines and a CLI for batches.
+    license: Paid
+    entry_type: software
+    pricing: $19.99 (free browser demo)
+    tags:
+      workflow:
+        - rendering
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - linux
+        - web
+    readme_tags:
+      - 3D to Pixel Art
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.622Z'
+  - name: Blender To Pixels
+    url: https://astropulse.itch.io/blender-to-pixels
+    description: Tool by Astropulse that turns 3D models and animations built in Blender into pixel art.
+    license: Free
+    entry_type: tool
+    pricing: Name your own price
+    tags:
+      workflow:
+        - rendering
+        - animation
+      output:
+        - games
+        - illustration
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender
+    readme_tags:
+      - 3D to Pixel Art
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.628Z'
+  - name: SpritePaint
+    url: https://spritepaint.com/
+    description: Browser pixel art editor with layers, onion-skinned frame animation up to 100 frames, and PNG, GIF, sprite sheet or MP4 export.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Animation
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.654Z'
+  - name: Jaconir Sprite Sheet Generator
+    url: https://jaconir.online/tools/sprite-sheet-generator
+    description: Browser sprite packer and slicer that builds texture atlases with PNG plus JSON, XML or CSS data for Godot, Unity and Phaser.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - godot
+        - unity
+    readme_tags:
+      - Atlas
+      - Sprite Sheets
+    url_status: broken
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.656Z'
+    deprecated: true
+    notes: Tool page returns 404 and is gone from the jaconir.online site (checked 2026-12-02).
+  - name: GameShipKit
+    url: https://gameshipkit.com/
+    added_at: '2026-11-05T15:02:34Z'
+    description: Browser tools for indie game devs, including 2D sprite rigging, sprite normal maps, an autotile generator and a 2D shader effect maker with Godot 4 and Unity export.
+    license: Freemium
+    entry_type: tool
+    pricing: Most tools free, Pro from $5 for 7 days or $59/yr
+    tags:
+      workflow:
+        - rigging
+        - texturing
+        - fx
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - godot
+        - unity
+    readme_tags:
+      - Browser
+      - 2D Sprites
+    best_for: 2D sprite rigs, normal maps and tilesets
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    pricing_last_verified: '2026-11-05'
+  - name: SpriteLoop
+    url: https://balkanramgames.itch.io/spriteloop
+    description: Cut-out 2D animation tool that rigs PNG parts with skins and variants, exporting spritesheets, PNG sequences, GIF and WebP; early alpha.
+    pricing: Free (name your price)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+    readme_tags:
+      - Cut-out Animation
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.690Z'
+  - name: NixieFX
+    url: https://github.com/azakhary/nixie-fx
+    description: Open-source particle effect runtime for PixiJS and Three.js, paired with a browser editor for authoring effects.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - fx
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - real-time
+    added_at: '2026-11-10T11:10:44.263Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Nebula Forge
+    url: https://nebulakit.itch.io/nebula-forge
+    description: Browser generator for procedural space backgrounds with a live volumetric preview and PNG export.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - procedural
+    added_at: '2026-11-10T11:10:44.314Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SlotVFX
+    url: https://slotvfx.com/
+    description: Desktop editor for 2D game particles, Spine animation, win sequences and UI transitions, with AI-assisted authoring. Early access.
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - fx
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+    added_at: '2026-11-10T11:10:44.321Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SimplePixelArt
+    url: https://simplepixelart.com/
+    description: Browser pixel art editor with a sprite slicer, palette tools and a tileset maker that exports auto-tile sets to Godot 4 and Tiled.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+    added_at: '2026-11-10T11:10:44.370Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SpriteShip
+    url: https://spriteship.com/
+    added_at: '2026-11-19T12:00:00.000Z'
+    description: AI 2D game art workspace that generates character sprite sheets, tilesets and backgrounds, with editing tools, exports for Phaser, Godot, Unity, GameMaker and Tiled, and MCP/API access.
+    license: Freemium
+    entry_type: service
+    pricing: 1,000 one-time free credits; from $10/mo
+    tags:
+      workflow:
+        - concept
+        - texturing
+        - animation
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - mcp
+    dual_listed_in:
+      - software-reference/ai-image-software
+    readme_tags:
+      - AI
+      - Sprites
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SpriteSheet.dev
+    url: https://spritesheet.dev/
+    added_at: '2026-11-26T12:32:39.000Z'
+    description: Browser tool that packs frames or a GIF into a sprite sheet with TexturePacker JSON, Aseprite JSON or Sparrow XML, and cuts existing sheets back into frames.
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Web
+      - Sprites
+    url_last_verified: '2026-12-02'
+    url_status: ok

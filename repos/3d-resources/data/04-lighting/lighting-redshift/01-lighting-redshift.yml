@@ -1,0 +1,120 @@
+entries:
+  - name: Creative Product Lighting with Redshift & C4D
+    url: https://www.youtube.com/@MaxonVFX
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Jarred van de Voort, NAB 2023.
+    entry_type: channel
+    license: Free
+    tags:
+      output:
+        - product-viz
+      workflow:
+        - lighting
+        - rendering
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - redshift
+        - gpu
+    readme_tags:
+      - Product Lighting
+      - NAB 2023
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Redshift Lighting Techniques (Essential MoGraph)
+    url: https://www.youtube.com/@MaxonTrainingTeam
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Redshift lighting techniques.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Redshift
+      - MoGraph
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      workflow:
+        - lighting
+        - rendering
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - redshift
+        - gpu
+  - name: You And Me Academy
+    url: https://www.youtube.com/@YouAndMeAcademy
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel of You And Me Academy with Cinema 4D and Redshift tutorials, including light groups.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Light Groups
+      - Workflow
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - lighting
+        - rendering
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - redshift
+        - gpu
+  - name: Redshift Interior Materials & Lighting
+    url: https://www.youtube.com/@Cinema4DTutorialsSV
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Interior materials and lighting.
+    entry_type: channel
+    license: Free
+    tags:
+      output:
+        - archviz
+      workflow:
+        - lighting
+        - rendering
+        - material-authoring
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - redshift
+        - gpu
+    readme_tags:
+      - Interiors
+      - Materials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: How to Art Direct Lights in a Cloner
+    url: https://www.youtube.com/@MotionAndDesign
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Art-directing lights across cloners.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Cloner
+      - Art Direction
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      workflow:
+        - lighting
+        - rendering
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - redshift
+        - gpu

@@ -1,0 +1,518 @@
+entries:
+  - name: Font Library
+    url: https://fontlibrary.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source and free fonts.
+    license: Free
+    entry_type: asset-source
+    readme_tags:
+      - Open Source
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: FontPair
+    url: https://fontpair.co/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Font pairing inspiration.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Pairing
+      - Inspiration
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Lilex
+    url: https://github.com/mishamyrt/Lilex
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Programming font with ligatures.
+    license: Open Source
+    entry_type: asset-source
+    readme_tags:
+      - Code Font
+      - Ligatures
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - opensource-alt
+      platform:
+        - web
+  - name: Usable Google Fonts (Figma)
+    url: https://www.figma.com/community/file/1535264485426732629/usable-google-fonts
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Curated Figma set of usable Google Fonts.
+    license: Free
+    entry_type: asset-source
+    readme_tags:
+      - Figma
+      - Google Fonts
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Fontz
+    url: https://fontz.design
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free and premium 3D fonts with Blender source files.
+    license: Freemium
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - blender
+  - name: Fontshare
+    url: https://www.fontshare.com/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Free quality fonts from Indian Type Foundry; Satoshi, General Sans, Clash Display.
+    license: Free
+    entry_type: asset-source
+    readme_tags:
+      - Quality
+      - Free Commercial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Velvetyne Type Foundry
+    url: https://velvetyne.fr/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Paris-based non-profit foundry releasing open-source experimental typefaces.
+    license: Open Source
+    entry_type: asset-source
+    readme_tags:
+      - Open Source
+      - Experimental
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - generalist
+      tech:
+        - opensource-alt
+      platform:
+        - web
+  - name: The League of Moveable Type
+    url: https://www.theleagueofmoveabletype.com/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Open-source foundry; well-curated bold typefaces, free for commercial use.
+    license: Open Source
+    entry_type: asset-source
+    readme_tags:
+      - Open Source
+      - Curated
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - opensource-alt
+      platform:
+        - web
+  - name: UNCUT.wtf
+    url: https://uncut.wtf/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: 160+ contemporary open-source typefaces, all free for commercial use.
+    license: Open Source
+    entry_type: asset-source
+    readme_tags:
+      - Modern
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - opensource-alt
+      platform:
+        - web
+  - name: Indestructible Type
+    url: https://indestructibletype.com/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Open-source foundry by Owen Earl; variable font families like Jost, Besley, Bodoni.
+    license: Open Source
+    entry_type: asset-source
+    readme_tags:
+      - Variable Fonts
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - opensource-alt
+      platform:
+        - web
+  - name: Free Faces
+    url: https://www.freefaces.gallery/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Curated directory of free fonts from independent foundries and designers.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Curated
+      - Indie
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Google Fonts
+    url: https://fonts.google.com/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Largest free open-source font library; SIL OFL / Apache licensed.
+    license: Open Source
+    entry_type: asset-source
+    readme_tags:
+      - Huge
+      - Free Commercial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - opensource-alt
+      platform:
+        - web
+  - name: Adobe Fonts
+    url: https://fonts.adobe.com/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Premium font library bundled with Creative Cloud subscription.
+    license: Paid
+    entry_type: asset-source
+    readme_tags:
+      - Subscription
+      - Premium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - subscription
+      platform:
+        - web
+  - name: MyFonts
+    url: https://www.myfonts.com/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Long-running premium font marketplace; perpetual desktop, web, app licenses.
+    license: Paid
+    entry_type: marketplace
+    readme_tags:
+      - Premium
+      - Perpetual
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - perpetual
+      platform:
+        - web
+  - name: Creative Market Fonts
+    url: https://creativemarket.com/fonts
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: 300k+ premium fonts with worry-free perpetual commercial licenses.
+    license: Paid
+    entry_type: marketplace
+    readme_tags:
+      - Marketplace
+      - Perpetual
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - perpetual
+      platform:
+        - web
+  - name: Font Bundles
+    url: https://fontbundles.net/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Premium font marketplace with regular freebies; clear commercial license.
+    license: Freemium
+    entry_type: marketplace
+    readme_tags:
+      - Marketplace
+      - Freebies
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Future Fonts
+    url: https://www.futurefonts.com/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Buy in-progress fonts directly from indie designers at lower early-access prices.
+    license: Paid
+    entry_type: marketplace
+    readme_tags:
+      - Indie
+      - Early Access
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Pangram Pangram Foundry
+    url: https://pangrampangram.com/
+    added_at: '2026-05-17T08:15:35.000Z'
+    description: Indie foundry with high-end typefaces; free personal-use trials available.
+    license: Freemium
+    entry_type: asset-source
+    readme_tags:
+      - Indie Foundry
+      - Premium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Roboto
+    url: https://github.com/googlefonts/roboto-2
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Default font on Android and ChromeOS, and the recommended typeface for Material Design.
+    license: Open Source
+    entry_type: asset-source
+    deprecated: true
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - opensource-alt
+      platform:
+        - web
+  - name: Free Fonts (Awwwards)
+    url: https://www.awwwards.com/awwwards/collections/free-fonts/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Curated collection of free fonts.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Fonts
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+  - name: WhatTheFont
+    url: https://www.myfonts.com/pages/whatthefont
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Identify fonts from an image.
+    license: Freemium
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Fonts
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Wordmark.it
+    url: https://wordmark.it/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Preview text in your installed fonts.
+    license: Free
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Fonts
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Font Squirrel
+    url: https://www.fontsquirrel.com/
+    description: Directory of free fonts licensed for commercial desktop use, with a webfont generator and font identifier.
+    license: Free
+    entry_type: asset-source
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Free Fonts
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.427Z'
+  - name: Collletttivo
+    url: https://www.collletttivo.it/
+    description: Open-source type foundry and collective publishing 16 free typefaces such as Ronzino, Absans and Apfel Grotezk.
+    license: Open Source
+    entry_type: asset-source
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+        - illustration
+      platform:
+        - web
+    readme_tags:
+      - Open Source Type
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.429Z'
+  - name: Open Foundry
+    url: https://open-foundry.com/
+    description: Curated showcase of free open-source typefaces that also profiles the designers behind them.
+    license: Free
+    entry_type: asset-source
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+        - illustration
+      platform:
+        - web
+    readme_tags:
+      - Open Source Type
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.430Z'
+  - name: Fonts In Use
+    url: https://fontsinuse.com/
+    description: Independent archive of typography in real design work, searchable by typeface, format and topic.
+    license: null
+    entry_type: reference
+    tags:
+      workflow:
+        - reference
+      output:
+        - motion-graphics
+        - broadcast
+      platform:
+        - web
+    readme_tags:
+      - Type Reference
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.432Z'
+  - name: Lost Type Co-op
+    url: https://www.losttype.com/
+    description: Pay-what-you-want type foundry running since 2011, with all font sale proceeds going to each typeface's designer.
+    license: Freemium
+    entry_type: asset-source
+    pricing: Pay what you want
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+        - illustration
+      platform:
+        - web
+    readme_tags:
+      - Pay What You Want
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.434Z'
+  - name: Departure Mono
+    url: https://departuremono.com/
+    description: Monospaced pixel font by Helena Zhang, released under the SIL Open Font License.
+    license: Open Source
+    entry_type: asset-source
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - games
+        - motion-graphics
+      platform:
+        - web
+    readme_tags:
+      - Pixel Font
+      - OFL
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.436Z'
+  - name: OpenDyslexic
+    url: https://opendyslexic.org/
+    description: Typeface designed against common symptoms of dyslexia, released under the SIL OFL.
+    license: Open Source
+    entry_type: asset-source
+    pricing: Free
+    tags:
+      platform:
+        - web
+    added_at: '2026-11-10T11:10:44.461Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Geist
+    url: https://vercel.com/font
+    description: Sans, mono and pixel typeface family from Vercel, released as variable fonts under the OFL.
+    license: Open Source
+    entry_type: asset-source
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    added_at: '2026-11-10T11:10:44.463Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Open Baskerville
+    url: https://github.com/klepas/open-baskerville
+    description: Open font project reviving Fry's Baskerville, with sources on GitHub under GPL.
+    license: Open Source
+    entry_type: asset-source
+    tags:
+      output:
+        - generalist
+    added_at: '2026-11-10T11:10:44.465Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

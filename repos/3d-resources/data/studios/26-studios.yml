@@ -1,0 +1,539 @@
+studios:
+  - name: A. Film
+    url: https://afilm.com/
+    description: Copenhagen animation studio making CGI and hand-drawn feature films and TV series since 1988.
+    hq:
+      city: Copenhagen
+      country: Denmark
+    offices:
+      - city: Viborg
+        country: Denmark
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+    markets:
+      - film
+      - episodic
+    founded: 1988
+    careers: https://afilm.com/jobs/
+    notable:
+      - Checkered Ninja 2
+      - 'Niko: Beyond the Northern Lights'
+      - Mumbo Jumbo
+      - Rosa and the Stone Troll
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.825Z'
+  - name: Gimpville
+    url: https://www.gimpville.no/
+    description: Oslo VFX studio for features, series and ads, known for water and destruction simulation.
+    hq:
+      city: Oslo
+      country: Norway
+    offices:
+      - city: Seoul
+        country: South Korea
+    disciplines:
+      - vfx
+      - 3d-animation
+    markets:
+      - film
+      - episodic
+      - advertising
+    founded: 2002
+    notable:
+      - Troll 2 (Netflix)
+      - Narvik
+      - Nordsjøen (The North Sea)
+      - Konvoi
+    social:
+      youtube: https://www.youtube.com/user/gimpville
+      linkedin: https://www.linkedin.com/company/gimpville/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.932Z'
+  - name: Cinemon Entertainment
+    url: https://cinemon.hu/
+    description: Hungarian animation studio producing children's features, TV series and commercials for over 25 years.
+    hq:
+      country: Hungary
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - film
+      - episodic
+      - advertising
+    notable:
+      - Four Souls of Coyote
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.184Z'
+  - name: Grafi2000
+    url: https://www.grafi2000.com/
+    description: Istanbul animation studio behind the Kral Şakir series and feature films.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - episodic
+      - film
+    careers: https://grafi2000.com/kariyer/
+    notable:
+      - Kral Şakir
+      - Süper Bir Takım
+      - Fırıldak Ailesi
+    social:
+      x: https://twitter.com/grafi2000prd
+      vimeo: https://www.vimeo.com/grafi2000
+      linkedin: http://www.linkedin.com/company/grafi2000-produksiyon
+      youtube: https://www.youtube.com/user/grafi2000
+      instagram: https://instagram.com/grafi2000
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.220Z'
+  - name: ZVVIKS
+    url: https://www.zvviks.net/
+    description: Ljubljana animation production house making original animated films and series.
+    hq:
+      city: Ljubljana
+      country: Slovenia
+    disciplines:
+      - 2d-animation
+      - stop-motion
+    markets:
+      - film
+      - episodic
+    founded: 2001
+    notable:
+      - Tales from the Magic Garden
+      - Koyaa
+    social:
+      vimeo: https://vimeo.com/zvviks
+      youtube: https://www.youtube.com/user/ZVVIKS
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.366Z'
+  - name: Ciclope Filmes
+    url: https://www.ciclopefilmes.com/
+    description: Portuguese animation producer of auteur shorts and features by Regina Pessoa and Abi Feijó.
+    hq:
+      country: Portugal
+    disciplines:
+      - 2d-animation
+    markets:
+      - film
+    notable:
+      - Tragic Story with Happy Ending
+      - Kali the Little Vampire
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.402Z'
+  - name: Mondo TV
+    url: https://www.mondotv.it/
+    description: Rome animation producer and distributor of series such as Grisù, MeteoHeroes and Robot Trains.
+    hq:
+      city: Rome
+      country: Italy
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - episodic
+    notable:
+      - Grisù
+      - MeteoHeroes
+      - Robot Trains
+      - Sissi the Young Empress
+    social:
+      linkedin: https://www.linkedin.com/company/mondo-tv-group/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.439Z'
+  - name: Animaccord
+    url: https://animaccord.com/
+    description: Limassol animation studio behind Masha and the Bear and its spin-off series.
+    hq:
+      city: Limassol
+      country: Cyprus
+    disciplines:
+      - 3d-animation
+    markets:
+      - episodic
+    founded: 2008
+    notable:
+      - Masha and the Bear
+      - Masha and the Three Bears
+      - Fairyteens
+    social:
+      linkedin: https://www.linkedin.com/company/animaccord/
+      instagram: https://www.instagram.com/animaccordgroup/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.476Z'
+  - name: Zinkia Entertainment
+    url: https://www.zinkia.com/
+    description: Madrid animation company that created and produces Pocoyo for TV and YouTube.
+    hq:
+      city: Madrid
+      country: Spain
+    disciplines:
+      - 3d-animation
+    markets:
+      - episodic
+    notable:
+      - Pocoyo
+      - Shuriken School
+      - Ghost Bros
+    social:
+      x: https://twitter.com/zinkia
+      linkedin: https://www.linkedin.com/company/zinkia-entertainment
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.514Z'
+  - name: StaticVFX
+    url: https://www.staticvfx.com/
+    description: Bucharest VFX and animation studio for feature films, series and commercials.
+    hq:
+      city: Bucharest
+      country: Romania
+    disciplines:
+      - vfx
+      - 3d-animation
+    markets:
+      - film
+      - episodic
+      - advertising
+    founded: 2014
+    notable:
+      - 'Bird Box: Barcelona'
+      - Dongji Rescue
+      - To Catch a Killer
+      - Monday.com Super Bowl LVI spot
+    social:
+      vimeo: https://vimeo.com/staticvfx
+      linkedin: https://www.linkedin.com/company/staticvfx-studio/
+      instagram: https://www.instagram.com/staticvfx.studio/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.705Z'
+  - name: Stim Studio
+    url: https://www.stimstudio.com/
+    description: Lyon studio making 3D animation, VFX and 2D for film, TV and advertising.
+    hq:
+      city: Lyon
+      country: France
+    disciplines:
+      - 3d-animation
+      - vfx
+      - 2d-animation
+      - outsourcing
+    markets:
+      - film
+      - episodic
+      - advertising
+    notable:
+      - Girl in the Clouds
+      - Karters
+      - A Mouse Called Julian
+    social:
+      instagram: https://www.instagram.com/stim.studio/
+      linkedin: https://www.linkedin.com/company/studio-stim/
+      youtube: https://www.youtube.com/c/StimStudio
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.741Z'
+  - name: Pirogy Studios
+    url: https://www.pirogystudios.com/
+    description: Czech indie animation studio making shows, shorts and features in a clay-like 3D style, plus 3D asset packs.
+    hq:
+      country: Czech Republic
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+    markets:
+      - episodic
+      - film
+    notable:
+      - Pebbi
+      - Sandbox
+      - Animalies
+      - OTIS (in development)
+    social:
+      instagram: https://www.instagram.com/pirogy.studios/
+      linkedin: https://cz.linkedin.com/company/pirogystudios
+      x: https://x.com/PirogyStudios
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.777Z'
+  - name: Studio Dashak
+    url: https://studiodashak.com/
+    description: Banja Luka animation studio making handcrafted short-form animated films.
+    hq:
+      city: Banja Luka
+      country: Bosnia and Herzegovina
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - film
+    founded: 2023
+    notable:
+      - Belutak
+      - Through the Blizzard
+      - Red River
+    social:
+      instagram: https://www.instagram.com/studiodashak
+      linkedin: https://www.linkedin.com/company/studio-dashak/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.814Z'
+  - name: Safe Frame
+    url: https://www.safe-frame.com/
+    description: Bucharest studio for virtual production, VFX, motion capture and animated short films.
+    hq:
+      city: Bucharest
+      country: Romania
+    disciplines:
+      - virtual-production
+      - vfx
+      - 2d-animation
+      - 3d-animation
+      - mocap
+    markets:
+      - film
+      - advertising
+    founded: 2014
+    notable:
+      - The Scream (ANIMEST 2011 Best Romanian Film)
+      - Ceva
+      - Planet (2025)
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:48.889Z'
+  - name: Job, Joris & Marieke
+    url: https://www.jobjorisenmarieke.nl/
+    description: Utrecht animation studio making short films, commissioned work and music videos, known for A Single Life.
+    hq:
+      city: Utrecht
+      country: Netherlands
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+    markets:
+      - film
+      - advertising
+      - music-video
+    founded: 2007
+    notable:
+      - A Single Life (Oscar nominee)
+      - Kop Op (Heads Together)
+      - Quota (2024)
+      - MUTE
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.001Z'
+  - name: Animanostra
+    url: https://www.animanostra.pt/
+    description: Lisbon producer of animated short films and co-productions for cinema.
+    hq:
+      city: Lisbon
+      country: Portugal
+    disciplines:
+      - 2d-animation
+    markets:
+      - film
+    notable:
+      - They Shot the Piano Player (co-production)
+      - O Rochedo e a Onda
+      - Ups!
+    social:
+      vimeo: https://vimeo.com/user2418238
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.115Z'
+  - name: Fatboy Animations
+    url: https://www.fatboyanimations.com/
+    description: Nairobi studio making animated comedy shorts and commercials for Kenyan brands.
+    hq:
+      city: Nairobi
+      country: Kenya
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Pinto & Family
+      - Safaricom commercials
+    social:
+      instagram: https://www.instagram.com/fatboykenya/
+      x: https://twitter.com/fatboykenya
+      youtube: https://www.youtube.com/user/fatboyanimation
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.154Z'
+  - name: Gruppo Alcuni
+    url: https://studios.alcuni.it/
+    description: Treviso animation studio making kids' series and films such as Pet Pals and Leo da Vinci.
+    hq:
+      city: Treviso
+      country: Italy
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+    markets:
+      - episodic
+      - film
+    founded: 2006
+    notable:
+      - Pet Pals
+      - Leo da Vinci
+      - Mini Pet Pals
+      - Vlady & Miró
+    social:
+      x: https://twitter.com/GruppoAlcuni
+      instagram: http://instagram.com/gruppo_alcuni/
+      linkedin: https://www.linkedin.com/company/gruppo-alcuni-s.r.l.
+      vimeo: https://vimeo.com/gruppoalcunisrl
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.304Z'
+  - name: Ambassadors
+    url: https://www.ambassadors.com/
+    description: Amsterdam creative production studio making CG, VFX and post for brand films and commercials.
+    hq:
+      city: Amsterdam
+      country: Netherlands
+    offices:
+      - city: Berlin
+        country: Germany
+    disciplines:
+      - cg
+      - vfx
+    markets:
+      - advertising
+      - brand
+    careers: https://ambassadors.com/careers/
+    notable:
+      - Google Pixel 9
+      - 'Volkswagen: Bad Driver'
+      - 'Indeed: Ein Indeed Film'
+    social:
+      vimeo: https://vimeo.com/ambassadorsstudio
+      instagram: https://www.instagram.com/ambassadors.studio/
+      linkedin: https://www.linkedin.com/company/ambassadorsstudio
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.342Z'
+  - name: Ánima Kitchent
+    url: https://www.animakitchent.com/
+    description: Gran Canaria kids' animation studio behind Cleo & Cuquín and the Telerín Family universe.
+    hq:
+      city: Las Palmas de Gran Canaria
+      country: Spain
+    offices:
+      - city: Madrid
+        country: Spain
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - episodic
+    founded: 2014
+    notable:
+      - Cleo & Cuquín
+      - Tippi T-Rex
+    social:
+      x: https://twitter.com/animakitchent
+      linkedin: https://www.linkedin.com/company/%C3%A1nima-kitchent
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.381Z'
+  - name: A Film Estonia
+    url: https://www.afilm.ee/
+    description: Tallinn studio making hand-drawn and computer animation for features, TV, education and commercials.
+    hq:
+      city: Tallinn
+      country: Estonia
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - outsourcing
+    markets:
+      - film
+      - episodic
+      - advertising
+    founded: 1994
+    notable:
+      - Poop, Spring and the Others (2023)
+      - Niko and the Way to the Stars
+      - Asterix and the Vikings
+      - 'Titeuf: The Movie'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.419Z'
+  - name: Ingreme
+    url: https://www.ingreme.com/
+    description: Lisbon post-production studio doing VFX, animation, grading and sound for commercials.
+    hq:
+      city: Lisbon
+      country: Portugal
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - advertising
+    notable:
+      - McDonald's Portugal campaigns
+      - NOS campaigns
+      - 'EDP: Zero pelo planeta'
+      - 'Super Bock: Sky'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.458Z'
+  - name: Ubongo
+    url: https://www.ubongo.org/
+    description: Tanzanian producer of animated kids' edutainment series such as Akili and Me and Ubongo Kids.
+    hq:
+      city: Dar es Salaam
+      country: Tanzania
+    disciplines:
+      - 2d-animation
+    markets:
+      - episodic
+    notable:
+      - Akili and Me
+      - Ubongo Kids
+      - Nuzo and Namia
+    social:
+      instagram: https://www.instagram.com/ubongoimpact
+      linkedin: https://www.linkedin.com/company/ubongo-limited
+      x: https://twitter.com/ubongotz
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:49.575Z'
+  - name: Saigon Dragon Studios
+    url: https://saigondragonstudios.com/
+    description: Game art outsourcing studio making 2D art, 3D characters, environments and animation for game developers.
+    hq:
+      city: Ho Chi Minh City
+      country: Vietnam
+    disciplines:
+      - outsourcing
+      - 3d-animation
+    markets:
+      - games
+    founded: 2015
+    social:
+      instagram: https://www.instagram.com/saigon_dragon_studios/
+      linkedin: https://www.linkedin.com/company/saigondragonstudios
+      artstation: https://www.artstation.com/saigondragonstudios
+    size: small
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:48:12.995Z'

@@ -1,0 +1,704 @@
+entries:
+  - name: Clip Studio Paint
+    url: https://www.clipstudio.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry-standard illustration and comics with animation timeline.
+    license: Paid
+    entry_type: software
+    best_for: Manga, illustration, frame-by-frame animation
+    tags:
+      workflow:
+        - concept
+        - animation
+      output:
+        - illustration
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - ipad
+        - android
+      tech:
+        - stylus-support
+    readme_tags:
+      - Manga
+      - Frame-by-Frame
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - software-reference/design-software
+  - name: Procreate
+    url: https://procreate.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: IPad painting app. Procreate Dreams for animation.
+    license: Paid
+    entry_type: software
+    best_for: Mobile illustration, storyboards
+    tags:
+      workflow:
+        - concept
+        - storyboard
+        - animation
+      output:
+        - illustration
+        - motion-graphics
+      platform:
+        - ipad
+      tech:
+        - perpetual
+        - ipad-native
+        - stylus-support
+    readme_tags:
+      - iPad-native
+      - Storyboarding
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - software-reference/design-software
+  - name: Aseprite
+    url: https://www.aseprite.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Pixel art editor and sprite animation tool, sold commercially with its source code public on GitHub.
+    license: Open Source
+    entry_type: software
+    best_for: Pixel art, sprite animation, game assets
+    tags:
+      workflow:
+        - concept
+        - animation
+      output:
+        - games
+        - illustration
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Pixel Art
+      - Sprite Animation
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Toon Boom Harmony
+    url: https://www.toonboom.com/products/harmony
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Professional 2D animation (studio standard).
+    license: Paid
+    entry_type: software
+    best_for: TV animation, feature film
+    tags:
+      workflow:
+        - animation
+      output:
+        - broadcast
+        - film-vfx
+        - motion-graphics
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Studio Standard
+      - TV Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Toon Boom Storyboard Pro
+    url: https://www.toonboom.com/products/storyboard-pro
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry-standard storyboarding with animatic, camera and audio timeline.
+    license: Paid
+    entry_type: software
+    best_for: Pre-production, animatics
+    tags:
+      workflow:
+        - storyboard
+      output:
+        - film-vfx
+        - broadcast
+        - motion-graphics
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Storyboarding
+      - Animatics
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - art-design-visual-storytelling/pre-production-tools
+  - name: Pixel Composer (itch.io)
+    url: https://makham.itch.io/pixel-composer
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Node-based 2D VFX and compositing for pixel art.
+    license: Paid
+    entry_type: software
+    best_for: Pixel art effects, game VFX
+    tags:
+      workflow:
+        - fx
+        - compositing
+      output:
+        - games
+        - motion-graphics
+      platform:
+        - win
+      tech:
+        - node-based
+    readme_tags:
+      - Node-based
+      - Pixel VFX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OpenToonz
+    url: https://opentoonz.github.io/e/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Studio Ghibli's animation engine, open-sourced.
+    license: Open Source
+    entry_type: software
+    best_for: Traditional 2D animation
+    tags:
+      workflow:
+        - animation
+      output:
+        - film-vfx
+        - broadcast
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Ghibli Pipeline
+      - Traditional 2D
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pencil2D
+    url: https://www.pencil2d.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free lightweight 2D animation.
+    license: Open Source
+    entry_type: software
+    best_for: Simple hand-drawn animation
+    tags:
+      workflow:
+        - animation
+      output:
+        - illustration
+        - generalist
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Lightweight
+      - Hand-drawn
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Synfig Studio
+    url: https://www.synfig.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source 2D vector animation.
+    license: Open Source
+    entry_type: software
+    best_for: Cutout/bone animation
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - generalist
+        - broadcast
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Vector
+      - Cutout
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Rive
+    url: https://rive.app/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Interactive animation for apps and web.
+    license: Freemium
+    entry_type: software
+    best_for: UI animation, interactive graphics
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - motion-graphics
+        - xr
+      platform:
+        - web
+        - mac
+        - win
+      tech:
+        - real-time
+        - collaborative
+    readme_tags:
+      - Interactive
+      - UI Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Autograph
+    url: https://www.maxon.net/en/autograph
+    added_at: '2026-04-19T19:42:59.000Z'
+    description: USD-based motion graphics, compositing, and VFX (After Effects alternative). Free for everyone incl. studios. Originally Left Angle, now Maxon.
+    license: Free
+    entry_type: software
+    best_for: 2D/3D motion design and compositing
+    tags:
+      workflow:
+        - animation
+        - compositing
+        - fx
+      output:
+        - motion-graphics
+        - film-vfx
+      platform:
+        - win
+        - mac
+      tech:
+        - usd
+        - node-based
+    readme_tags:
+      - USD
+      - Free Commercial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing: Free
+  - name: Cavalry
+    url: https://cavalry.studio/en/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Procedural 2D motion design (After Effects alternative). Free for individuals, now run by Canva.
+    license: Free
+    entry_type: software
+    best_for: Data-driven motion graphics
+    tags:
+      workflow:
+        - animation
+        - fx
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      tech:
+        - procedural
+        - node-based
+    readme_tags:
+      - Procedural
+      - Data-Driven
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing: Free (Canva account); enterprise via Canva
+  - name: Spine (Esoteric Software)
+    url: https://esotericsoftware.com/
+    added_at: '2026-04-16T20:54:45.000Z'
+    description: 2D skeletal animation w/ mesh deformation, IK, skins/attachments. Runtimes for Unity/Unreal/Godot/web. Used on Cult of the Lamb, Return to Monkey Island, Tinykin.
+    license: Paid
+    entry_type: software
+    best_for: Skeletal 2D animation for games
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Skeletal
+      - Game Runtimes
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Procreate Handbook
+    url: https://help.procreate.com/procreate/handbook/introduction
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official guide and brush library.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+  - name: Toon Boom Learn
+    url: https://www.toonboom.com/learn-toon-boom-animation-skills-in-days-with-new-training-courses
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official tutorials and documentation.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+  - name: Aseprite Docs
+    url: https://www.aseprite.org/docs/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official documentation and scripting API.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+  - name: OpenToonz GitHub
+    url: https://github.com/opentoonz/opentoonz
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Source, plugins, and documentation.
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Tahoma2D
+    url: https://tahoma2d.org/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: 2D and stop-motion animation (OpenToonz fork w/ modernized UI and features).
+    license: Open Source
+    entry_type: software
+    best_for: 2D / stop motion
+    tags:
+      workflow:
+        - animation
+      output:
+        - broadcast
+        - illustration
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - OpenToonz Fork
+      - Stop Motion
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: DragonBones
+    url: http://dragonbones.effecthub.com
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Open source 2D skeletal animation. Flash-origin workflow, runtimes for multiple engines.
+    license: Open Source
+    entry_type: software
+    best_for: 2D skeletal animation (OSS)
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - motion-graphics
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Open Source
+      - 2D Skeletal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Spriter Pro
+    url: https://brashmonkey.com/download-spriter-pro/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Modern tool for sprite animation (2D bone rigging).
+    license: Paid
+    entry_type: software
+    best_for: 2D sprite animation
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+        - motion-graphics
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Sprite Animation
+      - Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GraphicsGale
+    url: https://graphicsgale.com/us/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Pixel art and sprite animation tool (free).
+    license: Free
+    entry_type: software
+    best_for: Pixel art/sprite animation
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+        - motion-graphics
+      platform:
+        - win
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Moho (Smith Micro)
+    url: https://moho.lostmarble.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 2D vector and bone-rigged animation.
+    license: Paid
+    entry_type: software
+    best_for: Character animation, motion graphics
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - broadcast
+        - motion-graphics
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Bone Rigging
+      - Vector Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Friction
+    url: https://friction.graphics/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Free open-source motion graphics and 2D vector animation. After Effects-style workflow.
+    license: Open Source
+    entry_type: software
+    best_for: Open-source motion graphics
+    tags:
+      workflow:
+        - animation
+        - fx
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - AE-alt
+    dual_listed_in:
+      - motion-graphics-video/motion-graphics-inspiration
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: REXPaint
+    url: https://www.gridsagegames.com/rexpaint/
+    added_at: '2026-04-28T09:01:32.000Z'
+    description: Free ASCII art editor with layers, animation, and palette tools. Built for roguelike and terminal art.
+    license: Free
+    entry_type: software
+    best_for: ASCII art, roguelike mockups
+    tags:
+      workflow:
+        - concept
+      output:
+        - games
+        - illustration
+      platform:
+        - win
+    readme_tags:
+      - ASCII Art
+      - Roguelike
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: PiskelApp
+    url: https://www.piskelapp.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Free Online Pixel Art and Animated Sprite Tool.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+  - name: Wordpress Addon
+    url: https://greenshiftwp.com/rive-app-wordpress-addon/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Greenshift animation addon allows you to use and configure Rive files directly in the WordPress editor.
+    entry_type: plugin
+    license: Freemium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+  - name: SpriteMancer
+    url: https://codemanu.itch.io/spritemancer
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 2D VFX and sprite animation.
+    license: Paid
+    entry_type: software
+    best_for: 2D game VFX
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - win
+    readme_tags:
+      - 2D VFX
+      - Sprites
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: TexturePacker
+    url: https://www.codeandweb.com/texturepacker
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Sprite sheet packing, multi-engine export.
+    license: Paid
+    entry_type: software
+    best_for: Sprite sheet packing
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Sprite Sheets
+      - Multi-Engine
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: Pixelorama
+    url: https://orama-interactive.itch.io/pixelorama
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free pixel art editor (made in Godot).
+    license: Open Source
+    entry_type: software
+    best_for: Pixel art for games
+    tags:
+      output:
+        - games
+        - illustration
+      workflow:
+        - fx
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+    readme_tags:
+      - Pixel Art
+      - Godot-built
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: PixelOver
+    url: https://pixelover.io/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Convert artwork to pixel art with animation, bone rigging, and pixel-perfect transforms.
+    pricing: ~$20 (free demo)
+    license: Paid
+    entry_type: software
+    best_for: Artwork → pixel art conversion
+    tags:
+      output:
+        - games
+        - illustration
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Artwork→Pixel
+      - Rigging
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: LibreSprite
+    url: https://libresprite.github.io/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: LibreSprite is an open source fork of Aseprite.
+    license: Open Source
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: PyxelEdit
+    url: https://pyxeledit.com/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Pixel art editor for tilesets, levels, animations.
+    license: Paid
+    entry_type: software
+    best_for: Pixel art tilesets/levels
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+      workflow:
+        - fx
+    readme_tags:
+      - Tilesets
+      - Pixel Art
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx

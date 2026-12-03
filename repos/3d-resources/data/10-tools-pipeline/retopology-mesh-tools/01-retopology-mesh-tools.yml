@@ -1,0 +1,304 @@
+entries:
+  - name: Topology Guides
+    url: https://topologyguides.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Visual reference site showing clean polygon topology layouts for common shapes and edge-flow problems.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Topology
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - retopo
+      platform:
+        - web
+  - name: SpeedRetopo
+    url: https://gumroad.com/l/speedretopo
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free add-on for Blender to make fast and easy retopology using Bsurface.
+    license: Free
+    entry_type: plugin
+    readme_tags:
+      - Blender
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - generalist
+      workflow:
+        - retopo
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+  - name: Retopo MT
+    url: https://gumroad.com/l/cNGNb
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Tool for retopo, you use it in addition with other addons or tools in Blender, in Edit Mode.
+    license: Paid
+    entry_type: plugin
+    readme_tags:
+      - Blender
+      - Retopo
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - generalist
+      workflow:
+        - retopo
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+  - name: Instant Meshes Remesh
+    url: https://blenderartists.org/t/instant-meshes-remesh/1114982
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender addon wrapping Instant Meshes for fast auto-retopology.
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Blender
+      - Auto Retopo
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - retopo
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - opensource-alt
+  - name: Danny Mac 3D
+    url: https://www.youtube.com/@DannyMac3d
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Character modeling, posing, rigging, retopology, sculpting.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - YouTube
+      - Tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - retopo
+        - sculpting
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: QRemeshify
+    url: https://github.com/ksami/QRemeshify
+    description: Free Blender extension that remeshes models into quads with the QuadWild algorithm.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - retopo
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.066Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Blender
+    best_for: Automatic quad remeshing
+    stale: true
+    last_pushed: '2024-10-08'
+  - name: Smart Remesh
+    url: https://superhivemarket.com/products/smart-remesh
+    description: Blender retopology add-on with organic and hard-surface modes for clean quad meshes.
+    pricing: $15
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - retopo
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.067Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Quick quad retopology
+  - name: STLFixer
+    url: https://stlfixer.io/
+    added_at: '2026-10-24T13:54:26Z'
+    description: Browser-based STL tool for local mesh inspection, supported repairs and before-and-after geometry comparison.
+    license: Open Source
+    entry_type: tool
+    pricing: Free; no account or subscription required
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - web
+      output:
+        - generalist
+    readme_tags:
+      - STL
+      - Mesh Repair
+    best_for: Inspecting STL meshes and reviewing supported repairs
+    notes: Supports limited cleanup and selected local repairs, not general mesh reconstruction; passing mesh checks does not guarantee printability.
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing_last_verified: '2026-10-31'
+  - name: Poly Budget
+    url: https://ozdeger.github.io/poly-budget/
+    description: Browser tool that decimates a model to a triangle budget or quad-remeshes it, bakes a normal map from the original and exports FBX, GLB or OBJ.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - retopo
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - glb
+    readme_tags:
+      - Decimation
+      - Remesh
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.515Z'
+  - name: MeshDecimationTools
+    url: https://github.com/Georgy-Khachatryan/MeshDecimationTools
+    description: C++ library that builds discrete LOD chains and continuous meshlet-hierarchy LOD for triangle meshes using edge-collapse decimation.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    best_for: engine and tech-art LOD pipelines
+    tags:
+      workflow:
+        - retopo
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - real-time
+    readme_tags:
+      - LOD
+      - Decimation
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.536Z'
+  - name: trueform
+    url: https://polydera.com/trueform
+    description: Mesh library for exact booleans, remeshing, registration and spatial queries, with C++, Python and TypeScript/WASM bindings and a live browser demo.
+    license: Free NC
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+        - scientific-viz
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+    readme_tags:
+      - Mesh Booleans
+      - CSG
+    pricing: Free non-commercial / paid commercial license
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.580Z'
+  - name: NKZ Retopia
+    url: https://superhivemarket.com/products/retopia
+    description: Blender 4.5+ retopology add-on for drawing quad grids, strips, contour rings and tubes directly over sculpts or scans, with a relax brush and sculpt-prep tools for AI meshes.
+    pricing: $29.99 (GPL-3.0 code)
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - retopo
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - blender-addon
+    readme_tags:
+      - Retopo
+    dual_listed_in:
+      - modeling-sculpting-texturing/blender-plugins-addons
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.663Z'
+  - name: Nitro Retopo
+    url: https://superhivemarket.com/products/nitro-retopo
+    description: Blender 5.2 add-on that splits, repairs and retopologizes dense sculpt, scan or AI meshes by drawing patches, then auto-unwraps the new mesh.
+    pricing: $25 (GPL)
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - retopo
+        - uv
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - blender-addon
+    readme_tags:
+      - Retopo
+      - AI Mesh Cleanup
+    dual_listed_in:
+      - modeling-sculpting-texturing/blender-plugins-addons
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.664Z'

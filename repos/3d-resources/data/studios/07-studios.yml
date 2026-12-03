@@ -1,0 +1,1175 @@
+studios:
+  - name: Picturemill
+    url: https://picturemill.com/
+    description: Los Angeles title sequence studio making opening credits for film and prestige TV, part of Canyon Design Group.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - title-design
+      - motion-design
+    markets:
+      - film
+      - episodic
+    size: small
+    founded: 1995
+    notable:
+      - Succession
+      - Starfleet Academy
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/picturemillla/
+      linkedin: https://www.linkedin.com/company/picturemill/
+      youtube: https://www.youtube.com/@picturemill
+  - name: Picturesmith
+    url: https://picturesmith.com/
+    description: London stop-motion studio building sets and puppets for commercials, plus 2D animation for brands and agencies.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - stop-motion
+      - 2d-animation
+    markets:
+      - advertising
+      - brand
+    size: boutique
+    founded: 2007
+    notable:
+      - Disney
+      - LEGO
+      - Google
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://picturesmith.com/jobs/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/picturesmith/
+      linkedin: https://www.linkedin.com/company/picturesmith
+      vimeo: https://vimeo.com/picturesmith
+      youtube: https://www.youtube.com/@picturesmiths
+  - name: Pigeon Studio
+    url: https://studiopigeon.com/
+    description: Kraków animation studio making 2D and 3D explainers, game trailers and product marketing films.
+    hq:
+      city: Kraków
+      country: Poland
+    offices:
+      - city: Warsaw
+        country: Poland
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - motion-design
+      - cinematics
+    markets:
+      - brand
+      - advertising
+      - games
+    size: small
+    notable:
+      - Vinted
+      - Unilever
+      - Electrolux
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://studiopigeon.com/jobs/
+    reel: https://studiopigeon.com/portfolio/showreel/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/studio_pigeon/
+      linkedin: https://linkedin.com/company/pigeonstudio
+      vimeo: https://vimeo.com/studiopigeon
+      youtube: https://www.youtube.com/channel/UCZk-FbC3iEeLRSdv5O7qKOg
+      behance: https://www.behance.net/studiopigeon
+  - name: Pixel Farm
+    url: https://pixelfarm.gr/
+    description: 3D animation and VFX studio making TV commercials, social campaigns and branded content.
+    hq:
+      city: Athens
+      country: Greece
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+      - motion-design
+      - vfx
+      - cg
+    markets:
+      - advertising
+      - brand
+    founded: 2012
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Pixel Passion
+    url: https://pixelpassion.tv/
+    description: UK motion design studio making explainers, character animation and channel bumpers for broadcasters and charities.
+    hq:
+      city: Waltham Abbey
+      country: United Kingdom
+    disciplines:
+      - motion-design
+      - 2d-animation
+    markets:
+      - brand
+    notable:
+      - Vampirina bumpers
+      - Disney Junior
+    added_at: '2026-10-30T21:40:17.280Z'
+    reel: https://pixelpassion.tv/showreel
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Plains of Yonder
+    url: https://plainsofyonder.com/
+    description: Seattle studio of directors Katrina Crawford and Mark Bashore making title sequences, brand films and installations.
+    hq:
+      city: Seattle
+      country: United States
+    disciplines:
+      - title-design
+      - experiential
+      - motion-design
+    markets:
+      - episodic
+      - brand
+    size: boutique
+    founded: 2014
+    notable:
+      - The White Lotus
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Platige
+    url: https://platige.com/
+    description: Warsaw studio making animation, VFX and game cinematics for commercials, series and game publishers.
+    hq:
+      city: Warsaw
+      country: Poland
+    offices:
+      - city: Manhattan Beach
+        country: United States
+      - city: Las Palmas de Gran Canaria
+        country: Spain
+      - city: Tokyo
+        country: Japan
+    disciplines:
+      - cinematics
+      - vfx
+      - 3d-animation
+    markets:
+      - games
+      - advertising
+      - episodic
+      - film
+    size: large
+    founded: 1997
+    notable:
+      - The Witcher
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://platige.com/careers/
+    reel: https://platige.com/news/new-game-cinematics-showreel-is-here/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/platigeimage/
+      linkedin: https://www.linkedin.com/company/platige-image/
+      youtube: https://www.youtube.com/user/PlatigeImage
+      x: https://x.com/PlatigeImage
+  - name: playard studios
+    url: https://www.playardstudios.com/
+    description: Miami Beach virtual production studio running Unreal Engine LED volumes, previs and in-camera VFX for film and TV.
+    hq:
+      city: Miami Beach
+      country: United States
+    disciplines:
+      - virtual-production
+      - vfx
+      - previs
+    markets:
+      - film
+      - episodic
+    size: boutique
+    founded: 2019
+    notable:
+      - 'Ant-Man and the Wasp: Quantumania'
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/playard_studios/
+      linkedin: https://www.linkedin.com/company/playard-studios
+      youtube: https://www.youtube.com/@playardstudios3161
+  - name: Playground
+    url: https://playgroundparis.com/
+    description: Paris graphic design studio making motion, illustration and festival identities for broadcast and cultural clients.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - motion-design
+      - 2d-animation
+    markets:
+      - brand
+      - advertising
+    notable:
+      - McDonald's France
+      - Sidaction
+      - Pitchfork Music Festival
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://instagram.com/playground.paris
+  - name: Plenty
+    url: https://plenty.tv/
+    description: Buenos Aires studio building animated brand identities, characters and content systems for networks and brands.
+    hq:
+      city: Buenos Aires
+      country: Argentina
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - brand
+    size: small
+    founded: 2010
+    notable:
+      - Nickelodeon
+      - Disney XD
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/plenty.tv
+      linkedin: https://ar.linkedin.com/company/plenty
+      behance: https://www.behance.net/plentytv
+  - name: PlusOne Amsterdam
+    url: https://plusoneamsterdam.com/
+    description: Independent studio making brand identity systems, motion graphics and self-initiated digital art.
+    hq:
+      city: Amsterdam
+      country: Netherlands
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+    size: small
+    founded: 2009
+    notable:
+      - Tommy Hilfiger
+    added_at: '2026-10-30T21:40:17.280Z'
+    reel: https://plusoneamsterdam.com/showreel
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/plusoneamstagram/
+      linkedin: https://nl.linkedin.com/company/plusone
+      x: https://twitter.com/plusoneams
+  - name: Polyester Studio
+    url: https://polyesterstudio.com/
+    description: Toronto animation studio designing brand mascots and character-led campaigns for consumer and finance brands.
+    hq:
+      city: Toronto
+      country: Canada
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+    markets:
+      - advertising
+      - brand
+    size: small
+    founded: 2010
+    notable:
+      - DoorDash
+      - Fidelity
+      - State Farm
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/polyesterstudio/
+      linkedin: https://www.linkedin.com/company/polyesterstudio
+      vimeo: https://vimeo.com/polyester
+      behance: https://www.behance.net/polyesterstudio
+  - name: Polynoid
+    url: https://www.polynoid.tv/
+    description: Berlin animation collective making 3D commercials, product visuals, character work and VFX.
+    hq:
+      city: Berlin
+      country: Germany
+    disciplines:
+      - cg
+      - 3d-animation
+      - vfx
+      - product-viz
+    markets:
+      - advertising
+      - games
+    size: boutique
+    founded: 2007
+    notable:
+      - Apple
+      - Adidas
+      - Halo 4
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/polynoid.tv/
+  - name: PopClutch
+    url: https://popclutch.openroad.la/
+    description: Burbank studio making entertainment branding, show packaging and on-air graphics for networks and streamers.
+    hq:
+      city: Burbank
+      country: United States
+    disciplines:
+      - title-design
+      - motion-design
+    markets:
+      - brand
+      - episodic
+    size: boutique
+    founded: 2022
+    notable:
+      - Paramount+
+      - CBS News
+      - Enola Holmes 2
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/popclutchla/
+  - name: Post Office Studios
+    url: https://www.postofficestudios.com/
+    description: Mumbai motion design and new media studio making 3D animation and immersive content for global brands.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - motion-design
+      - cg
+      - xr
+    markets:
+      - brand
+      - advertising
+    size: small
+    notable:
+      - LEGO
+      - Nothing
+      - Netflix
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/postoffice.studios/
+      linkedin: https://www.linkedin.com/company/post-office-studios/
+      vimeo: https://vimeo.com/postofficestudios
+      behance: https://www.behance.net/postofficestudios
+  - name: Posthuman Studio
+    url: https://posthuman.studio/
+    description: London studio making CGI films and product visuals for luxury beauty, fashion and tech brands.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - cg
+      - product-viz
+      - vfx
+    markets:
+      - advertising
+      - brand
+    size: boutique
+    founded: 2020
+    notable:
+      - Lancôme
+      - Cartier
+      - Valentino
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/posthuman.studio/
+      linkedin: https://www.linkedin.com/company/posthuman-studio/
+      vimeo: https://vimeo.com/user111995703
+      behance: https://www.behance.net/posthuman
+  - name: Preymaker
+    url: https://preymaker.com/
+    description: New York creative studio making VFX, real-time animation and AR/VR work on a cloud-based pipeline for advertisers.
+    hq:
+      city: New York
+      country: United States
+    disciplines:
+      - vfx
+      - xr
+      - 3d-animation
+    markets:
+      - advertising
+    size: small
+    founded: 2020
+    notable:
+      - Toyota
+      - Nike
+      - McDonald's
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/preymaker/
+      linkedin: https://www.linkedin.com/company/preymaker/
+      youtube: https://www.youtube.com/@preymaker9411
+  - name: Private Island
+    url: https://www.privateisland.tv/
+    description: London production studio mixing live action, motion design and generative AI for brand commercials.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - live-action
+      - motion-design
+      - ai-production
+    markets:
+      - advertising
+    notable:
+      - McDonald's
+      - Dell
+      - Meta Quest
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/privateislandtv/
+  - name: Psyop
+    url: https://psyop.com/
+    description: New York artist-led studio collective making character animation, mixed media, design and VFX for games, sports and brands.
+    hq:
+      city: New York
+      country: United States
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+      - motion-design
+      - vfx
+    markets:
+      - advertising
+      - games
+      - brand
+    size: mid
+    founded: 2000
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/psyop/
+      linkedin: https://www.linkedin.com/company/psyop/
+  - name: Purple Martin Studio
+    url: https://www.purplemartin.studio/
+    description: London studio making high-end stills post-production, motion design and VFX for fashion and lifestyle brands.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - vfx
+      - motion-design
+    markets:
+      - advertising
+      - brand
+      - music-video
+    notable:
+      - On Running
+      - FKA twigs
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/purple_martin_studio/
+  - name: QuietMan
+    url: https://quietman.com/
+    description: New York production and effects house making VFX, matte painting, design and live-action spots, including Super Bowl ads.
+    hq:
+      city: New York
+      country: United States
+    disciplines:
+      - vfx
+      - live-action
+      - motion-design
+    markets:
+      - advertising
+    size: small
+    founded: 1996
+    notable:
+      - Doritos
+      - Eliquis
+      - Mr. Clean
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/quietman
+      vimeo: https://vimeo.com/quietmanonline
+  - name: Racoon Studio
+    url: https://racoonstudio.com/
+    description: Milan animation and motion design studio making character-led narrative videos for brands and agencies.
+    hq:
+      city: Milan
+      country: Italy
+    disciplines:
+      - 2d-animation
+      - motion-design
+    markets:
+      - advertising
+      - brand
+    size: boutique
+    founded: 2005
+    notable:
+      - Ray-Ban
+      - Woolrich
+      - Inter
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/racoon_studio/
+      linkedin: https://www.linkedin.com/company/racoon-studio-s-n-c-/
+      vimeo: https://vimeo.com/racoonstudio
+      behance: https://www.behance.net/RACOON_STUDIO
+  - name: Raumkapsel Animation
+    url: https://raumkapsel.space/
+    description: Kassel studio making 3D character animation for children's TV and branded content.
+    hq:
+      city: Kassel
+      country: Germany
+    disciplines:
+      - 3d-animation
+      - cg
+    markets:
+      - episodic
+      - brand
+    notable:
+      - Die Sendung mit der Maus
+      - Deutsche Telekom
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/raumkapsel_animation/
+  - name: Raxo
+    url: https://raxo.co/
+    description: New York agency making design, animation and web work for music, fashion and entertainment brands.
+    hq:
+      city: New York
+      country: United States
+    disciplines:
+      - motion-design
+      - 2d-animation
+    markets:
+      - brand
+      - music-video
+    size: small
+    founded: 2013
+    notable:
+      - Nike
+      - Disney
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/raxo_studios/
+      linkedin: https://www.linkedin.com/company/raxo/
+      vimeo: https://vimeo.com/raxo
+      x: https://twitter.com/raxo_studios
+      behance: https://www.behance.net/raxo
+  - name: Red Paper Heart
+    url: https://redpaperheart.com/
+    description: Brooklyn art and design studio where designers and coders build interactive installations and data-driven experiences.
+    hq:
+      city: Brooklyn
+      country: United States
+    disciplines:
+      - experiential
+      - xr
+      - interactive
+    markets:
+      - brand
+    size: boutique
+    founded: 2011
+    notable:
+      - Impact Spark
+      - Park Finder
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://redpaperheart.com/jobs
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/redpaperhearts/
+  - name: Reepost
+    url: https://reepoststudio.fr/
+    description: Paris post-production studio offering editing, color grading, compositing, VFX and 3D for ads, luxury, music videos and film.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - vfx
+      - cg
+      - motion-design
+    markets:
+      - advertising
+      - music-video
+      - film
+    size: boutique
+    founded: 2007
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/reepost/
+      linkedin: https://www.linkedin.com/company/reepost/
+      vimeo: https://vimeo.com/reepost
+  - name: Reframe Studio
+    url: https://www.reframestudio.co.kr/
+    description: Multicultural motion design collective making product visualization and CGI films for beauty and lifestyle brands.
+    hq:
+      city: Seoul
+      country: South Korea
+    disciplines:
+      - product-viz
+      - cg
+      - motion-design
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Yves Saint Laurent
+      - Fenty Beauty
+      - Bang & Olufsen
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/reframe_studio_kr
+      vimeo: https://vimeo.com/reframestudiokr
+      behance: https://www.behance.net/reframestudio
+  - name: Republic
+    url: https://www.republicstudios.tv/
+    description: New York and Shanghai animation studio making motion design for advertising, broadcast, film and interactive projects.
+    hq:
+      city: New York
+      country: United States
+    offices:
+      - city: Shanghai
+        country: China
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - advertising
+      - brand
+      - film
+    size: boutique
+    founded: 2007
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      vimeo: https://vimeo.com/republictv
+      behance: https://www.behance.net/republictv
+  - name: Revna Studio
+    url: https://revnastudio.com/
+    description: Iranian design and visual arts studio making 3D product animation for international brands across time zones.
+    hq:
+      country: Iran
+    disciplines:
+      - cg
+      - product-viz
+    markets:
+      - advertising
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/revnastudio/
+      linkedin: https://www.linkedin.com/company/revnastudio
+      vimeo: https://vimeo.com/revnastudio
+      behance: https://www.behance.net/revnastudio/
+  - name: Rhizomatiks
+    url: https://rhizomatiks.com/
+    description: Tokyo creative collective making R&D-led interactive installations, live performances and media art.
+    hq:
+      city: Tokyo
+      country: Japan
+    disciplines:
+      - experiential
+      - xr
+      - interactive
+    markets:
+      - brand
+      - music-video
+    founded: 2006
+    notable:
+      - Perfume
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://careers.flowplateaux.com/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Ritzy Animation
+    url: https://www.ritzyanimation.com/
+    description: Brixton, London animation studio making 2D and 3D commercials, TV and web content for global brands.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - advertising
+      - episodic
+    size: boutique
+    founded: 2017
+    notable:
+      - Disney
+      - BBC
+      - FIFA
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/ritzyanimation/
+  - name: Rival LA
+    url: https://www.rival.la/
+    description: Los Angeles design studio building visual identities and motion work for brands across media.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+    size: boutique
+    founded: 2014
+    notable:
+      - AT&T
+      - Amazon
+      - HBO
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.rival.la/careers
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Robot Fights Monster
+    url: https://www.robotfightsmonster.com/
+    description: Melbourne animation production collective representing Australian and New Zealand directors for global ads and gaming.
+    hq:
+      city: Melbourne
+      country: Australia
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - advertising
+      - games
+    size: boutique
+    founded: 2025
+    notable:
+      - Adult Swim
+      - MTV
+      - WeTransfer
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/robotfightsmonster/
+      linkedin: https://www.linkedin.com/company/robot-fights-monster/
+  - name: Rocketpanda
+    url: https://www.therocketpanda.com/
+    description: Verona animation studio making character-led 2D, 3D and traditional animation with illustration for brands.
+    hq:
+      city: Verona
+      country: Italy
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - motion-design
+    markets:
+      - advertising
+      - brand
+    size: boutique
+    notable:
+      - Discord
+      - McDonald's
+      - Corona
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.therocketpanda.com/careers
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Rocketscience Lab
+    url: https://www.rocketsciencefilms.com/
+    description: Bangalore mixed-media studio led by Vidya Sharma and Rajesh Thomas blending live action, stop motion and graphics for brands.
+    hq:
+      city: Bengaluru
+      country: India
+    disciplines:
+      - live-action
+      - stop-motion
+      - 2d-animation
+      - title-design
+    markets:
+      - advertising
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/rocketsciencelab/
+      youtube: https://www.youtube.com/@RocketscienceLab
+  - name: Roger
+    url: https://roger.tv/
+    description: Los Angeles creative studio working across animation, design and live action for campaigns and network rebrands.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+      - motion-design
+      - live-action
+    markets:
+      - advertising
+      - brand
+    size: small
+    founded: 2004
+    notable:
+      - Netflix Times Square 3D billboard
+      - Nickelodeon rebrand
+      - Microsoft
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/roger_la
+      linkedin: https://www.linkedin.com/company/rogerla/
+      vimeo: https://vimeo.com/rogertv
+  - name: Roof Studio
+    url: https://roofstudio.tv/
+    description: Brooklyn studio making 3D animation, VFX and stop motion for brand commercials.
+    hq:
+      city: Brooklyn
+      country: United States
+    disciplines:
+      - cg
+      - 3d-animation
+      - vfx
+      - stop-motion
+    markets:
+      - advertising
+    size: small
+    founded: 2013
+    notable:
+      - IBM
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/roofstudionyc
+      linkedin: https://www.linkedin.com/company/roof-studio
+      vimeo: https://vimeo.com/roofstudio
+      behance: https://www.behance.net/roofstudionyc
+  - name: Rotor Studios
+    url: https://rotorstudios.com/
+    description: North Sydney creative technology studio making automotive CG, VFX, product configurators and mixed reality content.
+    hq:
+      city: North Sydney
+      country: Australia
+    disciplines:
+      - product-viz
+      - cg
+      - xr
+      - vfx
+      - interactive
+    markets:
+      - advertising
+    size: mid
+    founded: 1998
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://rotorstudios.elmotalent.com.au/careers/careers/jobs
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/rotorstudios/
+      linkedin: https://au.linkedin.com/company/rotor-studios
+  - name: Royal Post
+    url: https://royalpost.tv/
+    description: Paris post-production house offering editing, color grading, VFX and CGI for commercials, films and music videos.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - advertising
+      - film
+      - music-video
+    size: boutique
+    notable:
+      - Stromae
+      - Lenny Kravitz
+      - BigFlo & Oli
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/royalpost75/
+      linkedin: https://fr.linkedin.com/company/royal-post
+  - name: Run Jump Fly
+    url: https://www.runjumpfly.studio/
+    description: Cape Town creative studio with Johannesburg and London offices making film, animation, CGI and design for brands and agencies.
+    hq:
+      city: Cape Town
+      country: South Africa
+    offices:
+      - city: Johannesburg
+        country: South Africa
+      - city: London
+        country: United Kingdom
+    disciplines:
+      - live-action
+      - 2d-animation
+      - 3d-animation
+      - cg
+    markets:
+      - advertising
+    founded: 2014
+    notable:
+      - KFC
+      - Volkswagen
+      - Johnnie Walker
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/runjumpflycreations/
+      youtube: https://www.youtube.com/channel/UCJzB6Z08192ggBqvNWlqH8g
+  - name: Sarofsky
+    url: https://www.sarofsky.com/
+    description: Chicago studio making main title sequences, motion design, VFX and finishing for TV, streamers and brands.
+    hq:
+      city: Chicago
+      country: United States
+    disciplines:
+      - title-design
+      - motion-design
+      - vfx
+    markets:
+      - episodic
+      - brand
+      - advertising
+    size: small
+    founded: 2009
+    notable:
+      - HBO Max
+      - Verizon
+      - Apple
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.sarofsky.com/careers
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://instagram.com/Sarofsky_Design
+      linkedin: https://www.linkedin.com/company/sarofsky
+      x: https://twitter.com/sarofsky
+  - name: Scandi Motion
+    url: https://www.scandimotion.com/
+    description: Los Angeles design studio making entertainment marketing and brand motion graphics with a Nordic minimalist style.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+      - film
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Scatterlight Studios
+    url: https://www.scatterlightstudios.com/
+    description: Creative production company making motion graphics, main titles and VFX for film, TV and advertising.
+    hq:
+      country: United States
+    disciplines:
+      - title-design
+      - motion-design
+      - vfx
+    markets:
+      - film
+      - episodic
+      - advertising
+    size: small
+    founded: 2013
+    added_at: '2026-10-30T21:40:17.280Z'
+    reel: https://www.scatterlightstudios.com/reel
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Scholar
+    url: https://helloscholar.com/
+    description: Los Angeles creative production company mixing 2D, 3D, live action and VFX for brand commercials.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - live-action
+      - vfx
+    markets:
+      - advertising
+    size: small
+    founded: 2010
+    notable:
+      - Target
+      - Taco Bell
+      - Okta
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/helloscholar/
+      linkedin: https://www.linkedin.com/company/helloscholar/
+      vimeo: https://vimeo.com/helloscholar
+      behance: https://www.behance.net/hello_scholar
+  - name: Scissor Films
+    url: https://www.scissorfilms.com/
+    description: Burbank virtual production studio offering LED volume shoots, VFX, editorial and color for brands, games and artists.
+    hq:
+      city: Burbank
+      country: United States
+    disciplines:
+      - virtual-production
+      - vfx
+      - live-action
+    markets:
+      - brand
+      - games
+      - advertising
+      - music-video
+    size: small
+    notable:
+      - Elden Ring Nightreign XR livestream
+      - Netflix
+      - Amazon Fire TV
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/scissorfilms
+      linkedin: https://www.linkedin.com/company/scissorfilms
+      youtube: https://www.youtube.com/@ScissorFilms
+  - name: See Gee Studio
+    url: https://www.seegeestudio.com/
+    description: Sydney motion design duo of Laura Heath and Eddy Herringson making title sequences for streaming series and museums.
+    hq:
+      city: Sydney
+      country: Australia
+    disciplines:
+      - title-design
+      - motion-design
+    markets:
+      - episodic
+    size: boutique
+    notable:
+      - Fallout Season Two
+      - Talamasca
+      - Global Life Flow
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://instagram.com/seegeestudio
+  - name: Seed Animation Studio
+    url: https://seedanimation.com/
+    description: London character animation studio in Soho making 2D, 3D and tactile commercials for agencies and brands.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - stop-motion
+    markets:
+      - advertising
+    size: small
+    founded: 2003
+    added_at: '2026-10-30T21:40:17.280Z'
+    reel: https://seedanimation.com/reel/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/seed_animation/
+      linkedin: https://www.linkedin.com/company/seed-animation-studio/
+      vimeo: https://vimeo.com/seedanimation
+      x: https://twitter.com/seedanimation
+  - name: Sehsucht
+    url: https://sehsucht.de/
+    description: Hamburg and Berlin hybrid production studio combining filmmaking, animation and VFX for brand content.
+    hq:
+      city: Hamburg
+      country: Germany
+    offices:
+      - city: Berlin
+        country: Germany
+    disciplines:
+      - vfx
+      - 3d-animation
+      - live-action
+      - cg
+    markets:
+      - advertising
+      - brand
+    size: small
+    founded: 2000
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Senso Films
+    url: https://www.sensofilms.com/
+    description: Paris animation production company representing directors and studios for commercial and branded projects.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - advertising
+    size: boutique
+    founded: 2022
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.sensofilms.com/fr/join-us
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/senso_films
+      linkedin: https://www.linkedin.com/company/sensofilms/
+  - name: Serial Cut
+    url: https://serialcut.com/
+    description: Madrid creative art studio making stylized CGI, photography and AI-assisted visuals for brands.
+    hq:
+      city: Madrid
+      country: Spain
+    disciplines:
+      - cg
+      - product-viz
+    markets:
+      - advertising
+      - brand
+    size: boutique
+    founded: 1999
+    notable:
+      - Porsche
+      - Withings
+      - Coty
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://serialcut.com/careers
+    url_status: ok
+    url_last_verified: '2026-12-02'

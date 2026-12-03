@@ -1,0 +1,872 @@
+entries:
+  - name: VERT.sh
+    url: https://vert.sh/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: General-purpose online converter.
+    entry_type: tool
+    license: Free
+    readme_tags:
+      - General
+      - Online
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: MAZANOKE
+    url: https://mazanoke.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source image optimizer and converter that compresses and changes formats locally in the browser.
+    entry_type: tool
+    license: Free
+    readme_tags:
+      - Browser
+      - Converter
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: 123apps
+    url: https://123apps.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free web tools for audio, video, image.
+    entry_type: tool
+    license: Freemium
+    readme_tags:
+      - Free Web
+      - Multi-tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: CloudConvert
+    url: https://cloudconvert.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Online file converter covering 200+ formats, with an API for automating conversions.
+    entry_type: tool
+    license: Freemium
+    readme_tags:
+      - 200+ Formats
+      - API
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+        - cloud
+  - name: Convertio
+    url: https://convertio.co/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Web-based file converter for images, video, audio, documents and other formats.
+    entry_type: tool
+    license: Freemium
+    readme_tags:
+      - Multi-format
+      - Web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Online Convert
+    url: https://www.online-convert.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Web-based format converter.
+    entry_type: tool
+    license: Freemium
+    readme_tags:
+      - Web
+      - General
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: FreeConvert
+    url: https://www.freeconvert.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free online file converter.
+    entry_type: tool
+    license: Freemium
+    readme_tags:
+      - Free
+      - Web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Assimp (GitHub)
+    url: https://github.com/assimp/assimp
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source library, 40+ 3D format import (C/C++/Python).
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - 3D Import Lib
+      - 40+ Formats
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: FBX2glTF
+    url: https://github.com/facebookincubator/FBX2glTF
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Meta's CLI for FBX → glTF 2.0.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - FBX→glTF
+      - CLI
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: obj2gltf
+    url: https://github.com/CesiumGS/obj2gltf
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cesium's OBJ → glTF with PBR mapping.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - pbr
+        - opensource-alt
+    readme_tags:
+      - OBJ→glTF
+      - PBR
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: glTF Transform
+    url: https://gltf-transform.dev/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: JS library/CLI for reading, editing, optimizing glTF (Draco, KTX2).
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - glTF Tools
+      - Optimizer
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      tech:
+        - opensource-alt
+  - name: gltfpack
+    url: https://github.com/zeux/meshoptimizer/tree/master/gltf
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Aggressive glTF mesh/texture optimization.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - glTF
+      - Optimize
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: glTF Pipeline
+    url: https://github.com/CesiumGS/gltf-pipeline
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: GlTF ↔ GLB, Draco compress, texture resize.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - glTF/GLB
+      - Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: glTF Validator
+    url: https://github.com/KhronosGroup/glTF-Validator
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official Khronos spec validation.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - Validator
+      - Khronos
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      tech:
+        - opensource-alt
+  - name: glTF Viewer
+    url: https://gltf-viewer.donmccurdy.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Web-based glTF/GLB viewer.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - glTF Viewer
+      - Web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - opensource-alt
+  - name: ImageMagick
+    url: https://imagemagick.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source command-line suite for converting, resizing and batch-editing images across 200+ formats.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - CLI
+      - 200+ Formats
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: Squoosh
+    url: https://squoosh.app/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Google. AVIF/WebP/JPEG XL image compression.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - Google
+      - Modern Formats
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - opensource-alt
+  - name: TinyPNG
+    url: https://tinypng.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Lossy PNG/JPEG compression.
+    entry_type: tool
+    license: Freemium
+    readme_tags:
+      - PNG/JPEG
+      - Lossy
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: PNGQuant
+    url: https://pngquant.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CLI lossy PNG compression.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - CLI
+      - PNG
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: SoX
+    url: https://sourceforge.net/projects/sox/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Command-line audio converter and batch processor for format, resample, and effect passes.
+    license: Open Source
+    entry_type: tool
+    best_for: Batch audio conversion
+    readme_tags:
+      - Audio CLI
+      - Batch
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - software-reference/audio-software
+    tags:
+      output:
+        - generalist
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: OIIO (OpenImageIO)
+    url: https://github.com/AcademySoftwareFoundation/OpenImageIO
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: ASWF CLI tools, 100+ formats. VFX pipeline standard.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - ASWF
+      - Pipeline Standard
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/pipeline-standards
+  - name: F Spy USD
+    url: https://github.com/Vochsel/fspy-USD
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Unofficial fSpy to USD converter.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - usd
+    stale: true
+    last_pushed: '2021-02-03'
+  - name: Pixelicious
+    url: https://www.scenario.com/features/pixelate/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Image-to-Pixel Art converter.
+    entry_type: tool
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Packyderm
+    url: https://isometric8.itch.io/packyderm-unitypackage-extractor
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A lightweight tool that lets you browse and extract the contents of unitypackage files without opening Unity.
+    entry_type: tool
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - unity-plugin
+  - name: Retargeting Mixamo Animation Tool
+    url: https://terribilisstudio.fr/converter
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Web tool to retarget Mixamo animations.
+    entry_type: tool
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Tool page removed; redirects to terribilisstudio.fr home.
+    deprecated: true
+    tags:
+      output:
+        - generalist
+      workflow:
+        - animation
+      platform:
+        - web
+  - name: 3DGS Converter
+    url: https://github.com/francescofugazzi/3dgsconverter
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Format conversion tool for 3D Gaussian Splatting data.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - gaussian-splatting
+  - name: Needle USD Converter
+    url: https://usd.needle.tools/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Web-based USD/USDZ viewer and converter.
+    entry_type: tool
+    license: Free
+    tags:
+      output:
+        - generalist
+      tech:
+        - usd
+      platform:
+        - web
+    readme_tags:
+      - USD/USDZ
+      - Web
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    notes: TLS certificate expired as of 2026-10-05; recheck next run.
+  - name: GLTF Report
+    url: https://gltf.report
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Web app to diagnose and optimize glTF files. Inspector supports BASIS/KTX2 textures. By Don McCurdy.
+    entry_type: tool
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - web
+  - name: Assimp (site)
+    url: https://www.assimp.org/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A portable Open-Source library to import various well-known 3D model formats in a uniform manner.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: guc
+    url: https://github.com/pablode/guc
+    description: glTF to USD converter that keeps materials as MaterialX or UsdPreviewSurface.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+        - xr
+      tech:
+        - usd
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.421Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - USD
+    best_for: glTF to USD conversion
+  - name: CAD Exchanger
+    url: https://cadexchanger.com/
+    description: Desktop app and SDK for viewing and converting CAD files across 30+ formats.
+    pricing: Free viewer, paid Lab and SDK
+    license: Freemium
+    entry_type: software
+    tags:
+      output:
+        - product-viz
+        - automotive
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.422Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - CAD
+    best_for: CAD format conversion
+  - name: Unity Asset Transformer (Pixyz)
+    url: https://www.pixyz-software.com/
+    description: CAD and 3D data prep that tessellates, decimates and optimizes heavy models for real-time use.
+    pricing: $2,450/seat/yr
+    license: Paid
+    entry_type: software
+    tags:
+      output:
+        - automotive
+        - product-viz
+        - archviz
+      tech:
+        - real-time
+      platform:
+        - win
+    added_at: '2026-10-05T08:51:07.425Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - CAD
+    best_for: CAD to real-time prep
+    pricing_last_verified: '2026-10-05'
+  - name: Transmutr
+    url: https://lindale.io/transmutr/
+    description: Converts FBX, OBJ, glTF and USD into SketchUp models with simplification, PBR materials and proxies.
+    pricing: From €99/yr
+    license: Paid
+    entry_type: software
+    tags:
+      output:
+        - archviz
+      platform:
+        - win
+        - mac
+    added_at: '2026-10-05T08:51:07.427Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - SketchUp
+    best_for: Importing models to SketchUp
+    pricing_last_verified: '2026-10-05'
+  - name: Remove Audio Video Converter
+    url: https://remove-audio.com/tools/convert-video
+    added_at: '2026-10-03T20:58:46.000Z'
+    description: Browser-based converter that turns MOV, MKV, AVI, WebM and other videos into MP4 or MP3 without uploading the file.
+    pricing: Free in-browser, paid cloud credits for large files
+    entry_type: tool
+    license: Freemium
+    readme_tags:
+      - Browser
+      - Video to MP4
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing_last_verified: '2026-10-05'
+  - name: Bekuto 3D
+    url: https://bekuto3d.ayaka.io/
+    description: Browser tool that extrudes SVG files into 3D models and exports STL, OBJ or glTF.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - SVG to 3D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.520Z'
+  - name: gltfjsx
+    url: https://gltf.pmnd.rs/
+    description: Web tool and CLI that turns glTF files into reusable React Three Fiber JSX components.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - glb
+    readme_tags:
+      - glTF
+      - R3F
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.551Z'
+  - name: spark.js (Ludicon)
+    url: https://ludicon.com/sparkjs
+    description: JavaScript library that transcodes WebP, AVIF or JXL textures to GPU-native compressed formats at runtime on WebGPU.
+    license: Freemium
+    entry_type: tool
+    pricing: Free under $100K lifetime revenue / Indie $1,000 / Pro $10,000 one-time
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - webgpu
+        - real-time
+        - gpu
+    readme_tags:
+      - Texture Compression
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.568Z'
+  - name: Printproof
+    url: https://samisalah221.github.io/3mf-to-glb/
+    description: Browser converter that keeps per-face slicer paint colors when turning multi-color 3MF or sliced G-code into GLB, USDZ or OBJ, with AR preview.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - product-viz
+        - xr
+      platform:
+        - web
+      tech:
+        - glb
+        - usd
+    readme_tags:
+      - 3MF
+      - GLB
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.603Z'
+  - name: OpenSKP
+    url: https://github.com/iamahsanmehmood/openskp
+    description: Reverse-engineered toolkit that reads, writes and converts SketchUp .skp files in Python, TypeScript, .NET, Dart and C++, with a drag-and-drop web viewer.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - archviz
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      tech:
+        - glb
+    readme_tags:
+      - SketchUp
+      - Converter
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.605Z'
+  - name: Ultimate Voxel Optimizer
+    url: https://nateonus.itch.io/ultimate-voxel-optimizer
+    description: Desktop exporter that optimizes MagicaVoxel and Qubicle models and writes OBJ or FBX with vertex colors, materials or packed textures.
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Voxel
+      - Export
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.641Z'
+  - name: 3D to SVG
+    url: https://greglinscheid.com/tools/3d-to-svg/
+    description: Browser tool that poses a GLB, OBJ or STL model and exports it as a flat or cel-shaded SVG icon, with nothing uploaded.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+      output:
+        - illustration
+        - motion-graphics
+      platform:
+        - web
+    readme_tags:
+      - SVG
+      - Icons
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.659Z'
+  - name: Trify3D STL Editor
+    url: https://trify3d.com/tools/stl-editor/
+    description: Browser tool that views, repairs and converts STL files, exporting STL, 3MF or PLY, with optional AI image-to-STL generation.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    best_for: STL repair and STL to 3MF conversion
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - STL
+      - Repair
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-07T09:03:11Z'
+  - name: FabRapid 3D
+    url: https://3d-tools.fabrapid.com/
+    description: Browser-based 3D converter, compressor and viewer that processes files locally; reads 71 formats including STEP, STL, FBX and GLB and exports 23.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+        - product-viz
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - STEP to Mesh
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.612Z'
+  - name: DDS Tools
+    url: https://ddstools.com/
+    description: 'Browser DDS converter and viewer: PNG, JPG, TGA and WebP to DDS with BC1 to BC7 and mipmaps, and DDS back to PNG, processed on device.'
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+    added_at: '2026-11-10T11:10:44.311Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Unitypackage Extractor Online
+    url: https://extractunitypackage.com/
+    description: Opens .unitypackage files in the browser without Unity, extracts the original files and exports models as textured GLB.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    added_at: '2026-11-10T11:10:44.326Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: STLPal
+    url: https://stlpal.com/
+    description: Browser tools that resize, repair and convert STL, 3MF, OBJ, GLB and FBX files for 3D printing, with files processed on your device.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    best_for: Fixing and converting models before slicing
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - STL
+      - 3D Printing
+    added_at: '2026-11-24T04:23:26Z'

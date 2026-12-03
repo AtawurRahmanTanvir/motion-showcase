@@ -1,0 +1,15 @@
+REFERENCE ONLY — DO NOT USE IN PRODUCTION
+
+Source: github.com/images-of-celebs/images-of-celebs
+
+এই dataset-এ আসল মানুষের (celebrity/public figure) ছবি থাকে।
+এই ছবিগুলো commercial video production-এ ব্যবহারের জন্য নয় —
+শুধুমাত্র reference হিসেবে রাখা হয়েছে।
+
+These are photographs of real, identifiable people.
+NOT for use in commercial video production. Reference only.
+
+Note: as of collection (2026-12-03), the source repo itself contains
+NO image files — only a README with per-person Google Drive download
+links (9 people). No images have been downloaded into this folder.
+Any images added here later from this source remain REFERENCE ONLY.

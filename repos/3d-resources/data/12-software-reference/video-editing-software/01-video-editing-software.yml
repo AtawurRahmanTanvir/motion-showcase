@@ -1,0 +1,1052 @@
+entries:
+  - name: DaVinci Resolve
+    url: https://www.blackmagicdesign.com/products/davinciresolve/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free professional editing, color grading, Fusion, Fairlight audio.
+    license: Freemium
+    entry_type: software
+    best_for: Color grading, editing, full post pipeline
+    tags:
+      workflow:
+        - editing
+        - color-grading
+        - compositing
+        - audio-design
+      output:
+        - film-vfx
+        - broadcast
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Free Pro
+      - Full Post Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Adobe Premiere
+    url: https://www.adobe.com/products/premiere.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry-standard NLE from Adobe. Called Premiere Pro until 2026.
+    license: Paid
+    entry_type: software
+    best_for: Broadcast, film editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+        - film-vfx
+      platform:
+        - win
+        - mac
+      tech:
+        - subscription
+    readme_tags:
+      - Industry Standard
+      - Adobe Suite
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Final Cut Pro
+    url: https://www.apple.com/final-cut-pro/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Apple-native NLE with magnetic timeline.
+    license: Paid
+    entry_type: software
+    best_for: Mac-based editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+        - film-vfx
+      platform:
+        - mac
+      tech:
+        - perpetual
+    readme_tags:
+      - Mac-only
+      - Magnetic Timeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Kdenlive
+    url: https://kdenlive.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source video editor (NLE) from KDE with multitrack timeline editing.
+    license: Open Source
+    entry_type: software
+    best_for: Linux/cross-platform editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Cross-Platform
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Shotcut
+    url: https://shotcut.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source video editor.
+    license: Open Source
+    entry_type: software
+    best_for: Quick edits, beginners
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Lightweight
+      - Beginner-Friendly
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GoZen
+    url: https://gozen.voylin.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source video editor built with Godot (alpha).
+    license: Open Source
+    entry_type: software
+    best_for: Lightweight editing, Godot integration
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Godot-built
+      - Alpha
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: DaVinci Resolve Training
+    url: https://www.blackmagicdesign.com/products/davinciresolve/training
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official free training (hundreds of hours).
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - editing
+      platform:
+        - web
+  - name: Premiere Pro Learn
+    url: https://helpx.adobe.com/premiere-pro/tutorials.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official Adobe tutorials.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - editing
+      platform:
+        - web
+  - name: OpenShot
+    url: https://github.com/OpenShot/openshot-qt
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Award-winning free and open-source video editor for Linux, Mac, and Windows.
+    license: Open Source
+    entry_type: software
+    best_for: Cross-platform beginner editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Beginner-Friendly
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OBS
+    url: https://github.com/obsproject/obs-studio
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Software designed for capturing, compositing, encoding, recording, and streaming video content efficiently.
+    license: Open Source
+    entry_type: software
+    best_for: Screen capture and streaming
+    tags:
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Capture
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Avid Media Composer
+    url: https://www.avid.com/media-composer
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Long-standing film/TV finishing NLE. Standard for collaborative editorial in features and broadcast post.
+    pricing: From $23.99/mo (Ultimate $79.99/mo)
+    license: Paid
+    entry_type: software
+    best_for: Film and TV editorial
+    tags:
+      workflow:
+        - editing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+      tech:
+        - subscription
+    readme_tags:
+      - Industry Standard
+      - Film/TV
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Vegas Pro
+    url: https://www.vegascreativesoftware.com/us/vegas-pro/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Magix Windows NLE with track-based timeline, HDR, and AI-assisted tools.
+    pricing: From $19.99/mo (perpetual $599)
+    license: Paid
+    entry_type: software
+    best_for: Windows-only pro editing
+    tags:
+      workflow:
+        - editing
+        - color-grading
+      output:
+        - broadcast
+        - generalist
+      platform:
+        - win
+    readme_tags:
+      - Windows Pro NLE
+      - Track-based
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Vegas Movie Studio
+    url: https://www.vegascreativesoftware.com/us/vegas-movie-studio/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Consumer/prosumer Vegas variant for hobbyist editing.
+    pricing: ~$79 perpetual
+    license: Paid
+    entry_type: software
+    best_for: Hobbyist Windows editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+      skill:
+        - beginner
+    readme_tags:
+      - Consumer
+      - Windows
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: DaVinci Resolve Studio
+    url: https://www.blackmagicdesign.com/products/davinciresolve/studio
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Paid Resolve with neural engine, advanced noise reduction, HDR grading, and multi-user collaboration.
+    pricing: $295 perpetual
+    license: Paid
+    entry_type: software
+    best_for: Full pro post pipeline w/ collaboration
+    tags:
+      workflow:
+        - editing
+        - color-grading
+        - compositing
+        - audio-design
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - perpetual
+    readme_tags:
+      - Pro Tier
+      - One-time Buy
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Lightworks
+    url: https://lwks.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Pro NLE with free tier (1080p export) and paid Pro/Create tiers. Used on feature films historically.
+    pricing: Free / $9.99/mo Create / $23.99/mo Pro
+    license: Freemium
+    entry_type: software
+    best_for: Pro NLE on a budget
+    tags:
+      workflow:
+        - editing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Free Tier
+      - Pro NLE
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: HitFilm
+    url: https://fxhome.com/product/hitfilm
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Artlist-owned editor + VFX combo. Discontinued in Feb 2025.
+    pricing: Free / $7.99/mo Pro
+    license: Freemium
+    entry_type: software
+    best_for: Editor + VFX in one app
+    tags:
+      workflow:
+        - editing
+        - compositing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Editor + VFX
+      - Free Tier
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    deprecated: true
+  - name: iMovie
+    url: https://www.apple.com/imovie/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Apple's free consumer editor for macOS and iOS/iPadOS.
+    license: Free
+    entry_type: software
+    best_for: Consumer Mac/iOS editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - mac
+        - ios
+        - ipad
+      skill:
+        - beginner
+    readme_tags:
+      - Free
+      - Apple
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Apple Motion
+    url: https://www.apple.com/final-cut-pro/motion/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Motion graphics app and FCP template authoring tool from Apple.
+    pricing: $49.99 perpetual
+    license: Paid
+    entry_type: software
+    best_for: FCP motion graphics + titles
+    tags:
+      workflow:
+        - editing
+        - compositing
+      output:
+        - motion-graphics
+      platform:
+        - mac
+      tech:
+        - perpetual
+    readme_tags:
+      - FCP Companion
+      - Mac
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Apple Compressor
+    url: https://www.apple.com/final-cut-pro/compressor/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Encoding and delivery companion app for Final Cut Pro.
+    pricing: $49.99 perpetual
+    license: Paid
+    entry_type: software
+    best_for: FCP encode/deliver
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - mac
+    readme_tags:
+      - FCP Encode
+      - Mac
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Premiere Rush
+    url: https://www.adobe.com/products/premiere-rush.html
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Simplified cross-device Premiere for social cuts. Adobe (sunset in progress).
+    license: Freemium
+    entry_type: software
+    best_for: Mobile/social quick edits
+    deprecated: true
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - ios
+        - android
+      skill:
+        - beginner
+    readme_tags:
+      - Mobile + Desktop
+      - Sunsetting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Premiere Elements
+    url: https://www.adobe.com/products/premiere-elements.html
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: One-time-purchase consumer Premiere variant.
+    pricing: ~$99 perpetual
+    license: Paid
+    entry_type: software
+    best_for: Consumer Adobe editing without subscription
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+      tech:
+        - perpetual
+      skill:
+        - beginner
+    readme_tags:
+      - One-time Buy
+      - Consumer
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CapCut Desktop
+    url: https://www.capcut.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: ByteDance's free desktop/mobile editor, dominant in social workflows.
+    license: Freemium
+    entry_type: software
+    best_for: Social/short-form editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+        - generalist
+      platform:
+        - win
+        - mac
+        - ios
+        - android
+    readme_tags:
+      - Free
+      - Social-first
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Descript
+    url: https://www.descript.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Transcript-driven video and podcast editor. Edits by editing the text.
+    pricing: Free / $15/mo Creator / $30/mo Pro
+    license: Freemium
+    entry_type: software
+    best_for: Podcast and talking-head editing
+    tags:
+      workflow:
+        - editing
+        - audio-design
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - cloud
+    readme_tags:
+      - Transcript Edit
+      - Podcast
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: VEED
+    url: https://www.veed.io/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Browser editor with auto-subtitles, AI tools, and screen recording.
+    pricing: Free / $12/mo Lite / $24/mo Pro
+    license: Freemium
+    entry_type: software
+    best_for: Browser-based quick edits + subtitles
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+        - generalist
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Browser
+      - Auto-Subs
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Clipchamp
+    url: https://clipchamp.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Microsoft's browser editor bundled with Windows 11.
+    license: Freemium
+    entry_type: software
+    best_for: Quick Windows editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Bundled w/ Windows
+      - Browser
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: VSDC Free Video Editor
+    url: https://www.videosoftdev.com/free-video-editor
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Windows non-linear editor, free + Pro tier.
+    license: Freemium
+    entry_type: software
+    best_for: Free Windows editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+    readme_tags:
+      - Free
+      - Windows
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Filmora
+    url: https://filmora.wondershare.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Wondershare beginner-friendly editor; watermarked free tier.
+    pricing: ~$80/yr
+    license: Freemium
+    entry_type: software
+    best_for: Beginner editing
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+      skill:
+        - beginner
+    readme_tags:
+      - Beginner
+      - Templates
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Olive
+    url: https://www.olivevideoeditor.org/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: GPL NLE; 0.2 alpha, development stalled since 2022.
+    license: Open Source
+    entry_type: software
+    best_for: OSS NLE (alpha)
+    deprecated: true
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Alpha
+      - Stalled
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Avidemux
+    url: https://avidemux.sourceforge.net/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Simple OSS cut/filter/encode tool. Not a full NLE.
+    license: Open Source
+    entry_type: software
+    best_for: Quick cuts + reencodes
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Utility
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: LosslessCut
+    url: https://losslesscut.app/
+    description: FFmpeg-based app for cutting, merging and remuxing video without re-encoding.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.133Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - FFmpeg
+    best_for: Lossless video trimming
+  - name: AutoSubs
+    url: https://tom-moroney.com/auto-subs/
+    description: On-device AI subtitle generator that works standalone or connects to DaVinci Resolve, Premiere Pro and After Effects, using local Whisper and Parakeet models.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Subtitles
+      - Resolve
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.351Z'
+  - name: Gyroflow
+    url: https://gyroflow.xyz/
+    description: Video stabilization app that uses camera gyroscope data and lens profiles, with plugins for Premiere, After Effects, DaVinci Resolve and Final Cut Pro.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gpu
+    readme_tags:
+      - Stabilization
+      - Gyro
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.361Z'
+  - name: Auto-Editor
+    url: https://auto-editor.com/
+    description: Command-line tool that cuts silent or still sections from video and audio and can export the edit as a Premiere Pro, Resolve or Final Cut timeline.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Silence Cut
+      - CLI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.366Z'
+  - name: StoryToolkitAI
+    url: https://github.com/octimot/StoryToolkitAI
+    description: Local AI transcription, translation and footage search tool that also marks and navigates DaVinci Resolve Studio timelines from the transcript.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Transcription
+      - Resolve
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.368Z'
+  - name: OpenCut
+    url: https://opencut.app/
+    description: Open-source video editor for web, desktop and mobile, built as a CapCut alternative.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+      platform:
+        - web
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Browser
+      - CapCut Alt
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.386Z'
+  - name: FreeCut
+    url: https://www.freecut.net/
+    description: Browser multi-track video editor that keeps media local and runs preview, transcription and export through WebGPU and WebCodecs.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+      platform:
+        - web
+      tech:
+        - webgpu
+    readme_tags:
+      - Browser
+      - WebGPU
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.389Z'
+  - name: Palmier Pro
+    url: https://www.palmier.io/
+    description: Open-source macOS video editor with a built-in MCP server so Claude or Codex can edit the timeline, plus NLE XML export.
+    license: Freemium
+    entry_type: software
+    pricing: Free editor; Pro $49/mo, Max $99/mo for generation credits
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+      platform:
+        - mac
+      tech:
+        - mcp
+        - ai-generative
+    readme_tags:
+      - AI Editing
+      - MCP
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.391Z'
+  - name: FilmCraft
+    url: https://getartcraft.com/apps/filmcraft
+    description: Open-source nonlinear editor written from scratch in Rust, with source and program monitors, a full timeline and every trim mode.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - NLE
+      - Rust
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.393Z'
+  - name: Diffusion Studio
+    url: https://diffusion.studio/
+    description: Desktop video editor built for AI agents, where Claude Code, Codex or Cursor analyze footage, cut clips and transcribe, with edits kept as code.
+    license: Freemium
+    entry_type: software
+    pricing: Free editor; Pro $20/mo for AI credits
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+      platform:
+        - mac
+        - win
+      tech:
+        - ai-generative
+    readme_tags:
+      - AI Editing
+      - Agents
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.399Z'
+  - name: MasterSelects
+    url: https://www.masterselects.com/
+    description: Browser media editor with a WebGPU multitrack timeline for video, audio, motion and 3D, designed as an agent-friendly base for creative tools.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+        - compositing
+      output:
+        - motion-graphics
+      platform:
+        - web
+      tech:
+        - webgpu
+    readme_tags:
+      - Browser
+      - WebGPU
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.402Z'
+  - name: VidStudio
+    url: https://vidstudio.app/video-editor
+    description: Browser video editor with a multi-track timeline that processes files locally, exports MP4 and needs no login or upload.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+      platform:
+        - web
+    readme_tags:
+      - Browser
+      - Local
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.404Z'
+  - name: Dehancer
+    url: https://www.dehancer.com/
+    description: Film emulation plugin with 60+ film profiles, grain and halation for DaVinci Resolve, Final Cut, Premiere, After Effects and Baselight.
+    license: Paid
+    entry_type: plugin
+    pricing: From $49/mo
+    tags:
+      workflow:
+        - color-grading
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+      tech:
+        - subscription
+    readme_tags:
+      - Film Emulation
+      - OFX
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.417Z'
+  - name: Colourlab Ai
+    url: https://colourlab.ai/
+    description: AI color grading app that balances and shot-matches timelines, then pushes grades back to Resolve, Premiere, Final Cut or Avid.
+    license: Paid
+    entry_type: software
+    pricing: From $49/mo, 14-day trial
+    tags:
+      workflow:
+        - color-grading
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - mac
+      tech:
+        - subscription
+    readme_tags:
+      - Grading
+      - Shot Match
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.420Z'
+  - name: Lattice
+    url: https://videovillage.com/lattice/
+    description: macOS LUT editor that previews, resizes, combines, reverses and converts LUTs between formats.
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - color-grading
+      output:
+        - film-vfx
+      platform:
+        - mac
+    readme_tags:
+      - LUT
+      - Color
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.422Z'
+  - name: Subtitle Edit
+    url: https://github.com/SubtitleEdit/subtitleedit
+    description: Open-source cross-platform subtitle editor with waveform view, speech-to-text and auto translation, supporting SRT, WebVTT and ASS.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Subtitles
+      - SRT
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.465Z'
+  - name: Aegisub
+    url: https://aegisub.org/
+    description: Open-source subtitle editor for timing subtitles to audio and styling them, with a real-time video preview.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Subtitles
+      - Typesetting
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.468Z'
+  - name: Flowblade
+    url: https://jliljebl.github.io/flowblade/
+    description: GPL multitrack non-linear video editor for Linux.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - editing
+      output:
+        - broadcast
+      platform:
+        - linux
+    readme_tags:
+      - NLE
+      - Linux
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.471Z'
+  - name: ARRI Film Lab
+    url: https://revisionfx.com/products/arrifilmlab/
+    description: OFX plugin from ARRI and RE:Vision Effects that emulates film grain, halation, colour response and gate weave (8 to 65 mm) on any camera's footage in LogC or ACES pipelines.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - color-grading
+        - compositing
+      output:
+        - film-vfx
+        - broadcast
+    readme_tags:
+      - Film Emulation
+      - OFX
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.922Z'

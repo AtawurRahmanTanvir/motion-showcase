@@ -1,0 +1,52 @@
+slug: art-design-visual-storytelling
+title: Art, Design & Visual Storytelling
+description: Fundamentals. Concept art, composition, color, typography, photography, cinematography, animation principles. The craft underpinning 3D work.
+subsections:
+  - slug: concept-art-channels
+    title: "Concept Art & Illustration: Channels"
+    description: Channels on concept art, figure drawing, painting.
+    chunks: 1
+  - slug: drawing-painting-3d
+    title: Drawing & Painting for 3D Artists
+    description: Gesture, figure, digital painting fundamentals for 3D artists.
+    chunks: 1
+  - slug: photography
+    title: "Photography: Reference & Fundamentals"
+    description: Photography knowledge directly applicable to 3D lighting and composition.
+    chunks: 1
+  - slug: cinematography-camera
+    title: Cinematography & Camera Work
+    description: Shot composition, camera techniques, lighting for film/CG.
+    chunks: 1
+  - slug: composition-visual-storytelling
+    title: Composition & Visual Storytelling
+    description: Composition theory, color theory, visual hierarchy.
+    chunks: 1
+  - slug: animation-principles
+    title: Animation Principles
+    description: The 12 principles of animation and related fundamentals.
+    chunks: 1
+  - slug: design-principles-typography
+    title: Design Principles & Typography
+    description: Typography, visual hierarchy, design fundamentals.
+    chunks: 1
+  - slug: color-theory-tools
+    title: Color Theory & Tools
+    description: Color palettes, generators, matching, and theory tools.
+    chunks: 1
+  - slug: design-tools
+    title: Design Tools
+    description: Vector editors, creative effect tools, and design utilities.
+    chunks: 1
+  - slug: general-inspiration
+    title: General Inspiration
+    description: Blogs, feeds, and curated inspiration sources.
+    chunks: 1
+  - slug: 2d-art-references
+    title: 2D Art References & Inspiration
+    description: 2D animation sheets, cloth, anime model sheets.
+    chunks: 1
+  - slug: pre-production-tools
+    title: Pre-Production, Storyboarding & Script Tools
+    description: Storyboard apps, previs tools, script breakdown, reference managers, moodboarding, and direction-theory channels.
+    chunks: 1

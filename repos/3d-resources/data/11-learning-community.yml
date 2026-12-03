@@ -1,0 +1,44 @@
+slug: learning-community-industry
+title: Learning, Community & Industry
+description: Cross-cutting learning hubs, communities, inspiration showcases, industry context, career data, and arch-viz.
+subsections:
+  - slug: youtube-motion-c4d
+    title: "YouTube Channels: Motion Graphics & Cinema 4D"
+    description: Motion design / C4D focused creators.
+    chunks: 1
+  - slug: youtube-blender
+    title: "YouTube Channels: Blender"
+    description: Blender-focused creators.
+    chunks: 1
+  - slug: youtube-houdini
+    title: "YouTube Channels: Houdini"
+    description: Houdini-focused channels.
+    chunks: 2
+  - slug: youtube-sculpting-characters
+    title: "YouTube Channels: Sculpting & Characters"
+    description: Character and sculpting focused creators.
+    chunks: 1
+  - slug: paid-tutorial-platforms
+    title: Paid Tutorial Platforms
+    description: Subscription and course-based learning platforms.
+    chunks: 2
+  - slug: patreon-creators
+    title: Patreon Creators
+    description: Creators on Patreon offering tutorials, files, and tips.
+    chunks: 1
+  - slug: communities-forums
+    title: 3D Communities & Forums
+    description: Cross-DCC CG communities.
+    chunks: 5
+  - slug: inspiration-showcase
+    title: 3D Inspiration & Showcase
+    description: Showcases, portfolios, and visual reference hubs.
+    chunks: 1
+  - slug: salary-career-data
+    title: Salary & Career Data
+    description: Salary data and studio review spreadsheets.
+    chunks: 1
+  - slug: industry-trends
+    title: Industry Trends 2025-2026
+    description: Current technology and market trends in CG.
+    chunks: 1

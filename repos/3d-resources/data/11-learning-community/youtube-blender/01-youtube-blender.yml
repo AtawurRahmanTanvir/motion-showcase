@@ -1,0 +1,934 @@
+entries:
+  - name: Blender Guru
+    url: https://www.youtube.com/@blenderguru
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Classic Blender beginner+ intermediate channel (Andrew Price).
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Classic
+      - Donut Man
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Grant Abbitt
+    url: https://www.youtube.com/@grabbitt
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Beginner-friendly Blender tutorials.
+    entry_type: channel
+    license: Free
+    tags:
+      output:
+        - generalist
+      skill:
+        - beginner
+      tech:
+        - blender
+      platform:
+        - web
+    readme_tags:
+      - Beginner
+      - Approachable
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ian Hubert
+    url: https://www.youtube.com/channel/UCbmxZRQk-X0p-TOxd6PEYJA
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Lazy tutorials and cinematic shorts.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Cinematic Shorts
+      - Lazy Tuts
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Ducky 3D
+    url: https://www.youtube.com/channel/UCuNhGhbemBkdflZ1FGJ0lUQ
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Stylized Blender tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Stylized
+      - Shaders
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      tech:
+        - blender
+      platform:
+        - web
+  - name: CG Geek
+    url: https://www.youtube.com/channel/UCG8AxMVa6eutIGxrdnDxWpQ
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel with Blender tutorials on modeling, simulation and environment scenes.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Blender
+      - Tutorials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Jayanam
+    url: https://www.youtube.com/channel/UCs5J4GVRB8s2P4hE-O0izrg
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel by Jayanam with Blender tutorials on game art, modeling and add-ons.
+    entry_type: channel
+    license: Free
+    tags:
+      output:
+        - games
+      tech:
+        - blender
+      platform:
+        - web
+    readme_tags:
+      - Game Art
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Blender Official
+    url: https://www.youtube.com/channel/UCSMOQeBJ2RAnuFungnQOxLg
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official Blender Foundation channel.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Official
+      - Foundation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: CGMatter
+    url: https://www.youtube.com/channel/UCy1f4m64dwCwk8CBZ_vHfPg
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel with short, technical Blender tutorials on nodes, simulation and odd workflow tricks.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Technical
+      - Tips
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Arrimus 3D
+    url: https://www.youtube.com/c/Arrimus3D
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Hard-surface modeling tutorials.
+    entry_type: channel
+    license: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+    readme_tags:
+      - Hard Surface
+      - Modeling
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GraphicLine Games
+    url: https://www.youtube.com/@graphiclinegames4843
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Stylized shader and asset tutorials (Ghibli Shader Texture Generator).
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Stylized
+      - Shaders
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Sandvector Studios
+    url: https://www.youtube.com/@sandvectorstudios
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Cartoon cel shader and material tutorials (Face Shadow Texture Generator).
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Cel Shader
+      - Materials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - illustration
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Royal Skies
+    url: https://www.youtube.com/@TheRoyalSkies
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 3D technical artist. Blender, Unreal, games. Speed tutorials across rigging, shaders, animation.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Speed Tuts
+      - Tech Art
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      tech:
+        - blender
+      platform:
+        - web
+  - name: CG Boost
+    url: https://www.youtube.com/@cgboost
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender beginner tutorial series and courses.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Beginner
+      - Courses
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      skill:
+        - beginner
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Olav3D
+    url: https://www.youtube.com/@Olav3D
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Blender programming and scripting tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Scripting
+      - Python
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Bradley Animation
+    url: https://www.youtube.com/@bradleyanimation120
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Geometry Nodes basics for beginners.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Geo Nodes
+      - Beginner
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      skill:
+        - beginner
+      tech:
+        - blender
+        - node-based
+      platform:
+        - web
+  - name: Default Cube
+    url: https://www.youtube.com/@DefaultCube
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender procedural and geometry nodes playlists.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Procedural
+      - Geo Nodes
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      tech:
+        - blender
+        - node-based
+        - procedural
+      platform:
+        - web
+  - name: Darkfall
+    url: https://www.youtube.com/@DarkfallBlender
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender scripting tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Scripting
+      - Python
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: 3DCoat Training Channel
+    url: https://www.youtube.com/@3DCoatTrainingChannel
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: 3DCoat sculpting and texturing tutorials, with native Blender AppLink workflow.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - 3DCoat
+      - Sculpt
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: YanSculpts' Channel
+    url: https://www.youtube.com/channel/UCfjswDVU0XHyBN7UFG0Mi5Q/videos
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender sculpting tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Sculpting
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Modeling a character BaseMesh in Blender
+    url: https://www.youtube.com/@sociamix
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Character base-mesh modeling in Blender.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Modeling
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: How to composite renders in Blender
+    url: https://www.youtube.com/@BlenderBrit
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Compositing Blender renders.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Compositing
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Blender Render Passes and Very Basic Compositing
+    url: https://www.youtube.com/@KevBinge
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Blender render passes and basic compositing.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Render Passes
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Render Passes in Blender - What are they and why even use them?
+    url: https://www.youtube.com/@DylanNeill3D
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: What Blender render passes are and why to use them.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Render Passes
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: How to use blender's compositor to improve a rendered frame sequence
+    url: https://www.youtube.com/@garagefarmacademy
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Using Blender's compositor to improve a rendered frame sequence.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Compositing
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Blender Compositor for Post Processing
+    url: https://www.youtube.com/@RenderRides
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel with tutorials on using Blender's compositor to post-process renders.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Compositing
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: SouthernShotty
+    url: https://www.youtube.com/channel/UCOWrbryuVEPUMSSgayuLURg/videos
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Stylized modeling, character creation, sculpting.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Stylized
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Gleb Alexandrov
+    url: https://www.youtube.com/@GlebAlexandrov
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Well-known Blender lighting and rendering channel (Gleb Alexandrov).
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Blender
+      - Lighting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Chris Prenninger
+    url: https://www.youtube.com/@chrisprenn
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Animation nodes, particle systems, shading.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Animation Nodes
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: FlippedNormals (YouTube)
+    url: https://www.youtube.com/@FlippedNormals
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel of FlippedNormals with sculpting and modeling tutorials, art tips and industry advice.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Sculpting
+      - Industry
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Blender NPR
+    url: https://www.youtube.com/@super-bnpr
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Non-Photorealistic and expressive rendering.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - NPR
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - illustration
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Daniel Krafft - DSO
+    url: https://www.youtube.com/channel/UCojEXrCBzO-cP2N5YlRcrWw/videos
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel by Daniel Krafft (DSO) with Blender tips and add-on reviews.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Blender
+      - Add-ons
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Imphenzia
+    url: https://www.youtube.com/@Imphenzia
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Low poly modeling, rigging.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Low Poly
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      tech:
+        - blender
+      platform:
+        - web
+  - name: CBaileyFilm
+    url: https://www.youtube.com/channel/UCXguhzOm29mBTYDuxKjxn5A/videos
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender animation projects.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Animation
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: CG Masters
+    url: https://www.youtube.com/@blengine
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Modeling, texturing, shading.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Modeling
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Peter France
+    url: https://www.youtube.com/@PeterFrance
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Modeling, texturing, shading, vfx.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - VFX
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Iridesium
+    url: https://www.youtube.com/@Iridesium
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel with Blender simulation and VFX tutorials such as explosions, energy blasts and particles.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Simulation
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Giulia Marchetti
+    url: https://www.youtube.com/@giulia.delasestrellas
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Sculpting, character modeling.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Sculpting
+      - Character
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: CG Fast Track
+    url: https://www.youtube.com/@CGFastTrack
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel with Blender modeling and animation tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Modeling
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: 3DGreenhorn
+    url: https://www.youtube.com/@3dgreenhorn
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel with Blender tutorials for modeling stylized isometric rooms and scenes.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Isometric
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Bad Normals
+    url: https://www.youtube.com/@BadNormals
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel by Bad Normals with Blender geometry nodes and procedural modeling and animation tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Modeling
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Samuel Sullins
+    url: https://www.youtube.com/@samuelsullins
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Geometry Nodes, vfx, lowpoly, general.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Geo Nodes
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: CG Python
+    url: https://www.youtube.com/@CGPython
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender Python scripting tips and tricks.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Python
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Blender Sushi
+    url: https://blendersushi.blogspot.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 3D ideas, experiments and generative work in Blender.
+    license: Free
+    entry_type: channel
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      tech:
+        - blender
+      platform:
+        - web
+  - name: Brady Johnston
+    url: https://bradyajohnston.github.io/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Blender-for-science tutorials. Author of Molecular Nodes.
+    entry_type: channel
+    best_for: Blender scientific tutorials
+    tags:
+      output:
+        - scientific-viz
+      platform:
+        - web
+    readme_tags:
+      - Blender Science
+      - Tutorials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Polyfjord
+    url: https://www.youtube.com/@Polyfjord
+    description: Blender tutorials, project breakdowns and livestreams covering VFX, modeling and stylized scenes.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - modeling
+        - compositing
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Blender
+      - VFX
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.561Z'
+  - name: Ryan King Art
+    url: https://www.youtube.com/@RyanKingArt
+    description: Frequent beginner-friendly Blender tutorials on materials, geometry nodes, food and product scenes.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - modeling
+        - material-authoring
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Blender
+      - Beginner
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.562Z'
+  - name: Josh Gambrell (Blender Bros)
+    url: https://www.youtube.com/@JoshGambrell
+    description: 'Blender modeling channel from Josh of Blender Bros: hard-surface workflows, floaters and texturing tricks.'
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - Hard Surface
+      - Blender
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.563Z'
+  - name: Joey Carlino
+    url: https://www.youtube.com/@JoeyCarlino
+    description: Geometry nodes and procedural Blender tutorials, plus custom tools such as a draw-to-model add-on.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - modeling
+        - animation
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - node-based
+        - procedural
+    readme_tags:
+      - Geometry Nodes
+      - Blender
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.564Z'
+  - name: Smeaf
+    url: https://www.youtube.com/@Smeaf
+    description: Blender animation and simulation tutorials with learning-strategy videos for self-taught artists.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - animation
+        - simulation
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Blender
+      - Animation
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.565Z'
+  - name: Kaizen
+    url: https://www.youtube.com/@KaizenTutorials
+    description: Blender rendering, materials and workflow videos plus interviews with working VFX and 3D artists.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - rendering
+        - material-authoring
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Blender
+      - Rendering
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.566Z'

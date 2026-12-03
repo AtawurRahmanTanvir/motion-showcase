@@ -1,0 +1,605 @@
+entries:
+  - name: Comfy UI Manager
+    url: https://github.com/Comfy-Org/ComfyUI-Manager
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Install and manage custom nodes and dependencies.
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Custom Nodes
+      - Mgmt
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+        - node-based
+      platform:
+        - win
+        - mac
+        - linux
+  - name: ComfyUI Registry
+    url: https://comfyui.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Community workflow and subgraph sharing.
+    license: Free
+    entry_type: marketplace
+    readme_tags:
+      - Workflow Share
+      - Community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+  - name: Awesome ComfyUI
+    url: https://github.com/ComfyUI-Workflow/awesome-comfyui
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Curated custom nodes collection.
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - Curated
+      - Awesome List
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      platform:
+        - web
+  - name: Comflowy
+    url: https://www.comflowy.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: ComfyUI tutorials for ControlNet, SDXL, FLUX workflows.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Tutorials
+      - Workflows
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: ControlNet SD3.5
+    url: https://blog.comfy.org/p/sd3-5-large-controlnet
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Blur/Canny/Depth models, free commercial use.
+    license: Free
+    entry_type: plugin
+    readme_tags:
+      - ControlNet
+      - Commercial-OK
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - win
+        - mac
+        - linux
+  - name: 3D Gen Studio
+    url: https://www.3dgenstudio.com/
+    description: Desktop studio that chains ComfyUI and API workflows into 3D asset pipelines (image gen, mesh gen, UV unwrap, texturing, auto-rigging) with GLB, OBJ and FBX export.
+    license: Free
+    entry_type: software
+    pricing: Free; community license bars reselling or hosting the software, outputs usable commercially
+    tags:
+      workflow:
+        - modeling
+        - texturing
+        - uv
+        - rigging
+      output:
+        - games
+      tech:
+        - ai-generative
+        - node-based
+        - mcp
+    readme_tags:
+      - ComfyUI
+      - Pipeline
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.240Z'
+  - name: Comfy Textures
+    url: https://github.com/AlexanderDzhoganov/ComfyTextures
+    description: Unreal Engine editor plugin that connects to ComfyUI to create and refine textures for scene objects with diffusion models.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      tech:
+        - unreal-plugin
+        - ai-generative
+    readme_tags:
+      - Unreal
+      - ComfyUI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.278Z'
+  - name: ComfyUI-3D-Pack
+    url: https://github.com/MrForExample/ComfyUI-3D-Pack
+    description: Node suite that lets ComfyUI process meshes and UV textures with 3DGS, NeRF and image-to-3D models such as InstantMesh, CRM and TripoSR.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - node-based
+        - ai-generative
+        - gaussian-splatting
+    readme_tags:
+      - ComfyUI
+      - Image-to-3D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.307Z'
+  - name: ComfyUI-Hunyuan3DWrapper
+    url: https://github.com/kijai/ComfyUI-Hunyuan3DWrapper
+    description: Kijai's ComfyUI nodes for Tencent Hunyuan3D-2 shape and texture generation, with prebuilt wheels for the texture rasterizer.
+    license: Free
+    entry_type: plugin
+    pricing: Free (Tencent Hunyuan 3D 2.0 Community License; excludes EU, UK, South Korea)
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+      tech:
+        - node-based
+        - ai-generative
+    readme_tags:
+      - ComfyUI
+      - Hunyuan3D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.309Z'
+  - name: ComfyUI-Trellis2
+    url: https://github.com/visualbruno/ComfyUI-Trellis2
+    description: Wrapper nodes that run Microsoft TRELLIS.2 image-to-3D in ComfyUI, plus nodes for mesh smoothing, multi-view rendering, Pixal3D texturing and mesh export.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - generalist
+      tech:
+        - node-based
+        - ai-generative
+    readme_tags:
+      - ComfyUI
+      - TRELLIS
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.310Z'
+  - name: ComfyUI for Nuke
+    url: https://github.com/vinavfx/ComfyUI-for-Nuke
+    description: Nuke integration that exposes ComfyUI nodes inside Nuke's node graph, sending work to a running ComfyUI server.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (GPL-3.0)
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - win
+        - linux
+      tech:
+        - node-based
+        - ai-generative
+    readme_tags:
+      - Nuke
+      - ComfyUI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.312Z'
+  - name: ComfyUI-OCIO
+    url: https://github.com/SlavaSexton/ComfyUI-OCIO
+    description: 'Nuke-style OpenColorIO nodes for ComfyUI: read and write EXR, ProRes and image sequences, grade in ACES and check results in a float viewer with live exposure.'
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (Apache-2.0)
+    tags:
+      workflow:
+        - color-grading
+        - compositing
+      output:
+        - film-vfx
+      tech:
+        - node-based
+    readme_tags:
+      - OCIO
+      - EXR
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.313Z'
+  - name: CoCoTools IO
+    url: https://github.com/Conor-Collins/ComfyUI-CoCoTools_IO
+    description: ComfyUI nodes for 32-bit image I/O, focused on multilayer EXR loading, layer extraction and saving.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      tech:
+        - node-based
+    readme_tags:
+      - EXR
+      - ComfyUI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.315Z'
+  - name: ComfyUI-qwenmultiangle
+    url: https://github.com/jtydhr88/ComfyUI-qwenmultiangle
+    description: Custom node with an interactive Three.js viewport for setting camera azimuth and elevation, outputting prompts for multi-angle image generation.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - previs
+        - concept
+      output:
+        - generalist
+      tech:
+        - node-based
+        - ai-generative
+    readme_tags:
+      - Camera Angles
+      - ComfyUI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.316Z'
+  - name: Yedp Action Director
+    url: https://github.com/yedp123/ComfyUI-Yedp-Action-Director
+    description: ComfyUI node with a 3D viewport that loads up to 16 characters with FBX, GLB or BVH mocap and renders ControlNet passes from Mixamo-rigged animation.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - previs
+        - animation
+      output:
+        - generalist
+      tech:
+        - node-based
+        - ai-generative
+    readme_tags:
+      - ControlNet
+      - Mixamo
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.318Z'
+  - name: ComfyUI-GeometryPack
+    url: https://github.com/PozzettiAndrea/ComfyUI-GeometryPack
+    description: Geometry processing nodes for ComfyUI that load, analyze, remesh, UV unwrap and preview 3D meshes, using libigl, CGAL and Blender backends.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (GPL-3.0)
+    tags:
+      workflow:
+        - retopo
+        - uv
+        - modeling
+      output:
+        - games
+        - generalist
+      tech:
+        - node-based
+    readme_tags:
+      - Mesh
+      - ComfyUI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.319Z'
+  - name: ComfyUI-SeedVR2 Video Upscaler
+    url: https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler
+    description: Official ComfyUI node for ByteDance SeedVR2, upscaling both video and still images.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (Apache-2.0)
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+        - generalist
+      tech:
+        - node-based
+        - gpu
+    readme_tags:
+      - Upscaling
+      - ComfyUI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.321Z'
+  - name: Nukomfy
+    url: https://github.com/francescolorussi/Nukomfy
+    description: Nuke plugin that turns ComfyUI workflows into reusable gizmos, sends jobs to networked ComfyUI machines and imports results back into the comp.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - ai-generative
+    readme_tags:
+      - Nuke
+      - ComfyUI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.464Z'
+  - name: ComfyUI NVIDIA VFX Nodes
+    url: https://github.com/Comfy-Org/ComfyUI_Nvidia_VFX_Nodes
+    description: 'ComfyUI nodes for NVIDIA RTX Video: up to 4x video super resolution, 2x to 16x frame generation and SDR-to-HDR (HLG/PQ) conversion on RTX GPUs.'
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - compositing
+        - editing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - node-based
+        - gpu
+    readme_tags:
+      - Video Upscaling
+      - RTX
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.405Z'
+  - name: Comfy MCP
+    url: https://github.com/Comfy-Org/comfy-mcp
+    description: Official local MCP server that lets Claude Code, Cursor and other agents install models and nodes, build workflows and run batches on a local ComfyUI.
+    pricing: Free (AGPL-3.0 or commercial license)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - concept
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - mcp
+        - node-based
+    readme_tags:
+      - MCP
+      - ComfyUI
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.406Z'
+  - name: ComfyUI-WanVideoWrapper
+    url: https://github.com/kijai/ComfyUI-WanVideoWrapper
+    description: Kijai's ComfyUI wrapper nodes for Wan video models and related variants, with block swapping and LoRA handling for low-VRAM GPUs.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+        - previs
+      output:
+        - motion-graphics
+        - film-vfx
+      platform:
+        - win
+        - linux
+      skill:
+        - advanced
+      tech:
+        - node-based
+        - ai-generative
+    readme_tags:
+      - Wan
+      - Video Nodes
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.435Z'
+  - name: ComfyUI IPAdapter Plus
+    url: https://github.com/cubiq/ComfyUI_IPAdapter_plus
+    description: ComfyUI nodes for IPAdapter image-prompt models that transfer style, composition or a face from reference images; maintenance-only since 2025.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - node-based
+        - ai-generative
+    readme_tags:
+      - Image Prompt
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.436Z'
+  - name: ComfyUI Impact Pack
+    url: https://github.com/ltdrdata/ComfyUI-Impact-Pack
+    description: ComfyUI node pack with detectors, detailers, SAM masking and upscaler pipes for fixing faces, hands and regions in generated images.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - concept
+        - compositing
+      output:
+        - illustration
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - node-based
+    readme_tags:
+      - Detailer
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.437Z'
+  - name: ComfyUI-KJNodes
+    url: https://github.com/kijai/ComfyUI-KJNodes
+    description: Kijai's collection of utility, masking, model optimization and quality-of-life nodes for ComfyUI with minimal dependencies.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - compositing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - node-based
+    readme_tags:
+      - Utility Nodes
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.438Z'
+  - name: ComfyUI-VideoHelperSuite
+    url: https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
+    description: ComfyUI nodes to load videos and image sequences and combine frames into video files with ffmpeg; standard in video workflows.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - editing
+        - compositing
+      output:
+        - motion-graphics
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+      tech:
+        - node-based
+    readme_tags:
+      - Video IO
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.439Z'
+  - name: ComfyUI ControlNet Auxiliary Preprocessors
+    url: https://github.com/Fannovel16/comfyui_controlnet_aux
+    description: ComfyUI nodes that extract depth, normal, pose, lineart and edge maps from images to drive ControlNet and other conditioning.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - concept
+        - previs
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - node-based
+    readme_tags:
+      - ControlNet
+      - Preprocessors
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.440Z'
+  - name: ComfyUI-Blender
+    url: https://github.com/alexisrolland/ComfyUI-Blender
+    description: Custom nodes plus a Blender add-on for running ComfyUI workflows from inside Blender.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - ai-generative
+        - node-based
+    added_at: '2026-11-10T11:10:44.189Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

@@ -1,0 +1,17 @@
+REFERENCE ONLY — DO NOT USE IN PRODUCTION
+
+Source: github.com/prateekmehta59/Celebrity-Face-Recognition-Dataset
+
+এই dataset-এ আসল মানুষের (celebrity) ছবি থাকে।
+এই ছবিগুলো commercial video production-এ ব্যবহারের জন্য নয় —
+শুধুমাত্র reference হিসেবে রাখা হয়েছে।
+
+These are photographs of real, identifiable people.
+NOT for use in commercial video production. Reference only.
+
+Note: as of collection (2026-12-03), the source repo itself contains
+NO image files — only a README, a celebrity name list (1,090 names),
+a license file, and a download script (NOT run). The full dataset
+(~172 GB) is hosted externally on Google Drive. No images have been
+downloaded into this folder. Any images added here later from this
+source remain REFERENCE ONLY.

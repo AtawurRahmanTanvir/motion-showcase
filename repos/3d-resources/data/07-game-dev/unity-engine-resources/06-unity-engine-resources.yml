@@ -1,0 +1,1078 @@
+entries:
+  - name: Unity Inmediate Color Picker
+    url: https://github.com/mattatz/unity-immediate-color-picker
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Color picker for Unity in immediate-mode GUI.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - color-picker
+      - imgui
+    stale: true
+    last_pushed: '2017-07-05'
+  - name: Unity Color Picker
+    url: https://github.com/jongallant/UnityColorPicker
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Standalone color picker asset for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - color-picker
+      - ui
+    stale: true
+    last_pushed: '2019-06-18'
+  - name: Unity Color Wheel
+    url: https://github.com/fkate/Unity_ColorWheel
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Color picker element for the newer Unity uGUI system.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - color-picker
+      - ugui
+    archived: true
+    stale: true
+    last_pushed: '2024-03-11'
+  - name: Google Sheets Unity
+    url: https://github.com/5argon/GoogleSheetsUnity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Read data from private Google Sheets into Unity (read-only).
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - data
+      - google-sheets
+    stale: true
+    last_pushed: '2018-07-31'
+  - name: xNode BehaviourTree
+    url: https://github.com/jnhtt/xNode-BehaviourTree
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Behaviour tree built on the xNode node editor for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - behaviour-tree
+      - ai
+    stale: true
+    last_pushed: '2018-11-05'
+  - name: MVPScriptGenerator4Unity
+    url: https://github.com/MasaKoha/MVPScriptGenerator4Unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: MVP script generator for the Unity editor.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - codegen
+      - mvp
+    stale: true
+    last_pushed: '2024-04-08'
+  - name: Spine Runtimes
+    url: https://github.com/EsotericSoftware/spine-runtimes
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Spine 2D animation runtimes, including a Unity runtime.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - animation
+    readme_tags:
+      - 2d-animation
+      - spine
+  - name: MMD for Unity
+    url: https://github.com/mmd-for-unity-proj/mmd-for-unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: MikuMikuDance model and motion importer for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - animation
+    readme_tags:
+      - mmd
+      - import
+    stale: true
+    last_pushed: '2018-10-26'
+  - name: SerializableCallback
+    url: https://github.com/Siccity/SerializableCallback
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Serializable callbacks for Unity that return values, blending UnityEvent and System.Func.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - serialization
+      - events
+    stale: true
+    last_pushed: '2024-04-03'
+  - name: Unity3D Extensions
+    url: https://github.com/jbruening/unity3d-extensions
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Extension and utility methods for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - utilities
+      - extensions
+    stale: true
+    last_pushed: '2015-09-29'
+  - name: EZ Item Editor
+    url: https://github.com/anasiqbal/ez-item-editor
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Game data editor for Unity for entering, maintaining, and consuming game data.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - data-editor
+      - workflow
+    stale: true
+    last_pushed: '2014-06-25'
+  - name: Unity Plane Mesh Splitter
+    url: https://github.com/artnas/Unity-Plane-Mesh-Splitter
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Script to split any mesh into smaller chunks.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - modeling
+    readme_tags:
+      - mesh
+      - utility
+    stale: true
+    last_pushed: '2023-04-25'
+  - name: UnityStudio
+    url: https://github.com/RaduMC/AssetStudio
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Tool for exploring, extracting, and exporting assets from Unity games and apps.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - opensource-alt
+    notes: Standalone asset extractor, not a Unity plugin.
+    readme_tags:
+      - asset-extraction
+      - reverse-engineering
+    stale: true
+    last_pushed: '2020-10-20'
+  - name: Bitstrap
+    url: https://github.com/bitcake/bitstrap
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: BitCake's collection of Unity workflow tools.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - workflow
+      - utilities
+  - name: Unity PSD Layout Tool
+    url: https://github.com/GlitchEnzo/UnityPSDLayoutTool
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Imports Photoshop .psd files into Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - psd
+      - importer
+  - name: Psd2UnityImporter
+    url: https://github.com/SubjectNerd-Unity/Psd2UnityImporter
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity editor tool that imports Photoshop PSD layers as sprites.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - psd
+      - importer
+    stale: true
+    last_pushed: '2019-06-14'
+  - name: Uni Android Vibration
+    url: https://github.com/sanukin39/UniAndroidVibration
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity Android plugin for triggering device vibration.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - android
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - android
+      - vibration
+    stale: true
+    last_pushed: '2020-11-24'
+  - name: CO2
+    url: https://github.com/sassembla/CO2
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Android plugin generator for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - android
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - android
+      - codegen
+    stale: true
+    last_pushed: '2019-02-24'
+  - name: Unity Webview
+    url: https://github.com/gree/unity-webview
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: WebView overlay plugin for Unity on Android, iOS, Web Player, and macOS. Windows is unsupported.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - android
+        - ios
+        - mac
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - webview
+      - mobile
+  - name: Unity Flurry SDK
+    url: https://github.com/flurry/unity-flurry-sdk
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity plugin for the Flurry analytics SDK.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - ios
+        - android
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - analytics
+      - flurry
+    archived: true
+    stale: true
+    last_pushed: '2023-04-06'
+  - name: Flurry Unity Plugin
+    url: https://github.com/bearprada/flurry-unity-plugin
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Flurry analytics library for Unity on Android and iOS.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - android
+        - ios
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - analytics
+      - flurry
+  - name: Google Analytics Plugin for Unity
+    url: https://github.com/googleanalytics/google-analytics-plugin-for-unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Google's plugin for sending game events and screen views from Unity to Google Analytics.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - analytics
+      - google
+    archived: true
+    stale: true
+    last_pushed: '2024-03-14'
+  - name: GetSocial Unity SDK
+    url: https://github.com/getsocial-im/getsocial-unity-sdk
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: GetSocial social SDK and demo for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - ios
+        - android
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - social
+      - sdk
+    stale: true
+    last_pushed: '2021-11-05'
+  - name: Reign Unity Plugin
+    url: https://github.com/reignstudios/Reign-Unity-Plugin5
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Cross-platform unified API plugin for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - cross-platform
+      - api
+    stale: true
+    last_pushed: '2017-06-18'
+  - name: Reign Unity Plugin v4
+    url: https://github.com/reignstudios/Reign-Unity-Plugin
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity 4.x version of the Reign plugins.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    deprecated: true
+    notes: Targets Unity 4.x. Legacy.
+    readme_tags:
+      - legacy
+      - cross-platform
+  - name: Unity Rust Plugin
+    url: https://github.com/keijiro/UnityRustPlugin
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Example of writing a Unity native plugin in Rust.
+    entry_type: reference
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    notes: Example/reference project, not a shippable plugin.
+    readme_tags:
+      - rust
+      - native-plugin
+    stale: true
+    last_pushed: '2022-01-26'
+  - name: UniLua
+    url: https://github.com/xebecnan/UniLua
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Pure C# implementation of Lua 5.2, compatible with Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - lua
+      - scripting
+    stale: true
+    last_pushed: '2024-06-22'
+  - name: LuaProfiler For Unity
+    url: https://github.com/leinlin/Miku-LuaProfiler
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Profiler for Lua inside Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - lua
+      - profiler
+  - name: Atlas Unity
+    url: https://github.com/wooga/atlas-unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Gradle plugin to run Unity batchmode commands and unit tests and export .unitypackage files.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    notes: Gradle plugin (build tooling), not a Unity-side plugin.
+    readme_tags:
+      - gradle
+      - ci
+    archived: true
+  - name: KlakHap
+    url: https://github.com/keijiro/KlakHap
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: HAP video player plugin for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - video
+      - hap
+  - name: KlakSyphon
+    url: https://github.com/keijiro/KlakSyphon
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Syphon video-sharing plugin for Unity on macOS.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - mac
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - syphon
+      - video
+  - name: VoxBlend
+    url: https://github.com/hiroki-o/VoxBlend
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blend shape controller plugin for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - animation
+    readme_tags:
+      - blendshape
+      - animation
+    stale: true
+    last_pushed: '2022-04-20'
+  - name: Bep In Ex
+    url: https://github.com/BepInEx/BepInEx
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity game patcher and plugin framework for modding shipped games.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    notes: Modding/patching framework for shipped Unity games. Not an editor plugin.
+    readme_tags:
+      - modding
+      - patcher
+  - name: Unity Elevator Compiler
+    url: https://github.com/mert-dev-acc/UnityElevatorCompiler
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Plugin that plays elevator music while Unity compiles your code.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - novelty
+      - editor
+    stale: true
+    last_pushed: '2019-07-19'
+  - name: My S7 Pro Sim Lib
+    url: https://github.com/kodaman2/myS7ProSimLib
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Connects Unity to Siemens PLCSim via COM interop (S7PROSimLib).
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - unity-plugin
+        - opensource-alt
+    notes: Niche. Siemens PLC integration.
+    readme_tags:
+      - plc
+      - industrial
+    stale: true
+    last_pushed: '2016-09-19'
+  - name: Unity Optix Plugin
+    url: https://github.com/Alexander-Scott/UnityOptixPlugin
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Example Unity plugin for NVIDIA OptiX.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - unity-plugin
+        - opensource-alt
+        - gpu
+      workflow:
+        - rendering
+    readme_tags:
+      - optix
+      - nvidia
+    stale: true
+    last_pushed: '2017-09-03'
+  - name: Constellation
+    url: https://github.com/ConstellationLanguage/Constellation
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Visual scripting language for Unity, no code required.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+        - node-based
+    readme_tags:
+      - visual-scripting
+      - node-based
+    archived: true
+    stale: true
+    last_pushed: '2020-08-30'
+  - name: Artimech
+    url: https://github.com/Scramasax/Artimech
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open-source visual scripting and state machine system for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+        - node-based
+    readme_tags:
+      - visual-scripting
+      - state-machine
+    stale: true
+    last_pushed: '2021-06-24'
+  - name: VSCode Unity Code Snippets
+    url: https://github.com/kleber-swf/vscode-unity-code-snippets
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity development code snippets for VS Code.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    notes: VSCode extension, not a Unity plugin.
+    readme_tags:
+      - vscode
+      - snippets
+  - name: Unity Snippets
+    url: https://github.com/anchan828/unity-snippets
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity code snippets for various IDEs.
+    entry_type: reference
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    notes: Snippet collection for IDEs.
+    readme_tags:
+      - snippets
+      - ide
+    archived: true
+    stale: true
+    last_pushed: '2016-10-27'
+  - name: Unity VS Toolbox
+    url: https://github.com/Naphier/Unity-VS-Toolbox
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Visual Studio toolbox of MonoBehaviour events in execution order, plus installable templates.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - opensource-alt
+    notes: Visual Studio toolbox/templates.
+    readme_tags:
+      - visual-studio
+      - templates
+    stale: true
+    last_pushed: '2015-12-07'
+  - name: VSCode Unity Debug Support
+    url: https://github.com/Unity-Technologies/vscode-unity-debug
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Official Unity debugging support for VS Code.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    notes: VSCode extension (official).
+    readme_tags:
+      - vscode
+      - debugger
+    archived: true
+    stale: true
+    last_pushed: '2024-04-05'
+  - name: VSCode Unity Integration
+    url: https://github.com/dotBunny/VSCode
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: VS Code integration for Unity.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - vscode
+      - integration
+    stale: true
+    last_pushed: '2021-05-24'
+    archived: true
+  - name: Unity Tools
+    url: https://github.com/TobiahZ/unity-tools
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: VS Code extension with tools for Unity development.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - vscode
+      - extension
+  - name: Resharper Unity
+    url: https://github.com/JetBrains/resharper-unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: JetBrains ReSharper and Rider plugin for Unity.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - rider
+      - resharper
+  - name: ProjectRider Unity
+    url: https://github.com/yonstorm/ProjectRider-Unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: JetBrains Rider integration for Unity.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - rider
+      - intellij
+    stale: true
+    last_pushed: '2016-03-18'
+  - name: RiderProxy
+    url: https://github.com/siliconcat/RiderProxy
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity support for both ReSharper and Rider.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - rider
+      - proxy
+    stale: true
+    last_pushed: '2016-04-07'
+    archived: true
+  - name: Unity3DVim
+    url: https://github.com/NOSDuco/Unity3dVim
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Vim editor integration for Unity on Linux.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - vim
+      - linux
+    stale: true
+    last_pushed: '2023-04-04'

@@ -1,0 +1,378 @@
+entries:
+  - name: Video Copilot
+    url: https://www.videocopilot.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: VFX tutorials, Element 3D, Optical Flares.
+    entry_type: channel
+    license: Freemium
+    tags:
+      output:
+        - motion-graphics
+      skill:
+        - intermediate
+      platform:
+        - web
+    readme_tags:
+      - VFX Tutorials
+      - Andrew Kramer
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: AEC4D
+    url: https://aescripts.com/aec4d/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: After Effects ↔ Cinema 4D bridge.
+    license: Paid
+    entry_type: plugin
+    readme_tags:
+      - AE Bridge
+      - Workflow
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      tech:
+        - c4d-plugin
+  - name: X-Particles
+    url: https://insydium.ltd/products/x-particles/
+    description: Cinema 4D particle and VFX system for smoke, fire, fluids, grains and cloth.
+    pricing: INSYDIUM Fused subscription
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - simulation
+        - fx
+      output:
+        - motion-graphics
+        - film-vfx
+      tech:
+        - physics
+      platform:
+        - win
+        - mac
+    added_at: '2026-10-05T08:51:07.091Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Subscription
+      - Cinema 4D
+    best_for: Particle and fluid FX
+  - name: Forester
+    url: https://www.3dquakers.com/
+    description: Cinema 4D plugin that generates trees, plants and rocks and scatters them over terrain.
+    pricing: $350
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - motion-graphics
+      tech:
+        - procedural
+      platform:
+        - win
+        - mac
+    added_at: '2026-10-05T08:51:07.091Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Cinema 4D
+    best_for: Tree and plant generation
+  - name: Cinema4D MCP
+    url: https://github.com/ttiimmaacc/cinema4d-mcp
+    description: Cinema 4D plugin and MCP server that connects the app to Claude for prompt-driven modeling and scene edits.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      tech:
+        - cinema-4d
+        - mcp
+    readme_tags:
+      - MCP
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.828Z'
+  - name: Plugins 4D
+    url: https://plugins4d.com/
+    description: Cinema 4D plugin store with HOT4D oceans, Flow Graph node animation, UDIM import, Jet Fluids and paint tools, built for R20 to 2027.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+        - fx
+        - texturing
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      tech:
+        - cinema-4d
+    readme_tags:
+      - Plugin Store
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.951Z'
+  - name: Nitro4D
+    url: https://nitro4d.com/
+    description: Cinema 4D plugin store with 30 tools such as NitroBake, NitroSplineModel and NitroMoFracture for baking, modeling and fracturing.
+    license: Paid
+    entry_type: plugin
+    pricing: EUR 15-65 per plugin
+    tags:
+      workflow:
+        - modeling
+        - animation
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      tech:
+        - cinema-4d
+    readme_tags:
+      - Plugin Store
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.952Z'
+  - name: Aturtur's Cinema 4D Scripts
+    url: https://github.com/aturtur/cinema4d-scripts
+    description: Free collection of commented Python scripts for Cinema 4D's Script Manager, useful for learning C4D scripting.
+    license: Free
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - animation
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      tech:
+        - cinema-4d
+    readme_tags:
+      - Scripts
+      - Python
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.953Z'
+  - name: NeXus (Insydium)
+    url: https://insydium.ltd/products/nexus/
+    description: 'Vulkan GPU particle and simulation framework for Cinema 4D and Blender: liquids, fire, smoke, grains and a multi-material MPM solver.'
+    pricing: £140 perpetual
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - simulation
+        - fx
+      output:
+        - motion-graphics
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - gpu
+        - cinema-4d
+        - blender-addon
+        - perpetual
+    readme_tags:
+      - GPU Sims
+    dual_listed_in:
+      - modeling-sculpting-texturing/blender-plugins-addons
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.616Z'
+  - name: C4Dzone Plugins
+    url: https://www.c4dzone.com/en/shop/plug-ins-17/
+    description: 'Shop of low-cost parametric archviz plugins for Cinema 4D: Ceiling Builder, FloorGen 2, TileWall Pro, Stair Builder, Rail and Fence, Interior Builder, Easy Ivy.'
+    pricing: €5-35 per plugin
+    license: Paid
+    entry_type: marketplace
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      skill:
+        - beginner
+      tech:
+        - cinema-4d
+        - procedural
+    readme_tags:
+      - Archviz
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.647Z'
+  - name: WireTools (Cataclysm VFX)
+    url: https://cataclysm-vfx.com/plugins
+    description: 'Gesture-based wiring for the Cinema 4D Redshift node editor: draw connections, fan outputs, cut wires with a stroke; sold alongside Smart Split, Redshift SMC and XCommander.'
+    pricing: From $39 one-time
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - look-dev
+        - material-authoring
+      output:
+        - motion-graphics
+        - product-viz
+      platform:
+        - win
+      skill:
+        - intermediate
+      tech:
+        - cinema-4d
+        - node-based
+    readme_tags:
+      - Redshift Nodes
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.660Z'
+  - name: 3D Printer Simulator (C4D)
+    url: https://lukasthorup.gumroad.com/l/c4d-3d-printer-simulator
+    description: Free Cinema 4D 2023+ plugin that turns polygon models into layer-by-layer FDM print animations with print lines, infill, supports and a moving print head rig.
+    pricing: Free (pay what you want)
+    license: Free
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+        - fx
+      output:
+        - motion-graphics
+        - product-viz
+      skill:
+        - beginner
+      tech:
+        - cinema-4d
+        - procedural
+    readme_tags:
+      - 3D Print FX
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.665Z'
+  - name: EDGY
+    url: https://corneliusdammrich.gumroad.com/l/edgy
+    description: 'Cinema 4D and Blender plugin that cuts real geometric wear into watertight meshes: chips, cracked corners, craters, fractures and buildup, maskable with Fields or vertex groups.'
+    pricing: $15 (both hosts)
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - motion-graphics
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+      skill:
+        - beginner
+      tech:
+        - cinema-4d
+        - blender-addon
+        - procedural
+    readme_tags:
+      - Damage
+    dual_listed_in:
+      - modeling-sculpting-texturing/blender-plugins-addons
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.668Z'
+  - name: KeyTool Pro (Animoore)
+    url: https://animoore.studio/articles/keytool-pro-v1-for-cinema4d
+    description: Free Cinema 4D keyframe utility with bounce, elastic and ease presets, copy/paste ease, reverse, align, offset and randomize tools for selected keys.
+    pricing: Free
+    license: Free
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+      output:
+        - motion-graphics
+      skill:
+        - beginner
+      tech:
+        - cinema-4d
+    readme_tags:
+      - Keyframes
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.671Z'
+  - name: CameraMatch AutoSetup
+    url: https://jamiecardoso-mentalray.blogspot.com/2026/07/camera-match-autosetup-3d-script-for.html
+    description: Photomontage camera matcher for Cinema 4D, Blender, SketchUp and 3ds Max that detects vanishing lines in a photo and builds an aligned physical camera with matched resolution.
+    pricing: From $99 (5-seat studio); 7-day trial
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - match-move
+      output:
+        - archviz
+      skill:
+        - beginner
+      tech:
+        - cinema-4d
+    readme_tags:
+      - Photomatch
+    dual_listed_in:
+      - tools-pipeline-utilities/matchmoving-tracking
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.672Z'
+  - name: Gausser
+    url: https://aescripts.com/gausser/
+    description: Cinema 4D 2026+ plugin to import, relight, animate and render Gaussian splats with Fields, effectors, deformers and cloners; can emit native C4D particles.
+    pricing: $24.99
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+        - rendering
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+        - cinema-4d
+    readme_tags:
+      - Cinema 4D
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2026
+    added_at: '2026-11-08T19:03:24.818Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

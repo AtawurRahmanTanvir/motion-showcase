@@ -1,0 +1,433 @@
+entries:
+  - name: Cain On Games
+    url: https://www.youtube.com/@CainOnGames
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Tim Cain (Fallout creator) on game design philosophy and war stories.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Tim Cain
+      - Fallout Creator
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: Game Maker's Toolkit
+    url: https://www.youtube.com/@GMTK
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel by Mark Brown analyzing game design through video essays.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Design Analysis
+      - GMTK
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: Sebastian Lague
+    url: https://www.youtube.com/@SebastianLague
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Procedural generation and simulations.
+    entry_type: channel
+    license: Free
+    tags:
+      workflow:
+        - creative-coding
+      tech:
+        - procedural
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+    readme_tags:
+      - Procedural
+      - Simulations
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Blackthornprod
+    url: https://www.youtube.com/@Blackthornprod
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel with game dev tutorials covering 2D art, Unity and game design.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - 2D Art
+      - Indie
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - beginner
+      platform:
+        - web
+  - name: Masahiro Sakurai
+    url: https://www.youtube.com/@sora_sakurai_en
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Game design philosophy, 250+ episodes.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Sakurai
+      - Design Philosophy
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: Jonas Tyroller
+    url: https://www.youtube.com/@jonastyroller
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel of Jonas Tyroller with indie game devlogs and game design videos.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Indie Devlogs
+      - Thinking
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: Thomas Brush
+    url: https://www.youtube.com/@thomasbrush
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Indie business and marketing.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Indie Business
+      - Marketing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: Aarthificial
+    url: https://www.youtube.com/@aarthificial
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel with pixel art and game development devlogs.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Pixel Art
+      - Devlogs
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: t3ssel8r
+    url: https://www.youtube.com/@t3ssel8r
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel showing a stylized pixel-art 3D rendering style and its techniques.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Stylized Render
+      - Breakdowns
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Acerola
+    url: https://www.youtube.com/@Acerola_t
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel explaining graphics programming and shader techniques.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Graphics Programming
+      - Shaders
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+        - rendering
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Freya Holmer
+    url: https://www.youtube.com/@FreyaHolmer
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Math for game devs, shaders.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Math
+      - Shaders
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: SimonDev
+    url: https://www.youtube.com/@simondev758
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel of Simon Dev on game and 3D programming, including Three.js and WebGL.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - 3D Programming
+      - WebGL
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Pontypants
+    url: https://www.youtube.com/@Pontypants
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel of Pontypants documenting game development, including animation for games.
+    entry_type: channel
+    license: Free
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+    readme_tags:
+      - Animation
+      - Games
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GDQuest (YouTube)
+    url: https://www.youtube.com/@GDQuest
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: GDQuest YouTube channel with Godot game development tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Godot
+      - Tutorials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - godot
+  - name: Lincoln Margison
+    url: https://www.youtube.com/@LincolnMargison
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Procedural animation tutorials. Step by step walkthroughs for game dev rigging and motion.
+    entry_type: channel
+    license: Free
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: MFGD - Fragment Shaders
+    url: https://www.youtube.com/@JorgeVinoRodriguez
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: YouTube playlist about fragment shaders.
+    entry_type: channel
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+        - creative-coding
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: The Cherno Project
+    url: https://www.youtube.com/@TheCherno
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: While not specific to Unreal Engine, Cherno has tons of great C++ and general game engine content.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - C++
+      - Engines
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      output:
+        - games
+      skill:
+        - advanced
+  - name: 📺 Learning All IN ORDER ~ Game Dev Cave
+    url: https://www.youtube.com/@thegamedevcave
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 'Unreal game-dev tutorial channel: blueprints, C++, quests, and GAS, ordered for beginners (160+ videos).'
+    entry_type: channel
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unreal-plugin
+  - name: Libgdx Wiki
+    url: https://libgdx.com/wiki/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Libgdx documentation wiki (includes Texture Packer page).
+    license: Free
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - web
+  - name: Luke Muscat
+    url: https://www.youtube.com/@lukemuscat
+    description: YouTube channel on game design and solo development by the designer of Fruit Ninja and Jetpack Joyride.
+    entry_type: channel
+    tags:
+      output:
+        - games
+    added_at: '2026-11-10T11:10:44.349Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Indie Game Clinic
+    url: https://www.youtube.com/@IndieGameClinic
+    description: YouTube channel that plays in-development indie games and gives feedback on their design and direction.
+    entry_type: channel
+    tags:
+      output:
+        - games
+    added_at: '2026-11-10T11:10:44.360Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GDC Festival of Gaming
+    url: https://www.youtube.com/@GDCFestivalofGaming
+    description: Official Game Developers Conference YouTube channel with recorded talks, including the Technical Artist Bootcamp VFX sessions.
+    license: Free
+    entry_type: channel
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - intermediate
+    added_at: '2026-11-10T11:10:44.434Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: AdamCYounis
+    url: https://www.youtube.com/@AdamCYounis
+    description: YouTube channel with game development tutorials and artwork videos, including the Pixel Art Class series.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - concept
+      output:
+        - games
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+    added_at: '2026-11-10T11:10:44.438Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Extra Credits
+    url: https://www.youtube.com/@extracredits
+    description: YouTube channel of animated video essays about video games and game design.
+    license: Free
+    entry_type: channel
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - beginner
+    added_at: '2026-11-10T11:10:44.452Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

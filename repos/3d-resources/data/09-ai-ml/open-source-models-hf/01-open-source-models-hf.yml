@@ -1,0 +1,522 @@
+entries:
+  - name: SV3D (Stable Video 3D)
+    url: https://huggingface.co/stabilityai/sv3d
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Orbital video from single image.
+    license: Open Source
+    entry_type: reference
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      platform:
+        - web
+      workflow:
+        - modeling
+    readme_tags:
+      - Orbital Video
+      - Stability
+    notes: entry_type 'reference' used for HF model card; could be 'tool' if treated as runnable model.
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Hunyuan Video I2V
+    url: https://huggingface.co/tencent/HunyuanVideo-I2V
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Image-to-video, multilingual.
+    license: Open Source
+    entry_type: reference
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      platform:
+        - web
+    readme_tags:
+      - I2V
+      - Multilingual
+    notes: entry_type 'reference' used for HF model card; could be 'tool' if treated as runnable model.
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Hugging Face Transformers
+    url: https://huggingface.co/docs/transformers/index
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: NLP models and pipelines.
+    license: Open Source
+    entry_type: reference
+    best_for: NLP model pipelines
+    tags:
+      tech:
+        - opensource-alt
+        - ai-ml
+      platform:
+        - web
+    readme_tags:
+      - NLP
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: sd-concepts-library (Stable Diffusion Concepts Library)
+    url: https://huggingface.co/sd-concepts-library
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Community library of Stable Diffusion textual-inversion concepts to browse and use in prompts.
+    license: Open Source
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+      workflow:
+        - concept
+  - name: OpenModelDB
+    url: https://openmodeldb.info/
+    description: Community database of 670+ AI upscaling and restoration models, filterable by subject and by purpose such as denoise, deblur and JPEG cleanup.
+    license: Mixed
+    entry_type: reference
+    pricing: Free
+    tags:
+      workflow:
+        - compositing
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Upscaling
+      - Models
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.245Z'
+  - name: BiRefNet
+    url: https://github.com/ZhengPeng7/BiRefNet
+    description: High-resolution segmentation model for background removal and fine-edge masks, with pretrained weights for general use and trimap-free matting up to 2048px.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - roto
+        - compositing
+      output:
+        - generalist
+      tech:
+        - gpu
+    readme_tags:
+      - Background Removal
+      - Matting
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.255Z'
+  - name: Depth Anything 3
+    url: https://github.com/ByteDance-Seed/Depth-Anything-3
+    description: Model that predicts consistent depth, camera pose and Gaussian-splat geometry from any number of views, with or without known cameras. Giant checkpoints are non-commercial.
+    license: Open Source
+    entry_type: tool
+    pricing: Free; code Apache-2.0, Giant weights CC BY-NC 4.0
+    tags:
+      workflow:
+        - compositing
+        - match-move
+      output:
+        - film-vfx
+        - generalist
+      tech:
+        - gaussian-splatting
+        - gpu
+    readme_tags:
+      - Depth
+      - Pose
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.259Z'
+  - name: Marigold
+    url: https://github.com/prs-eth/Marigold
+    description: Diffusion-based image analysis models from ETH Zurich for monocular depth, surface normals and intrinsic decomposition (albedo, lighting), with Hugging Face demos.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (code Apache-2.0)
+    tags:
+      workflow:
+        - texturing
+        - compositing
+      output:
+        - generalist
+      tech:
+        - gpu
+    readme_tags:
+      - Depth
+      - Normals
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.260Z'
+  - name: MoGe
+    url: https://github.com/microsoft/MoGe
+    description: Microsoft model that recovers metric point maps, metric depth, normal maps and camera FOV from a single image. Versions 1 to 3.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - compositing
+        - match-move
+      output:
+        - generalist
+      tech:
+        - gpu
+    readme_tags:
+      - Depth
+      - Geometry
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.262Z'
+  - name: VGGT (Visual Geometry Grounded Transformer)
+    url: https://github.com/facebookresearch/vggt
+    description: Meta feed-forward model that infers camera parameters, depth maps, point maps and 3D point tracks from one to hundreds of views in seconds. CVPR 2025 best paper.
+    license: Free
+    entry_type: tool
+    pricing: Free; commercial use allowed with the VGGT-1B-Commercial checkpoint
+    tags:
+      workflow:
+        - match-move
+        - modeling
+      output:
+        - film-vfx
+        - generalist
+      tech:
+        - photogrammetry
+        - gpu
+    readme_tags:
+      - Reconstruction
+      - Cameras
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.263Z'
+  - name: MapAnything
+    url: https://github.com/facebookresearch/map-anything
+    description: Meta transformer for metric 3D reconstruction that takes images plus optional calibration, poses or depth and outputs scene geometry in one feed-forward pass.
+    license: Open Source
+    entry_type: tool
+    pricing: Free; Apache-2.0 checkpoint available
+    tags:
+      workflow:
+        - match-move
+        - modeling
+      output:
+        - generalist
+      tech:
+        - photogrammetry
+        - gpu
+    readme_tags:
+      - Reconstruction
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.264Z'
+  - name: FlashVSR
+    url: https://github.com/OpenImagingLab/FlashVSR
+    description: One-step diffusion model for streaming video super-resolution, built toward real-time upscaling, with ComfyUI support. CVPR 2026.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (Apache-2.0)
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+        - generalist
+      tech:
+        - gpu
+        - ai-generative
+    readme_tags:
+      - Upscaling
+      - Video
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.335Z'
+  - name: HyperFlow H3 Flash
+    url: https://github.com/Video-Rebirth/hyperflow-h3-flash
+    description: Compressed 14B few-step version of MiniMax H3 for joint video and audio generation in 4 to 8 steps, shipped as INT8 and GGUF weights.
+    pricing: Free (code Apache 2.0; weights MiniMax H3 Community License)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Text-to-Video
+      - Quantized
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.389Z'
+  - name: P-JiT 21K (Linum)
+    url: https://github.com/Linum-AI/pjit-21k
+    description: 2B pixel-space text-to-image model (Pyramid-JiT) trained for about $21K, released with Apache 2.0 weights and training code as a low-cost baseline.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Text-to-Image
+      - Apache 2.0
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.395Z'
+  - name: TerrainSR
+    url: https://huggingface.co/joe-gibbs/terrainsr
+    description: Super-resolution model that adds realistic detail to low-resolution terrain heightmaps; trained on 100 m to 10 m pairs without built-up areas.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - film-vfx
+      platform:
+        - linux
+        - win
+        - mac
+      skill:
+        - intermediate
+      tech:
+        - procedural
+    readme_tags:
+      - Heightmap
+      - Upscaling
+    dual_listed_in:
+      - game-development/game-dev-ai-procedural
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.408Z'
+  - name: mere.run
+    url: https://mere.run/
+    description: Local-first runtime and CLI for macOS and Linux that runs open image, video, speech, music and SFX models, with LoRA training and an OpenAI-compatible API.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - concept
+      output:
+        - generalist
+      platform:
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+    readme_tags:
+      - Local AI
+      - CLI
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.413Z'
+  - name: Sapiens2 (Meta)
+    url: https://github.com/facebookresearch/sapiens2
+    description: Meta's 1K-resolution human vision models for pose, body-part segmentation, surface normals, pointmaps and soft-alpha human matting.
+    pricing: Free (Sapiens2 License, use restrictions)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - roto
+        - mocap
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+    readme_tags:
+      - Human Matting
+      - Normals
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.418Z'
+  - name: FastVideo
+    url: https://github.com/hao-ai-lab/FastVideo
+    description: Inference and post-training framework that speeds up open video diffusion models with sparse attention, distillation and FP4/FP8 quantized checkpoints.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Video Inference
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.420Z'
+  - name: Diffusers (Hugging Face)
+    url: https://github.com/huggingface/diffusers
+    description: Python library of pretrained diffusion pipelines for image, video and audio generation, used by most open model releases for inference and training.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - concept
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Python Library
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.427Z'
+  - name: kohya_ss
+    url: https://github.com/bmaltais/kohya_ss
+    description: Gradio GUI for the kohya training scripts to train LoRA, DreamBooth and fine-tunes of Stable Diffusion and FLUX models.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+        - generalist
+      platform:
+        - win
+        - linux
+        - mac
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - LoRA Training
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.428Z'
+  - name: AI Toolkit (Ostris)
+    url: https://github.com/ostris/ai-toolkit
+    description: Training toolkit with a web UI for LoRA and fine-tunes of image and video diffusion models such as FLUX, Qwen-Image and Wan.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+        - generalist
+      platform:
+        - win
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - LoRA Training
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.429Z'
+  - name: DepthCrafter (Tencent)
+    url: https://github.com/Tencent/DepthCrafter
+    description: Video depth model that generates temporally consistent long depth sequences for open-world footage, useful for relighting and comp passes.
+    pricing: Free for research and education only
+    license: Free NC
+    entry_type: tool
+    tags:
+      workflow:
+        - compositing
+        - match-move
+      output:
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+    readme_tags:
+      - Video Depth
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.442Z'
+  - name: StableNormal
+    url: https://github.com/Stable-X/StableNormal
+    description: Diffusion-based monocular normal estimator that produces stable, sharp surface normal maps from single images.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - texturing
+        - compositing
+      output:
+        - film-vfx
+        - games
+      platform:
+        - linux
+      skill:
+        - advanced
+    readme_tags:
+      - Normal Estimation
+    year: 2024
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.443Z'
+  - name: Boogu-Image
+    url: https://github.com/Boogu-Project/Boogu-Image
+    description: Apache-2.0 image generation and editing model family with open weights.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.150Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

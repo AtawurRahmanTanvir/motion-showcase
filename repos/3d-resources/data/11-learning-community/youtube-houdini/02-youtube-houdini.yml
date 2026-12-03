@@ -1,0 +1,365 @@
+entries:
+  - name: Rendering Engine Architecture Conference
+    url: https://www.youtube.com/@renderingenginearchitectur3543
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: 'SIGGRAPH 2021 REAC: Unity Rendering Architecture.'
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Rendering
+      - SIGGRAPH
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Next-Generation 3D Graphics on the Web
+    url: https://www.youtube.com/@ChromeDevs
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Talk at Google I/O 19 from Ricardo Cabello (MrDoob).
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - WebGL
+      - Talk
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Inigo Quilez
+    url: https://www.youtube.com/@InigoQuilez
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: The principles of painting with maths.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Shaders
+      - Math
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Codegram
+    url: https://www.youtube.com/@Codegram
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: 'Full Stack Fest 2015: The Pixel Factory (Great visuals to gain insights into what''s going on with concepts such as UV''s, and Rastering)'
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Fundamentals
+      - Talk
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: WhatIFound (Jason Harmon)
+    url: https://www.youtube.com/@WhatIFound
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Liquid and fluid tutorials.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - simulation
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+    readme_tags:
+      - Fluids
+      - Jason Harmon
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Not Very Dark Magic
+    url: https://www.youtube.com/@notverydarkmagic
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Hair and fur starting point.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Hair/Fur
+      - H19
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: 2D Cel Flames with Pyro
+    url: https://www.youtube.com/@MichaelStarkTV
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Stylized 2D flame with pyro sim.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Stylized
+      - Pyro
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Matt Taylor Motion (Emty01)
+    url: https://www.youtube.com/@MattTaylorMotion
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Recursive subdivision animation.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Recursion
+      - Subdivision
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      output:
+        - motion-graphics
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Voxel/Lego Pyro Explosion
+    url: https://www.youtube.com/@kevfx
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Stylized voxel explosion.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Voxel
+      - Stylized
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Rebelway YouTube
+    url: https://www.youtube.com/@Rebelway
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free Rebelway tutorials on YouTube.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Free YouTube
+      - FX Focus
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: regularmenthol
+    url: https://www.youtube.com/@regularmenthol
+    added_at: '2026-05-21T15:12:02.000Z'
+    description: YouTube channel sharing Houdini FX tutorials and assets, plus UE5 and mocap content.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - FX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: WTTR Labs
+    url: https://www.youtube.com/@wttrlabs
+    added_at: '2026-05-21T15:12:02.000Z'
+    description: YouTube channel with practical Houdini FX and procedural workflow tutorials, plus paid courses.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - FX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Chris Brejon
+    url: https://chrisbrejon.com/
+    added_at: '2026-05-01T14:52:40.000Z'
+    description: CG cinematography guide and Solaris/USD reference.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Solaris
+      - Lookdev
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - look-dev
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Kate Xagoraris (More FX Help)
+    url: https://www.katexagoraris.com/more-fx-help
+    added_at: '2026-06-03T07:24:09.000Z'
+    description: Free Houdini FX learning hub. Vellum, FLIP, pyro, ocean sims plus downloadable toolkits and junior-artist career advice.
+    license: Free
+    entry_type: reference
+    best_for: Houdini FX fundamentals
+    readme_tags:
+      - Houdini FX
+      - Toolkits
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Konstantin Magnus
+    url: https://www.youtube.com/@KonstantinMagnus
+    description: Houdini tutorials on procedural modeling, curves, volumes and geometry processing.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - web
+      skill:
+        - intermediate
+        - advanced
+      tech:
+        - houdini
+        - procedural
+    readme_tags:
+      - Procedural Modeling
+      - VEX
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.567Z'
+  - name: Simon Houdini
+    url: https://www.youtube.com/@simonhoudini5074
+    description: Channel on procedural content made mainly with Houdini.
+    entry_type: channel
+    tags:
+      workflow:
+        - modeling
+      tech:
+        - procedural
+    added_at: '2026-11-10T11:10:44.249Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Adrien Lambert
+    url: https://www.youtube.com/@AdrienLambertvfx
+    description: Channel of an environment supervisor at ILM, listed among Houdini channels.
+    entry_type: channel
+    tags:
+      workflow:
+        - modeling
+      output:
+        - film-vfx
+    added_at: '2026-11-10T11:10:44.250Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Kate Xagoraris (YouTube)
+    url: https://www.youtube.com/@proceduralkate
+    description: Channel on compositing, Houdini and less discussed VFX topics, including VFX history.
+    entry_type: channel
+    tags:
+      workflow:
+        - compositing
+        - fx
+      output:
+        - film-vfx
+    added_at: '2026-11-10T11:10:44.252Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Varo School (Mix Training)
+    url: https://www.youtube.com/@varoschool
+    description: Community channel teaching VFX, computer graphics, programming and game development.
+    entry_type: channel
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+        - games
+    added_at: '2026-11-10T11:10:44.254Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: timj
+    url: https://www.youtube.com/@timjdesign
+    description: Channel of a freelance motion designer working on motion design and abstract visuals.
+    entry_type: channel
+    tags:
+      output:
+        - motion-graphics
+    added_at: '2026-11-10T11:10:44.257Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

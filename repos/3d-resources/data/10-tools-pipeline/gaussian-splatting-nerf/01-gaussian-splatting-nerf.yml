@@ -1,0 +1,1128 @@
+entries:
+  - name: 3D Gaussian Splatting (INRIA reference impl)
+    url: https://github.com/graphdeco-inria/gaussian-splatting
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official INRIA code for the 2023 3D Gaussian Splatting paper, with training, viewer and evaluation scripts.
+    license: Open Source
+    entry_type: reference
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - gpu
+    readme_tags:
+      - Original Impl
+      - INRIA
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 4D Gaussian Splatting
+    url: https://github.com/hustvl/4DGaussians
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Dynamic scenes (CVPR 2024).
+    license: Open Source
+    entry_type: reference
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - paper
+    year: 2024
+    readme_tags:
+      - Dynamic Scenes
+      - 4D
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2024-10-27'
+  - name: LichtFeld Studio
+    url: https://github.com/MrNeRF/LichtFeld-Studio
+    added_at: '2026-05-18T15:42:40.000Z'
+    description: Native desktop app for training, inspecting, editing, and exporting 3D Gaussian Splatting scenes. Plugin extensible.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - gpu
+    readme_tags:
+      - Desktop App
+      - GPL-3.0
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Brush
+    url: https://github.com/ArthurBrussee/brush
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cross-platform Gaussian Splatting reconstruction and viewer (Rust/wgpu), runs in browser.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Reconstruction
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: MegaSaM
+    url: https://github.com/mega-sam/mega-sam
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Structure and motion recovery from casual handheld video.
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - SfM
+      - Casual Video
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - match-move
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+  - name: Taichi 3D GS
+    url: https://github.com/wanmeihuali/taichi_3d_gaussian_splatting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Taichi-based implementation (Apache-2.0).
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - gpu
+    stale: true
+    last_pushed: '2024-03-12'
+  - name: Warp 3DGS
+    url: https://github.com/guoriyue/3dgs-warp-scratch
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Warp/Python-based implementation (AGPL-3.0).
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - gpu
+  - name: Pointrix
+    url: https://github.com/pointrix-project/pointrix
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Differentiable point-based rendering framework for Gaussian Splatting.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - gpu
+  - name: 3DGS.cpp
+    url: https://github.com/shg8/3DGS.cpp
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Cross-platform, high performance 3DGS renderer in C++ and Vulkan Compute, supporting Windows, macOS, Linux, iOS, and visionOS.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+        - ios
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - gpu
+  - name: vkgs
+    url: https://github.com/jaesung-cs/vkgs
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Cross-platform, high performance 3DGS renderer in C++ and Vulkan Compute/Graphics.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - gpu
+  - name: spaTV
+    url: https://github.com/antimatter15/splaTV
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: WebGL Viewer for 4D Gaussians (based on SpaceTime Gaussian) with demo here.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+    stale: true
+    last_pushed: '2024-03-26'
+  - name: splatviz
+    url: https://github.com/Florian-Barthel/splatviz
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Viewer that allows you to edit the rendering code during runtime or to display multiple scenes at once.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+  - name: SpectacularAI
+    url: https://github.com/SpectacularAI/point-cloud-tools
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Conversion scripts for different 3DGS conventions.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+  - name: msplat
+    url: https://github.com/pointrix-project/msplat
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: A modular differential gaussian rasterization library.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - nerf
+        - opensource-alt
+        - gpu
+    stale: true
+    last_pushed: '2024-07-28'
+  - name: 3DGS Introduction
+    url: https://huggingface.co/blog/gaussian-splatting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: HuggingFace introductory guide to 3D Gaussian Splatting.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - nerf
+  - name: PyTorch Implementation
+    url: https://myasincifci.github.io/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Curated implementation of Vanilla 3DGS in PyTorch.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - nerf
+  - name: 'Gaussian Head Avatars: A Summary'
+    url: https://towardsdatascience.com/gaussian-head-avatars-a-summary-2bd17bd48500
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Summary of Gaussian-splatting head-avatar techniques (Towards Data Science).
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - nerf
+  - name: Gaussian Splatting for Nuke / After Effects (irrealix)
+    url: https://irrealix.com/plugin/gaussian-splatting-nuke
+    description: GPU plugins that import, edit and render 3DGS PLY files in Nuke, After Effects and Resolve.
+    pricing: From $46
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gaussian-splatting
+    added_at: '2026-10-05T08:51:07.440Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Nuke
+    best_for: Splats in compositing
+  - name: KIRI Gaussian Splatting for After Effects
+    url: https://github.com/Kiri-Innovation/Gaussian-Splatting-plugin-by-KIRI-Engine
+    description: Free After Effects plugin to import, crop and stylize 3DGS PLY scans.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - compositing
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      tech:
+        - gaussian-splatting
+    added_at: '2026-10-05T08:51:07.443Z'
+    readme_tags:
+      - Free
+      - After Effects
+    best_for: Splat scans in After Effects
+    pricing: Free (MIT)
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 3DGS Render (KIRI)
+    url: https://www.kiriengine.app/3d-tools/3dgs-render
+    description: Blender add-on for viewing, editing and animating Gaussian splats.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gaussian-splatting
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.445Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Blender
+    best_for: Gaussian splats in Blender
+  - name: Spark
+    url: https://sparkjs.dev/
+    description: World Labs Gaussian splat renderer for three.js that loads PLY, SPZ, SPLAT and SOGS.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - xr
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - real-time
+      workflow:
+        - rendering
+    added_at: '2026-10-05T08:51:07.447Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Three.js
+    best_for: Web splat rendering
+  - name: SplatTransform
+    url: https://github.com/playcanvas/splat-transform
+    description: PlayCanvas CLI and library to convert, filter, merge and compress Gaussian splat files.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - xr
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gaussian-splatting
+    added_at: '2026-10-05T08:51:07.449Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - CLI
+    best_for: Splat file conversion
+  - name: OpenSplat
+    url: https://github.com/WebODM/OpenSplat
+    description: Open-source 3DGS trainer that runs on CPU or GPU.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+    added_at: '2026-10-05T08:51:07.452Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - 3DGS
+    best_for: Training Gaussian splats
+  - name: NanoGS
+    url: https://github.com/TimChen1383/NanoGaussianSplatting
+    description: Unreal Engine 5.6+ plugin that renders large splat scenes with LOD clusters.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      output:
+        - games
+        - xr
+      platform:
+        - win
+      tech:
+        - gaussian-splatting
+        - unreal-plugin
+      workflow:
+        - rendering
+    added_at: '2026-10-05T08:51:07.454Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Unreal Engine
+    best_for: Large splat scenes
+  - name: Volinga
+    url: https://volinga.ai/
+    description: Splat processing suite and Unreal plugin for virtual production, with 4D splat support.
+    pricing: Plugin about €120/yr
+    license: Paid
+    entry_type: software
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - gaussian-splatting
+        - unreal-plugin
+      workflow:
+        - rendering
+    added_at: '2026-10-05T08:51:07.456Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Unreal Engine
+    best_for: Splats for virtual production
+  - name: StorySplat
+    url: https://storysplat.com/
+    description: Web editor for building interactive tours from Gaussian splat scenes.
+    pricing: Free non-commercial, Plus $19/mo
+    license: Freemium
+    entry_type: tool
+    tags:
+      output:
+        - xr
+        - archviz
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+    added_at: '2026-10-05T08:51:07.458Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - Web
+    best_for: Interactive splat tours
+    pricing_last_verified: '2026-10-05'
+  - name: Scantic
+    url: https://scantic.app/
+    description: iPhone app that trains Gaussian splats on device.
+    pricing: Free, €29.99/yr full export
+    license: Freemium
+    entry_type: software
+    tags:
+      output:
+        - generalist
+      platform:
+        - ios
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+    added_at: '2026-10-05T08:51:07.460Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - iPhone
+    best_for: On-device splat capture
+  - name: instant-ngp (NVIDIA)
+    url: https://github.com/NVlabs/instant-ngp
+    description: NVIDIA fast NeRF trainer and viewer using multiresolution hash encoding.
+    license: Free NC
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - nerf
+        - gpu
+        - photogrammetry
+    added_at: '2026-10-05T08:51:07.462Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Non-Commercial
+      - NeRF
+    best_for: Fast NeRF training
+  - name: SHARP (Apple)
+    url: https://github.com/apple-aiml-research/ml-sharp
+    description: Apple research model that regresses a 3D Gaussian scene from a single photo in under a second for photoreal novel-view synthesis.
+    license: Free NC
+    entry_type: tool
+    pricing: Free; model weights for research use only
+    tags:
+      workflow:
+        - modeling
+      output:
+        - xr
+        - generalist
+      tech:
+        - gaussian-splatting
+        - gpu
+    readme_tags:
+      - Image-to-Splat
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.300Z'
+  - name: Shape of Motion
+    url: https://github.com/vye16/shape-of-motion
+    description: Research code for 4D reconstruction of a dynamic scene from a single monocular video, representing motion with Gaussians.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - match-move
+        - modeling
+      output:
+        - film-vfx
+      tech:
+        - gaussian-splatting
+        - gpu
+    readme_tags:
+      - 4D
+      - Dynamic Splats
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.329Z'
+  - name: Awesome 4DGS
+    url: https://github.com/awesome-4dgs/awesome-4dgs
+    description: Curated, regularly updated list of papers, project pages, code and datasets for dynamic (4D) Gaussian splatting.
+    license: null
+    entry_type: reference
+    pricing: Free
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+        - xr
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - 4DGS
+      - Papers
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.331Z'
+  - name: Blender 3DGS/4DGS Viewer Node
+    url: https://github.com/mediastormDev/Blender-3DGS-4DGS-Viewer-Node
+    description: Blender node setup by Mediastorm that loads 3DGS and 4DGS PLY data for quick inspection and camera-motion design ahead of external splat renders.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - previs
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gaussian-splatting
+        - blender-addon
+    readme_tags:
+      - 4DGS
+      - Blender
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.525Z'
+  - name: Gaussian-Splat-Lite
+    url: https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite
+    description: Three.js Gaussian splat renderer for WebGPU and WebGL2 that reads PLY, SPZ, SOG and RAD and streams LOD for large scenes.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+      output:
+        - xr
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - webgpu
+        - real-time
+    readme_tags:
+      - 3DGS
+      - Three.js
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.528Z'
+  - name: ml-sharp-web
+    url: https://ml-sharp-web.vercel.app/
+    description: Browser playground that runs Apple SHARP to turn a single image into a Gaussian splat you can preview and download as PLY.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - ai-generative
+    readme_tags:
+      - Image to Splat
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.530Z'
+  - name: GaussianSplats3D
+    url: https://github.com/mkkellogg/GaussianSplats3D
+    description: Three.js library for loading and rendering 3D Gaussian splat scenes from PLY, .splat and .ksplat files.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - real-time
+    readme_tags:
+      - 3DGS
+      - Three.js
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.557Z'
+  - name: WebGL Gaussian Splat Viewer
+    url: https://antimatter15.com/splat/
+    description: Lightweight WebGL viewer by Kevin Kwok for navigating 3D Gaussian splat scenes in the browser with mouse or keyboard.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - real-time
+    readme_tags:
+      - 3DGS
+      - Viewer
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.560Z'
+  - name: gsplat.js
+    url: https://github.com/huggingface/gsplat.js
+    description: Hugging Face JavaScript library for loading and rendering Gaussian splat scenes in web apps.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - real-time
+    readme_tags:
+      - 3DGS
+      - JavaScript
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.562Z'
+  - name: OOOSplat
+    url: https://github.com/ooolabdev/ooosplat
+    description: Local desktop app that turns regular or 360 video and image sequences into Gaussian splats via bundled COLMAP and Brush, with crop, delete and export to PLY, SPZ, SOG or MP4.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+        - xr
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+        - gpu
+    readme_tags:
+      - 3DGS
+      - Video to Splat
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.570Z'
+  - name: Photos to Gaussian Splat
+    url: https://antoinemopa.github.io/splatting-rs/
+    description: Browser tool that turns 2 to 12 photos of an object into a Gaussian splat locally, with optional refinement steps and PLY download.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - ai-generative
+        - webgpu
+    readme_tags:
+      - Photos to Splat
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.585Z'
+  - name: Blurry
+    url: https://www.useblurry.com/
+    description: Cloud workspace for storing, annotating, measuring and sharing Gaussian splats, point clouds and other reality-capture data through embeddable viewers.
+    license: Freemium
+    entry_type: service
+    pricing: Free (30 GB, non-commercial) / Professional and Scale plans
+    tags:
+      workflow:
+        - reference
+      output:
+        - archviz
+        - scientific-viz
+      platform:
+        - web
+        - cloud
+      tech:
+        - gaussian-splatting
+        - collaborative
+    readme_tags:
+      - 3DGS
+      - Hosting
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.589Z'
+  - name: Reall3dViewer
+    url: https://github.com/reall3d-com/Reall3dViewer
+    description: Three.js web renderer for large Gaussian splat scenes with streaming, adaptive LOD and its own SPX compressed format.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - real-time
+    readme_tags:
+      - 3DGS
+      - Streaming
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.592Z'
+  - name: Radix
+    url: https://sparkjs.dev/radix/
+    description: WebGPU Gaussian splat renderer for Three.js from the Spark team, storing splats in typed-array tables on CPU and GPU with a WebGL2 fallback.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - webgpu
+        - real-time
+    readme_tags:
+      - 3DGS
+      - WebGPU
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.595Z'
+  - name: Splatline
+    url: https://github.com/jaskirat1616/Splatline
+    description: macOS pipeline that converts videos and photos into Gaussian splat scenes through swappable backends (SHARP, VGGT, DepthSplat, LongSplat, TripoSplat) without CUDA.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - mac
+      tech:
+        - gaussian-splatting
+        - ai-generative
+    readme_tags:
+      - Video to Splat
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.597Z'
+  - name: msplat (Metal)
+    url: https://github.com/rayanht/msplat
+    description: 3D Gaussian Splatting trainer for Apple Silicon written as fused Metal compute shaders, with Python, Swift and C++ CLI front ends.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - mac
+      tech:
+        - gaussian-splatting
+        - gpu
+    readme_tags:
+      - 3DGS
+      - Apple Silicon
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.600Z'
+  - name: Unity Gaussian Splatting (aras-p)
+    url: https://github.com/aras-p/UnityGaussianSplatting
+    description: Unity package that imports and renders 3D Gaussian splats from PLY or SPZ files; needs D3D12, Metal or Vulkan.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rendering
+      output:
+        - games
+        - xr
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+        - unity-plugin
+        - unity
+        - real-time
+    readme_tags:
+      - Unity
+      - SPZ
+    dual_listed_in:
+      - game-development/unity-engine-resources
+    year: 2023
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.797Z'
+  - name: MLSLabsRenderer-Pro
+    url: https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-UE
+    description: Unreal Engine 5 plugin for 3D Gaussian splats and 4D volumetric video, with Sequencer playback and a custom non-Niagara renderer for millions of splats.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rendering
+      output:
+        - film-vfx
+        - xr
+      platform:
+        - win
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+        - unreal-plugin
+        - unreal
+        - real-time
+    readme_tags:
+      - Unreal Engine
+      - 4DGS
+    dual_listed_in:
+      - game-development/unreal-engine-resources
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.800Z'
+  - name: Vulkan Gaussian Splatting (nvpro-samples)
+    url: https://github.com/nvpro-samples/vk_gaussian_splatting
+    description: NVIDIA Vulkan testbed and viewer that compares rasterized, ray-traced and hybrid pipelines for drawing 3D Gaussian splats; views models, does not train them.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      skill:
+        - advanced
+      tech:
+        - gaussian-splatting
+        - ray-tracing
+        - real-time
+        - gpu
+    readme_tags:
+      - Vulkan
+      - NVIDIA
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.801Z'
+  - name: VRChat Gaussian Splatting
+    url: https://github.com/MichaelMoroz/VRChatGaussianSplatting
+    description: 'Unity toolkit for Gaussian splats in VRChat worlds: Udon runtime sorting, PLY and SPZ importer, LOD pyramid and an in-world gallery.'
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rendering
+      output:
+        - xr
+        - games
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+        - unity
+        - xr
+        - real-time
+    readme_tags:
+      - VRChat
+    dual_listed_in:
+      - game-development/xr-ar-vr
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.802Z'
+  - name: Carveout
+    url: https://github.com/smallfly/Carveout
+    description: Finds and labels objects inside trained Gaussian splat scenes with SAM 3 segmentation, then exports per-object PLY subsets and bounding boxes.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - Segmentation
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.804Z'
+  - name: Gauss Cannon
+    url: https://github.com/warpgatelabs/gauss-cannon
+    description: Blender add-on that places cameras over a helper mesh and exports COLMAP cameras, point clouds, depth and normal maps for training splats from CG scenes.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+        - blender-addon
+    readme_tags:
+      - Blender
+      - COLMAP
+    dual_listed_in:
+      - modeling-sculpting-texturing/blender-plugins-addons
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.805Z'

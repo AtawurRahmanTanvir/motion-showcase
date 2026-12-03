@@ -1,0 +1,538 @@
+entries:
+  - name: MicMac
+    url: https://github.com/micmacIGN/micmac
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Free open-source photogrammetric suite that can be used in a variety of 3D reconstruction scenarios.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - photogrammetry
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Meshroom (AliceVision)
+    url: https://alicevision.org/#meshroom
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free, open-source photogrammetry. Node-based, GPU-accelerated.
+    license: Open Source
+    entry_type: software
+    best_for: Open-source photogrammetry
+    tags:
+      workflow:
+        - modeling
+      tech:
+        - photogrammetry
+        - node-based
+        - gpu
+        - opensource-alt
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Open Source
+      - Node-based
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: RealityCapture
+    url: https://www.realityscan.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Fast, high-quality photogrammetry (now Epic Games). PPI pricing.
+    license: Freemium
+    entry_type: software
+    best_for: Production photogrammetry
+    tags:
+      tech:
+        - photogrammetry
+      platform:
+        - win
+    readme_tags:
+      - Epic Games
+      - High-Quality
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: Agisoft Metashape
+    url: https://www.agisoft.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Professional photogrammetry with GIS features.
+    license: Paid
+    entry_type: software
+    best_for: Pro photogrammetry + GIS
+    tags:
+      tech:
+        - photogrammetry
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - GIS Features
+      - Pro
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: Polycam
+    url: https://poly.cam/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Mobile photogrammetry (iOS LiDAR + photo, Android photo). Cloud processing.
+    license: Freemium
+    entry_type: software
+    best_for: Mobile photogrammetry
+    tags:
+      platform:
+        - ios
+        - android
+        - cloud
+      tech:
+        - photogrammetry
+    readme_tags:
+      - Mobile
+      - LiDAR
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: KIRI Engine
+    url: https://www.kiriengine.app/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cross-platform mobile photogrammetry.
+    license: Freemium
+    entry_type: software
+    best_for: Cross-platform mobile photogrammetry
+    tags:
+      platform:
+        - ios
+        - android
+      tech:
+        - photogrammetry
+    readme_tags:
+      - Cross-platform
+      - Mobile
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: 3DF Zephyr
+    url: https://www.3dflow.net/3df-zephyr-photogrammetry-software/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free lite version (up to 50 photos).
+    license: Freemium
+    entry_type: software
+    best_for: Lite photogrammetry
+    tags:
+      tech:
+        - photogrammetry
+      platform:
+        - win
+    readme_tags:
+      - Free Lite
+      - 50 Photos
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: Scaniverse (Niantic)
+    url: https://scaniverse.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free mobile scanning, Gaussian splat support.
+    license: Free
+    entry_type: software
+    best_for: Mobile scan, Gaussian splat
+    tags:
+      platform:
+        - ios
+        - android
+      tech:
+        - photogrammetry
+        - gaussian-splatting
+    readme_tags:
+      - Free Mobile
+      - Gaussian Splat
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: Postshot
+    url: https://www.jawset.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Desktop Gaussian Splatting tool. Train, clean, edit, export.
+    license: Freemium
+    entry_type: software
+    best_for: Desktop Gaussian splat
+    tags:
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+      platform:
+        - win
+    readme_tags:
+      - Desktop
+      - Splat Editor
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: CloudCompare
+    url: https://www.danielgm.net/cc/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A 3D point cloud (and triangular mesh) processing software. Open-source and designed for visualizing and editing LiDAR and photogrammetry data. Good for alignment, meshing, cleanup, segmentation, a.
+    license: Open Source
+    entry_type: software
+    best_for: Point cloud and mesh processing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - photogrammetry
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Open Source
+      - Point Cloud
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: Open Scan Tools
+    url: https://openscantools.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A collection of open-source tools for photogrammetry, depth-sensing, and 3D reconstruction workflows. Nice rendering options for xray style.
+    license: Open Source
+    entry_type: software
+    best_for: Open-source scan toolkit
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - photogrammetry
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Toolkit
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: PCL (Point Cloud Library)
+    url: https://pointclouds.org/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Large-scale open project for 2D/3D image and point cloud processing.
+    entry_type: software
+    license: Open Source
+    best_for: Point cloud processing
+    tags:
+      tech:
+        - photogrammetry
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Point Clouds
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: Quixel Megascans
+    url: https://quixel.com/megascans/home
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Photogrammetry library of 23,000+ scanned 3D assets, surfaces and plants, free on Fab since Nov 2026.
+    license: Free
+    entry_type: software
+    best_for: Photogrammetry asset library
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - photogrammetry
+      platform:
+        - web
+    readme_tags:
+      - Asset Library
+      - Epic Games
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+    pricing: Free on Fab
+  - name: 3DF Zephyr Free
+    url: https://www.3dflow.net/3df-zephyr-free/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free version of 3DF Zephyr photogrammetry software for personal use. It comes with some limitations.
+    license: Free
+    entry_type: software
+    best_for: Free photogrammetry
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - photogrammetry
+      platform:
+        - win
+    readme_tags:
+      - Free
+      - Personal Use
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: COLMAP
+    url: https://colmap.github.io/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A general-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline with a graphical and command-line interface.
+    license: Open Source
+    entry_type: software
+    best_for: Photogrammetry SfM/MVS reconstruction
+    tags:
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Photogrammetry
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: OpenMVS
+    url: https://cdcseacave.github.io/
+    description: Open-source multi-view stereo library that turns SfM output into dense point clouds and textured meshes.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+        - scientific-viz
+      tech:
+        - photogrammetry
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.435Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - C++
+    best_for: Dense photogrammetry reconstruction
+  - name: iTwin Capture Modeler (Bentley)
+    url: https://www.bentley.com/products/itwin-capture-modeler/
+    description: Bentley reality modeling that builds meshes and Gaussian splats from photos and lidar.
+    license: Freemium
+    entry_type: software
+    tags:
+      output:
+        - archviz
+        - scientific-viz
+      platform:
+        - win
+      tech:
+        - photogrammetry
+        - gaussian-splatting
+    added_at: '2026-10-05T08:51:07.436Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    readme_tags:
+      - Freemium
+      - Bentley
+    best_for: Large-scale reality meshes
+  - name: DJI Terra
+    url: https://enterprise.dji.com/dji-terra
+    description: Drone mapping and photogrammetry software that outputs meshes, point clouds and Gaussian splats.
+    pricing: From $3,700/yr
+    license: Paid
+    entry_type: software
+    tags:
+      output:
+        - archviz
+        - scientific-viz
+      tech:
+        - photogrammetry
+        - gaussian-splatting
+      platform:
+        - win
+    added_at: '2026-10-05T08:51:07.438Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Drone
+    best_for: Drone survey reconstruction
+  - name: Spirula Studio
+    url: https://github.com/harry7557558/spirula-studio
+    description: Single-binary 3D Gaussian Splatting trainer that goes from photos or video to splats and textured meshes, with built-in SfM and 360 camera support on any Vulkan GPU.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+        - gpu
+        - opensource-alt
+    readme_tags:
+      - Vulkan
+      - Open Source
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2024
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.798Z'
+  - name: CorbeauSplat
+    url: https://github.com/freddewitt/CorbeauSplat
+    description: Apple Silicon macOS app that automates the splat pipeline from video or photos through alignment, training and viewing in one GUI.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - mac
+      skill:
+        - beginner
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+    readme_tags:
+      - macOS
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.803Z'
+  - name: 360 Gaussian Pro
+    url: https://www.360gaussianpro.com/
+    description: Windows app that turns Insta360, DJI Osmo 360 and flat footage into Postshot and 3DGS-ready reconstructions, with masking and no command line; free 14-frame trial.
+    pricing: €149 perpetual; €89/yr
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - win
+      skill:
+        - beginner
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+        - perpetual
+    readme_tags:
+      - 360 Video
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.813Z'
+  - name: LuluSplat
+    url: https://liquiduslabs.com/lulusplat/
+    description: On-device app that turns photos, video, 360 clips and lidar scans into Gaussian splats on Mac (Metal), Windows and Linux (Vulkan); no account or uploads.
+    pricing: Free (direct download); paid via app stores
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - mac
+        - win
+        - linux
+      skill:
+        - beginner
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+    readme_tags:
+      - On-Device
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.819Z'
+  - name: Artec Twins
+    url: https://www.artec3d.com/3d-software/artec-twins
+    description: 'Windows 11 software for large-scale scan data: billion-point datasets, multi-source fusion, geometry-first reconstruction and Gaussian splat output.'
+    pricing: Annual subscription
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - reference
+      output:
+        - archviz
+        - film-vfx
+      platform:
+        - win
+      skill:
+        - advanced
+      tech:
+        - gaussian-splatting
+        - photogrammetry
+        - subscription
+    readme_tags:
+      - Lidar
+      - 3DGS
+    dual_listed_in:
+      - tools-pipeline-utilities/photogrammetry-scanning
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.866Z'
+  - name: SpAItial (Echo-3)
+    url: https://spaitial.ai/
+    description: iOS capture app running the Echo-3 world model, which turns phone scans into real-scale 3D Gaussian splat environments with clean geometry.
+    pricing: Subscription; first month free
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - reference
+      output:
+        - archviz
+        - generalist
+      platform:
+        - ios
+      skill:
+        - beginner
+      tech:
+        - gaussian-splatting
+        - ai-generative
+    readme_tags:
+      - iPhone Capture
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.867Z'

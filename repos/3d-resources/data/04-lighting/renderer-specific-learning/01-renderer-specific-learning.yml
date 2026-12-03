@@ -1,0 +1,108 @@
+entries:
+  - name: Polymesh to Volume (Arnold)
+    url: https://docs.arnoldrenderer.com/display/A5AFMUG/Polymesh+to+Volume
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Arnold polymesh to volume conversion.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Arnold
+      - Volumes
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Doc page removed; redirects to Autodesk help root.
+    deprecated: true
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      skill:
+        - advanced
+      platform:
+        - web
+      output:
+        - film-vfx
+      tech:
+        - path-tracing
+  - name: Ariev Visuals Resources
+    url: https://arievvisuals.com/resources
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Octane tutorials and assets.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Octane
+      - Tutorials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - gpu
+        - path-tracing
+  - name: Veach Thesis (Stanford)
+    url: https://graphics.stanford.edu/papers/veach_thesis/thesis-bw.pdf
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Light transport theory. Foundational PBR thesis.
+    license: Free
+    entry_type: reference
+    tags:
+      tech:
+        - path-tracing
+      workflow:
+        - rendering
+        - lighting
+      skill:
+        - advanced
+      platform:
+        - web
+    readme_tags:
+      - Thesis
+      - Light Transport
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Takua Renderer
+    url: https://www.yiningkarlli.com/projects/takuarenderer.html
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Karl Li's hobbyist physically-based renderer project page with technical write-ups.
+    entry_type: reference
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Redshift Community
+    url: https://redshift.maxon.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Forums, shaders, resources.
+    entry_type: community
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - web
+  - name: Arnold Resources
+    url: https://www.autodesk.com/products/arnold/resources
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official shaders, docs, tutorials.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - web

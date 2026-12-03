@@ -1,0 +1,115 @@
+entries:
+  - name: Poliigon
+    url: https://www.poliigon.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Paid library of PBR textures, HDRIs and models, with a small free selection.
+    pricing: Subscription
+    license: Paid
+    entry_type: asset-source
+    tags:
+      tech:
+        - pbr
+        - subscription
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - PBR
+      - Subscription
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Quixel Megascans + Bridge
+    url: https://quixel.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Scanned materials library and import plugin. Library free on Fab since Nov 2026.
+    license: Free
+    entry_type: asset-source
+    tags:
+      tech:
+        - photogrammetry
+        - pbr
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Scanned
+      - Free with UE
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing: Free on Fab
+  - name: Texture Box
+    url: https://texturebox.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free and premium tileable PBR textures and materials for Unity and Unreal Engine.
+    license: Paid
+    entry_type: marketplace
+    readme_tags:
+      - Mixed
+      - Pro Textures
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - pbr
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+  - name: ScansLibrary
+    url: https://www.scanslibrary.com/
+    description: Subscription library of photoscanned surfaces, 3D assets, atlases, fabrics and large-scale scans, with UE5 PCG systems and some free assets.
+    license: Freemium
+    entry_type: asset-source
+    pricing: Revenue-tiered plans, e.g. Indie $69/mo, Business $499/mo, Studio $1,399/mo
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - photogrammetry
+        - pbr
+        - unreal
+    readme_tags:
+      - Scans
+      - Atlases
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.463Z'
+  - name: GameTextures
+    url: https://www.gametextures.com/
+    description: Subscription library of 4K Substance-powered PBR materials and assets for game engines, with download quotas that roll over.
+    pricing: From $11.20/mo (NC); commercial from $15.20/mo
+    license: Paid
+    entry_type: asset-source
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - pbr
+        - subscription
+    readme_tags:
+      - PBR Materials
+      - Game-Ready
+    added_at: '2026-11-08T19:03:24.582Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

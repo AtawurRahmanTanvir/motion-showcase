@@ -1,0 +1,141 @@
+entries:
+  - name: UV Checker Map Maker
+    url: https://uvchecker.atlux.one/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Web tool to generate custom UV checker textures.
+    license: Free
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      workflow:
+        - uv
+      platform:
+        - web
+    readme_tags:
+      - Checker Gen
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: UV Toolkit
+    url: https://alexbel.gumroad.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Tools collection for UV editing in blender.
+    license: Paid
+    entry_type: plugin
+    best_for: Blender UV editing toolkit
+    tags:
+      output:
+        - generalist
+      workflow:
+        - uv
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    readme_tags:
+      - Blender
+      - Toolkit
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Zen UV
+    url: https://superhivemarket.com/products/zen-uv
+    description: Blender UV toolkit for unwrapping, packing, stacking, texel density and trim sheets.
+    pricing: $39
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - uv
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.068Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: UV unwrapping and packing
+  - name: Mio3 UV
+    url: https://extensions.blender.org/add-ons/mio3-uv/
+    description: Free Blender extension for aligning, straightening and arranging UV islands.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - uv
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.069Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Blender
+    best_for: UV island alignment
+  - name: WorldUV
+    url: https://jade-ite.itch.io/worlduv
+    description: Blender addon that adds Hammer-editor-style triplanar world UV unwrapping with per-face parameters you can adjust and copy, for level blockouts.
+    license: Free
+    entry_type: plugin
+    pricing: Name your own price
+    tags:
+      workflow:
+        - uv
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    readme_tags:
+      - Triplanar UV
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.630Z'
+  - name: UV Flex
+    url: https://superhivemarket.com/products/uv-flex/
+    description: Blender UV Editor toolkit for splitting, merging, reshaping and spline-deforming UV islands after unwrapping, with falloff and 2D IK modes.
+    pricing: $20 (GPL)
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - uv
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - blender-addon
+    readme_tags:
+      - UV Editing
+    dual_listed_in:
+      - modeling-sculpting-texturing/blender-plugins-addons
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.670Z'

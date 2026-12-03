@@ -1,0 +1,240 @@
+entries:
+  - name: 1 Minute VEX
+    url: https://1minutevex.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Short lessons teaching Houdini VEX one small snippet at a time.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Bite-sized
+      - VEX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      tech:
+        - vex
+      skill:
+        - beginner
+  - name: VEX Wrangle Cheat Sheet
+    url: https://mrkunz.com/blog/08_22_2018_VEX_Wrangle_Cheat_Sheet.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Quick VEX reference by Mr Kunz.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Cheat Sheet
+      - VEX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - vex
+  - name: Python Snippets for Houdini
+    url: https://github.com/kiryha/houdini/wiki/python-snippets
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Wiki page of Python snippets for scripting Houdini, part of kiryha's Houdini learning repo.
+    entry_type: reference
+    license: Open Source
+    readme_tags:
+      - Python
+      - Snippets
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+        - python
+  - name: VFXBrain VEX
+    url: https://vfxbrain.wordpress.com/category/vex/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Blog with VEX tutorials and code snippets for Houdini.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - VEX
+      - Blog
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - vex
+  - name: HouPy Wiki
+    url: https://www.houpywiki.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Houdini Python wiki. Packages, shelf scripts, menu customization, node graph hooks.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Python Wiki
+      - Deep Reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - houdini
+        - python
+    dual_listed_in:
+      - learning-community-industry/communities-forums
+  - name: OpenCL in Houdini
+    url: https://pepefx.blogspot.com/2019/03/opencl-notes.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: OpenCL notes for Houdini.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - OpenCL
+      - Advanced
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      tech:
+        - houdini
+        - opencl
+      skill:
+        - advanced
+  - name: Python Startup Scripts
+    url: https://houdinitricks.com/python-houdini-start-scripts-part-1/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Houdini Tricks guide to writing Python startup scripts that run when Houdini launches.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Python
+      - Startup Scripts
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+        - python
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+  - name: Learning VEX via Bees and Bombs
+    url: https://forums.odforce.net/topic/24056-learning-vex-via-animated-gifs-bees-bombs/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: OdForce thread recreating Bees and Bombs animations in VEX.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - VEX
+      - Motion
+    tags:
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - houdini
+        - vex
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+  - name: vex_tutorial (jtomori)
+    url: https://github.com/jtomori/vex_tutorial
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Practical introduction to VEX in Houdini with examples.
+    license: Open Source
+    entry_type: tutorial
+    readme_tags:
+      - VEX
+      - Examples
+    tags:
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - houdini
+        - vex
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2021-07-27'
+  - name: Mantra LPE Cookbook (alexwheezy)
+    url: https://github.com/cctxord/Mantra-LPE-Cookbook
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Light Path Expression recipes for Mantra rendering.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - LPE
+      - Mantra
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - web
+      tech:
+        - houdini
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2021-05-09'
+  - name: Houdini OpenCL (MysteryPancake)
+    url: https://mysterypancake.github.io/Houdini-OpenCL/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Guide to writing OpenCL kernels in Houdini.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - OpenCL
+      - GPU
+    tags:
+      platform:
+        - web
+      skill:
+        - advanced
+      tech:
+        - houdini
+        - gpu
+    url_last_verified: '2026-12-02'
+    url_status: ok

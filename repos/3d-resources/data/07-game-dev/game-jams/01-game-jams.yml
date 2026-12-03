@@ -1,0 +1,99 @@
+entries:
+  - name: Ludum Dare
+    url: https://ldjam.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Oldest jam, twice yearly.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Oldest Jam
+      - Biannual
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+  - name: GMTK Game Jam
+    url: https://itch.io/jam/gmtk-2025
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Game Maker's Toolkit annual game jam on itch.io, one of the largest by entries.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Largest
+      - GMTK
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+  - name: itch.io Jams
+    url: https://itch.io/jams
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: itch.io listing of upcoming and ongoing game jams.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Hub
+      - Ongoing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+  - name: Global Game Jam
+    url: https://globalgamejam.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Annual, in-person worldwide.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - In-Person
+      - Global
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+  - name: Brackeys Game Jam
+    url: https://itch.io/jam/brackeys
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Brackeys community game jam on itch.io, open to beginners.
+    entry_type: community
+    license: Free
+    tags:
+      skill:
+        - beginner
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Beginner-Friendly
+      - Brackeys
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: JS13KGames
+    url: https://js13kgames.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 13KB size limit JavaScript jam.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - 13KB Limit
+      - JS
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web

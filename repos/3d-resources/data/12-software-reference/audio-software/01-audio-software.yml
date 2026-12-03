@@ -1,0 +1,979 @@
+entries:
+  - name: Audacity
+    url: https://www.audacityteam.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source audio editor and recorder.
+    license: Open Source
+    entry_type: software
+    best_for: Voice recording, SFX editing, podcast
+    tags:
+      workflow:
+        - audio-design
+        - editing
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Recording
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Adobe Audition
+    url: https://www.adobe.com/products/audition.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Professional audio workstation.
+    license: Paid
+    entry_type: software
+    best_for: Podcast, sound design, restoration
+    tags:
+      workflow:
+        - audio-design
+        - editing
+      output:
+        - broadcast
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+      tech:
+        - subscription
+    readme_tags:
+      - Audio Restoration
+      - Adobe Suite
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Reaper
+    url: https://www.reaper.fm/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Full DAW with $60 personal license.
+    pricing: $60 personal license
+    license: Paid
+    entry_type: software
+    best_for: Music production, sound design
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - broadcast
+        - games
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - perpetual
+    readme_tags:
+      - Full DAW
+      - Affordable
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Fairlight
+    url: https://www.blackmagicdesign.com/products/davinciresolve/fairlight
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Professional audio built into DaVinci Resolve.
+    license: Freemium
+    entry_type: software
+    best_for: Film audio post, Foley
+    tags:
+      workflow:
+        - audio-design
+        - editing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Film Post
+      - Free with Resolve
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Soundly
+    url: https://getsoundly.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Desktop SFX platform with curated library and local library management.
+    pricing: Free tier (3000+ sounds), Pro $14.99/mo
+    license: Freemium
+    entry_type: software
+    best_for: SFX browsing, sound library management
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - games
+        - broadcast
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - SFX Library
+      - Desktop
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Bfxr
+    url: https://www.bfxr.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Retro and chiptune SFX generator (browser and desktop).
+    license: Open Source
+    entry_type: software
+    best_for: 8-bit game sound effects
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+      platform:
+        - web
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Retro/8-bit
+      - Generator
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Wavewright
+    url: https://store.steampowered.com/app/4149720/Wavewright/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Modular music sandbox inspired by analog synthesizers (Early Access).
+    license: Free
+    entry_type: software
+    best_for: Sound design, music experimentation
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+    readme_tags:
+      - Modular Synth
+      - Early Access
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: FMOD
+    url: https://www.fmod.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry-standard adaptive audio. Free for indie <$200k.
+    license: Freemium
+    entry_type: software
+    best_for: Adaptive game audio
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Industry Standard
+      - Indie-Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-audio-middleware
+  - name: Wwise
+    url: https://www.audiokinetic.com/en/wwise/overview/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: AAA audio middleware with free tier.
+    license: Freemium
+    entry_type: software
+    best_for: AAA game audio
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - AAA
+      - Free Tier
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-audio-middleware
+  - name: Steam Audio
+    url: https://valvesoftware.github.io/steam-audio/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Physics-based spatial audio by Valve. Free.
+    license: Free
+    entry_type: software
+    best_for: Spatial game audio
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+      tech:
+        - physics
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Spatial Audio
+      - Valve Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-audio-middleware
+  - name: Ableton Live
+    url: https://www.ableton.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Session and arrangement DAW. Standard for electronic music and live performance.
+    pricing: Intro $99 / Standard $439 / Suite $749
+    license: Paid
+    entry_type: software
+    best_for: Electronic music + live
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Electronic Std
+      - Live
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: FL Studio
+    url: https://www.image-line.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Pattern-based DAW with lifetime free updates.
+    pricing: From $99
+    license: Paid
+    entry_type: software
+    best_for: Pattern-based production
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Lifetime Updates
+      - Pattern DAW
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Logic Pro
+    url: https://www.apple.com/logic-pro/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Apple pro DAW for macOS and iPad.
+    pricing: $199.99 perpetual (Mac) / $4.99/mo (iPad)
+    license: Paid
+    entry_type: software
+    best_for: macOS pro DAW
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - mac
+        - ipad
+    readme_tags:
+      - Apple
+      - macOS
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pro Tools
+    url: https://www.avid.com/pro-tools
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Industry standard for post-production audio mixing and finishing.
+    pricing: From $9.99/mo (Studio $34.99/mo, Ultimate $99/mo)
+    license: Paid
+    entry_type: software
+    best_for: Audio post mixing/finishing
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Industry Standard
+      - Post Mixing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Studio One
+    url: https://www.presonus.com/products/Studio-One
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: PreSonus digital audio workstation for recording, mixing and producing music with drag-and-drop workflow.
+    license: Paid
+    entry_type: software
+    best_for: Modern drag-flow DAW
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - PreSonus
+      - Drag Workflow
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cubase
+    url: https://www.steinberg.net/cubase/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Steinberg DAW with strong MIDI and scoring.
+    license: Paid
+    entry_type: software
+    best_for: MIDI/scoring DAW
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Steinberg
+      - MIDI/Scoring
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Bitwig Studio
+    url: https://www.bitwig.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: DAW with deep modular Grid synthesis engine.
+    license: Paid
+    entry_type: software
+    best_for: Modular DAW
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Modular Grid
+      - Cross-Platform
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ardour
+    url: https://ardour.org/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Open-source digital audio workstation for multitrack recording, editing and mixing.
+    license: Open Source
+    entry_type: software
+    best_for: Free multitrack DAW
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - GPL
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: LMMS
+    url: https://lmms.io/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Free FL-style DAW, cross-platform.
+    license: Open Source
+    entry_type: software
+    best_for: Free FL-style production
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - FL-style
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cakewalk by BandLab
+    url: https://www.bandlab.com/products/cakewalk
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Full Sonar successor, free on Windows.
+    license: Free
+    entry_type: software
+    best_for: Free Windows DAW
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+    readme_tags:
+      - Free
+      - Windows
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: VCV Rack
+    url: https://vcvrack.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Open-source Eurorack modular synthesizer emulator. Free core; paid Pro and premium modules.
+    pricing: Free core / $149 Pro
+    license: Open Source
+    entry_type: software
+    best_for: Software modular synthesis
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Modular Synth
+      - Eurorack
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pure Data (Pd)
+    url: https://puredata.info/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Open-source visual programming environment for audio, MIDI, and multimedia.
+    license: Open Source
+    entry_type: software
+    best_for: Visual DSP patching
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Visual DSP
+      - BSD
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Max/MSP (Cycling '74)
+    url: https://cycling74.com/products/max
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Visual patcher for audio, MIDI, and video (Jitter).
+    license: Paid
+    entry_type: software
+    best_for: Pro visual DSP/multimedia
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Visual Patcher
+      - Cycling 74
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SuperCollider
+    url: https://supercollider.github.io/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Server-based audio synthesis and livecoding language.
+    license: Open Source
+    entry_type: software
+    best_for: Algorithmic synthesis + livecoding
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Livecoding
+      - GPL
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Sonic Pi
+    url: https://sonic-pi.net/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Code-based music livecoding environment, education-friendly.
+    license: Open Source
+    entry_type: software
+    best_for: Livecoding music education
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+    readme_tags:
+      - Livecoding
+      - Education
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: TidalCycles
+    url: https://tidalcycles.org/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Haskell-based pattern livecoding for algoraves.
+    license: Open Source
+    entry_type: software
+    best_for: Pattern-based livecoding
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Algoraves
+      - Pattern
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Strudel
+    url: https://strudel.cc/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Browser TidalCycles port (JS).
+    license: Open Source
+    entry_type: software
+    best_for: Browser pattern livecoding
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - web
+    readme_tags:
+      - Browser
+      - Tidal Port
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: iZotope RX
+    url: https://www.izotope.com/products/rx-advanced
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Industry-standard audio restoration suite.
+    pricing: From $399
+    license: Paid
+    entry_type: software
+    best_for: Audio repair/restoration
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Audio Repair
+      - Industry Std
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: FabFilter Pro Suite
+    url: https://www.fabfilter.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Pro EQ, compressor, reverb, and limiter plugins (Pro-Q, Pro-L).
+    license: Paid
+    entry_type: software
+    best_for: Pro mixing/mastering plugins
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Pro Plugins
+      - Mixing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Krotos
+    url: https://www.krotosaudio.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Performance-driven foley and monster vox plugins (Reformer, Dehumaniser).
+    license: Paid
+    entry_type: software
+    best_for: Foley + creature sound
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Foley
+      - Creature Vox
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Sound Particles
+    url: https://soundparticles.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: CGI-style 3D sound design with thousands of simultaneous sources. Big in immersive/film audio.
+    license: Paid
+    entry_type: software
+    best_for: 3D sound design
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - xr
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - 3D Sound
+      - Immersive
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GameSynth (Tsugi)
+    url: https://tsugi-studio.com/web/en/products-gamesynth.html
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Node-based procedural SFX generator for games.
+    license: Paid
+    entry_type: software
+    best_for: Procedural game SFX
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+      platform:
+        - win
+    readme_tags:
+      - Procedural SFX
+      - Games
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Dolby Atmos Renderer
+    url: https://professional.dolby.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Reference Dolby Atmos production renderer.
+    license: Paid
+    entry_type: software
+    best_for: Reference Atmos production
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Atmos
+      - Reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Flux Spat Revolution
+    url: https://www.flux.audio/project/spat-revolution/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: IRCAM-derived object-based spatializer for immersive mixing.
+    license: Paid
+    entry_type: software
+    best_for: Object-based spatial mixing
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - xr
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - IRCAM
+      - Spatial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GarageBand
+    url: https://apps.apple.com/us/app/garageband/id408709785
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Free Apple DAW with built-in loops, drummers, and amp models.
+    license: Free
+    entry_type: software
+    best_for: Free entry-level DAW on Apple
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - mac
+        - ios
+        - ipad
+      skill:
+        - beginner
+    readme_tags:
+      - Free
+      - Apple
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SoundThread
+    url: https://github.com/j-p-higgins/SoundThread
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Node-based patching front end for the Composers Desktop Project sound manipulation tools.
+    license: Open Source
+    entry_type: software
+    best_for: Experimental spectral sound design
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - node-based
+        - opensource-alt
+    readme_tags:
+      - Node-Based
+      - CDP Front End
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Audio Design Desk
+    url: https://add.app/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Sound design app that places SFX, foley, and music against picture from typed cues.
+    license: Paid
+    entry_type: software
+    best_for: Fast sound design to picture
+    tags:
+      workflow:
+        - audio-design
+        - editing
+      output:
+        - film-vfx
+        - motion-graphics
+        - broadcast
+      platform:
+        - mac
+    readme_tags:
+      - Sound to Picture
+      - Cue Driven
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ocenaudio
+    url: https://www.ocenaudio.com/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Free waveform editor with real-time effect preview and large-file handling.
+    license: Free
+    entry_type: software
+    best_for: Quick waveform edits
+    tags:
+      workflow:
+        - audio-design
+        - editing
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+    readme_tags:
+      - Free
+      - Waveform Editor
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Waveform Free
+    url: https://www.tracktion.com/products/waveform-free
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Tracktion DAW with unlimited tracks at no cost.
+    license: Free
+    entry_type: software
+    best_for: Free unlimited-track DAW
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Free
+      - Unlimited Tracks
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Renoise
+    url: https://www.renoise.com/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Tracker-style DAW with sample-level editing and per-line command control.
+    pricing: $75 perpetual
+    license: Paid
+    entry_type: software
+    best_for: Tracker workflow production
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - perpetual
+    readme_tags:
+      - Tracker
+      - Perpetual
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Bespoke Synth
+    url: https://www.bespokesynth.com/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Open-source modular DAW where patch cables rewire the signal path while it plays.
+    license: Open Source
+    entry_type: software
+    best_for: Live modular patching
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Modular DAW
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Surge XT
+    url: https://surge-synthesizer.github.io/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Open-source hybrid synthesizer with wavetable, FM, and subtractive engines.
+    license: Open Source
+    entry_type: software
+    best_for: Free pro synth plugin
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Synth
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Vital
+    url: https://vital.audio/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Spectral warping wavetable synth. Free tier covers most sound design work.
+    pricing: Free / Plus $25 / Pro $80
+    license: Freemium
+    entry_type: software
+    best_for: Wavetable sound design
+    tags:
+      workflow:
+        - audio-design
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Wavetable
+      - Free Tier
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Csound
+    url: https://csound.com/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Sound and music computing system with a text-based orchestra and score model.
+    license: Open Source
+    entry_type: software
+    best_for: Scripted synthesis and DSP
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - advanced
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Audio DSL
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ChucK
+    url: https://chuck.stanford.edu/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Strongly timed audio programming language for livecoding and synthesis.
+    license: Open Source
+    entry_type: software
+    best_for: Timed audio programming
+    tags:
+      workflow:
+        - audio-design
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - advanced
+    readme_tags:
+      - Livecoding
+      - Stanford
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Melodyne
+    url: https://www.celemony.com/en/melodyne/what-is-melodyne
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Pitch and timing editor that separates notes inside polyphonic recordings.
+    license: Paid
+    entry_type: software
+    best_for: Pitch and timing repair
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Pitch Editing
+      - DNA
+    url_last_verified: '2026-12-02'
+    url_status: ok

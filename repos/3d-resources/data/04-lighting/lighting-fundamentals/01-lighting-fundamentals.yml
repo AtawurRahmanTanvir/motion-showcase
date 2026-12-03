@@ -1,0 +1,99 @@
+entries:
+  - name: 10 Tips for Better Lighting
+    url: https://helloluxx.com/tutorial/10-tips-for-better-lighting/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Helloluxx tutorial with 10 tips for improving lighting in 3D renders.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - 10 Tips
+      - helloluxx
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - lighting
+      skill:
+        - beginner
+      platform:
+        - web
+  - name: The Digital Revolution
+    url: https://www.youtube.com/@TheDigitalRevolutionTV
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel, formerly Motion Designers Community, with beginner Cinema 4D lighting tutorials.
+    entry_type: channel
+    license: Free
+    tags:
+      skill:
+        - beginner
+      workflow:
+        - lighting
+      platform:
+        - web
+      output:
+        - motion-graphics
+    readme_tags:
+      - Beginner
+      - C4D
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Get Better Lighting in C4D
+    url: https://www.youtube.com/@lukasthorup
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel of motion designer Lukas Thorup with Cinema 4D lighting tutorials and breakdowns.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - C4D
+      - Lighting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - lighting
+      skill:
+        - beginner
+      platform:
+        - web
+      output:
+        - motion-graphics
+  - name: School of Motion Lighting Blog
+    url: https://schoolofmotion.com/blog/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Shadows, volumetrics, HDRI, and area light techniques.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Techniques
+      - Blog
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - lighting
+      skill:
+        - beginner
+      platform:
+        - web
+      output:
+        - motion-graphics
+  - name: Creative Shrimp
+    url: https://www.creativeshrimp.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender CG art and lighting tutorials by Gleb Alexandrov and Aidy Burrows.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Blender
+      - Lighting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - lighting
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - blender

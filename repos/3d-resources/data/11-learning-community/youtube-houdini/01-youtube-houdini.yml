@@ -1,0 +1,238 @@
+entries:
+  - name: Entagma (YouTube)
+    url: https://www.youtube.com/channel/UCWu6SQmC6nAZ-reuj3lF2eQ
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Advanced design and mograph.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Advanced
+      - Mograph
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      tech:
+        - houdini
+      platform:
+        - web
+      skill:
+        - advanced
+  - name: John Kunz (YouTube)
+    url: https://www.youtube.com/@JohnKunz
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel by John Kunz with Houdini FX, VEX coding and Redshift rendering tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - FX
+      - Streams
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: NineBetween
+    url: https://www.youtube.com/@NineBetween
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Houdini beginner series (Houdini Isn't Scary).
+    entry_type: channel
+    license: Free
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      skill:
+        - beginner
+      platform:
+        - web
+    readme_tags:
+      - Beginner
+      - Approachable
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Tim van Helsdingen
+    url: https://www.youtube.com/@TimvanHelsdingen3D
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: FX and procedural tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - FX
+      - Procedural
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+        - procedural
+      platform:
+        - web
+  - name: Junichiro Horikawa
+    url: https://www.youtube.com/@JunichiroHorikawa
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Procedural and generative Houdini.
+    entry_type: channel
+    license: Free
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - motion-graphics
+      tech:
+        - houdini
+        - procedural
+      platform:
+        - web
+    readme_tags:
+      - Generative
+      - Procedural
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SideFX Official
+    url: https://www.youtube.com/channel/UCegWLyW4CYzph4dYW-gYy0g
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: SideFX's official channel.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Official
+      - SideFX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Christopher Rutledge
+    url: https://www.youtube.com/@chr1st0pher
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Houdini Nerd community creator.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Community
+      - FX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Mark Fancher
+    url: https://www.youtube.com/@MarkFancherFX
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel by Mark Fancher with Houdini FX breakdowns and tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - FX
+      - Breakdowns
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Simon Fiedler
+    url: https://vimeo.com/simonfiedler
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Mograph and Houdini on Vimeo.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Mograph
+      - Vimeo
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Asis FX
+    url: https://www.youtube.com/@AxisDesignerGFX
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel by AxisFX with 3D motion graphics and FX tutorials.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - FX
+      - Tutorials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web
+  - name: Parker Coleman
+    url: https://www.youtube.com/@parkercoleman8078
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Houdini tutorial channel. Procedural workflows, sim setups, tools.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Procedural
+      - Sim
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - simulation
+      output:
+        - film-vfx
+      tech:
+        - houdini
+        - procedural
+      platform:
+        - web
+  - name: Auto Cache Out Tool
+    url: https://www.youtube.com/@ron4431
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Houdini tool for managing caches and .hip files. Lays down the caching nodes and auto-creates render output directories.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Caching
+      - Tools
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web

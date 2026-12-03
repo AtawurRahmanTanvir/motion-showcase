@@ -1,0 +1,245 @@
+entries:
+  - name: MaterialX Library
+    url: https://matlib.gpuopen.com/main/materials/all
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: AMD's free MaterialX-based material library. Download materials or upload your own.
+    entry_type: asset-source
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: Texture.Ninja
+    url: https://texture.ninja/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Public domain photographic textures, reference images, and cutouts. (CC0)
+    entry_type: asset-source
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - cc0
+  - name: Texture Fun
+    url: https://texturefun.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free PBR sets of architectural materials, including tile textures.
+    entry_type: asset-source
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Domain now redirects to an unrelated spam/gambling site (checked 2026-10-05). Do not restore without a new official URL.
+    deprecated: true
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - archviz
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: Arroway Textures
+    url: https://www.arroway-textures.ch/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Digital textures for 3D rendering and real-time use.
+    entry_type: asset-source
+    license: Freemium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: Texturify
+    url: https://texturify.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free high-resolution CG textures for personal and commercial use.
+    license: Free
+    entry_type: asset-source
+    readme_tags:
+      - Free
+      - Varied
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      tech:
+        - pbr
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: The Blendersauce Vault Materials
+    url: https://blendersauce.com/the-blendersauce-vault-2/the-material-vault-categories/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free material vault covering bricks, concrete, fabric, metal, nature, plaster, stone, tiles, and wood.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: Physically Based
+    url: https://physicallybased.info/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Reference database of real-world PBR values for materials, lights, and cameras.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - PBR Values
+      - Reference
+    tags:
+      workflow:
+        - material-authoring
+        - look-dev
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 3DTexel
+    url: https://3dtexel.com/free-library/
+    added_at: '2026-09-29T10:09:19.000Z'
+    description: 1,600+ handmade CC0 assets, incl. 1,000+ seamless PBR materials, HDRIs, decals, IES profiles and 3D models. Free account required to download.
+    license: Free
+    entry_type: asset-source
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - cc0
+        - pbr
+    readme_tags:
+      - CC0
+      - 1000+ Materials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: PolyScan
+    url: https://polyscann.com/
+    description: Small CC0 library of tileable 4K and 8K PBR textures, decals and 3D models for archviz and games, with a Blender add-on.
+    license: Free
+    entry_type: asset-source
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - archviz
+        - games
+      platform:
+        - web
+      tech:
+        - pbr
+        - cc0
+    readme_tags:
+      - CC0
+      - PBR
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.327Z'
+  - name: FreeStylized
+    url: https://freestylized.com/
+    description: Free library of stylized PBR textures with Substance Designer source files, plus alphas, skyboxes and stylized 3D models.
+    license: Free
+    entry_type: asset-source
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - pbr
+    readme_tags:
+      - Stylized
+      - Substance
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.329Z'
+  - name: SketchUp Texture Club
+    url: https://www.sketchuptextureclub.com/
+    description: Archviz library of free tileable textures, 3D models and material packs, with an optional supporter membership.
+    license: Freemium
+    entry_type: asset-source
+    tags:
+      workflow:
+        - texturing
+      output:
+        - archviz
+      platform:
+        - web
+    readme_tags:
+      - Tileable Textures
+      - Archviz
+    dual_listed_in:
+      - assets-libraries/model-libraries-arch-furniture
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.604Z'
+  - name: CC0 Materials
+    url: https://cc0materials.com/
+    description: CC0 library of tileable PBR materials up to 4K with OpenGL and DirectX normals, displacement and AO maps, previewed on a 3D sphere.
+    license: Free
+    entry_type: asset-source
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+        - cc0
+    readme_tags:
+      - CC0
+      - PBR
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-18T00:00:00.000Z'

@@ -1,3 +1,0 @@
-yarn pretty-quick --staged
-yarn eslint:ci
-yarn typecheck

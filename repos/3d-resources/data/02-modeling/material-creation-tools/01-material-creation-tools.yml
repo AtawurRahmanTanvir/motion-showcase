@@ -1,0 +1,354 @@
+entries:
+  - name: SmartNormal 2.0
+    url: https://www.smart-page.net/smartnormal/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Normal map generation from images.
+    license: Free
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - web
+    readme_tags:
+      - Normal Maps
+      - Browser
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Materia
+    url: https://github.com/Metric/Materia
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Open-source node-based alternative to Substance Designer, written in C#. Archived.
+    license: Open Source
+    entry_type: tool
+    deprecated: true
+    best_for: SD-alternative (archived)
+    tags:
+      output:
+        - generalist
+      workflow:
+        - material-authoring
+        - texturing
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - node-based
+        - procedural
+    readme_tags:
+      - Open Source
+      - Archived
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: TexGraph
+    url: https://galloscript.itch.io/texgraph
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Procedural texture creation by connecting nodes in a graph.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+      tech:
+        - procedural
+        - node-based
+  - name: Imogen
+    url: https://github.com/CedricGuillemet/Imogen
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: GPU Texture generator using dear imgui for UI.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - procedural
+        - node-based
+    stale: true
+    last_pushed: '2020-06-27'
+  - name: Texture Synthesis
+    url: https://github.com/EmbarkStudios/texture-synthesis
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Example-based texture synthesis written in Rust.
+    license: Open Source
+    entry_type: tool
+    deprecated: true
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - cli
+  - name: Agisoft De-Lighter
+    url: https://agisoft.freshdesk.com/support/solutions/articles/31000158376-agisoft-texture-de-lighter-general-workflow
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Standalone tool to remove baked shadows from model textures.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+  - name: Architextures - Create
+    url: https://architextures.org/create
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Web app for creating textures, bump maps, and CAD hatches.
+    license: Freemium
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - archviz
+      platform:
+        - web
+  - name: NVIDIA Texture Tools Exporter
+    url: https://developer.nvidia.com/texture-tools-exporter
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Creates compressed texture files from image sources via CUDA-accelerated compression.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gpu
+  - name: ShaderExpo
+    url: https://anuraghazra.dev/ShaderExpo/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Browser shader editor with inline error logs, autocompletion, and model/texture loading.
+    entry_type: tool
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - material-authoring
+        - creative-coding
+      platform:
+        - web
+  - name: Normal Map Bench
+    url: https://normalmapbench.com/
+    added_at: '2026-09-25T03:25:28.000Z'
+    description: Browser tool that turns a height texture into a tangent-space normal map with live relighting and OpenGL or DirectX output. Runs locally, no upload.
+    license: Free
+    entry_type: tool
+    best_for: Making a normal map from a height texture without uploading the source
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - web
+    readme_tags:
+      - Normal Maps
+      - Browser
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: NormalMap.io
+    url: https://normalmap.io/
+    description: Browser tool that turns a photo or texture into normal, height, roughness and AO maps, with a movable-light 3D preview and a tileable option.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+        - ai-generative
+    readme_tags:
+      - Normal Map
+      - PBR
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.516Z'
+  - name: NormalMap-Online
+    url: https://cpetry.github.io/NormalMap-Online/
+    description: GPU browser tool that creates normal, displacement, AO and specular maps from a height map, with all processing local.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+    readme_tags:
+      - Normal Map
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.556Z'
+  - name: Puck's Seamlessifier + Ripper
+    url: https://puszke.itch.io/pucks-texture-ripper
+    description: Desktop tool that rips textures out of photos with polygon selection, makes them tileable with several blending methods and packs them into atlases.
+    license: Paid
+    entry_type: software
+    pricing: $14.99
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Texture Ripping
+      - Tileable
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.615Z'
+  - name: Yoink!
+    url: https://realduende.itch.io/yoink
+    description: Desktop tool that rips textures from photos, correcting perspective even on curved surfaces, with custom palette quantization for stylized game textures.
+    license: Paid
+    entry_type: software
+    pricing: $9.99
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Texture Ripping
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.632Z'
+  - name: RGBA Texture Packer (ShareTextures)
+    url: https://www.sharetextures.com/tools/texture-packer.html
+    description: Browser tool that packs any grayscale maps (AO, roughness, metallic, opacity) into the R, G, B and A channels of one texture, detecting map types from filenames.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - pbr
+    readme_tags:
+      - Channel Packing
+      - ORM
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.643Z'
+  - name: Physics Scatter
+    url: https://giladbaruch3d.gitbook.io/physicsscatter
+    description: Substance 3D Designer node that drops your OBJ/FBX meshes into a Jolt rigid-body pile and bakes it into tileable height, normal, color and ID maps up to 8K.
+    pricing: From $39 one-time
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+      skill:
+        - intermediate
+      tech:
+        - physics
+        - pbr
+    readme_tags:
+      - Substance Designer
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.661Z'
+  - name: Mixture
+    url: https://github.com/alelievr/Mixture
+    description: Node-based tool built in Unity for generating textures in real time.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      output:
+        - games
+      tech:
+        - unity-plugin
+        - node-based
+        - procedural
+        - real-time
+    added_at: '2026-11-10T11:10:44.261Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

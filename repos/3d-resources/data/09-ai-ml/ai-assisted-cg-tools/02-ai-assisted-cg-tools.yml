@@ -1,0 +1,357 @@
+entries:
+  - name: EdenLive (VAST)
+    url: https://github.com/VAST-AI-Research/EdenLive
+    description: Open-source real-time generative renderer that turns rough visuals or any visual reference into detailed video at 24+ fps; 5B and 14B weights on Hugging Face.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - rendering
+        - look-dev
+      output:
+        - games
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+        - real-time
+        - gpu
+    readme_tags:
+      - Generative Rendering
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.396Z'
+  - name: LTX-2.5 Alpha Gen IC-LoRA
+    url: https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Alpha-Gen
+    description: IC-LoRA for LTX-2.5 that turns an RGB video into a frame-aligned grayscale alpha matte without green screen, masks or prompts; up to 1920x1088, 145 frames.
+    pricing: Free weights (LTX-2.x Community License; paid above $10M revenue)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - roto
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - linux
+        - win
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Video Matting
+      - IC-LoRA
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.401Z'
+  - name: MultiMatte (Feyn)
+    url: https://huggingface.co/feyninc/multimatte
+    description: Promptable matting model, a SAM 3 fine-tune that returns a soft alpha matte for any object named in text; trained with the open NoBg library.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - roto
+        - compositing
+      output:
+        - film-vfx
+        - product-viz
+      platform:
+        - linux
+        - win
+        - mac
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+    readme_tags:
+      - Matting
+      - Background Removal
+    dual_listed_in:
+      - ai-ml-for-cg/open-source-models-hf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.404Z'
+  - name: Slapshot
+    url: https://slapshot.ai/
+    description: Web VFX toolkit that uses AI for roto mattes, camera solves with point clouds, depth maps and motion vectors on footage up to 8K; also ships as Comfy nodes.
+    pricing: Free tier (2K, 100 frames); from $9/mo
+    license: Freemium
+    entry_type: service
+    tags:
+      workflow:
+        - roto
+        - match-move
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - web
+        - cloud
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - node-based
+    readme_tags:
+      - Roto
+      - Camera Tracking
+    dual_listed_in:
+      - ai-ml-for-cg/comfyui-ecosystem
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.414Z'
+  - name: SUPIR
+    url: https://github.com/Fanghua-Yu/SUPIR
+    description: SDXL-based image restoration and upscaling model that rebuilds photo-real detail on degraded images, guided by a multimodal captioner.
+    pricing: Free for non-commercial use; commercial license required
+    license: Free NC
+    entry_type: tool
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+        - illustration
+      platform:
+        - linux
+        - win
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Upscaling
+      - Restoration
+    year: 2024
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.441Z'
+  - name: UniRelight (NVIDIA)
+    url: https://github.com/nv-tlabs/UniRelight
+    description: Video relighting model built on Cosmos that jointly decomposes scene intrinsics and relights a clip with consistent shadows, reflections and transparency.
+    pricing: Free for non-commercial use (NVIDIA license)
+    license: Free NC
+    entry_type: tool
+    tags:
+      workflow:
+        - lighting
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Relighting
+      - Delighting
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.445Z'
+  - name: Relit-LiVE
+    url: https://github.com/zhuxing0/Relit-LiVE
+    description: SIGGRAPH 2026 video relighting model that generates a relit clip together with an aligned environment video, without needing camera poses.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - lighting
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Relighting
+      - SIGGRAPH 2026
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.446Z'
+  - name: GR3EN
+    url: https://github.com/xyxingx/gr3en
+    description: SIGGRAPH 2026 method that relights room-scale 3D reconstructions to new lighting by distilling a video relighting diffusion model into the scene.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - lighting
+      output:
+        - archviz
+        - xr
+      platform:
+        - linux
+        - web
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Relighting
+      - SIGGRAPH 2026
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.447Z'
+  - name: DESIGN:OS 3D Blender
+    url: https://github.com/jangtrinh/design-os-3d-blender
+    description: Free MCP server and agent skill that lets Claude Code, Codex or Cursor model, render and check parametric parts in Blender 5.2 LTS.
+    pricing: Free (PolyForm Shield 1.0.0, source-available)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+        - rendering
+      output:
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - mcp
+        - blender
+    readme_tags:
+      - MCP Server
+      - Agent Skill
+    added_at: '2026-11-09T15:21:04.000Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: blender-kiln
+    url: https://github.com/elithril/blender-kiln
+    description: Claude Code skill that drives Blender through an MCP server to model, clean up, texture, optimize, validate and export game, web or print assets from a description or photo.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.184Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Blender Agent Skills
+    url: https://github.com/EL4CTEO/blender-skills
+    description: Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor covering Blender modeling, UVs, PBR, baking, rigging, animation, export and QA.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+        - uv
+        - rigging
+        - animation
+      tech:
+        - ai-generative
+        - pbr
+    added_at: '2026-11-10T11:10:44.185Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Scenario for Blender
+    url: https://github.com/scenario-labs/blender-plugin
+    description: Blender 5.0+ extension from Scenario that generates AI images, video, 3D models and PBR materials in the viewport and includes a local MCP server for agents.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - ai-generative
+        - pbr
+    added_at: '2026-11-10T11:10:44.188Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: StudioTwin
+    url: https://www.studiotwin.ai/
+    description: AI generation toolkits inside Unreal Engine 5 for animation, 3D models, environments, materials and audio, also available as an MCP server and for Blender.
+    license: Freemium
+    entry_type: plugin
+    pricing: 100 free credits/month
+    tags:
+      workflow:
+        - animation
+        - modeling
+        - material-authoring
+      output:
+        - games
+      platform:
+        - cloud
+      tech:
+        - ai-generative
+        - unreal-plugin
+    added_at: '2026-11-10T11:10:44.342Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Higgsfield for After Effects
+    url: https://higgsfield.ai/plugins/after-effects
+    description: Higgsfield plugin panel that runs AI reframe, background removal, upscaling and video editing inside After Effects and Premiere Pro.
+    entry_type: plugin
+    tags:
+      workflow:
+        - compositing
+        - editing
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.504Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: genart-skill
+    url: https://github.com/camilleroux/genart-skill
+    description: 'Claude Code skill for generative art: deterministic, hash-seeded sketches prepared for on-chain release.'
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - illustration
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - procedural
+    added_at: '2026-11-10T11:10:44.587Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

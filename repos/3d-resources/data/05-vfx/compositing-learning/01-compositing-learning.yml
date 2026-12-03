@@ -1,0 +1,360 @@
+entries:
+  - name: NukePedia
+    url: https://www.nukepedia.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Canonical Nuke community library. Gizmos, scripts, tutorials, plugins.
+    license: Free
+    entry_type: community
+    best_for: Nuke gizmos and tools
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Gizmo Library
+      - Community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - software-reference/vfx-compositing-software
+  - name: Hugo's Desk (Hugo Guerra)
+    url: https://www.youtube.com/@hugosdesk
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Pro Nuke compositing tutorials and breakdowns from CG Supe Hugo Guerra.
+    license: Mixed
+    entry_type: channel
+    best_for: Pro Nuke compositing
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      platform:
+        - web
+    readme_tags:
+      - Nuke
+      - Pro Comp
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CompositingMentor
+    url: https://compositingmentor.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Tobias Wiesner's paid mentorship-style Nuke courses. Deep compositing focus.
+    license: Paid
+    entry_type: tutorial
+    best_for: Mentored Nuke training
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      platform:
+        - web
+    readme_tags:
+      - Mentorship
+      - Nuke
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Foundry Learn (Nuke)
+    url: https://learn.foundry.com/nuke
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Official Foundry training. Free tutorials plus certification tracks.
+    license: Free
+    entry_type: reference
+    best_for: Official Nuke learning
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - beginner
+      platform:
+        - web
+    readme_tags:
+      - Official
+      - Foundry
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Steve Wright Training
+    url: https://stevewright.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Steve Wright (author of the standard Nuke text) structured comp course series.
+    license: Paid
+    entry_type: tutorial
+    best_for: Structured comp fundamentals
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+    readme_tags:
+      - Comp Theory
+      - Pro
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: VFX Apprentice (Allan McKay)
+    url: https://allanmckay.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Paid VFX career courses. Nuke + Houdini overlap.
+    license: Paid
+    entry_type: tutorial
+    best_for: VFX career training
+    tags:
+      workflow:
+        - compositing
+        - fx
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+    readme_tags:
+      - Career Track
+      - Allan McKay
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 'Book: Digital Compositing for Film and Video (Steve Wright, 4th ed.)'
+    url: https://www.routledge.com/Digital-Compositing-for-Film-and-Video-Production-Workflows-and-Techniques/Wright/p/book/9781138240407
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Standard text on digital compositing. Math + practical workflow.
+    license: Paid
+    entry_type: book
+    best_for: Comp theory canon
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+    readme_tags:
+      - Canon
+      - Routledge
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 'Book: The Art and Science of Digital Compositing (Brinkmann, 2nd ed.)'
+    url: https://shop.elsevier.com/books/the-art-and-science-of-digital-compositing/brinkmann/978-0-12-370638-6
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Ron Brinkmann's theoretical canon for digital compositing.
+    license: Paid
+    entry_type: book
+    best_for: Compositing theory canon
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      platform:
+        - web
+    readme_tags:
+      - Canon
+      - Brinkmann
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 'Book: Compositing Visual Effects (Lee Lanier)'
+    url: https://www.routledge.com/Compositing-Visual-Effects-in-After-Effects/Lanier/p/book/9780367403027
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Lee Lanier. Applied, project-based comp instruction.
+    license: Paid
+    entry_type: book
+    best_for: Applied comp instruction
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - beginner
+      platform:
+        - web
+    readme_tags:
+      - Applied
+      - Routledge
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Befores & Afters
+    url: https://beforesandafters.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Ian Failes. Shot breakdowns and artist Q&As across VFX features.
+    entry_type: channel
+    best_for: VFX shot breakdowns
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Ian Failes
+      - Breakdowns
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - learning-community-industry/inspiration-showcase
+  - name: The Art of VFX
+    url: https://www.artofvfx.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: VFX supervisor interviews per film.
+    entry_type: channel
+    best_for: VFX supervisor interviews
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Interviews
+      - Per-film
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 8-bit to Half Float CopyCat (Moving Image Arts)
+    url: https://movingimagearts.com/8-bit-to-half-float-copycat/
+    added_at: '2026-06-03T07:24:09.000Z'
+    description: Free Nuke CopyCat ML model plus tutorial. Recovers clamped highlights and reduces 8-bit color banding. Downloadable .cat file.
+    license: Free
+    entry_type: tutorial
+    best_for: ML highlight recovery in Nuke
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Nuke
+      - CopyCat
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Compositing Academy
+    url: https://www.compositingacademy.com/
+    added_at: '2026-06-03T15:01:11.000Z'
+    description: Paid Nuke compositing courses and career training from working VFX compositors.
+    license: Paid
+    entry_type: tutorial
+    best_for: Nuke compositing courses
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+    readme_tags:
+      - Nuke
+      - Courses
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cinefex (archive)
+    url: https://www.cinefex.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Legacy VFX-making journal archives.
+    entry_type: channel
+    best_for: VFX-making history
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Archive
+      - Print Canon
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+  - name: VFX Voice
+    url: https://www.vfxvoice.com/
+    description: Visual Effects Society magazine covering VFX in film, TV, games and commercials; quarterly issues plus web-only articles.
+    license: Freemium
+    entry_type: reference
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Magazine
+      - VES
+    dual_listed_in:
+      - learning-community-industry/communities-forums
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.548Z'
+  - name: VES On-Set VFX Data Collection and Usage Guide
+    url: https://ves-on-set-data.org/
+    description: 'Visual Effects Society guide to on-set VFX data: capture methods for each data set, who uses it, directory structure and reference docs; free PDF and web version.'
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      workflow:
+        - match-move
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+    readme_tags:
+      - On-Set Data
+      - VES
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.898Z'
+  - name: Fixed in Post
+    url: https://www.fixedinpost.com/
+    description: On-demand VFX and compositing lessons for film and TV, focused on Fusion, with downloadable project assets and free Fusion macros.
+    entry_type: tutorial
+    tags:
+      workflow:
+        - compositing
+        - roto
+      output:
+        - film-vfx
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Fusion
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.904Z'
+  - name: Digital Production
+    url: https://digitalproduction.com/
+    description: VFX, post and animation trade magazine (English and German) with daily news on compositing plugins, Resolve/Fusion tools, Nuke releases and production breakdowns.
+    pricing: Free online
+    license: Free
+    entry_type: reference
+    tags:
+      workflow:
+        - compositing
+        - editing
+      output:
+        - film-vfx
+        - motion-graphics
+    readme_tags:
+      - VFX News
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.909Z'

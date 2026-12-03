@@ -1,0 +1,993 @@
+entries:
+  - name: Neural Radiance Flow for 4D View Synthesis and Video Processing
+    url: https://yilundu.github.io/nerflow/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Du et al., ICCV 2021. Learns a 4D radiance and flow field for view synthesis and video processing such as denoising and super-resolution.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2020
+  - name: 'NeRF-SOS: Any-view Self-supervised Object Segmentation on Complex Real-world Scenes'
+    url: https://zhiwenfan.github.io/NeRF-SOS/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Fan et al., ICLR 2023. Self-supervised object segmentation that works from any view of complex real-world scenes using NeRF.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+    year: 2023
+  - name: Learning Compositional Radiance Fields of Dynamic Human Heads
+    url: https://ziyanw1.github.io/hybrid_nerf/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Wang et al., CVPR 2021. Hybrid voxel and MLP radiance field for rendering dynamic human heads with fine detail.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - face-capture
+        - rendering
+    year: 2020
+  - name: 'ENeRF: Efficient Neural Radiance Fields for Interactive Free-viewpoint Video'
+    url: https://zju3dv.github.io/enerf/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Lin et al., SIGGRAPH Asia 2022. Generalizable NeRF using cascaded cost volumes for interactive free-viewpoint video of dynamic scenes.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2022
+  - name: Animatable Neural Radiance Fields for Modeling Dynamic Human Bodies
+    url: https://zju3dv.github.io/animatable_nerf/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Peng et al., ICCV 2021. Builds animatable NeRF human models from multi-view video using skeleton-driven deformation fields.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+        - animation
+    year: 2021
+  - name: 'Rodin: A Generative Model for Sculpting 3D Digital Avatars Using Diffusion'
+    url: https://3d-avatar-diffusion.microsoft.com/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Wang et al., CVPR 2023. Diffusion model that generates 3D digital avatars as neural radiance fields, including from text or a photo.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - modeling
+    year: 2023
+  - name: PlenOctrees for Real-time Rendering of Neural Radiance Fields
+    url: https://alexyu.net/plenoctrees/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Yu et al., ICCV 2021. Bakes NeRFs into octrees of spherical harmonics for real-time rendering.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2021
+  - name: 'BundleSDF: Neural 6-DoF Tracking and 3D Reconstruction of Unknown Objects'
+    url: https://bundlesdf.github.io/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Wen et al., CVPR 2023. Jointly tracks the 6-DoF pose of an unknown object and reconstructs its 3D shape from RGB-D video.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - modeling
+    year: 2023
+  - name: Learning Neural Transmittance for Efficient Rendering of Reflectance Fields
+    url: https://cseweb.ucsd.edu/~viscomp/projects/NeuralTransmittance/index.html
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Mohammad Shafiei et al., BMVC 2021.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+        - lighting
+    year: 2021
+  - name: 'DyLiN: Making Light Field Networks Dynamic'
+    url: https://dylin2023.github.io/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Yu et al., CVPR 2023. Extends light field networks to dynamic scenes for fast rendering of deforming content.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2023
+  - name: 'DynIBaR: Neural Dynamic Image-Based Rendering'
+    url: https://dynibar.github.io/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Li et al., CVPR 2023. Image-based rendering method for novel view synthesis from long monocular videos of dynamic scenes.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2023
+  - name: UV Volumes for Real-time Rendering of Editable Free-view Human Performance
+    url: https://fanegg.github.io/UV-Volumes/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Chen et al., CVPR 2023. Encodes human performances in UV volumes so free-view video renders in real time and can be retextured.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2023
+  - name: 'IBRNet: Learning Multi-View Image-Based Rendering'
+    url: https://ibrnet.github.io/static/paper.pdf
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Wang et al., CVPR 2021. Learns to blend nearby source views for image-based rendering that generalizes to unseen scenes.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2021
+  - name: 'TiNeuVox: Fast Dynamic Radiance Fields with Time-Aware Neural Voxels'
+    url: https://jaminfong.cn/tineuvox/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Fang et al., SIGGRAPH Asia 2022. Time-aware voxel features that train dynamic radiance fields in minutes.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2022
+  - name: Neural Rays for Occlusion-aware Image-based Rendering
+    url: https://liuyuan-pal.github.io/NeuRay/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Liu et al., CVPR 2022. Image-based rendering that predicts visibility per ray to handle occlusions when synthesizing novel views.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2021
+  - name: Neural 3D Video Synthesis from Multi-view Video
+    url: https://neural-3d-video.github.io/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Li et al., CVPR 2022. Dynamic NeRF conditioned on latent codes that renders novel views of multi-view video.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2022
+  - name: 'Ponder: Point Cloud Pre-training via Neural Rendering'
+    url: https://openaccess.thecvf.com/content/ICCV2023/html/Huang_Ponder_Point_Cloud_Pre-training_via_Neural_Rendering_ICCV_2023_paper.html
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Huang et al., ICCV 2023. Pre-trains point cloud encoders by rendering color and depth images through differentiable neural rendering.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+    year: 2023
+  - name: 'Contrastive Lift: 3D Object Instance Segmentation by Slow-Fast Contrastive Fusion'
+    url: https://www.robots.ox.ac.uk/~vgg/research/contrastive-lift/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Bhalgat et al., NeurIPS 2023 (**Spotlight**)
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+    year: 2023
+  - name: Generative Occupancy Fields for 3D Surface-Aware Image Synthesis
+    url: https://sheldontsui.github.io/projects/GOF
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Xu et al., NeurIPS 2021. Combines occupancy and radiance fields in a 3D-aware GAN for more accurate surfaces.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2021
+  - name: 'PVA: Pixel-aligned Volumetric Avatars'
+    url: https://volumetric-avatars.github.io/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Raj et al., CVPR 2021. Builds volumetric head avatars from a few input views using pixel-aligned features.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - face-capture
+    year: 2021
+  - name: A Shading-Guided Generative Implicit Model for Shape-Accurate 3D-Aware Image Synthesis
+    url: https://xingangpan.github.io/projects/ShadeGAN.html
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: 'Pan et al., NeurIPS 2021. ShadeGAN: 3D-aware GAN with explicit lighting and shading for more accurate generated shapes.'
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2021
+  - name: 'Neural Body: Implicit Neural Representations with Structured Latent Codes for Novel View Synthesis of Dynamic Humans'
+    url: https://zju3dv.github.io/neuralbody/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Peng et al., CVPR 2021. Anchors latent codes to a deformable body mesh to render dynamic humans from sparse multi-view video.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - gaussian-splatting
+        - nerf
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - rendering
+    year: 2021
+  - name: Rendering Synthetic Objects into Real Scenes (Debevec, 1998)
+    url: https://www.pauldebevec.com/Research/IBL/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: SIGGRAPH 1998 paper founding image-based lighting.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - lighting
+        - rendering
+    year: 1998
+  - name: Recovering HDR Radiance Maps (Debevec & Malik, 1997)
+    url: https://www.pauldebevec.com/Research/HDR/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: SIGGRAPH 1997 paper. Original HDR-from-bracketed-exposures recovery method.
+    entry_type: paper
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - paper
+      platform:
+        - web
+      skill:
+        - advanced
+      workflow:
+        - lighting
+    year: 1997
+  - name: 'See-through: Single-image Layer Decomposition for Anime Characters'
+    url: https://arxiv.org/abs/2602.03749
+    description: SIGGRAPH 2026 paper with code that splits one anime illustration into inpainted, semantically separate layers with drawing order, ready for 2.5D rigging.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - illustration
+        - motion-graphics
+      skill:
+        - advanced
+      tech:
+        - paper
+        - ai-generative
+    readme_tags:
+      - SIGGRAPH 2026
+      - Code
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.830Z'
+  - name: 'InfiniteDiffusion: Open-World Terrain Generation'
+    url: https://xandergos.github.io/terrain-diffusion/
+    description: 'SIGGRAPH 2026 paper with code: training-free diffusion sampling that generates infinite, seed-consistent terrain with the realism of a diffusion model and the extent of procedural noise.'
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - paper
+        - ai-generative
+        - procedural
+    readme_tags:
+      - SIGGRAPH 2026
+      - Terrain
+    dual_listed_in:
+      - game-development/game-dev-ai-procedural
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.831Z'
+  - name: 'AniGen: Unified S³ Fields for Animatable 3D Asset Generation'
+    url: https://yihua7.github.io/AniGen_web/
+    description: SIGGRAPH 2026 paper from VAST with code that generates animation-ready 3D assets, with skeleton and skinning, from a single image.
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+        - rigging
+        - skinning
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - paper
+        - ai-generative
+    readme_tags:
+      - SIGGRAPH 2026
+      - Image-to-3D
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.832Z'
+  - name: Gaussian Point Splatting
+    url: https://jorisar.nl/gaussian_point_splatting/
+    description: SIGGRAPH 2026 paper with code that renders hundreds of millions of Gaussians in real time by splatting stochastic points without sorting.
+    pricing: Free (BSD-3-Clause)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - gaussian-splatting
+        - real-time
+    readme_tags:
+      - SIGGRAPH 2026
+      - 3DGS
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.833Z'
+  - name: 'SegviGen: Repurposing 3D Generative Model for Part Segmentation'
+    url: https://fenghora.github.io/SegviGen-Page/
+    description: SIGGRAPH 2026 journal paper with code that reuses a TRELLIS-style 3D generative model to segment meshes into parts.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - ai-generative
+    readme_tags:
+      - SIGGRAPH 2026
+      - Part Segmentation
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.834Z'
+  - name: 'SIMART: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM'
+    url: https://simart-mllm.github.io/
+    description: SIGGRAPH 2026 paper from ByteDance Seed with code that uses a multimodal LLM to turn a single static mesh into an articulated, simulation-ready asset.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - rigging
+        - simulation
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - paper
+        - ai-generative
+        - physics
+    readme_tags:
+      - SIGGRAPH 2026
+      - Articulation
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.835Z'
+  - name: 'MeshFlow: Mesh Generation with Equivariant Flow Matching'
+    url: https://qiisun.github.io/MeshFlow/
+    description: SIGGRAPH 2026 paper with PyTorch code that generates triangle meshes directly as triangle soups with equivariant flow matching, skipping autoregressive token sequences.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - ai-generative
+    readme_tags:
+      - SIGGRAPH 2026
+      - Mesh Generation
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.836Z'
+  - name: 'A LoD of Gaussians: Out-of-Core Training and Rendering for Ultra-Large Scenes'
+    url: https://felixwindisch.github.io/ALoDOfGaussians/
+    description: SIGGRAPH 2026 paper with code that trains and renders city-scale Gaussian splat scenes without chunking by streaming a level-of-detail hierarchy from external memory.
+    entry_type: paper
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - paper
+        - gaussian-splatting
+    readme_tags:
+      - SIGGRAPH 2026
+      - LOD
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.837Z'
+  - name: Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification
+    url: https://vcai.mpi-inf.mpg.de/projects/SAD-GS/
+    description: SIGGRAPH 2026 paper from MPI Informatics with code that uses multiscale image structure to guide anisotropic densification, so 3DGS training converges faster.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - gaussian-splatting
+    readme_tags:
+      - SIGGRAPH 2026
+      - 3DGS
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.838Z'
+  - name: Dual Contouring of Signed Distance Data
+    url: https://gatc.cs.columbia.edu/projects/dual-contouring-of-signed-distance-data.html
+    description: SIGGRAPH 2026 paper with code that extracts polygon meshes with sharp features from sampled SDF grids alone, no gradients or training needed.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+        - retopo
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+    readme_tags:
+      - SIGGRAPH 2026
+      - SDF
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.839Z'
+  - name: 'ReSTCV: Spatio-Temporal Control Variates with ReSTIR for Real-Time Rendering'
+    url: https://hercier.github.io/restcv/
+    description: SIGGRAPH 2026 paper with code that combines ReSTIR sample reuse with spatio-temporal control variates to cut noise and color flicker in real-time path tracing.
+    pricing: Free (BSD-3-Clause)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - rendering
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - paper
+        - path-tracing
+        - real-time
+    readme_tags:
+      - SIGGRAPH 2026
+      - ReSTIR
+    dual_listed_in:
+      - lighting-rendering-shaders/rendering-shader-theory
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.840Z'
+  - name: 'The Antipodal Method: Fast 3D Generalized Winding Numbers'
+    url: https://cedricmartens.com/publications/antipodal_wn
+    description: SIGGRAPH 2026 paper with code for computing generalized winding numbers on meshes and parametric surfaces, up to 22x faster than precise CPU methods.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - gpu
+    readme_tags:
+      - SIGGRAPH 2026
+      - Geometry
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.841Z'
+  - name: Locality-Aware Automatic Differentiation on the GPU for Mesh-Based Computations
+    url: https://arxiv.org/abs/2509.00406
+    description: 'SIGGRAPH 2026 paper whose code ships in RXMesh: GPU autodiff for triangle-mesh energies that builds sparse Jacobians and Hessians in registers and shared memory.'
+    pricing: Free (BSD-2-Clause)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - simulation
+        - modeling
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - gpu
+    readme_tags:
+      - SIGGRAPH 2026
+      - RXMesh
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.842Z'
+  - name: Gaussian Light Transport
+    url: https://patrick-attimont.com/projects/gaussian-light-transport/
+    description: SIGGRAPH Asia 2026 paper with code that fits global illumination as a mixture of 13D Gaussians, training in minutes and rendering in milliseconds from any view.
+    pricing: Free (BSD-3-Clause)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - lighting
+        - rendering
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - real-time
+    readme_tags:
+      - SIGGRAPH Asia 2026
+      - Global Illumination
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.843Z'
+  - name: 'MLP Splatting: Object-Centric Neural Fields'
+    url: https://www.shinjeongkim.com/mlp-splatting/
+    description: ECCV 2026 paper from Imperial College London with code that represents scenes with a small set of object-centric MLP primitives instead of Gaussians, for view synthesis and decomposition.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - nerf
+        - gaussian-splatting
+    readme_tags:
+      - ECCV 2026
+      - Neural Fields
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.844Z'
+  - name: 'SwitchSplat: Learning Discrete Object States from Casually Captured Scenes'
+    url: https://arxiv.org/abs/2610.24812
+    description: Paper with code that learns switchable object states (doors open or shut, moved objects) from casual captures, so splat scenes can be recombined into new configurations.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+      output:
+        - xr
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - gaussian-splatting
+    readme_tags:
+      - 3DGS
+      - Code
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.845Z'
+  - name: 'SplatLab: Autonomous Scientific Discovery for 3DGS Research'
+    url: https://seemandharjain.com/splatlab/
+    description: NeurIPS 2026 paper with code for an agent system that reproduces 3DGS baselines, trains new variants on GPUs and drafts papers with every number tied to a logged run.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - gaussian-splatting
+    readme_tags:
+      - NeurIPS 2026
+      - Agents
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.846Z'
+  - name: 'InfiniSplat: Implicit Gaussian Decoding for Large-Baseline Monocular View Synthesis'
+    url: https://arxiv.org/abs/2608.02437
+    description: 'Paper from ZJU 3DV with code: feed-forward model that builds a renderable Gaussian splat scene from one image and holds structure under large camera moves.'
+    entry_type: paper
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - advanced
+      tech:
+        - paper
+        - gaussian-splatting
+        - ai-generative
+    readme_tags:
+      - Image-to-3DGS
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.847Z'
+  - name: 'Heat Kernel Textures: the Geodesic Gaussians That Do Not Splat'
+    url: https://circle-group.github.io/research/HeatKernelTextures
+    description: 'ECCV 2026 best paper with code: UV-free mesh textures built from anisotropic heat kernels on the surface, removing seams and wasted UV space and fitting into a PBR renderer.'
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: paper
+    tags:
+      workflow:
+        - texturing
+        - uv
+      output:
+        - generalist
+        - games
+      skill:
+        - advanced
+      tech:
+        - paper
+        - pbr
+    readme_tags:
+      - ECCV 2026
+      - UV-Free
+    year: 2026
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.870Z'
+  - name: 'RigMo: Unifying Rig and Motion Learning for Generative Animation'
+    url: https://github.com/haoz19/RigMo
+    description: CVPR 2026 paper with training code that learns Gaussian-bone rigs and motion jointly from raw deforming mesh sequences, no ground-truth skeletons needed.
+    pricing: Free (CC BY-NC 4.0)
+    license: Free NC
+    entry_type: paper
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - paper
+        - ai-generative
+    readme_tags:
+      - Auto-Rigging
+      - CVPR 2026
+    dual_listed_in:
+      - animation-rigging/ai-motion-capture
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.920Z'
+  - name: 'Advances in Neural 3D Mesh Texturing: A Survey'
+    url: https://arxiv.org/abs/2606.00137
+    description: 2026 Eurographics STAR survey (Computer Graphics Forum) of neural methods for texturing polygonal meshes.
+    entry_type: paper
+    tags:
+      workflow:
+        - texturing
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.112Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 'Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models'
+    url: https://arxiv.org/abs/2607.01222
+    description: ECCV 2026. Uses video generative models to produce 3D assets that reproduce intricate textures from reference images.
+    entry_type: paper
+    tags:
+      workflow:
+        - texturing
+        - modeling
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.123Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Multi-view Consistent 3D Gaussian Head Avatars 'without' Multi-view Generation
+    url: https://arxiv.org/abs/2605.25220
+    description: CVPR 2026. MVCHead learns 3D Gaussian head avatar generation from single 2D images, with no multi-view data or 3D supervision.
+    entry_type: paper
+    tags:
+      output:
+        - xr
+      skill:
+        - advanced
+      tech:
+        - gaussian-splatting
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.128Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

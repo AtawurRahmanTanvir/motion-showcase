@@ -1,0 +1,172 @@
+entries:
+  - name: PFTrack
+    url: https://www.pftrack.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Professional matchmoving, object tracking, mesh generation.
+    license: Paid
+    entry_type: software
+    best_for: Pro matchmove
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - match-move
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Matchmove
+      - Pro
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/matchmoving-tracking
+    pricing: Solo £899 outright or £35/wk rent-to-own; free demo mode
+  - name: SynthEyes
+    url: https://borisfx.com/products/syntheyes/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Camera tracking with lens distortion solving.
+    license: Paid
+    entry_type: software
+    best_for: Camera tracking + distortion
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Lens Distortion
+      - Pro
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/matchmoving-tracking
+  - name: 3DEqualizer
+    url: https://www.3dequalizer.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: High-end matchmoving (major VFX studios).
+    license: Paid
+    entry_type: software
+    best_for: High-end matchmove
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - High-End
+      - Studio Standard
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/matchmoving-tracking
+  - name: fSpy
+    url: https://fspy.io/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free, open-source single-image camera matching → Blender.
+    license: Open Source
+    entry_type: software
+    best_for: Free single-image cam match
+    tags:
+      tech:
+        - blender-addon
+        - opensource-alt
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Free
+      - Blender Bridge
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/matchmoving-tracking
+  - name: GeoTracker (KeenTools)
+    url: https://keentools.io/products/geotracker-for-blender
+    description: Geometry-based object and camera tracking with texture projection, for Blender, Nuke, After Effects and Houdini.
+    pricing: From $15.99/mo
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - match-move
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.434Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Subscription
+      - Blender
+    best_for: Object and camera tracking
+    pricing_last_verified: '2026-10-05'
+  - name: Omniscient
+    url: https://omniscient-app.com/
+    description: iPhone app that records camera tracks and LiDAR scans on set and doubles as a virtual camera; exports ABC, USD and FBX with plugins for Blender, Cinema 4D, Unreal and Unity.
+    pricing: Free tier (HD); paid plans for 4K
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - match-move
+        - previs
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - ios
+      tech:
+        - usd
+    readme_tags:
+      - Camera Tracking
+      - LiDAR
+    dual_listed_in:
+      - tools-pipeline-utilities/matchmoving-tracking
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.887Z'
+  - name: GeoTracker for Houdini (KeenTools)
+    url: https://keentools.io/products/geotracker-for-houdini
+    description: 'Houdini SOP plugin for geometry-based object and camera tracking: fits 3D models or LiDAR scans to footage, works in OBJ and Solaris, outputs colliders for FX.'
+    pricing: Freelancer $19.99/mo; Studio $699/yr; 15-day trial
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - match-move
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - subscription
+    readme_tags:
+      - Object Tracking
+      - Houdini
+    dual_listed_in:
+      - tools-pipeline-utilities/matchmoving-tracking
+      - modeling-sculpting-texturing/houdini-plugins-tools
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.921Z'

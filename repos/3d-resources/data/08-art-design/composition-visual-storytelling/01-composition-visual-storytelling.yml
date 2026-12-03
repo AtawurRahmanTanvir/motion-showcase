@@ -1,0 +1,181 @@
+entries:
+  - name: Can't Unsee
+    url: https://cantunsee.space/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Interactive game training visual alignment and spacing precision.
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - Interactive
+      - Visual Training
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Laws of UX
+    url: https://lawsofux.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Gestalt principles, visual perception laws (directly applicable to 3D composition).
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Gestalt
+      - Perception
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Handprint Color & Composition
+    url: https://www.handprint.com/HP/WCL/color18a.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Deepest free color theory resource online. Covers perception and harmony.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Deep Color Theory
+      - Perception
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+        - reference
+      platform:
+        - web
+      skill:
+        - advanced
+  - name: PhotoPills Golden Ratio Guide
+    url: https://www.photopills.com/articles/golden-ratio-photography-composition-guide
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Golden ratio, spirals, triangles with overlay diagrams.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Golden Ratio
+      - Overlays
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Neil Blevins Art Lessons
+    url: http://www.neilblevins.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Composition types, tangents, visual hierarchy by a Pixar artist.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Pixar Artist
+      - Composition
+    tags:
+      workflow:
+        - concept
+        - reference
+      platform:
+        - web
+      skill:
+        - intermediate
+    dual_listed_in:
+      - learning-community-industry/inspiration-showcase
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Composition (Arthur Wesley Dow)
+    url: https://www.gutenberg.org/ebooks/45410
+    description: Public-domain book of exercises in line, notan (dark-light) and color that shaped design teaching; free ebook on Project Gutenberg.
+    pricing: Free
+    license: Free
+    entry_type: book
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Public Domain
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.509Z'
+  - name: Pictorial Composition (Henry Rankin Poore)
+    url: https://www.gutenberg.org/ebooks/26638
+    description: Public-domain guide to picture composition and the critical judgment of paintings; free ebook on Project Gutenberg.
+    pricing: Free
+    license: Free
+    entry_type: book
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Public Domain
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.510Z'
+  - name: Pixar in a Box
+    url: https://www.khanacademy.org/computing/pixar
+    description: Free Pixar and Khan Academy lessons showing how math, science and the arts are used in Pixar's filmmaking.
+    pricing: Free
+    license: Free
+    entry_type: tutorial
+    tags:
+      workflow:
+        - storyboard
+        - animation
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Storytelling
+    dual_listed_in:
+      - art-design-visual-storytelling/animation-principles
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.511Z'
+  - name: Nerdwriter1
+    url: https://www.youtube.com/@NerdWriter1
+    description: Video essay series on art and culture, often analysing how films and paintings build meaning visually.
+    pricing: Free
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - beginner
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.512Z'

@@ -1,0 +1,87 @@
+entries:
+  - name: Lockdown
+    url: https://aescripts.com/lockdown/
+    added_at: '2026-05-21T18:46:37.000Z'
+    description: After Effects plugin for tracking warped, deforming surfaces (faces, fabric, skin). Mesh-based.
+    license: Paid
+    entry_type: plugin
+    best_for: Warped surface track
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - match-move
+        - compositing
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - AE Plugin
+      - Mesh Track
+  - name: Primatte Studio
+    url: https://borisfx.com/products/continuum/features/primatte-studio/
+    added_at: '2026-05-21T18:46:37.000Z'
+    description: Primatte keyer in standalone form. Long-time pro chroma key tech, now under Boris FX.
+    license: Paid
+    entry_type: software
+    best_for: Chroma key
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - compositing
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Keyer
+      - Chroma Key
+  - name: VFX Camera Database
+    url: https://vfxcamdb.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Reference database of camera sensor sizes, formats, and specs for matchmoving and lens setup.
+    license: Free
+    entry_type: reference
+    best_for: Camera sensor specs
+    dual_listed_in:
+      - tools-pipeline-utilities/misc-3d-utilities
+    tags:
+      workflow:
+        - match-move
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Camera Specs
+      - Reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: F Spy Maya
+    url: https://github.com/Nathanieljla/fSpy-Maya
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Unofficial fSpy Maya importer (one of several).
+    license: Open Source
+    entry_type: tool
+    best_for: fSpy → Maya import
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - match-move
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - maya-plugin
+        - opensource-alt
+    readme_tags:
+      - Free
+      - Maya Bridge
+    url_last_verified: '2026-12-02'
+    url_status: ok

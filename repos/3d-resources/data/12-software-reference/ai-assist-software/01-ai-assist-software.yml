@@ -1,0 +1,390 @@
+entries:
+  - name: Autodesk Flow Studio (Wonder Dynamics)
+    url: https://www.autodesk.com/products/flow-studio/overview
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: AI VFX, auto CG characters in live footage, USD export.
+    license: Paid
+    entry_type: software
+    best_for: AI CG characters in live plates
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      tech:
+        - ai-generative
+        - usd
+      platform:
+        - web
+    readme_tags:
+      - Auto CG Chars
+      - USD Export
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+  - name: Topaz Photo AI / Video AI
+    url: https://www.topazlabs.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Upscaling, denoising, and sharpening. Topaz Bloom adds unlimited creative upscaling.
+    license: Paid
+    entry_type: software
+    best_for: Upscale/denoise
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Upscale
+      - Denoise
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+  - name: Magnific AI
+    url: https://magnific.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Creative upscaler that adds detail. Folded into Freepik plans Apr 2026.
+    license: Paid
+    entry_type: software
+    best_for: Creative AI upscaling
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Creative Upscale
+      - Freepik
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+  - name: Blockade Labs Skybox AI
+    url: https://www.blockadelabs.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: AI-generated 360° skyboxes/HDRIs from text.
+    license: Freemium
+    entry_type: software
+    best_for: AI skyboxes/HDRIs
+    tags:
+      workflow:
+        - lighting
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - AI Skybox
+      - 360°
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+  - name: Unity Muse
+    url: https://unity.com/products/muse
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Unity in-editor AI for texture, sprite, and animation generation.
+    license: Paid
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Unity Muse retired; page redirects to Unity AI.
+    deprecated: true
+    tags:
+      tech:
+        - ai-generative
+        - unity-plugin
+    readme_tags:
+      - Unity AI Suite
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+  - name: Rosebud AI
+    url: https://rosebud.ai
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Prompt-to-game builder for playable 2D and 3D browser games with editable code.
+    license: Freemium
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - AI Game Builder
+      - Vibe Coding
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+      - software-reference/ai-canvas-software
+  - name: Gigapixel AI
+    url: https://www.topazlabs.com/topaz-gigapixel
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: AI photo enlargement that adds detail to upscaled images.
+    entry_type: software
+    license: Paid
+    best_for: Detail-preserving upscaling
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - win
+        - mac
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+  - name: Upscayl
+    url: https://upscayl.org/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Open-source desktop upscaler that runs locally at no cost.
+    entry_type: software
+    license: Open Source
+    best_for: Free local upscaling
+    tags:
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - ai-generative
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Local
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+  - name: Let's Enhance
+    url: https://letsenhance.io/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Photo upscaler up to 16x with a free tier.
+    entry_type: software
+    license: Freemium
+    best_for: Photo upscaling
+    tags:
+      platform:
+        - web
+      tech:
+        - ai-generative
+    readme_tags:
+      - Photo Upscale
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+  - name: MCP for Blender
+    url: https://github.com/ahujasid/mcp-for-blender
+    description: 'MCP server that lets Claude and other LLM clients control Blender: build scenes, edit objects, run Python.'
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - ai-generative
+        - blender-addon
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+    added_at: '2026-10-05T08:51:07.021Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - MCP
+    best_for: LLM control of Blender
+  - name: 3D-Agent
+    url: https://3d-agent.com/blender-ai
+    description: Desktop AI agent that models, textures, lights, animates and renders the open Blender scene from text prompts by writing and running Blender Python.
+    license: Paid
+    entry_type: software
+    pricing: $19, $29 or $89/mo, no free tier
+    tags:
+      workflow:
+        - modeling
+        - retopo
+        - texturing
+        - animation
+        - lighting
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+      tech:
+        - ai-generative
+        - subscription
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+    added_at: '2026-10-22T18:26:16.000Z'
+    readme_tags:
+      - AI Agent
+    best_for: Prompt-driven Blender work
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing_last_verified: '2026-10-31'
+  - name: Real-ESRGAN
+    url: https://github.com/xinntao/Real-ESRGAN
+    description: Image and video restoration and upscaling models, with portable NCNN-Vulkan executables for Windows, Linux and macOS and dedicated anime models.
+    license: Open Source
+    entry_type: software
+    pricing: Free (BSD-3-Clause)
+    tags:
+      workflow:
+        - compositing
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+        - mac
+      tech:
+        - gpu
+    readme_tags:
+      - Upscaling
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.334Z'
+  - name: Krita AI Diffusion
+    url: https://github.com/Acly/krita-ai-diffusion
+    description: 'Plugin for Krita that adds AI-assisted painting: inpaint and outpaint with optional text prompts, running open models locally via ComfyUI or on an optional cloud service.'
+    license: Open Source
+    entry_type: plugin
+    pricing: Free on local hardware; optional paid cloud generation
+    tags:
+      workflow:
+        - concept
+        - texturing
+      output:
+        - illustration
+        - games
+      tech:
+        - ai-generative
+        - stylus-support
+    readme_tags:
+      - Krita
+      - Inpainting
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.340Z'
+  - name: SmartRoto (Foundry)
+    url: https://www.foundry.com/products/nuke-family/smartroto
+    description: AI add-on for Nuke's Roto node that propagates spline shapes drawn on a few frames across a sequence, with shapes you can refine and lock.
+    license: Paid
+    entry_type: plugin
+    pricing: $599/year; 30-day free trial
+    best_for: Spline roto in Nuke 16.1+ on an NVIDIA GPU or Apple silicon
+    tags:
+      workflow:
+        - roto
+      output:
+        - film-vfx
+      tech:
+        - subscription
+        - gpu
+    readme_tags:
+      - Nuke
+      - Roto
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.342Z'
+  - name: Reallusion AI Studio
+    url: https://ai.reallusion.com/ai-studio/
+    description: Windows app that renders AI images and video guided by iClone and Character Creator scenes, with motion control, camera previs, consistent AI actors and lip sync.
+    pricing: Free app with starter AI points; AI Plan subscription
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+        - rendering
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - win
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+    readme_tags:
+      - 3D-Guided AI
+      - Previs
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.456Z'
+  - name: Griptape (Foundry)
+    url: https://www.foundry.com/products/griptape
+    description: Node-based AI workflow platform from Foundry that chains image and video models; drives AI steps inside Nuke 18 via a Griptape node and links to DCCs over MCP.
+    pricing: Free non-commercial; Pro $40/mo
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - web
+        - win
+        - mac
+        - linux
+      tech:
+        - node-based
+        - ai-generative
+        - mcp
+    readme_tags:
+      - AI Workflows
+    dual_listed_in:
+      - vfx-compositing-virtual-production/tech-art
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.883Z'
+  - name: Magic Eraser (Magic Studio)
+    url: https://magicstudio.com/magiceraser/
+    description: Web tool that removes brushed-over objects, people or text from photos with AI. Free tier has ads and low-resolution downloads.
+    license: Freemium
+    entry_type: tool
+    tags:
+      workflow:
+        - compositing
+      platform:
+        - web
+      skill:
+        - beginner
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.157Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Mixar
+    url: https://www.mixar.app/
+    description: Open-source 3D editor built on Blender with AI agents that automate retopology, UVs, baking and export prep. Bring your own models.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - retopo
+        - uv
+        - texturing
+        - modeling
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.214Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

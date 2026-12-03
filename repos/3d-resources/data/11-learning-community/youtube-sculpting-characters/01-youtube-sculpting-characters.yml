@@ -1,0 +1,278 @@
+entries:
+  - name: Travis Davids
+    url: https://www.youtube.com/channel/UCniZ7Qzbv17NvoCypCzB4Ow
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Character workflow and industry breakdowns.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Characters
+      - Pro Workflow
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Travis Ragsdale
+    url: https://www.youtube.com/channel/UCxOJdR3lmUf9XP_ME-C9jlg
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel by Travis Ragsdale with digital sculpting and character tutorials.
+    entry_type: channel
+    license: Free
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Sculpting
+      - Characters
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Proko
+    url: https://www.youtube.com/@ProkoTV
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Figure drawing and anatomy.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Figure Drawing
+      - Anatomy
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Marco Bucci
+    url: https://www.youtube.com/@marcobucci
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Painting and color theory.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Painting
+      - Color Theory
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Sinix Design
+    url: https://www.youtube.com/@sinixdesign
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Digital painting fundamentals.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Digital Painting
+      - Fundamentals
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Tyler Edlin
+    url: https://www.youtube.com/@TylerEdlin84
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Environment and concept art.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Environment
+      - Concept
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Grady Frederick
+    url: https://www.youtube.com/@gradyfrederickart
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: YouTube channel by Grady Frederick showing his concept art and illustration process.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Concept Process
+      - Art
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Modern Day James
+    url: https://www.youtube.com/@moderndayjames
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Rigorous perspective systems and construction drawing.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Perspective
+      - Construction
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Trent Kaniuga
+    url: https://www.youtube.com/@TrentKaniuga
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Concept art workflow for game/film production.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Production Workflow
+      - Games/Film
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - illustration
+      platform:
+        - web
+  - name: YanSculpts
+    url: https://www.youtube.com/@yansculpts
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Blender sculpting tutorials, including beginner sword modeling.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Sculpting
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Yu Fujishiro (NTRCT)
+    url: https://www.youtube.com/@YFJSR
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Stylized character creation and interactive animation art.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Characters
+      - Stylized
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Maxon ZBrush
+    url: https://www.youtube.com/@MaxonZBrush
+    description: Official ZBrush channel with artist livestreams, ZBrush and Chill sessions and creature-design series.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - sculpting
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - ZBrush
+      - Official
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.557Z'
+  - name: Follygon
+    url: https://www.youtube.com/@Follygon
+    description: Character and creature sculpting channel, including daily Sculptober pieces.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - sculpting
+      platform:
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - Character Sculpting
+      - Stylized
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.558Z'
+  - name: Abe Leal 3D
+    url: https://www.youtube.com/@AbeLeal3D
+    description: Sculpting streams, workshops and artist interviews focused on character and creature work.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - sculpting
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Sculpting
+      - Livestreams
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.559Z'
+  - name: Keos Masons
+    url: https://www.youtube.com/@KeosMasons
+    description: Character studio channel by Cedric Seaut and Marco Plouffe showing sculpting, Substance texturing and 3D-print prep for collectibles.
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - sculpting
+        - texturing
+      output:
+        - games
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+        - advanced
+    readme_tags:
+      - Character Design
+      - Collectibles
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.560Z'

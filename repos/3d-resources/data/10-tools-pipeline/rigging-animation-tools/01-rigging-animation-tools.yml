@@ -1,0 +1,819 @@
+entries:
+  - name: Auto-Rig Pro (Blender)
+    url: https://superhivemarket.com/products/auto-rig-pro
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Automatic rigging and retargeting.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    readme_tags:
+      - Auto-Rig
+      - Retargeting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: APEX (Houdini)
+    url: https://www.sidefx.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: SideFX's procedural node-based rigging framework.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - node-based
+        - procedural
+        - houdini-addon
+    readme_tags:
+      - Procedural Rig
+      - Houdini
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: EasyMocap
+    url: https://github.com/zju3dv/EasyMocap?tab=readme-ov-file
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Open-source toolbox for markerless human motion capture and novel view synthesis from RGB videos.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - mocap
+        - animation
+      output:
+        - film-vfx
+      platform:
+        - win
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Markerless Mocap
+      - Open Source
+  - name: trigger
+    url: https://github.com/masqu3rad3/trigger
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Operational code-driven rigging tool for Autodesk Maya.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - rigging
+        - animation
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - maya
+    readme_tags:
+      - Maya Rigging
+      - Open Source
+  - name: CvWrap
+    url: https://github.com/chadmv/cvwrap
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Open-source wrap deformer for Maya that binds one mesh to another, faster than the built-in wrap.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - rigging
+        - animation
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - maya
+    readme_tags:
+      - Wrap Deformer
+      - Maya
+    stale: true
+    last_pushed: '2022-12-15'
+  - name: Onion Skin Renderer
+    url: https://github.com/Viele/onionSkinRenderer
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Onion Skin Renderer for Maya.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - rigging
+        - animation
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - maya
+    readme_tags:
+      - Onion Skin
+      - Maya
+    stale: true
+    last_pushed: '2022-11-16'
+  - name: AccuRIG
+    url: https://actorcore.reallusion.com/auto-rig
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free application designed for fast and easy character rigging.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rigging
+        - skinning
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+  - name: ossos
+    url: https://github.com/sketchpunklabs/ossos
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: A complete character skinning & animation library for the web.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - skinning
+        - animation
+      output:
+        - games
+      tech:
+        - opensource-alt
+      platform:
+        - web
+  - name: Mesh2Motion
+    url: https://mesh2motion.org/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: FREE & open-source web application to animate your 3D models. Supports humanoid, four-legged, and bird creatures.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      workflow:
+        - rigging
+        - animation
+        - skinning
+    dual_listed_in:
+      - animation-rigging/mocap-libraries
+  - name: AnimKit
+    url: https://www.nasrtech.dev/animkit
+    added_at: '2026-07-06T20:23:41.000Z'
+    description: Dockable Maya toolbar of selection-aware animation tools for tweening, key manipulation, and workflow cleanup.
+    license: Paid
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - maya
+    readme_tags:
+      - Maya
+      - Animation Toolbar
+  - name: CloudRig
+    url: https://extensions.blender.org/add-ons/cloudrig/
+    description: Blender Studio rig generator that builds production character rigs from a metarig.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+      output:
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.070Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Blender
+    best_for: Production character rigs
+  - name: Faceit
+    url: https://superhivemarket.com/products/faceit
+    description: Blender add-on that generates facial shape keys for any character and imports ARKit and Audio2Face capture.
+    pricing: From $78
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+        - face-capture
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.071Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Facial shape keys
+  - name: Animation Layers
+    url: https://superhivemarket.com/products/animation-layers
+    description: Blender add-on for layer-based animation with blending, merging and baking.
+    pricing: $30
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.073Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Layered keyframe animation
+  - name: Character DNA
+    url: https://www.polyhammer.com/character-dna-addon
+    description: Blender add-on that imports, edits and exports MetaHuman DNA files with RigLogic expressions.
+    pricing: Free core, Pro $79
+    license: Freemium
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.074Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - MetaHuman
+    best_for: MetaHuman DNA editing
+  - name: mGear
+    url: https://www.mgear-framework.com/
+    description: Open-source modular rigging and animation framework for Maya, with the ueGear Unreal bridge.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - maya
+    added_at: '2026-10-05T08:51:07.075Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Maya
+    best_for: Modular Maya rigging
+  - name: AdvancedSkeleton
+    url: https://animationstudios.com.au/
+    description: Maya rigging tool that builds rebuildable rigs for bipeds, creatures and props.
+    pricing: Free non-commercial, studio license for commercial
+    license: Free NC
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+      output:
+        - games
+        - film-vfx
+      tech:
+        - maya
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.077Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Non-Commercial
+      - Maya
+    best_for: Biped and creature rigs
+    pricing_last_verified: '2026-10-05'
+  - name: ngSkinTools
+    url: https://www.ngskintools.com/
+    description: Maya skinning plugin with weight layers, mirroring and smoothing brushes. Free since the Autodesk acquisition.
+    license: Free
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+      output:
+        - games
+        - film-vfx
+      tech:
+        - maya
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.078Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Maya
+    best_for: Layered skin weights
+  - name: Studio Library
+    url: https://www.studiolibrary.com/
+    description: Maya pose and animation library for saving, mirroring and blending poses.
+    license: Freemium
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - maya
+    added_at: '2026-10-05T08:51:07.080Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - Maya
+    best_for: Pose library management
+  - name: animBot
+    url: https://animbot.ca/
+    description: Maya animation toolset for key editing, tweening, mirroring and graph editor helpers.
+    pricing: Yearly subscription
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+        - film-vfx
+      tech:
+        - maya
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.082Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Subscription
+      - Maya
+    best_for: Maya keyframe editing
+  - name: Ragdoll Dynamics
+    url: https://ragdolldynamics.com/
+    description: 'Physics-based posing and animation: pose characters by dragging a simulated ragdoll. Maya, Blender, standalone.'
+    pricing: From $99 one-time
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+        - simulation
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+      tech:
+        - physics
+    added_at: '2026-10-05T08:51:07.083Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Maya
+    best_for: Physics-based character posing
+    pricing_last_verified: '2026-10-05'
+  - name: Hive Auto-Rigger (Zoo Tools Pro)
+    url: https://create3dcharacters.com/
+    description: Modular Maya auto-rigger for body and joint-based facial rigs, part of Zoo Tools Pro.
+    pricing: $10/mo
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - linux
+      tech:
+        - maya
+    added_at: '2026-10-05T08:51:07.085Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Subscription
+      - Maya
+    best_for: Maya character auto-rigging
+  - name: GS CurveTools
+    url: https://gs-curvetools.readthedocs.io/en/latest/
+    description: Maya plugin for building curve-driven hair cards, braids and tubes for real-time hair.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - maya
+    added_at: '2026-10-05T08:51:07.086Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Maya
+    best_for: Real-time hair cards
+  - name: RealMotion Pro
+    url: https://superhivemarket.com/products/realmotion-pro-blender-addon-for-animation-
+    added_at: '2026-10-05T12:00:00.000Z'
+    description: Blender add-on with a 450+ clip built-in library and 1,700+ mocap animations, retargeting to Auto-Rig Pro, Rigify, Mixamo, and Daz rigs.
+    license: Paid
+    entry_type: plugin
+    pricing: $45 (single-rig $25)
+    pricing_last_verified: '2026-10-05'
+    tags:
+      workflow:
+        - mocap
+        - animation
+      output:
+        - generalist
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    readme_tags:
+      - Blender
+      - Retargeting
+    notes: Supports Blender 3.6-5.2. Includes foot lock and blending tools.
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: BlenRig 6 (Blender)
+    url: https://github.com/jpbouza/BlenRig
+    added_at: '2026-10-05T12:00:00.000Z'
+    description: Free Blender auto-rigging system from the open movies with guided setup, body and face rig and muscle-like deformation.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+        - advanced
+      tech:
+        - blender-addon
+        - blender
+    readme_tags:
+      - Rigging
+    notes: Rig system, not a ready character. Also on Superhive.
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Rigify (Blender)
+    url: https://docs.blender.org/manual/en/4.5/addons/rigging/rigify/index.html
+    added_at: '2026-10-05T12:00:00.000Z'
+    description: 'Blender''s bundled modular auto-rigger: generates human and animal control rigs from metarig templates.'
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+      output:
+        - generalist
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+        - intermediate
+      tech:
+        - blender-addon
+        - blender
+    readme_tags:
+      - Rigging
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CC Auto Setup (3ds Max)
+    url: https://www.reallusion.com/auto-setup/3ds-max/download.html
+    added_at: '2026-10-05T12:00:00.000Z'
+    description: Free 3ds Max plugin that imports Character Creator and iClone characters as Biped or CAT rigged, shaded characters.
+    license: Free
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Character Pipeline
+    notes: Requires Reallusion login. Pipeline tool, not standalone rig.
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Expy Kit
+    url: https://github.com/pKrime/Expy-Kit
+    description: Blender add-on that converts Rigify armatures to a game-ready hierarchy and renames bones for Unreal and Mixamo export.
+    license: Free
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - blender
+    readme_tags:
+      - Retargeting
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.957Z'
+  - name: Dreamwall Picker
+    url: https://github.com/DreamWall-Animation/dwpicker
+    description: Open-source animation picker for Maya 2017+ with a picker designer, forked from Hotbox Designer.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - maya
+    readme_tags:
+      - Picker
+      - Maya
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.960Z'
+  - name: Rokoko Studio Live for Blender
+    url: https://github.com/Rokoko/rokoko-studio-live-blender
+    description: Official Rokoko plugin that streams motion capture from Rokoko Studio into Blender in real time and retargets it.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - mocap
+        - animation
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - blender
+        - real-time
+    readme_tags:
+      - Mocap
+      - Live Link
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.962Z'
+  - name: Armature
+    url: https://adrianmelian.itch.io/armature
+    description: Windows app that fits a skeleton to a character mesh and auto-generates skin weights locally with an AI solver, exporting one USD file for Maya or Unreal.
+    license: Freemium
+    entry_type: software
+    pricing: Free for personal use and commercial use under $100k/yr; $149 per artist one-time
+    tags:
+      workflow:
+        - rigging
+        - skinning
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - usd
+        - maya
+        - unreal
+    readme_tags:
+      - Auto-Rig
+      - USD
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.343Z'
+  - name: ActionForge
+    url: https://actionforge.app/
+    description: Browser-based Mixamo alternative that auto-rigs GLB/FBX characters, layers and retimes clips, and exports with Unreal, Mixamo and Reallusion skeletons; CC0 library.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - beginner
+      tech:
+        - glb
+    readme_tags:
+      - Mixamo Alternative
+      - Retargeting
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.737Z'
+  - name: KeyFlow
+    url: https://keyflow.tools/
+    description: Free set of 25+ Maya animation tools (tweening, pose library, space switching, baking) plus KeyFlow Studio, a standalone shot review app with A/B compare and annotation.
+    pricing: Free
+    license: Free
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+      tech:
+        - maya
+    readme_tags:
+      - Maya
+      - Animation Tools
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.884Z'
+  - name: Character Control Rig (Poly Hammer)
+    url: https://www.polyhammer.com/character-control-rig-addon
+    description: Blender add-on that builds IK/FK control rigs for MetaHuman characters, retargets marketplace and mocap clips, and exports body and face animation back to Unreal.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - unreal
+        - perpetual
+    readme_tags:
+      - MetaHuman
+    dual_listed_in:
+      - modeling-sculpting-texturing/blender-plugins-addons
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.886Z'
+  - name: Mansur Rig
+    url: https://github.com/asaf-b/Mansur-Rig
+    description: Modular Maya rig builder on a dedicated C++ node library by ex-MPC rigging TD Assaf Ben Zur; free since v3.0 with no licence server, rigs usable commercially.
+    pricing: Free (MIT repo; compiled C++ nodes)
+    license: Free
+    entry_type: plugin
+    tags:
+      workflow:
+        - rigging
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+      tech:
+        - maya
+    readme_tags:
+      - Maya
+      - Auto-Rig
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.919Z'

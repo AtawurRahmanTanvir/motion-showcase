@@ -1,0 +1,749 @@
+entries:
+  - name: ComfyUI
+    url: https://comfy.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Node-based AI generator for image/video/3D/audio.
+    license: Open Source
+    entry_type: software
+    best_for: Node-based AI workflows
+    tags:
+      tech:
+        - node-based
+        - ai-generative
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Node-based
+      - Multi-modal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/comfyui-ecosystem
+  - name: Midjourney v7
+    url: https://www.midjourney.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry-leading artistic coherence and stylized output.
+    license: Paid
+    entry_type: software
+    best_for: Artistic and stylized imagery
+    tags:
+      tech:
+        - ai-generative
+        - subscription
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - Artistic
+      - Subscription
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: FLUX 3 (Black Forest Labs)
+    url: https://bfl.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-weight photorealism with Kontext editing.
+    license: Freemium
+    entry_type: software
+    best_for: Open-weight photorealism
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - Open Weight
+      - Photoreal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Stable Diffusion 3.5
+    url: https://huggingface.co/stabilityai
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source diffusion (Large, Medium, Turbo sizes).
+    license: Open Source
+    entry_type: software
+    best_for: Self-hosted image gen
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - concept
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Open Source
+      - Self-Host
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: GPT Image (OpenAI)
+    url: https://openai.com/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Instruction-following image model with strong text rendering. GPT Image 1.5.
+    license: Paid
+    entry_type: software
+    best_for: Instruction following
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - OpenAI
+      - Text Rendering
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Adobe Firefly 3
+    url: https://firefly.adobe.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Commercial-safe, deep Creative Cloud integration.
+    license: Paid
+    entry_type: software
+    best_for: Commercial-safe Adobe workflows
+    tags:
+      tech:
+        - ai-generative
+        - subscription
+      workflow:
+        - concept
+      platform:
+        - web
+        - ios
+        - android
+    readme_tags:
+      - Commercial-Safe
+      - Adobe CC
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Leonardo AI
+    url: https://leonardo.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Real-time generation with artistic control.
+    license: Freemium
+    entry_type: software
+    best_for: Controlled artistic generation
+    tags:
+      tech:
+        - ai-generative
+        - real-time
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - Real-time
+      - Controlled
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Ideogram 2.0
+    url: https://ideogram.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Best-in-class typography and text rendering, canvas mode.
+    license: Freemium
+    entry_type: software
+    best_for: Typography in images
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - Typography
+      - Text Rendering
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Nano Banana Pro (Google Gemini)
+    url: https://gemini.google.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Instruction-based editing with character and product consistency across edits.
+    license: Freemium
+    entry_type: software
+    best_for: Consistency editing
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+        - ios
+        - android
+    readme_tags:
+      - Consistency
+      - Editing
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Grok Aurora (xAI)
+    url: https://x.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Photorealistic image gen integrated into Grok.
+    license: Paid
+    entry_type: software
+    best_for: Photorealism in Grok
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+        - ios
+        - android
+    readme_tags:
+      - xAI
+      - Photoreal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Recraft V3
+    url: https://www.recraft.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Design-oriented gen. Vector, icons, brand assets.
+    license: Freemium
+    entry_type: software
+    best_for: Design assets, vectors
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - Design Focus
+      - Vector
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Krea AI
+    url: https://www.krea.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Real-time generation, upscaling, and style transfer platform.
+    license: Freemium
+    entry_type: software
+    best_for: Real-time + upscaling
+    tags:
+      tech:
+        - ai-generative
+        - real-time
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - Real-time
+      - Upscaling
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Playground v3
+    url: https://playground.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Mixed-mode design canvas for graphic design.
+    license: Freemium
+    entry_type: software
+    best_for: Graphic design canvas
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - Design Canvas
+      - Mixed-mode
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Kolors (Kuaishou)
+    url: https://github.com/Kwai-Kolors/Kolors
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source, bilingual Chinese/English.
+    license: Open Source
+    entry_type: software
+    best_for: Bilingual open model
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - concept
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Open Source
+      - Bilingual
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+    stale: true
+    last_pushed: '2024-11-13'
+  - name: HunyuanDiT (Tencent)
+    url: https://github.com/Tencent-Hunyuan/HunyuanDiT
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source DiT-based, strong Chinese text.
+    license: Open Source
+    entry_type: software
+    best_for: Chinese text rendering
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - concept
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Tencent
+      - DiT
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Jimeng / Dreamina (ByteDance)
+    url: https://jimeng.jianying.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: High quality, integrated with video pipeline.
+    license: Freemium
+    entry_type: software
+    best_for: Integrated image + video pipeline
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+    readme_tags:
+      - ByteDance
+      - Video Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Aga Miko/pixel Character Generator
+    url: https://github.com/AgaMiko/pixel_character_generator
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Generating retro pixel game characters with Generative Adversarial Networks. Dataset "TinyHero" included.
+    license: Open Source
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - concept
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2020-05-24'
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Snowpixel
+    url: https://snowpixel.app
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Generate Images/Videos/Animations/Audio/Music/3D Objects with Text and/or Image. Upload your own data to create custom models.
+    license: Freemium
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+      platform:
+        - web
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Poly
+    url: https://poly.app/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: AI-generated PBR textures and materials, tileable with full map sets.
+    license: Freemium
+    entry_type: software
+    best_for: AI PBR textures
+    notes: entry_type=software but lives under AI/ML section; AI texture platform, not a DCC.
+    tags:
+      tech:
+        - ai-generative
+        - pbr
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - web
+    readme_tags:
+      - AI PBR
+      - Tileable
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/texture-material-generation
+  - name: Scenario
+    url: https://www.scenario.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Game-ready PBR materials, full map sets.
+    license: Paid
+    entry_type: software
+    best_for: Game-ready AI materials
+    notes: entry_type=software but is an AI material generation platform under §9.
+    tags:
+      output:
+        - games
+      tech:
+        - ai-generative
+        - pbr
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - web
+    readme_tags:
+      - Game-Ready
+      - Full Maps
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/texture-material-generation
+  - name: Meshy Textures
+    url: https://www.meshy.ai/features/ai-texture-generator
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Integrated with 3D pipeline.
+    license: Freemium
+    entry_type: software
+    best_for: Textures tied to Meshy 3D
+    notes: entry_type=software but is AI texture feature of Meshy; consider tool reclassification later.
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - web
+    readme_tags:
+      - Meshy Pipeline
+      - Integrated
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/texture-material-generation
+  - name: Adobe Firefly Textures
+    url: https://www.adobe.com/products/firefly.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Prompt-to-edit texture workflows.
+    license: Paid
+    entry_type: software
+    best_for: Adobe-integrated AI textures
+    notes: entry_type=software; Firefly is an AI service, not standalone DCC.
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - web
+    readme_tags:
+      - Adobe
+      - Prompt-to-Edit
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/texture-material-generation
+  - name: Ponzu
+    url: https://www.ponzu.gg/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: AI texture gen from text prompts for uploaded meshes.
+    license: Freemium
+    entry_type: software
+    best_for: Mesh-aware AI textures
+    notes: entry_type=software but is AI text-to-texture tool; possible tool reclass.
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - web
+    readme_tags:
+      - Mesh-aware
+      - Text→Tex
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    dual_listed_in:
+      - ai-ml-for-cg/texture-material-generation
+  - name: InstaMAT
+    url: https://instamaterial.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Material authoring with AI workflows (Substance alternative).
+    license: Paid
+    entry_type: software
+    best_for: AI-assisted material authoring
+    notes: entry_type=software fits (Substance-alt DCC) but dual-listed candidate with §5 material authoring.
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      tech:
+        - ai-generative
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Substance-alt
+      - AI Workflows
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/texture-material-generation
+  - name: SLK_img2pixel
+    url: https://captain4lk.itch.io/slk-img2pixel
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Convert images/textures to pixel art.
+    license: Free
+    entry_type: tool
+    best_for: Image-to-pixel-art conversion
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Imagen
+    url: https://deepmind.google/models/gemini-image/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Google photoreal image model via Gemini and Vertex.
+    license: Paid
+    entry_type: software
+    best_for: Photoreal image gen
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+    readme_tags:
+      - Photoreal
+      - Google
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: Reve
+    url: https://app.reve.com/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Image model with strong prompt adherence.
+    license: Freemium
+    entry_type: software
+    best_for: Prompt adherence
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+      workflow:
+        - concept
+    readme_tags:
+      - Prompt Adherence
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+  - name: StableGen
+    url: https://github.com/sakalond/StableGen
+    description: Blender add-on that textures scenes by projecting multi-view diffusion images through a ComfyUI backend.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - ai-generative
+        - blender-addon
+    dual_listed_in:
+      - ai-ml-for-cg/texture-material-generation
+    added_at: '2026-10-05T08:51:07.014Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - ComfyUI
+    best_for: AI scene texturing
+  - name: CHORD (Ubisoft La Forge)
+    url: https://github.com/ubisoft/ubisoft-laforge-chord
+    description: Ubisoft research model that turns one texture image into a set of PBR material maps.
+    license: Free NC
+    entry_type: software
+    tags:
+      workflow:
+        - material-authoring
+        - texturing
+      output:
+        - games
+      platform:
+        - linux
+      tech:
+        - ai-generative
+        - pbr
+    dual_listed_in:
+      - ai-ml-for-cg/texture-material-generation
+    added_at: '2026-10-05T08:51:07.016Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Non-Commercial
+      - PBR
+    best_for: Image to PBR maps
+  - name: chaiNNer
+    url: https://chainner.app/
+    description: Node-based desktop app that chains AI upscaling and image-processing models for batch work.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - texturing
+        - compositing
+      output:
+        - generalist
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - ai-generative
+        - node-based
+    dual_listed_in:
+      - ai-ml-for-cg/ai-assisted-cg-tools
+    added_at: '2026-10-05T08:51:07.018Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Nodes
+    best_for: Batch AI upscaling
+  - name: Invoke (InvokeAI)
+    url: https://github.com/invoke-ai/InvokeAI
+    description: Open-source image generation app with a layered canvas, inpainting and node workflows for Stable Diffusion, FLUX and Qwen-Image models.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+        - games
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - node-based
+    readme_tags:
+      - Canvas
+      - Local AI
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.422Z'
+  - name: Seedream 4.0 (ByteDance)
+    url: https://seed.bytedance.com/en/seedream4_0
+    description: ByteDance image model that handles generation and prompt-based editing in one architecture, with multi-reference input and output up to 4K.
+    entry_type: service
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+        - cloud
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.148Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ludo.ai
+    url: https://ludo.ai/
+    description: 'AI generator for game assets: sprites, icons, UI, textures, music, 3D models and video.'
+    license: Freemium
+    entry_type: service
+    pricing: 30 free credits
+    tags:
+      workflow:
+        - concept
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.339Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

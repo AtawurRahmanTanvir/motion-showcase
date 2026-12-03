@@ -1,0 +1,406 @@
+entries:
+  - name: OpenUSD
+    url: https://openusd.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official Pixar USD site. Specification, tools, resources.
+    license: Open Source
+    entry_type: reference
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - usd
+        - opensource-alt
+    readme_tags:
+      - Official
+      - Pixar
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: USD Working Group (ASWF)
+    url: https://lf-aswf.atlassian.net/wiki/spaces/WGUSD
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Alliance for Open Media USD resources.
+    license: Open Source
+    entry_type: reference
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - usd
+    readme_tags:
+      - ASWF
+      - Working Group
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: NVIDIA USD Resources
+    url: https://developer.nvidia.com/openusd
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Omniverse, tutorials, tools.
+    license: Free
+    entry_type: reference
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - usd
+    readme_tags:
+      - NVIDIA
+      - Omniverse
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Apple USD Tools
+    url: https://developer.apple.com/reality-composer-pro/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Usdz_converter, Reality Composer.
+    license: Free
+    entry_type: reference
+    tags:
+      output:
+        - generalist
+      platform:
+        - mac
+      tech:
+        - usd
+        - xr
+    readme_tags:
+      - USDZ
+      - Apple AR
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: USD Survival Guide
+    url: https://lucascheller.github.io/VFX-UsdSurvivalGuide/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Practical USD guide for VFX artists.
+    license: Free
+    entry_type: reference
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - usd
+    readme_tags:
+      - Practical Guide
+      - VFX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: USD Cookbook (Colin Kennedy)
+    url: https://github.com/ColinKennedy/USD-Cookbook
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Code recipes and examples.
+    license: Open Source
+    entry_type: reference
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - usd
+        - opensource-alt
+    readme_tags:
+      - Code Recipes
+      - Examples
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2024-08-17'
+  - name: Animal Logic's USD Docker
+    url: https://github.com/AnimalLogic/docker-usd
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Docker build scripts that fetch and compile Pixar USD and its open-source dependencies.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+    stale: true
+    last_pushed: '2021-04-01'
+  - name: USD Manager
+    url: https://www.usdmanager.org/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Lightweight app for browsing, managing, and editing USD files.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+  - name: AL USD Maya
+    url: https://github.com/AnimalLogic/AL_USDMaya
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Animal Logic's Maya plugin for round-tripping USD scene data into Maya.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+    stale: true
+    last_pushed: '2019-11-04'
+  - name: Luma USD
+    url: https://github.com/LumaPictures/luma_usd
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: USD plugins and schemas from Luma Pictures.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+    stale: true
+    last_pushed: '2017-07-28'
+  - name: USD Shell Extension for Windows
+    url: https://github.com/Activision/USDShellExtension
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Windows File Explorer extension adding USD thumbnails, side previews, and deep-metadata search.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+      tech:
+        - usd
+        - opensource-alt
+    stale: true
+    last_pushed: '2021-06-24'
+  - name: USD Noodle
+    url: https://github.com/chris-gardner/usd-noodle
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Node-graph viewer showing the dependencies of a USD file.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+        - node-based
+    stale: true
+    last_pushed: '2022-12-11'
+  - name: USD URI Resolver
+    url: https://github.com/LumaPictures/usd-uri-resolver
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: URI-based asset resolver for USD, with custom plugin support.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+    stale: true
+    last_pushed: '2023-08-24'
+  - name: UsdQt
+    url: https://github.com/LumaPictures/usd-qt
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Qt components for building custom USD tools.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+    stale: true
+    last_pushed: '2023-10-10'
+  - name: USD Qtpy
+    url: https://github.com/BigRoy/usd-qtpy
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Python Qt components for building custom USD tools.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+    stale: true
+    last_pushed: '2023-12-22'
+  - name: usdtweak
+    url: https://github.com/cpichard/usdtweak
+    description: Standalone editor for inspecting and editing USD layers and stages.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - look-dev
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+    added_at: '2026-10-05T08:51:07.416Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - USD
+    best_for: Editing USD stages
+  - name: LightUSD
+    url: https://github.com/lighttransport/LightUSD
+    description: Light C++17 library for reading and writing USD and USDZ without Pixar USD. Formerly TinyUSDZ.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - xr
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+    added_at: '2026-10-05T08:51:07.417Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - USD
+    best_for: Lightweight USD I/O
+  - name: Adobe USD Fileformat Plugins
+    url: https://github.com/adobe/USD-Fileformat-plugins
+    description: USD plugins that read and write FBX, glTF, OBJ, PLY, STL, SPZ and SBSAR.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      output:
+        - generalist
+      tech:
+        - usd
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - tools-pipeline-utilities/conversion-tools
+    added_at: '2026-10-05T08:51:07.419Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - USD
+    best_for: Format conversion in USD
+  - name: Golaem for USD
+    url: https://github.com/Autodesk/GolaemForUSD
+    description: USD file format plugin and Hydra generative procedural that load Golaem crowd caches via dynamic payloads, keeping shading variation without baked geometry.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - simulation
+        - rendering
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - usd
+        - procedural
+    readme_tags:
+      - Crowds
+      - Hydra
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.625Z'
+  - name: USD Web View
+    url: https://github.com/usd-wg/usd-wg-webview
+    description: 'ASWF USD Working Group browser viewer that parses USD/USDZ in WASM and renders with Three.js: variants, payloads, MaterialX, USDLux lights, skinning and Gaussian splats.'
+    pricing: Free (BSD-3-Clause)
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - usd
+        - webgpu
+        - gaussian-splatting
+    readme_tags:
+      - USD Viewer
+    dual_listed_in:
+      - software-reference/viewers-file-utilities
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.654Z'

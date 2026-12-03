@@ -1,0 +1,113 @@
+entries:
+  - name: SaltyAnimators Salary Collection
+    url: https://docs.google.com/spreadsheets/d/1hLki-RUHJXgYj_RJKWlwUXfrWUWEi9yIcyLzEifxYrY/edit
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Crowdsourced Google Sheet where animators share salaries, studios and roles across the industry.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Salary Data
+      - Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - web
+  - name: Animation Studio Reviews
+    url: https://docs.google.com/spreadsheets/d/1aJHCQSA2dFdu4Fy__T3yDyiNqO0jMUBcku0EjKX3SZI/edit
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Studio review spreadsheet.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Studio Reviews
+      - Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - web
+  - name: Job Openings Tracker
+    url: https://docs.google.com/spreadsheets/d/1eR2oAXOuflr8CZeGoz3JTrsgNj3KuefbdXJOmNtjEVM/edit
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Animation/VFX jobs tracker.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Jobs
+      - Animation/VFX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - web
+  - name: Video Game Layoffs Tracker
+    url: https://videogamelayoffs.com/
+    description: Running table of game-industry layoffs and studio closures by date, headcount and parent company, with source links and yearly totals.
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Layoffs
+      - Career Data
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.541Z'
+  - name: Hitmarker
+    url: https://hitmarker.net/
+    description: Job board for games, esports and media roles, with pay shown on some listings and career advice by seniority.
+    pricing: Free for job seekers
+    license: Free
+    entry_type: community
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Job Board
+      - Games
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.542Z'
+  - name: Big Games Industry Employment Survey (InGame Job)
+    url: https://ingamejob.com/en/games-industry-employment-survey/2025
+    description: Annual independent survey of European game-industry workers on salaries, layoffs, career moves and burnout; free report download.
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Salary Data
+      - Survey
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.543Z'
+  - name: Motion Design Salaries in 2026 (School of Motion)
+    url: https://www.schoolofmotion.com/blog/motion-design-salaries-in-2026-your-complete-guide-to-what-you-can-earn-and-how-to-earn-more
+    description: 'Salary guide for motion designers: pay by level and region from BLS, Glassdoor and others, plus community-sourced freelance day rates.'
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+    readme_tags:
+      - Salary Data
+      - Freelance Rates
+    year: 2026
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.544Z'

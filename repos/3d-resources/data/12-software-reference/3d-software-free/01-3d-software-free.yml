@@ -1,0 +1,628 @@
+entries:
+  - name: SculptGL
+    url: https://stephaneginier.com/sculptgl/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: WebGL browser sculpting with dynamic topology.
+    license: Free
+    entry_type: software
+    best_for: Quick sculpts, organic modeling
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - real-time
+        - opensource-alt
+    readme_tags:
+      - Browser
+      - Dynamic Topology
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Tinkercad
+    url: https://www.tinkercad.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Browser-based CSG modeling.
+    license: Free
+    entry_type: software
+    best_for: STEM education, 3D printing beginners
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+        - product-viz
+      platform:
+        - web
+      skill:
+        - beginner
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Browser
+      - Education
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Wings 3D
+    url: https://www.wings3d.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Subdivision surface modeler.
+    license: Open Source
+    entry_type: software
+    best_for: Polygon modeling for games
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Subdiv Modeling
+      - Lightweight
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: MagicaVoxel
+    url: https://ephtracy.github.io/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: GPU voxel editor with path tracing.
+    license: Free
+    entry_type: software
+    best_for: Voxel art, indie game assets
+    tags:
+      workflow:
+        - modeling
+        - rendering
+      output:
+        - games
+        - illustration
+      platform:
+        - win
+        - mac
+      tech:
+        - path-tracing
+        - gpu
+        - opensource-alt
+    readme_tags:
+      - Voxel
+      - Path Tracing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: MagicaCSG
+    url: https://ephtracy.github.io/index.html?page=magicacsg
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: SDF modeling with real-time booleans.
+    license: Free
+    entry_type: software
+    best_for: Concept design, rapid prototyping
+    tags:
+      workflow:
+        - concept
+        - modeling
+      output:
+        - generalist
+      platform:
+        - win
+      tech:
+        - real-time
+        - procedural
+        - opensource-alt
+    readme_tags:
+      - SDF
+      - Windows-only
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: VRoid Studio
+    url: https://vroid.com/en/studio/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Anime-style 3D character creator.
+    license: Free
+    entry_type: software
+    best_for: VTubers, anime characters
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - illustration
+        - broadcast
+      platform:
+        - win
+        - mac
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Anime Characters
+      - VTuber
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SDF Modeler
+    url: https://sascha-rode.itch.io/sdf-modeler
+    added_at: '2026-04-16T20:54:45.000Z'
+    description: Experimental SDF-based non-destructive procedural 3D modeler.
+    license: Free
+    entry_type: software
+    best_for: SDF modeling, procedural boolean workflows
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - procedural
+        - node-based
+        - opensource-alt
+    readme_tags:
+      - SDF
+      - Non-destructive
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Sculptris
+    url: https://sculptris.br.uptodown.com/windows
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Original free digital sculpting from Pixologic (predecessor to ZBrush Core).
+    license: Free
+    entry_type: software
+    best_for: Free introductory sculpting
+    tags:
+      workflow:
+        - sculpting
+      platform:
+        - win
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Free
+      - Introductory Sculpt
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Blender
+    url: https://www.blender.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source 3D creation suite. Modeling, sculpting, animation, rendering, compositing, VFX.
+    license: Open Source
+    entry_type: software
+    best_for: Full 3D pipeline, indie production
+    dual_listed_in:
+      - learning-community-industry/industry-trends
+    tags:
+      workflow:
+        - modeling
+        - sculpting
+        - animation
+        - rigging
+        - rendering
+        - fx
+        - compositing
+      output:
+        - generalist
+        - games
+        - film-vfx
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - gpu
+    readme_tags:
+      - Open Source
+      - Full Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Goxel
+    url: https://github.com/guillaumechereau/goxel
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Create voxel graphics. Export to obj, pyl, png, magica voxel, qubicle.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Mandelbulb3D (original)
+    url: http://www.andreas-maschke.com/?page_id=4607
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free Windows app for 3D Mandelbulb fractal imaging.
+    license: Free
+    entry_type: software
+    best_for: 3D fractal imaging
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - win
+      tech:
+        - procedural
+  - name: Mandelbulb3D (thargor6 fork)
+    url: https://github.com/thargor6/mb3d
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A program designed for the Windows platform for generating 3D views of different fractals.
+    license: Open Source
+    entry_type: software
+    tags:
+      platform:
+        - win
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Fractals
+      - Windows
+    dual_listed_in:
+      - tools-pipeline-utilities/misc-3d-utilities
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2023-03-05'
+  - name: Clavicula
+    url: https://clavicula.link/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Intuitive and free 3D modeling software for everyone.
+    license: Free
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+  - name: TerreSculptor
+    url: https://www.demenzunmedia.com/home/terresculptor/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Terrain creation and editing software. It is freeware.
+    license: Free
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      tech:
+        - procedural
+      platform:
+        - win
+  - name: TreeIt
+    url: https://www.evolved-software.com/treeit/treeit
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Easy to use real time 3D tree generator for the simple creation.
+    license: Free
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      tech:
+        - procedural
+      platform:
+        - win
+  - name: Make Human
+    url: http://www.makehumancommunity.org/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open-source tool for making 3D characters. (blender addon) [![][repo]](https://github.com/makehumancommunity/makehuman)
+    entry_type: software
+    license: Open Source
+    readme_tags:
+      - Character Creation
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - blender-addon
+  - name: Sculptron
+    url: https://render.otoy.com/forum/viewtopic.php?f=7&t=73665
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: GPU-based tool for sculpting animation caches and for converting mesh sequences to volumes. The software is currently available free during early development.
+    entry_type: software
+    license: Free
+    readme_tags:
+      - Sculpting
+      - Otoy Forum
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - win
+      tech:
+        - gpu
+  - name: Cables.gl
+    url: https://cables.gl/
+    added_at: '2026-05-22T16:48:26.000Z'
+    description: Node-based visual programming for browser graphics and interactive WebGL. Patch editor exports to JS.
+    license: Freemium
+    entry_type: software
+    best_for: Creative coding, interactive web visuals, projection mapping
+    tags:
+      workflow:
+        - creative-coding
+        - rendering
+        - projection-mapping
+      output:
+        - motion-graphics
+        - event-experiential
+      platform:
+        - web
+      tech:
+        - node-based
+        - real-time
+        - gpu
+    readme_tags:
+      - Browser
+      - Node-Based
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Autodesk Project Falcon
+    url: https://www.autodesk.com/solutions/media-entertainment/project-falcon
+    added_at: '2026-07-21T10:53:26.000Z'
+    description: Free browser-based 3D modeler for building objects by kitbashing pre-made parts.
+    license: Free
+    entry_type: software
+    best_for: Fast kitbashed models and first-time 3D creation
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Browser
+      - Kitbashing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Bforartists
+    url: https://www.bforartists.de/
+    description: Open-source Blender fork with a menu and toolbar driven interface.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - animation
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.102Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    readme_tags:
+      - Open Source
+      - Blender Fork
+    best_for: Blender with friendlier UI
+  - name: Roughform
+    url: https://roughform.com/
+    description: Browser hard-surface modeler with bevel, inset and loop tools, nondestructive booleans, modifiers and OBJ export, usable on desktop and iPad.
+    license: Free
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+        - ipad
+    readme_tags:
+      - Hard Surface
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.501Z'
+  - name: SculptForge
+    url: https://sculptforge.app/
+    description: Open-source sculpting app with ZBrush-style keys, quad remesh, LOD generation, OpenUSD and Python, plus send-to-Unreal and optional AI brush and sketch-to-3D tools.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+    readme_tags:
+      - Sculpting
+      - ZBrush Alt
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.572Z'
+  - name: TopMod 3D
+    url: https://amaximal.com/topmodduo/
+    description: Topological mesh modeler that keeps shapes as one closed manifold surface, with faceting, stress analysis and fabrication export; runs in browser, iOS and as a Rhino 8 plugin.
+    pricing: Free
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+        - jewelry
+      platform:
+        - web
+        - ios
+        - ipad
+      skill:
+        - intermediate
+      tech:
+        - procedural
+    readme_tags:
+      - Topological Modeling
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.607Z'
+  - name: ByHand
+    url: https://truongcgartist.gumroad.com/l/byhand
+    description: Free Godot-based digital sculpting app with clay, move and inflate brushes, remesh, HDRI lighting and OBJ/glTF import-export; free for commercial work.
+    pricing: Free (donations optional)
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - generalist
+      platform:
+        - win
+      skill:
+        - beginner
+    readme_tags:
+      - Sculpting
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.608Z'
+  - name: Sisir
+    url: https://sisir.sisir-hairtool.workers.dev/
+    description: Free standalone guide-based hair grooming tool with procedural modifiers, hair cards and a GPU preview renderer; exports PLY guides and Alembic hair.
+    pricing: Free
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - look-dev
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+      skill:
+        - intermediate
+    readme_tags:
+      - Hair Grooming
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.622Z'
+  - name: Open Brush
+    url: https://openbrush.app/
+    description: Free, community-led successor to Tilt Brush for room-scale 3D painting in VR; available for Quest and on Steam, Viveport and itch.io.
+    pricing: Free
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - concept
+        - modeling
+      output:
+        - xr
+        - illustration
+      platform:
+        - vr
+        - win
+      skill:
+        - beginner
+      tech:
+        - xr
+    readme_tags:
+      - VR Painting
+      - Tilt Brush
+    dual_listed_in:
+      - game-development/xr-ar-vr
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.785Z'
+  - name: JWildfire
+    url: https://github.com/thargor6/JWildfire
+    description: Java-based fractal flame editor and renderer with an optional GPU renderer.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      output:
+        - illustration
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - procedural
+    added_at: '2026-11-10T11:10:44.212Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Goo Engine
+    url: https://github.com/dillongoostudios/goo-engine
+    description: Custom Blender build by DillonGoo Studios with extra Eevee shader nodes and light groups for NPR and anime style rendering.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - look-dev
+        - rendering
+        - animation
+      output:
+        - illustration
+        - film-vfx
+      tech:
+        - real-time
+    added_at: '2026-11-10T11:10:44.216Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Inca
+    url: https://incacad.com/
+    description: Open-source 3D modeling, animation and rendering app that follows the Maya 2020 workflow, with polygon and NURBS modeling, rigging and a path tracer.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+        - animation
+        - rigging
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+    added_at: '2026-11-10T11:10:44.324Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

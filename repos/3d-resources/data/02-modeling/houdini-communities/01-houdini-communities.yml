@@ -1,0 +1,206 @@
+entries:
+  - name: OdForce
+    url: https://forums.odforce.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Most active Houdini forum.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Forum
+      - Very Active
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Houdini Nerd Discord
+    url: https://discord.com/invite/E9zA9Ft
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Christopher Rutledge's Houdini community.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Discord
+      - Community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Think Procedural Discord
+    url: https://discord.com/invite/thinkprocedural
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Procedural-focused Houdini Discord.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Discord
+      - Procedural
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - houdini
+        - procedural
+  - name: r/Houdini
+    url: https://reddit.com/r/Houdini
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Reddit community for Houdini users to share work and ask questions.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Reddit
+      - Community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: SideFX Houdini on Bilibili
+    url: https://search.bilibili.com/all?keyword=sidefx%20houdini
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Chinese Houdini tutorials.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Chinese Content
+      - Bilibili
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Daily Hip
+    url: https://dailyhip.wordpress.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Houdini tips archive by Eetu Martola.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Tips
+      - Archive
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Houdini Tricks
+    url: https://houdinitricks.tumblr.com/archive
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Tumblr archive of short Houdini tips and tricks.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Tips Archive
+      - Quick Reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: VFX Arabia Houdini Tools
+    url: https://www.vfxarabia.co/blog/categories/houdini-tools
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: VFX Arabia blog posts sharing tools built in Houdini.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Blog
+      - Tools
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: John Kunz Discord
+    url: https://discord.com/invite/dbJrmM8
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Community Discord for Houdini FX and coding.
+    license: Free
+    entry_type: community
+    readme_tags:
+      - Discord
+      - Houdini
+    tags:
+      platform:
+        - web
+      tech:
+        - houdini
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Awesome Houdini (wyhinton)
+    url: https://github.com/wyhinton/AwesomeHoudini
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Curated list of Houdini resources, tools, and learning.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Awesome List
+      - Curated
+    tags:
+      platform:
+        - web
+      tech:
+        - houdini
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Rendorama Houdini Tips
+    url: https://www.rendorama.com/en/houdini-tips-tricks/
+    description: Tagged archive of short Houdini tips and tricks on modeling, texturing, animation, simulation and rendering.
+    entry_type: reference
+    tags:
+      workflow:
+        - modeling
+        - simulation
+        - rendering
+    added_at: '2026-11-10T11:10:44.239Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SideFX Forum
+    url: https://www.sidefx.com/forum/
+    description: Official SideFX forums for Houdini.
+    entry_type: community
+    tags:
+      platform:
+        - web
+    added_at: '2026-11-10T11:10:44.247Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

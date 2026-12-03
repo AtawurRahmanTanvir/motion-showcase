@@ -1,0 +1,389 @@
+entries:
+  - name: ambientCG
+    url: https://ambientcg.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Library of 2000+ CC0 PBR materials, HDRIs and models, free to download.
+    license: Free
+    entry_type: asset-source
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - cc0
+        - pbr
+    readme_tags:
+      - CC0
+      - 2000+ Materials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Free PBR
+    url: https://freepbr.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Hundreds of free materials.
+    license: Free
+    entry_type: asset-source
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+    readme_tags:
+      - PBR
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Share Textures
+    url: https://www.sharetextures.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free CC0 PBR textures, models and HDRIs from Share Textures.
+    license: Free
+    entry_type: asset-source
+    tags:
+      tech:
+        - cc0
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - CC0
+      - Tileable
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CG Bookcase
+    url: https://www.cgbookcase.com/textures/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free CC0 PBR texture library with downloadable texture map sets.
+    license: Free
+    entry_type: asset-source
+    tags:
+      tech:
+        - pbr
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Free PBR
+      - Tileable
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: 3D Textures
+    url: https://3dtextures.me/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free PBR texture library with color, normal, roughness and displacement maps.
+    license: Free
+    entry_type: asset-source
+    tags:
+      tech:
+        - pbr
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - PBR
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Texture Fabrik
+    url: https://texturefabrik.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free textures and tileable patterns.
+    license: Free
+    entry_type: asset-source
+    readme_tags:
+      - Patterns
+      - Textures
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Kaimoisch
+    url: https://kaimoisch.com/free-textures/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Scanned PBR textures, now under Texxary and being redeveloped.
+    license: Free
+    entry_type: asset-source
+    tags:
+      tech:
+        - photogrammetry
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Scanned
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Texture Supply (Gumroad)
+    url: https://texturesupply.gumroad.com
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Gumroad store from Texture Supply with textures and 3D assets for photoreal rendering.
+    license: Free
+    entry_type: asset-source
+    readme_tags:
+      - Gumroad
+      - Free Packs
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+  - name: The Pixel Lab Freebies
+    url: https://www.thepixellab.net/freebies-2
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free 3D models and textures.
+    license: Free
+    entry_type: asset-source
+    readme_tags:
+      - Models + Textures
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Texture Labs
+    url: https://texturelabs.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free original textures and tutorials for art and design.
+    license: Free
+    entry_type: asset-source
+    readme_tags:
+      - Varied
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Textures.com
+    url: https://www.textures.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Massive professional texture library.
+    license: Freemium
+    entry_type: asset-source
+    readme_tags:
+      - Massive
+      - Professional
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+  - name: TextureCan
+    url: https://www.texturecan.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free PBR textures, high scan quality.
+    license: Free
+    entry_type: asset-source
+    tags:
+      tech:
+        - pbr
+        - photogrammetry
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Free PBR
+      - High-Quality Scans
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Matcaps
+    url: https://github.com/nidorx/matcaps#matcaps
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Large matcap texture library in PNG and ZMT, organized by color.
+    license: Open Source
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+  - name: LotPixel
+    url: https://www.lotpixel.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Photogrammetry and PBR textures, 3D models, decals. 1500+ free textures.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+        - photogrammetry
+  - name: PlainTextures
+    url: https://www.plaintextures.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Free high-resolution textures, brushes, and photos.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: TextureKing
+    url: https://www.textureking.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Free material stock textures.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: 3DAssets.one
+    url: https://www.3dassets.one/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Search engine across the largest free texture sites at once.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: 3DXO
+    url: https://www.3dxo.com
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free 3D models, textures, backgrounds, photos, and graphics.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Domain now redirects to an unrelated spam/gambling site (checked 2026-10-05). Do not restore without a new official URL.
+    deprecated: true
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+  - name: C4DCenter Material Library
+    url: https://c4dcenter.com/material-library/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free Cinema 4D materials with high-quality texture maps. Personal and commercial use.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+        - cinema-4d
+  - name: Celestia Motherlode
+    url: http://www.celestiamotherlode.net/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 'Repository of Celestia addons: textures, models, and celestial objects.'
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - scientific-viz
+      platform:
+        - web

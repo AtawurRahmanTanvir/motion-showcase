@@ -1,0 +1,495 @@
+entries:
+  - name: Instant Meshes
+    url: https://github.com/wjakob/instant-meshes
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free, open-source auto-retopology.
+    license: Open Source
+    entry_type: software
+    best_for: Auto-retopology
+    tags:
+      workflow:
+        - retopo
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Free
+      - Auto Retopo
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2022-01-03'
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+  - name: Topogun
+    url: https://www.topogun.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Standalone retopology and baking.
+    license: Paid
+    entry_type: software
+    best_for: Retopo + baking
+    tags:
+      workflow:
+        - retopo
+        - texturing
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Retopo + Bake
+      - Classic
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+  - name: AutoRemesher
+    url: https://github.com/huxingyi/autoremesher
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Open-source auto-retopology tool intended to convert source meshes into clean, animation-friendly all-quad geometry.
+    license: Open Source
+    entry_type: software
+    best_for: Auto-retopology
+    readme_tags:
+      - Free
+      - Auto Retopo
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - retopo
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+    pricing: Free (MIT)
+  - name: RizomUV
+    url: https://www.rizomuv.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Fast UV unwrapping, auto-seam, auto-pack. Standalone or bridge.
+    license: Paid
+    entry_type: software
+    best_for: Fast pro UV unwrapping
+    tags:
+      workflow:
+        - uv
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Industry Standard
+      - Standalone
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/uv-tools
+  - name: UVPackmaster
+    url: https://uvpackmaster.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Advanced UV packing, UDIM support. Blender addon + standalone.
+    license: Paid
+    entry_type: software
+    best_for: UV packing + UDIM
+    tags:
+      workflow:
+        - uv
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - UDIM
+      - Packing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/uv-tools
+  - name: Headus UVLayout
+    url: https://www.uvlayout.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Standalone UV editor, flatten-based.
+    license: Paid
+    entry_type: software
+    best_for: Flatten-based UV editor
+    tags:
+      workflow:
+        - uv
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Flatten-based
+      - Classic
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/uv-tools
+  - name: 3D Coat
+    url: https://3dcoat.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Sculpt, retopo, UV, and PBR paint suite from Pilgway. Voxel and surface sculpt, AUTOPO auto-retopo, manual quad retopo, UV unwrap, bake.
+    pricing: ~$379 perpetual (Educational $99)
+    license: Paid
+    entry_type: software
+    best_for: Sculpt + retopo + UV + PBR paint in one app
+    tags:
+      workflow:
+        - sculpting
+        - retopo
+        - uv
+        - texturing
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Sculpt + Retopo
+      - PBR Paint
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+      - software-reference/3d-software-paid
+  - name: 3D Coat Textura
+    url: https://pilgway.com/product/3dcoattextura
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Texturing-only variant of 3D Coat. PBR paint and bake, no sculpt or retopo modules.
+    pricing: ~$199 perpetual
+    license: Paid
+    entry_type: software
+    best_for: Standalone PBR texture painting
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - PBR Paint Only
+      - Standalone
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 3D Coat Print
+    url: https://pilgway.com/product/3dcoatprint
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Free 3DCoat build for sculpting models to 3D print. Exports are capped at 40K triangles.
+    pricing: Free
+    license: Free
+    entry_type: software
+    best_for: 3D-print sculpting
+    tags:
+      workflow:
+        - sculpting
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Voxel Sculpt
+      - 3D Print
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing_last_verified: '2026-10-05'
+  - name: Cozy Blanket
+    url: https://cozyblanket.app/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: iPad sculpt-to-retopo app, unlisted from the App Store in Nov 2026. Succeeded by CozyBlanket Pro.
+    pricing: ~$80 perpetual
+    license: Paid
+    entry_type: software
+    best_for: iPad sculpt + auto-retopo
+    tags:
+      workflow:
+        - sculpting
+        - retopo
+      output:
+        - games
+        - film-vfx
+      platform:
+        - ipad
+      tech:
+        - ipad-native
+        - stylus-support
+    readme_tags:
+      - iPad Sculpt
+      - Auto Retopo
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    deprecated: true
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+  - name: Valence 3D
+    url: https://valence3d.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: iPad UV unwrap and texture paint app from Naam. Pairs with Cozy Blanket for full iPad asset workflow.
+    pricing: ~$30 perpetual
+    license: Paid
+    entry_type: software
+    best_for: iPad UV + texture paint
+    tags:
+      workflow:
+        - uv
+        - texturing
+      platform:
+        - ipad
+      tech:
+        - ipad-native
+        - stylus-support
+    readme_tags:
+      - iPad UV
+      - iPad Paint
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    deprecated: true
+    dual_listed_in:
+      - tools-pipeline-utilities/uv-tools
+  - name: Quad Remesher
+    url: https://exoside.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Auto-quad retopology plugin (Exoside) for Maya, 3ds Max, Blender, C4D, Modo, Houdini, ZBrush. ZRemesher-style algorithm.
+    pricing: ~$110 indie, $200 studio
+    license: Paid
+    entry_type: plugin
+    best_for: Cross-DCC auto-retopo
+    tags:
+      workflow:
+        - retopo
+      tech:
+        - blender-addon
+        - houdini-addon
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Cross-DCC
+      - Auto Quad
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+  - name: RetopoFlow 3
+    url: https://superhivemarket.com/products/retopoflow
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Blender retopology suite with sketch, contour, strip, patches, and tweak tools. Sold via Blender Market.
+    pricing: ~$96
+    license: Paid
+    entry_type: plugin
+    best_for: Blender manual retopology suite
+    tags:
+      workflow:
+        - retopo
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Blender Suite
+      - Manual Retopo
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+  - name: ZWrap
+    url: https://www.russian3dscanner.com/zwrap/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: ZBrush plugin (R3DS) that auto-wraps a base topology onto a scan or sculpt. Standard for garment/character retopo.
+    pricing: ~$179
+    license: Paid
+    entry_type: plugin
+    best_for: Topology transfer via Wrap-style projection
+    tags:
+      workflow:
+        - retopo
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - ZBrush Plugin
+      - Topology Transfer
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+  - name: Meshmixer
+    url: https://marketplace.autodesk.com/apps/2e40e347-0369-4603-b83f-ecab324aed0f
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Autodesk sculpt, remesh, hollow, and 3D-print prep tool. Discontinued but still downloadable and widely used.
+    license: Free
+    entry_type: software
+    best_for: Free remesh + 3D-print prep
+    deprecated: true
+    tags:
+      workflow:
+        - sculpting
+        - retopo
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Free
+      - Discontinued
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+  - name: Wrap (Faceform)
+    url: https://faceform.com/
+    description: Node-based topology transfer that fits a base mesh onto scans or sculpts.
+    pricing: Indie $570, Pro $1,070 perpetual
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - retopo
+      output:
+        - film-vfx
+        - games
+      tech:
+        - node-based
+      platform:
+        - win
+        - linux
+    added_at: '2026-10-05T08:51:07.095Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Scans
+    best_for: Scan topology transfer
+    pricing_last_verified: '2026-10-05'
+  - name: Unwrella-IO
+    url: https://www.unwrella.com/unwrella-io/
+    description: Standalone automatic UV unwrapper with hard-surface, organic and mosaic modes, UV packing, texel density and UDIM tools; Unwrella plugins cover 3ds Max and Maya.
+    pricing: €199 perpetual; Max/Maya plugin €149
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - uv
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+      skill:
+        - intermediate
+      tech:
+        - perpetual
+    readme_tags:
+      - Auto UV
+    dual_listed_in:
+      - tools-pipeline-utilities/uv-tools
+      - modeling-sculpting-texturing/3ds-max-plugins
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.605Z'
+  - name: CozyBlanket Pro
+    url: https://sparseal.com/cozyblanket-pro/
+    description: 'Retopology, UV and baking app: draw topology guides and AI predicts patches, AI-suggested seams, GPU packing and normal/AO bakes with UDIMs.'
+    pricing: Free demo; iPad $89.99 one-time; desktop indie $90 perpetual
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - retopo
+        - uv
+      output:
+        - games
+        - film-vfx
+      platform:
+        - ipad
+        - win
+        - mac
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - perpetual
+    readme_tags:
+      - Retopo
+      - iPad
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.623Z'
+  - name: Alpaca3D
+    url: https://alpaca3d.app/
+    description: Free standalone retopology, UV unwrap/pack and high-to-low baking app (normal, AO, curvature, thickness) with optional Blender and Maya bridges.
+    pricing: Free; Pro $10 one-time (planned)
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - retopo
+        - uv
+        - texturing
+      output:
+        - games
+      platform:
+        - win
+      skill:
+        - intermediate
+    readme_tags:
+      - Retopo
+      - Baking
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+      - tools-pipeline-utilities/uv-tools
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.639Z'
+  - name: InstaLOD
+    url: https://instalod.com/
+    description: 'Mesh optimization suite: polygon reduction, quad remeshing, CAD-to-mesh, auto UVs and baking, with batch pipeline tools and plugins for Max, Maya, Blender, C4D, Unity and Unreal.'
+    pricing: Free Pioneer (<$100k revenue, attribution); Studio $99/mo
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - retopo
+        - uv
+        - texturing
+      output:
+        - games
+        - automotive
+        - xr
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - unreal-plugin
+        - unity-plugin
+        - subscription
+    readme_tags:
+      - LOD
+      - Decimation
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.652Z'

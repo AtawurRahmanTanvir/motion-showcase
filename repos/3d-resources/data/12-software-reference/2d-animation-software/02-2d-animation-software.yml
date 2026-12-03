@@ -1,0 +1,559 @@
+entries:
+  - name: Pixelator
+    url: http://pixelatorapp.com
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Turn any image into pixel art.
+    license: Paid
+    entry_type: software
+    best_for: Image→pixel art
+    tags:
+      output:
+        - games
+        - illustration
+      workflow:
+        - fx
+    readme_tags:
+      - Image→Pixel
+      - Conversion
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: Pixa.Pics
+    url: https://pixa.pics/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Browser pixel-art tool w/ vectorization.
+    license: Freemium
+    entry_type: software
+    best_for: Browser pixel art
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      workflow:
+        - fx
+    readme_tags:
+      - Browser
+      - Vectorization
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: Pickle
+    url: http://www.pickleeditor.com/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Desktop pixel art editor for drawing sprites and animated frames.
+    license: Paid
+    entry_type: software
+    best_for: Pixel art editing
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+    readme_tags:
+      - Pixel Art
+      - Editor
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: Lightcube
+    url: https://www.lightcube.art/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Pixel art editor for Windows w/ PSD, JPEG, PNG, BMP, GIF support.
+    license: Paid
+    entry_type: software
+    best_for: Windows pixel art w/ PSD
+    tags:
+      output:
+        - games
+      platform:
+        - win
+      workflow:
+        - fx
+    readme_tags:
+      - Windows
+      - PSD Support
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: Pixen (GitHub)
+    url: https://github.com/Pixen/Pixen
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Open-source pixel art and animation editor for macOS.
+    license: Open Source
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - fx
+      tech:
+        - opensource-alt
+      platform:
+        - mac
+    stale: true
+    last_pushed: '2016-09-18'
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: Pro Motion
+    url: https://www.cosmigo.com/pixel_animation_software
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Paid with trial, works on Windows. Advanced features tailored to creating pixel art for games.
+    license: Paid
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+      workflow:
+        - fx
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+  - name: Rebelle 8 Pro
+    url: https://www.escapemotions.com/products/rebelle/about
+    added_at: '2026-05-01T13:15:24.000Z'
+    description: Natural-media painting app simulating real watercolor, oil, acrylic, ink with fluid dynamics.
+    license: Paid
+    entry_type: software
+    best_for: Realistic traditional-media digital painting
+    tags:
+      workflow:
+        - concept
+      tech:
+        - stylus-support
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Natural Media
+      - Watercolor Sim
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - art-design-visual-storytelling/drawing-painting-3d
+  - name: Pixen (site)
+    url: https://pixenapp.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Paid, works on macOS and iOS. Superb OS integration, create pixel art on a tablet using pressure-sensitive drawing.
+    license: Paid
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - mac
+        - ios
+      tech:
+        - stylus-support
+    dual_listed_in:
+      - art-design-visual-storytelling/drawing-painting-3d
+  - name: DoAnimation
+    url: https://doanimation.kindreddo.com/
+    added_at: '2026-06-22T15:30:53.000Z'
+    description: Browser frame-by-frame 2D animation. Layers, onion skinning, GIF/MP4 export. Files stay local.
+    license: Free
+    entry_type: software
+    best_for: Browser 2D animation
+    tags:
+      platform:
+        - web
+      workflow:
+        - animation
+      output:
+        - illustration
+    readme_tags:
+      - Browser
+      - 2D Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: TVPaint Animation
+    url: https://www.tvpaint.com/
+    description: Raster frame-by-frame 2D animation software modeled on paper animation.
+    pricing: From about €650 perpetual
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+        - storyboard
+      output:
+        - film-vfx
+        - broadcast
+        - illustration
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.122Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    readme_tags:
+      - Paid
+      - Frame by Frame
+    best_for: Hand-drawn 2D animation
+  - name: Callipeg
+    url: https://callipeg.com/
+    description: Frame-by-frame 2D animation app for tablets and desktop.
+    pricing: From $5 one-time
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - illustration
+        - broadcast
+      platform:
+        - ipad
+        - ios
+        - android
+        - win
+        - mac
+    added_at: '2026-10-05T08:51:07.123Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Tablet
+    best_for: Tablet frame-by-frame animation
+    pricing_last_verified: '2026-10-05'
+  - name: Glaxnimate
+    url: https://glaxnimate.org/
+    description: KDE open-source vector animation app with Lottie and SVG export.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.125Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Lottie
+    best_for: Lottie vector animation
+  - name: Hexels
+    url: https://marmoset.co/hexels/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: 2D grid-based painting tool from Marmoset.
+    license: Paid
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - win
+        - mac
+  - name: Live2D Cubism
+    url: https://www.live2d.com/en/
+    description: 2D modeling software that animates original layered drawings directly, with free and pro editions of Cubism Editor.
+    license: Freemium
+    entry_type: software
+    pricing: FREE and PRO editions
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - illustration
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - 2D Rigging
+      - Illustration
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.491Z'
+  - name: Cartoon Animator
+    url: https://www.reallusion.com/cartoon-animator/
+    description: Reallusion 2D animation app for building animated video from PSD and vector graphics and animation drawings.
+    license: Paid
+    entry_type: software
+    pricing: Paid, free trial
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - motion-graphics
+        - illustration
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - 2D Animation
+      - Rigging
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.493Z'
+  - name: Inochi2D
+    url: https://inochi2d.com/
+    description: Open-source framework and rigging app for real-time 2D puppet animation using layered meshes, physics and compositing.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+        - illustration
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - real-time
+        - opensource-alt
+    readme_tags:
+      - 2D Puppet
+      - VTuber
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.494Z'
+  - name: Procreate Dreams
+    url: https://procreate.com/dreams
+    description: iPad 2D animation app with flipbook drawing, keyframes and audio/video import; one-time purchase, no subscription.
+    pricing: $12.99 one-time
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+        - storyboard
+      output:
+        - motion-graphics
+        - illustration
+      platform:
+        - ipad
+      skill:
+        - beginner
+        - intermediate
+      tech:
+        - perpetual
+    readme_tags:
+      - iPad Animation
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.475Z'
+  - name: RoughAnimator
+    url: https://www.roughanimator.com/
+    description: Hand-drawn frame-by-frame animation app with onion skin, unlimited layers, audio import for lip sync and video import for rotoscoping.
+    pricing: $7.99 per platform
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - illustration
+        - motion-graphics
+      platform:
+        - ipad
+        - android
+        - mac
+        - win
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Frame-by-Frame
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.476Z'
+  - name: Looom
+    url: https://www.iorama.studio/looom
+    description: iPad and iPhone flipbook animation app with BPM-based timing and SVG vector output that imports into Animate and After Effects.
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - motion-graphics
+        - illustration
+      platform:
+        - ipad
+        - ios
+      skill:
+        - beginner
+    readme_tags:
+      - Flipbook
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.477Z'
+  - name: Adobe Animate
+    url: https://www.adobe.com/products/animate.html
+    description: Adobe's 2D vector and frame-by-frame animation app for cartoons, banners, games and web interactives; exports HTML5 Canvas and SVG; maintenance mode (fixes only) since Feb 2026.
+    pricing: $22.99/mo
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - motion-graphics
+        - games
+        - broadcast
+      skill:
+        - intermediate
+      tech:
+        - subscription
+    readme_tags:
+      - Vector Animation
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.478Z'
+  - name: Dragonframe
+    url: https://www.dragonframe.com/
+    description: Stop-motion animation software for Mac, Windows and Linux, used by major film studios and independent filmmakers.
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+        - advanced
+    readme_tags:
+      - Stop Motion
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.479Z'
+  - name: FlipaClip
+    url: https://flipaclip.com/
+    description: Free frame-by-frame 2D animation app for phones and tablets, aimed at beginners through to professionals.
+    pricing: Free download
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - illustration
+      platform:
+        - ios
+        - ipad
+        - android
+      skill:
+        - beginner
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.480Z'
+  - name: ToonSquid
+    url: https://toonsquid.com/
+    description: iPad animation studio combining hand-drawn frames, keyframing, vector shapes, IK bones, masking and camera moves; no ads or subscription.
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - illustration
+        - motion-graphics
+      platform:
+        - ipad
+      skill:
+        - beginner
+        - intermediate
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.481Z'
+  - name: CACANi
+    url: https://cacani.sg/
+    description: 2D animation app focused on automatic inbetweening and assisted cleanup, with vector drawing and paint tools; Windows only.
+    pricing: Paid; free trial
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+      skill:
+        - intermediate
+        - advanced
+    readme_tags:
+      - Auto Inbetweening
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.482Z'
+  - name: SkelForm
+    url: https://skelform.org/
+    description: 2D skeletal animation editor with IK, mesh deformation, styles and PSD import; exports sheets and video and offers runtimes for game integration.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - Skeletal 2D
+      - Spine Alternative
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.693Z'
+  - name: Adobe Character Animator
+    url: https://www.adobe.com/products/character-animator.html
+    description: 'Performance-driven 2D puppet animation: webcam face and body tracking, automatic lip sync, keyboard triggers and livestreaming; free Starter mode.'
+    pricing: Free Starter; full in Creative Cloud Pro
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+        - face-capture
+      output:
+        - broadcast
+        - illustration
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Puppet Animation
+      - Lip Sync
+    dual_listed_in:
+      - animation-rigging/ai-motion-capture
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.931Z'

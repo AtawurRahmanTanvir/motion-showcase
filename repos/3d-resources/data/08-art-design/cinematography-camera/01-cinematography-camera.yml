@@ -1,0 +1,340 @@
+entries:
+  - name: StudioBinder Film Guides
+    url: https://www.studiobinder.com/category/directing/cinematography/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Shot composition, camera shots encyclopedia, camera movements, lighting.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Film Guides
+      - Encyclopedia
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - beginner
+    dual_listed_in:
+      - art-design-visual-storytelling/pre-production-tools
+  - name: No Film School. Cinematography
+    url: https://nofilmschool.com/topics/cinematography-cameras
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Constant stream of technique articles.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Technique Articles
+      - Ongoing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Every Frame a Painting
+    url: https://www.youtube.com/@everyframeapainting
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Gold-standard video essays on composition, camera, editing rhythm.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Gold Standard
+      - Video Essays
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+    dual_listed_in:
+      - art-design-visual-storytelling/pre-production-tools
+  - name: CinemaTyler
+    url: https://www.youtube.com/@CinemaTyler
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Deep analysis of lens choice, color, blocking, lighting in film.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Deep Analysis
+      - Film
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Wolfcrow
+    url: https://www.youtube.com/@wolfcrow
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cinematography fundamentals, color science, exposure theory.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Fundamentals
+      - Color Science
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: In Depth Cine
+    url: https://www.youtube.com/@InDepthCine
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Practical lighting setups and narrative technique.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - Practical
+      - Narrative
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Shane Hurlbut ASC Blog
+    url: https://www.hurlbutvisuals.com/blog
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Real DP knowledge on cinematography, lens choice, lighting setups.
+    entry_type: channel
+    license: Free
+    notes: Blog format. Entry_type 'channel' kept; could also fit 'reference'.
+    readme_tags:
+      - DP Blog
+      - ASC
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    deprecated: true
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - advanced
+  - name: Roger Deakins on Learning to Light Ep. 1
+    url: https://www.youtube.com/watch?v=K9w8I_YD29E
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cinematography Techniques Ep. 1.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Roger Deakins
+      - Lighting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Roger Deakins on Learning to Light Ep. 2
+    url: https://www.youtube.com/watch?v=Ly6pErhA3NA
+    added_at: '2026-07-14T07:58:47.000Z'
+    description: Cinematography Techniques Ep. 2.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Roger Deakins
+      - Lighting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Roger Deakins on Learning to Light Ep. 3
+    url: https://www.youtube.com/watch?v=G_0M_GHw9GI
+    added_at: '2026-07-14T07:58:47.000Z'
+    description: Cinematography Techniques Ep. 3.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Roger Deakins
+      - Lighting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: How to Create Stunning Cinematic Lighting
+    url: https://www.youtube.com/watch?v=eZ5hpcn6tIM
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cinematic lighting tutorial.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Cinematic Lighting
+      - Technique
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Film Riot
+    url: https://www.youtube.com/@filmriot
+    description: Filmmaking how-to channel from the Connolly brothers on camera work, lighting, practical and digital effects and short-film production.
+    pricing: Free
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - lighting
+        - fx
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.494Z'
+  - name: Filmmaker IQ
+    url: https://www.youtube.com/@FilmmakerIQ
+    description: Film education channel on the history, science and technique of filmmaking.
+    pricing: Free
+    license: Free
+    entry_type: channel
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.495Z'
+  - name: ShotOnWhat?
+    url: https://shotonwhat.com/
+    description: Catalog of films and TV shows listing the cameras, lenses, formats, color and VFX vendors used on each production.
+    entry_type: reference
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Camera Database
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.496Z'
+  - name: Cadrage
+    url: https://www.cadrage.app/
+    description: Director's viewfinder app for iPhone and iPad that previews framing for real camera and lens combos, incl. anamorphic, and exports PDF shot lists.
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - ios
+        - ipad
+      skill:
+        - intermediate
+    readme_tags:
+      - Viewfinder
+    dual_listed_in:
+      - art-design-visual-storytelling/pre-production-tools
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.498Z'
+  - name: Cinematography Mailing List (CML)
+    url: https://cinematography.net/
+    description: Long-running cinematographer community with topic lists on lenses, lighting and grip, raw/log workflows, plus reference pages and camera tests.
+    entry_type: community
+    tags:
+      workflow:
+        - lighting
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+        - advanced
+    readme_tags:
+      - Since 1996
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.516Z'
+  - name: CineD
+    url: https://www.cined.com/
+    description: Digital cinema camera site with news, reviews and lab tests measuring dynamic range, rolling shutter and exposure latitude.
+    entry_type: reference
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - Camera Lab Tests
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.517Z'

@@ -1,0 +1,258 @@
+entries:
+  - name: Realistic Hair in Blender
+    url: https://www.wingfox.com/c/8319
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Wingfox course on creating realistic hair in Blender.
+    entry_type: tutorial
+    license: Paid
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - blender
+    readme_tags:
+      - Hair
+      - Course
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Texture Paint Manual
+    url: https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/index.html
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Official Blender manual for the texture paint mode.
+    license: Free
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - blender
+  - name: Programming Add-ons for Blender 2.8
+    url: https://airplanes3d.net/pydev-000_e.xml
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free ebook on setting up a Python IDE to write Blender add-ons, worked through a sample plugin.
+    license: Free
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - creative-coding
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - blender
+  - name: blenderscripting
+    url: https://blenderscripting.blogspot.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blog of Blender Python snippets to get started with scripting.
+    license: Free
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - creative-coding
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - blender
+  - name: 📖 User Manual
+    url: https://docs.blender.org/manual/en/latest/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Official Blender user manual.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Blender Docs
+      - Manual
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - blender
+  - name: Animation & Rigging Manual
+    url: https://docs.blender.org/manual/en/latest/animation/index.html
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender manual section on keyframes, drivers, constraints, shape keys and armature rigging.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Blender Docs
+      - Rigging
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - blender
+  - name: Compositing Nodes List
+    url: https://docs.blender.org/manual/en/latest/compositing/index.html#node-types
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender manual section listing every compositor node type and what it does.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Blender Docs
+      - Compositing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - blender
+  - name: Motion Tracking Manual
+    url: https://docs.blender.org/manual/en/latest/movie_clip/tracking/introduction.html
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender manual section on motion tracking and camera solving in the Movie Clip editor.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Blender Docs
+      - Tracking
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - blender
+  - name: Blender Python API Documentation
+    url: https://docs.blender.org/api/current/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Official Blender Python API Documentation.
+    entry_type: community
+    license: Free
+    readme_tags:
+      - Blender Docs
+      - Python API
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - blender
+  - name: Blender 3D Architect by Allan Brito
+    url: https://www.blender3darchitect.com/blender-books/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender books and tutorials for architectural visualization by Allan Brito.
+    license: Paid
+    entry_type: book
+    readme_tags:
+      - Archviz
+      - Blender Books
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - archviz
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - blender
+  - name: Blender Studio Training
+    url: https://studio.blender.org/training/
+    description: Courses, workshops and production lessons from the Blender Studio team on rigging, geometry nodes, shading, lighting and animation.
+    pricing: Some free; full access with Blender Studio subscription
+    license: Freemium
+    entry_type: tutorial
+    tags:
+      workflow:
+        - rigging
+        - animation
+        - lighting
+        - material-authoring
+      platform:
+        - web
+      skill:
+        - intermediate
+        - advanced
+      tech:
+        - node-based
+    readme_tags:
+      - Official
+      - Production Lessons
+    dual_listed_in:
+      - learning-community-industry/paid-tutorial-platforms
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.584Z'
+  - name: Blender Fundamentals (Dev Null Productions)
+    url: https://docs.google.com/document/d/1oWYIJWIGyjYJeQ9ZXnwKgS2uFzZ6K8jfILafHJdvg7M/edit
+    description: Free reference document on Blender fundamentals by Dev Null Productions.
+    entry_type: reference
+    tags:
+      skill:
+        - beginner
+    added_at: '2026-11-10T11:10:44.221Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Blender Geometry Nodes Design Patterns
+    url: https://docs.google.com/document/d/10c84Mg8OojWg2O7LiruQ_Cgb4kpMxSL4XRTPuQQPuDI/edit
+    description: Free reference document of Geometry Nodes design patterns by Dev Null Productions.
+    entry_type: reference
+    tags:
+      workflow:
+        - modeling
+      skill:
+        - intermediate
+      tech:
+        - procedural
+        - node-based
+    added_at: '2026-11-10T11:10:44.225Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Blender Material Design Patterns
+    url: https://docs.google.com/document/d/1hSVjUuQOEvJCHDx8JDGbgf_4Buv7kzVuT6wKdEY7U_g/edit
+    description: Free reference document of material and shader node design patterns in Blender by Dev Null Productions.
+    entry_type: reference
+    tags:
+      workflow:
+        - material-authoring
+      skill:
+        - intermediate
+      tech:
+        - procedural
+        - node-based
+    added_at: '2026-11-10T11:10:44.227Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

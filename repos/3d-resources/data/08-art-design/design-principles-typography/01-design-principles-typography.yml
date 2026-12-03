@@ -1,0 +1,228 @@
+entries:
+  - name: Practical Typography
+    url: https://practicaltypography.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free online book on type fundamentals, hierarchy, spacing.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Free Book
+      - Typography
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Typewolf
+    url: https://typewolf.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Curated typography inspiration. Fonts in real-world use.
+    entry_type: inspiration
+    readme_tags:
+      - Type Inspiration
+      - Real-world
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+  - name: The Futur
+    url: https://www.youtube.com/@TheFutur
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Graphic design fundamentals, typography, grid systems.
+    entry_type: channel
+    readme_tags:
+      - Graphic Design
+      - Grids
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Better Web Type
+    url: https://betterwebtype.com/web-typography-resources/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free typography course on rhythm and hierarchy.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Web Type
+      - Rhythm
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: NNGroup Visual Design
+    url: https://www.nngroup.com/topic/visual-design/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Research-backed principles on hierarchy, contrast, whitespace.
+    entry_type: reference
+    readme_tags:
+      - Research-backed
+      - Hierarchy
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Kerning Tool
+    url: https://forums.odforce.net/topic/42827-kerning-tool/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Kerning typography in Houdini.
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - Houdini
+      - Kerning
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    tags:
+      workflow:
+        - reference
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+  - name: How to Proof a Typeface
+    url: https://jonathanhoefler.com/articles/how-to-proof-a-typeface
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Jonathan Hoefler's proofing guide.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Proofing Guide
+      - Hoefler
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - advanced
+  - name: KernType
+    url: https://type.method.ac/
+    description: 'Browser letter-spacing game from Method of Action: kern words by eye and get a score out of 100.'
+    pricing: Free
+    license: Free
+    entry_type: tool
+    tags:
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Kerning Game
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.500Z'
+  - name: ShapeType
+    url: https://shape.method.ac/
+    description: Browser game from Method of Action for practising how letterforms are shaped.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    tags:
+      platform:
+        - web
+      skill:
+        - beginner
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.501Z'
+  - name: Google Fonts Knowledge
+    url: https://fonts.google.com/knowledge
+    description: Free typography learning library from Google Fonts with lessons and a glossary.
+    pricing: Free
+    license: Free
+    entry_type: tutorial
+    tags:
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.504Z'
+  - name: Typescale
+    url: https://typescale.com/
+    description: Web tool for building modular type scales from a base size and ratio, previewing them in sample layouts and generating CSS.
+    license: Freemium
+    entry_type: tool
+    tags:
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Type Scale
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.505Z'
+  - name: Fontjoy
+    url: https://fontjoy.com/
+    description: Font pairing generator that suggests and previews font combinations in one click.
+    entry_type: tool
+    tags:
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Font Pairing
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.534Z'
+  - name: The Elements of Typographic Style Applied to the Web
+    url: http://webtypography.net/
+    description: Practical guide applying the rules of the classic book The Elements of Typographic Style to web pages built with HTML and CSS.
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      platform:
+        - web
+      skill:
+        - intermediate
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.535Z'
+  - name: FontDrop!
+    url: https://fontdrop.info/
+    description: Drag-and-drop browser viewer for font files that shows the glyph set and font details; supports variable fonts.
+    entry_type: tool
+    tags:
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Font Inspector
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.536Z'

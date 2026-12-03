@@ -1,0 +1,657 @@
+entries:
+  - name: SpriteDicing
+    url: https://github.com/Elringus/SpriteDicing
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity extension for reusing sprite texture areas to cut memory.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+  - name: Unity Bitmap Drawing
+    url: https://github.com/ProtoTurtle/UnityBitmapDrawing
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Bitmap drawing API extension methods for Unity's Texture2D class.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2014-06-12'
+  - name: U Texture Send Receive
+    url: https://github.com/BarakChamo/uTextureSendReceive
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity network texture sender and receiver for video and frame streaming.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2018-07-30'
+  - name: Unity Resource Checker
+    url: https://github.com/handcircus/Unity-Resource-Checker
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Editor utility to check scene resources in Unity, including textures, materials, meshes, and which objects use them.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2022-02-20'
+  - name: CropTexture
+    url: https://github.com/natsupy/CropTexture
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Crop and resize textures in the Unity editor.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2017-09-01'
+  - name: Unity Preview Generator
+    url: https://github.com/klhurley/UnityPreviewGenerator
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Generates preview textures and icons for Unity models and sprites.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2019-02-03'
+  - name: TexturePanner
+    url: https://github.com/AdultLink/TexturePanner
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity shader for scrolling-texture effects like neon signs and conveyor belts.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2022-03-09'
+  - name: CurveTexture
+    url: https://github.com/slipster216/CurveTexture
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Encode arbitrary curves into textures and apply them to materials or shader properties.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2017-07-05'
+  - name: Unity Texture Packer
+    url: https://github.com/andydbc/unity-texture-packer
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Combines color channels from different textures into a single output.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+  - name: WaveformProvider
+    url: https://github.com/EsProgram/WaveformProvider
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Generates a texture that simulates waves in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2018-05-12'
+  - name: Animation Texture Baker
+    url: https://github.com/zulfajuniadi/Animation-Texture-Baker
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Bakes legacy animations into textures, targeting ECS.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2018-07-18'
+  - name: AudioTexture
+    url: https://github.com/TyounanMOTI/AudioTexture
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Generates a Unity Texture2D from an AudioClip.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2019-03-09'
+  - name: UVPreview
+    url: https://github.com/AsehesL/UVPreview
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Preview UV islands for textures in the Unity inspector.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+        - uv
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2019-07-21'
+  - name: Texture3DPreview for Unity
+    url: https://github.com/raphael-ernaelsten/Texture3DPreview-for-Unity
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Interactive previews of Texture3D assets in the Unity inspector.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2017-10-30'
+  - name: Unity BitmapFontImporter
+    url: https://github.com/litefeel/Unity-BitmapFontImporter
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity editor extension for importing bitmap fonts.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+  - name: Unity Stb Easy Font
+    url: https://github.com/aras-p/UnityStbEasyFont
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Port of stb_easy_font.h to Unity and C#.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    stale: true
+    last_pushed: '2015-11-07'
+  - name: Gizmos
+    url: https://github.com/popcron/gizmos
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Draw runtime gizmos in builds and the editor in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+  - name: Unity MCP (Coplay)
+    url: https://github.com/CoplayDev/unity-mcp
+    description: MCP bridge that lets AI assistants manage assets, control scenes, edit scripts and run tasks in the Unity Editor.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - unity
+        - mcp
+    readme_tags:
+      - MCP
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.808Z'
+  - name: Hot Reload for Unity
+    url: https://hotreload.net/
+    description: Unity package that applies C# edits to a running game in milliseconds without a domain reload.
+    license: Paid
+    entry_type: plugin
+    pricing: $79.99 per seat one-time
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - unity
+        - perpetual
+    readme_tags:
+      - Hot Reload
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.916Z'
+  - name: Fast Script Reload
+    url: https://github.com/handzlikchris/FastScriptReload
+    description: Free hot reload for Unity that recompiles changed C# code during play mode without breaking the session.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - unity
+    readme_tags:
+      - Hot Reload
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.918Z'
+  - name: Odin Inspector
+    url: https://odininspector.com/
+    description: Unity plugin for building custom inspectors and editor windows with 100+ attributes or a visual designer.
+    license: Paid
+    entry_type: plugin
+    pricing: EUR 50 one-time (Personal) / EUR 235/yr (Enterprise)
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - unity
+        - student-free
+    readme_tags:
+      - Editor Tools
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.920Z'
+  - name: Feel
+    url: https://feel.moremountains.com/
+    description: Unity toolkit of 200+ stackable feedbacks for camera shake, particles, audio, post-processing and haptics.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+        - fx
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - unity
+    readme_tags:
+      - Game Feel
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.922Z'
+  - name: Animancer
+    url: https://kybernetik.com.au/animancer/
+    description: Unity plugin that plays and controls animations from code without an Animator Controller state machine.
+    license: Freemium
+    entry_type: plugin
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - unity
+    readme_tags:
+      - Animation
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.924Z'
+  - name: Amplify Shader Editor
+    url: https://amplify.pt/unity/amplify-shader-editor/
+    description: Node-based shader editor for Unity covering Built-in, URP and HDRP pipelines.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - material-authoring
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - unity
+        - node-based
+    readme_tags:
+      - Shaders
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.926Z'
+  - name: VContainer
+    url: https://github.com/hadashiA/VContainer
+    description: Fast, GC-free dependency injection library for Unity projects.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity
+    readme_tags:
+      - DI
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.928Z'
+  - name: UniTask
+    url: https://github.com/Cysharp/UniTask
+    description: Allocation-free async/await integration for Unity.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity
+    readme_tags:
+      - Async
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.929Z'
+  - name: Unity CLI
+    url: https://docs.unity.com/en-us/unity-cli/use-unity-cli
+    description: Standalone terminal binary for installing Unity editors and modules, creating projects and CI sign-in without Unity Hub; drives a live editor via the Unity Pipeline package.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - unity
+    readme_tags:
+      - CLI
+      - CI
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.702Z'
+  - name: Unity Project Template
+    url: https://github.com/SamuelAsherRivello/unity-project-template
+    description: Starter Unity project with a recommended folder structure and C# coding standards for GameObject-based projects.
+    license: Open Source
+    entry_type: reference
+    tags:
+      output:
+        - games
+      skill:
+        - beginner
+    added_at: '2026-11-10T11:10:44.353Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Unity, huh, how?
+    url: https://unity.huh.how/
+    description: Troubleshooting wiki for common Unity editor, scripting and error problems.
+    entry_type: reference
+    tags:
+      output:
+        - games
+      skill:
+        - beginner
+    added_at: '2026-11-10T11:10:44.355Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GameCI
+    url: https://game.ci/
+    description: Open-source CI/CD actions and Docker images for building, testing and deploying Unity projects. MIT licensed.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - games
+      platform:
+        - cloud
+      skill:
+        - intermediate
+    added_at: '2026-11-10T11:10:44.362Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SpriteStudio Player for Unity
+    url: https://github.com/cri-middleware/SSPlayerForUnity
+    description: Unity 6.3+ plugin that plays animations made in SpriteStudio, a 2D animation tool that adds bones, mesh deformation and effects to illustrations, in scenes and on uGUI canvases.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (BSD-3-Clause)
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - ios
+        - android
+        - web
+    added_at: '2026-11-30T15:34:44.708Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

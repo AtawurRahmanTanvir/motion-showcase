@@ -1,0 +1,44 @@
+slug: ai-ml-for-cg
+title: AI & Machine Learning for CG
+description: Generative AI and ML tools across image, video, 3D, texture, audio. AI motion capture is also under Animation & Rigging.
+subsections:
+  - slug: ml-for-cg
+    title: Machine Learning for CG
+    description: ML fundamentals and courses for CG artists.
+    chunks: 1
+  - slug: image-generation
+    title: Image Generation
+    description: text-to-image models and platforms.
+    chunks: 1
+  - slug: video-generation
+    title: Video Generation
+    description: AI video generation platforms and models.
+    chunks: 1
+  - slug: 3d-generation
+    title: 3D Generation
+    description: AI tools for generating 3D models from text or images.
+    chunks: 1
+  - slug: texture-material-generation
+    title: Texture & Material Generation
+    description: AI-generated PBR textures and materials.
+    chunks: 1
+  - slug: comfyui-ecosystem
+    title: ComfyUI Ecosystem
+    description: Node-based AI generation. ComfyUI and its ecosystem.
+    chunks: 1
+  - slug: ai-assisted-cg-tools
+    title: AI-Assisted CG Tools
+    description: AI tools that augment traditional CG workflows.
+    chunks: 1
+  - slug: ai-audio-music
+    title: AI Audio & Music
+    description: AI music generation, voice, TTS, and SFX.
+    chunks: 1
+  - slug: open-source-models-hf
+    title: Open-Source Models (HuggingFace)
+    description: Notable open-source generative models.
+    chunks: 1
+  - slug: papers
+    title: Research Papers
+    description: 'Research papers on ML for CG, generative 3D, neural rendering, and related topics. Each entry: title (the plain-English summary), year, and venue/links in the description.'
+    chunks: 4

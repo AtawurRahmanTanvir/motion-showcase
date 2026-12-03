@@ -1,0 +1,684 @@
+studios:
+  - name: Lucid Arcade Studios
+    url: https://lucidarcade.studio/
+    description: 3D motion studio in Mumbai making CGI product ads, LED stage visuals and music videos for brands and artists.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - product-viz
+      - motion-design
+      - experiential
+    markets:
+      - advertising
+      - music-video
+      - brand
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/lucidarcade/
+      behance: https://www.behance.net/lucidarcadestudios
+  - name: Redmint Interactive
+    url: https://redmint.in/
+    description: CG boutique in Mumbai producing 2D and 3D animation, architectural and product visualization, VFX and broadcast design.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+      - archviz
+      - product-viz
+      - vfx
+    markets:
+      - advertising
+      - brand
+      - real-estate
+    founded: 2019
+    added_at: '2026-10-31T05:09:10.970Z'
+    careers: https://redmint.in/career/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      youtube: https://www.youtube.com/channel/UCiRS3BILpxQTuf9lnajhZEw
+  - name: Reliance Animation
+    url: https://www.relianceanimation.com/
+    description: Animation studio in Mumbai producing original 2D and 3D kids IP such as Little Singham and Little Krishna for TV and streaming.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+    markets:
+      - episodic
+      - film
+    founded: 2005
+    notable:
+      - Little Singham
+      - Little Krishna
+      - Krishna Aur Kans
+    added_at: '2026-10-31T05:09:10.970Z'
+    careers: https://www.relianceanimation.com/careers.php
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/relianceanimation
+      youtube: https://www.youtube.com/user/Biganimation
+      x: https://twitter.com/RelianceAni
+    notes: LinkedIn page linked from site shows group-level data (5,001-10,000, Pune), so size omitted.
+  - name: Famous Studios
+    url: https://www.famousstudios.com/
+    description: Production and post facility in Mumbai with shooting floors, virtual production, grading and VFX through its FHOA division for ads and OTT.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - vfx
+      - virtual-production
+      - live-action
+    markets:
+      - advertising
+      - episodic
+      - music-video
+    size: large
+    founded: 1946
+    added_at: '2026-10-31T05:09:10.970Z'
+    careers: https://www.famousstudios.com/career
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/famous_1945/
+      linkedin: https://www.linkedin.com/company/famous-studios
+      x: https://twitter.com/Famous_Studios
+    notes: Input URL famousstudios.in is dead; live site is famousstudios.com.
+  - name: yFX
+    url: https://www.yfxstudios.com/
+    description: In-house VFX studio of Yash Raj Films in Mumbai, creating CGI, creatures and visual effects for Hindi feature films.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - film
+    size: large
+    founded: 2016
+    added_at: '2026-10-31T05:09:10.970Z'
+    careers: https://www.yfxstudios.com/join-us
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/yfx-studios-private-limited
+      youtube: https://www.youtube.com/@yFXStudios8
+  - name: Pixadoo
+    url: https://www.pixadoo.com/
+    description: Projection mapping and immersive content studio making anamorphic visuals, concert screens and interactive installations for events and brands.
+    hq:
+      city: Bengaluru
+      country: India
+    offices:
+      - city: Dubai
+        country: United Arab Emirates
+    disciplines:
+      - experiential
+      - motion-design
+    markets:
+      - brand
+      - music-video
+    size: small
+    founded: 2012
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/pixadoo.in/
+      linkedin: https://in.linkedin.com/company/pixadoo-visuals
+      x: https://x.com/pixadoo_
+    notes: Input listed Mumbai; LinkedIn lists Bengaluru HQ. Site covers India and Dubai.
+  - name: Ink In Caps
+    url: https://iiclab.com/
+    description: Experiential tech agency in Mumbai building AR, VR, spatial computing and interactive brand activations for marketing campaigns.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - xr
+      - experiential
+    markets:
+      - brand
+      - advertising
+    size: mid
+    founded: 2017
+    added_at: '2026-10-31T05:09:10.970Z'
+    careers: https://iiclab.com/career
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/inkincaps/
+      linkedin: https://in.linkedin.com/company/ink-in-caps
+      youtube: https://www.youtube.com/inkincaps/
+      x: https://twitter.com/inkincaps
+  - name: Trip Creative Services
+    url: https://wearetrip.in/
+    description: Design and animation studio in Mumbai making explainers, event content, music videos, branding and AR/VR pieces for brands.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - 2d-animation
+      - motion-design
+      - xr
+    markets:
+      - brand
+      - advertising
+      - music-video
+    size: boutique
+    founded: 2009
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/tripcreativeservices/
+      linkedin: https://www.linkedin.com/company/trip-creative-services
+      youtube: https://www.youtube.com/user/wearetrip
+  - name: Coffee Beans Studio
+    url: https://coffeebeansstudio.com/
+    description: Film and animation production house in Nagpur combining live shoots, 2D and 3D animation and VFX for brand and marketing content.
+    hq:
+      city: Nagpur
+      country: India
+    disciplines:
+      - live-action
+      - 3d-animation
+      - 2d-animation
+      - vfx
+    markets:
+      - advertising
+      - brand
+    founded: 2011
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/coffeebeansstudio/
+      youtube: https://www.youtube.com/channel/UCq8jMGfZooegpdaxnwEvxbQ
+    notes: Input listed Mumbai, Hyderabad, Nagpur; site lists only Nagpur studio addresses.
+  - name: Axis Three Dee Studios
+    url: https://axis3dstudio.com/
+    description: Creative content studio in New Delhi making 3D projection mapping, immersive installations and large-format show visuals.
+    hq:
+      city: New Delhi
+      country: India
+    disciplines:
+      - experiential
+      - cg
+    markets:
+      - brand
+    size: small
+    founded: 2004
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/axis3dstudios
+      linkedin: https://www.linkedin.com/company/axis-three-dee-studios-pvt-ltd
+      youtube: https://www.youtube.com/@axisthreedeestudios
+  - name: Digital Jalebi Labs
+    url: https://digitaljalebilabs.com/
+    description: Experience design studio in Noida building museum galleries, experience centres and interactive installations for brands and public bodies.
+    hq:
+      city: Noida
+      country: India
+    offices:
+      - city: Dehradun
+        country: India
+      - city: Dubai
+        country: United Arab Emirates
+    disciplines:
+      - experiential
+      - xr
+      - interactive
+    markets:
+      - brand
+    notable:
+      - Delhi Ridge Interpretation Center
+      - Hero VIDA Experience Center
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    notes: Facts from site JS bundle (Noida HQ, Dehradun, Dubai; 2026 projects). A separate digitaljalebi.com site claims a Bangalore base; relation unclear.
+  - name: Girgit Studios
+    url: https://www.girgitstudios.com/
+    description: Animation studio in Pune making animated films, explainers and original content for brands, nonprofits and media companies.
+    hq:
+      city: Pune
+      country: India
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - motion-design
+    markets:
+      - brand
+      - advertising
+    size: small
+    founded: 2011
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/girgit_animation/
+      linkedin: https://www.linkedin.com/company/girgit-studios/
+      youtube: https://www.youtube.com/@GIRGIT
+  - name: OB Studios
+    url: https://www.oceanbluee.com/
+    description: CG studio in Pune producing 2D and 3D animation, game art, photoreal 3D visualization and AR/VR content for global clients.
+    hq:
+      city: Pune
+      country: India
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+      - outsourcing
+      - product-viz
+      - xr
+    markets:
+      - games
+      - advertising
+    size: small
+    founded: 2012
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/oceanbluee_studios/
+      linkedin: https://in.linkedin.com/company/obstudios
+      vimeo: https://vimeo.com/oceanbluee
+      youtube: https://www.youtube.com/channel/UCZxI-NHT8NHZmhVdVq8P1yQ
+    notes: Listed as Ocean Bluee Animation Studios; now trades as OB Studios.
+  - name: Digikore Studios
+    url: https://www.digikore.com/
+    description: VFX and CG studio in Pune delivering visual effects for Hollywood films and TV series, plus branded content and production services.
+    hq:
+      city: Pune
+      country: India
+    disciplines:
+      - vfx
+      - 3d-animation
+    markets:
+      - film
+      - episodic
+      - advertising
+    size: large
+    founded: 2000
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/digikore_studios/
+      linkedin: https://in.linkedin.com/company/digikore-studios-limited
+    notes: Site links a separate VFX site at digikorevfx.com.
+  - name: philmCGI
+    url: https://philmcgi.com/
+    description: Animation and VFX studio in Pune and Thrissur making CG series, feature animation and visual effects for European and Indian producers.
+    hq:
+      city: Pune
+      country: India
+    offices:
+      - city: Thrissur
+        country: India
+    disciplines:
+      - 3d-animation
+      - vfx
+    markets:
+      - episodic
+      - film
+    size: mid
+    notable:
+      - Latte and the Magic Waterstone
+      - The Fox-Badger Family
+    added_at: '2026-10-31T05:09:10.970Z'
+    careers: https://philmcgi.com/jobs/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/philmcgi/
+      linkedin: https://www.linkedin.com/company/motion-philm-cgi-pvt-ltd-/
+      vimeo: https://vimeo.com/user52051199
+      youtube: https://www.youtube.com/@philmcgi
+      x: https://twitter.com/PhilmCGI
+  - name: Toolbox Studio
+    url: https://www.toolbox-studio.com/
+    description: VFX studio in Pune doing roto, paint, compositing and motion graphics for international streaming series, films and ads.
+    hq:
+      city: Pune
+      country: India
+    offices:
+      - city: Mumbai
+        country: India
+    disciplines:
+      - vfx
+      - motion-design
+    markets:
+      - episodic
+      - film
+      - advertising
+    size: mid
+    founded: 2008
+    notable:
+      - The Haunting of Bly Manor
+      - The Boys
+      - Legends of Tomorrow
+    added_at: '2026-10-31T05:09:10.970Z'
+    careers: https://www.toolbox-studio.com/careers.php
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/toolbox-animation-studio
+      youtube: https://www.youtube.com/user/toolboxstudio
+      x: https://twitter.com/toolbox_pune
+    notes: Site timeline says founded 2008 and Mumbai office opened 2011; LinkedIn says founded 2005.
+  - name: Dreampoint Studios
+    url: https://www.dreampointstudio.com/
+    description: Projection mapping studio in Pune creating monument shows, light and sound shows, digital museum exhibits and immersive content.
+    hq:
+      city: Pune
+      country: India
+    disciplines:
+      - experiential
+      - 3d-animation
+    markets:
+      - brand
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/dreampoint_studios/
+      youtube: https://www.youtube.com/@DreampointStudios-d6r
+  - name: Prayan Animation
+    url: https://www.prayananimation.com/
+    description: Animation studio in Thiruvananthapuram making 2D and 3D animation, explainers and kids content, plus comic and picture book art.
+    hq:
+      city: Thiruvananthapuram
+      country: India
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - episodic
+      - advertising
+    size: mid
+    founded: 2012
+    added_at: '2026-10-31T05:09:10.970Z'
+    careers: https://www.prayananimation.com/careers.php
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/prayananimation/
+      linkedin: https://www.linkedin.com/company/prayan-animation-studio-pvt-ltd/
+      youtube: https://www.youtube.com/user/PrayanAnimation
+      x: https://twitter.com/prayananimation
+  - name: Studio LKY
+    url: https://www.studiolky.com/
+    description: Animation studio in Indore making animated music videos, short films and client projects, and running animation challenges for artists.
+    hq:
+      city: Indore
+      country: India
+    disciplines:
+      - 2d-animation
+    markets:
+      - music-video
+    size: boutique
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/studiolky/
+      linkedin: https://www.linkedin.com/company/studiolky
+      youtube: https://www.youtube.com/@studiolky
+      x: https://twitter.com/studiolky
+    notes: Input gave only Instagram; homepage found at studiolky.com (footer dated 2023).
+  - name: Rain Narrative
+    url: https://www.rainnarrative.in/
+    description: Architectural visualization studio in Wayanad, Kerala, producing CG stills and animations in Blender with real-time work in Unreal Engine.
+    hq:
+      city: Kalpetta
+      country: India
+    disciplines:
+      - archviz
+    markets:
+      - real-estate
+    founded: 2023
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/rain_narrative.in/
+      youtube: https://www.youtube.com/@rainnarrative
+      behance: https://www.behance.net/rainnarrative_in
+    notes: Three core members plus freelancers.
+  - name: Studio Ojas
+    url: https://www.studiosojas.com/
+    description: Motion design studio in India making product animation and brand motion for tech companies and agencies, from storyboards to final animation.
+    hq:
+      country: India
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+      - advertising
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/studio.ojas/
+      x: https://x.com/studiosojas
+    notes: Small team (four people on About page); no city stated.
+  - name: Immersive
+    url: https://www.immersivedesign.in/
+    description: Architectural visualization studio in Gujarat producing photoreal architecture and interior renders, walkthroughs and installation design.
+    hq:
+      country: India
+    disciplines:
+      - archviz
+    markets:
+      - real-estate
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    notes: Wix site; projects in Rajkot and Gujarat phone numbers, but no city stated, so city omitted.
+  - name: Dots In Space
+    url: https://dotsinspace.in/
+    description: Visualization studio making photoreal 3D renders of furniture, kitchens and surface materials for Indian furniture and modular brands.
+    hq:
+      country: India
+    disciplines:
+      - product-viz
+      - archviz
+    markets:
+      - advertising
+      - real-estate
+    added_at: '2026-10-31T05:09:10.970Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/dotsinspaceco
+    notes: Works with clients in Mumbai and Delhi; no base city stated.
+  - name: Artgripper Studio
+    url: https://artgripper.studio/
+    description: 3D-first studio making CGI product films, 3D animation and brand design for cosmetics, automotive, tech and luxury brands.
+    hq:
+      country: India
+    disciplines:
+      - product-viz
+      - 3d-animation
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-10-31T05:09:10.971Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/artgripper.studio/
+      behance: https://www.behance.net/artgripperstudio
+    notes: Input listed Goa; site lists a Goa client but no studio city, so city omitted.
+  - name: Zagreb Film
+    url: https://www.zagrebfilm.hr/
+    description: Public animation house of the Zagreb School of animation, producing animated shorts, series and documentaries.
+    hq:
+      city: Zagreb
+      country: Croatia
+    disciplines:
+      - 2d-animation
+    markets:
+      - film
+      - episodic
+    founded: 1953
+    notable:
+      - Surogat (Dušan Vukotić, 1961 Oscar)
+      - Akcija stadion (1977)
+    social:
+      instagram: https://www.instagram.com/ZagrebFilmHR/
+      x: https://twitter.com/ZagrebFilmHR
+      youtube: https://www.youtube.com/@zagrebfilmanimation
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.141Z'
+  - name: IXOR VFX
+    url: https://www.ixorvfx.com/
+    description: CGI and VFX studio for commercials and series, with a production base in Athens.
+    hq:
+      city: Athens
+      country: Greece
+    offices:
+      - city: Los Angeles
+        country: United States
+      - city: London
+        country: United Kingdom
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - advertising
+      - episodic
+    notable:
+      - Tulsa King
+      - Clash of Clans
+      - Ed Sheeran = album campaign
+      - Shell Helix
+    social:
+      vimeo: https://vimeo.com/ixor
+      linkedin: https://www.linkedin.com/company/ixor-visual-fx/
+      instagram: https://www.instagram.com/ixorvfx/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.415Z'
+  - name: Bezier Animation Studio
+    url: https://bezier.gr/
+    description: Athens studio making 3D animation, motion design, CGI and brand films.
+    hq:
+      city: Athens
+      country: Greece
+    disciplines:
+      - 3d-animation
+      - motion-design
+      - cg
+    markets:
+      - advertising
+      - brand
+    founded: 2012
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.453Z'
+  - name: Freezil
+    url: https://freezil.com/
+    description: Doha studio producing 2D, 3D and motion graphics explainer films in Arabic and English.
+    hq:
+      city: Doha
+      country: Qatar
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - brand
+      - advertising
+    founded: 2017
+    notable:
+      - Hamad International Airport Skytrax campaign
+      - Doha Metro travel card explainer
+      - Msheireb smart city film
+    social:
+      instagram: https://www.instagram.com/freezilstudio
+      linkedin: https://linkedin.com/company/freezil
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.490Z'
+  - name: Submarine
+    url: https://submarine.nl/
+    description: Amsterdam production company making animated features and series alongside documentaries and interactive projects.
+    hq:
+      city: Amsterdam
+      country: Netherlands
+    disciplines:
+      - 2d-animation
+    markets:
+      - film
+      - episodic
+    careers: https://submarine.nl/careers/
+    notable:
+      - Undone (Amazon Prime Video)
+    social:
+      instagram: https://www.instagram.com/world_of_submarine/
+      linkedin: https://www.linkedin.com/company/submarine/
+      x: https://twitter.com/Submarinebv
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.637Z'
+  - name: il Luster
+    url: https://www.illuster.nl/
+    description: Utrecht animation studio producing features, series and shorts with a focus on Dutch design.
+    hq:
+      city: Utrecht
+      country: Netherlands
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - film
+      - episodic
+    notable:
+      - Nayola
+      - Durk!
+      - The Tumblies
+      - Oh Willy
+    social:
+      instagram: https://www.instagram.com/il_luster/
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.676Z'
+  - name: Tumblehead
+    url: https://www.tumblehead.com/
+    description: Danish animation studio making 3D animation for film, TV, games and commercials, with a Houdini pipeline.
+    hq:
+      country: Denmark
+    disciplines:
+      - 3d-animation
+      - cg
+    markets:
+      - advertising
+      - film
+      - episodic
+    notable:
+      - LEGO Brick Slam (Blink Ink)
+      - 'Adult Swim: Street Race'
+      - 'Nike Air: Kobe Bryant'
+      - The Swineherd (DR)
+    social:
+      instagram: https://www.instagram.com/tumblehead/
+      linkedin: https://www.linkedin.com/company/tumblehead/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:40:47.753Z'

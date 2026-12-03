@@ -1,0 +1,1001 @@
+entries:
+  - name: Maxwell Render
+    url: https://maxwellrender.com/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Next Limit unbiased physically-correct renderer; plugins for Studio, Rhino, SketchUp, C4D, Maya, 3ds Max, ArchiCAD, form·Z.
+    pricing: Paid perpetual + maintenance
+    license: Paid
+    entry_type: software
+    best_for: Photoreal archviz and product viz
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      output:
+        - archviz
+        - product-viz
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Unbiased
+      - Photoreal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Indigo Renderer
+    url: https://indigorenderer.com/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Glare Technologies unbiased GPU/CPU renderer with multi-GPU, denoising, and SSS.
+    pricing: ~$650 perpetual full license
+    license: Paid
+    entry_type: software
+    best_for: Photoreal stills, archviz
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Unbiased
+      - GPU/CPU
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Lumion
+    url: https://lumion.com/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Real-time architectural visualization renderer with cloud rendering bundled.
+    pricing: View $229-$299/yr; Pro $1,149/yr; Studio $1,499/yr
+    license: Paid
+    entry_type: software
+    best_for: Real-time archviz
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      output:
+        - archviz
+      platform:
+        - win
+    readme_tags:
+      - Real-time
+      - Archviz
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Enscape
+    url: https://www.chaos.com/enscape
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Chaos real-time rendering plugin for Revit, SketchUp, Rhino, Archicad, Vectorworks. Subscription only since mid-2025.
+    pricing: Solo $574.80/yr; Premium $634.80/yr
+    license: Paid
+    entry_type: software
+    best_for: Real-time archviz inside CAD/BIM
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      output:
+        - archviz
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Real-time
+      - Archviz Plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    notes: Perpetual licenses discontinued mid-2025; subscription only.
+  - name: Krakatoa
+    url: https://aws.amazon.com/thinkbox-krakatoa/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: AWS Thinkbox volumetric particle renderer for 3ds Max and Maya; free + open source (Apache 2.0) since 2022.
+    license: Open Source
+    entry_type: software
+    best_for: Volumetric particle rendering
+    tags:
+      workflow:
+        - rendering
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Free OSS
+      - Particles
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Redshift (Maxon)
+    url: https://www.maxon.net/en/redshift
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: GPU-biased production renderer.
+    pricing: Included with Maxon One
+    license: Paid
+    entry_type: software
+    best_for: Production rendering, motion graphics
+    tags:
+      workflow:
+        - rendering
+      output:
+        - motion-graphics
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gpu
+    readme_tags:
+      - GPU-biased
+      - Production
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Octane (OTOY)
+    url: https://home.otoy.com/render/octane-render/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: GPU unbiased renderer with free tier.
+    pricing: Free tier available
+    license: Freemium
+    entry_type: software
+    best_for: Photoreal, arch-viz
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+        - product-viz
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - gpu
+        - path-tracing
+    readme_tags:
+      - GPU Unbiased
+      - Photoreal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Arnold (Autodesk)
+    url: https://www.autodesk.com/products/arnold/overview
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CPU/GPU hybrid production renderer, bundled with Maya/3ds Max.
+    pricing: With Maya/3ds Max sub
+    license: Paid
+    entry_type: software
+    best_for: Film VFX, lighting
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+        - gpu
+    readme_tags:
+      - Film-grade
+      - CPU/GPU Hybrid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: V-Ray (Chaos)
+    url: https://www.chaos.com/vray
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CPU/GPU hybrid renderer for arch-viz and product viz.
+    pricing: ~$60/mo
+    license: Paid
+    entry_type: software
+    best_for: Arch-viz, product viz
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+        - mac
+      tech:
+        - path-tracing
+        - gpu
+    readme_tags:
+      - Arch-Viz
+      - Industry Standard
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Corona (Chaos)
+    url: https://www.chaos.com/corona
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CPU renderer for arch-viz and interiors.
+    pricing: ~$30/mo
+    license: Paid
+    entry_type: software
+    best_for: Arch-viz, interiors
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+      platform:
+        - win
+      tech:
+        - path-tracing
+    readme_tags:
+      - CPU-only
+      - Interiors
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cycles
+    url: https://www.cycles-renderer.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CPU/GPU path tracer. Bundled free with Blender.
+    license: Open Source
+    entry_type: software
+    best_for: General purpose
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+        - film-vfx
+        - archviz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+        - gpu
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Path-tracing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Karma (SideFX)
+    url: https://www.sidefx.com/products/karma/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CPU/GPU USD-native renderer, bundled with Houdini.
+    pricing: With Houdini license
+    license: Paid
+    entry_type: software
+    best_for: Film VFX, USD pipeline
+    tags:
+      workflow:
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+        - usd
+        - gpu
+    readme_tags:
+      - USD-native
+      - Houdini
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: RenderMan (Pixar)
+    url: https://renderman.pixar.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Pixar's CPU/GPU hybrid production renderer. Free for non-commercial.
+    license: Free NC
+    entry_type: software
+    best_for: Film production
+    tags:
+      workflow:
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+        - gpu
+    readme_tags:
+      - Free NC
+      - Pixar Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: KeyShot (Luxion)
+    url: https://www.keyshot.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CPU real-time ray tracing for product visualization.
+    pricing: $995+ perpetual
+    license: Paid
+    entry_type: software
+    best_for: Product viz, industrial design
+    tags:
+      workflow:
+        - rendering
+      output:
+        - product-viz
+      platform:
+        - win
+        - mac
+      tech:
+        - real-time
+        - ray-tracing
+        - perpetual
+    readme_tags:
+      - Product Viz
+      - Real-time
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: LuxCore
+    url: https://luxcorerender.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source CPU/GPU unbiased renderer.
+    license: Open Source
+    entry_type: software
+    best_for: Physically accurate rendering
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Physically Accurate
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Guerilla Render
+    url: http://guerillarender.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Bidirectional path tracer and lookdev/lighting app by Mercenaries Engineering, used on animated features. Free Discover tier, paid Station seats and render nodes.
+    pricing: Free Discover tier, Station from €1,200/seat, render nodes from €350
+    pricing_last_verified: '2026-10-05'
+    license: Freemium
+    entry_type: software
+    best_for: Animated feature lookdev and lighting
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      output:
+        - film-vfx
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Production
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: D5 Render
+    url: https://www.d5render.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Real-time GPU renderer for arch-viz.
+    pricing: Free version available
+    license: Freemium
+    entry_type: software
+    best_for: Arch-viz
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+      platform:
+        - win
+      tech:
+        - real-time
+        - gpu
+    readme_tags:
+      - Real-time
+      - Arch-Viz
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Twinmotion (Epic)
+    url: https://www.twinmotion.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Real-time GPU renderer from Epic for arch-viz.
+    pricing: Free version available
+    license: Freemium
+    entry_type: software
+    best_for: Arch-viz
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+      platform:
+        - win
+        - mac
+      tech:
+        - real-time
+        - gpu
+    readme_tags:
+      - Real-time
+      - Epic Games
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Radeon ProRender (AMD)
+    url: https://www.amd.com/en/products/graphics/software/radeon-prorender.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: AMD's GPU path tracer, free and cross-vendor.
+    license: Free
+    entry_type: software
+    best_for: Cross-platform, GPU-agnostic
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+        - gpu
+    readme_tags:
+      - GPU-agnostic
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OTOY Octane Render Cloud
+    url: https://render.otoy.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free ORBX assets and cloud rendering.
+    entry_type: service
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - web
+  - name: MoonRay
+    url: https://openmoonray.org/index
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: DreamWorks' open-source MCRT production renderer used on feature films.
+    license: Open Source
+    entry_type: software
+    best_for: Open-source film production renderer
+    tags:
+      workflow:
+        - rendering
+      output:
+        - film-vfx
+      tech:
+        - path-tracing
+        - opensource-alt
+      platform:
+        - linux
+        - mac
+    readme_tags:
+      - DreamWorks
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Falcor
+    url: https://github.com/NVIDIAGameWorks/Falcor
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A real-time rendering framework supporting DirectX 12 aiming to improve the productivity of research and prototype projects.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - opensource-alt
+      platform:
+        - win
+  - name: StratusGFX
+    url: https://github.com/KTStephano/StratusGFX
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Free and open source Realtime 3D rendering engine.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - linux
+  - name: Aurora
+    url: https://github.com/Autodesk/Aurora
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A real-time path tracing renderer that enables fast product visualizations.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - linux
+  - name: kajiya
+    url: https://github.com/EmbarkStudios/kajiya
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Experimental real-time global illumination renderer made with Rust and Vulkan.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - linux
+    archived: true
+  - name: Sunflow
+    url: https://github.com/fpsunflower/sunflow
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Not maintained, Sunflow is an open source rendering system for photo-realistic image synthesis.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2019-04-16'
+  - name: Yafaray
+    url: https://github.com/YafaRay/libYafaRay
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: LibYafaRay is a free open-source montecarlo raytracing engine released under the LGPL 2.1 license.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2024-01-28'
+  - name: Horde3D
+    url: http://www.horde3d.org/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Small open source 3D rendering engine.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - win
+        - mac
+        - linux
+  - name: aerialod
+    url: https://ephtracy.github.io/index.html?page=aerialod
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: A free interactive path tracing renderer for height maps.
+    license: Free
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - path-tracing
+      platform:
+        - win
+  - name: Light Tracer Render
+    url: https://lighttracer.org/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Provides you with everything you need to create photorealistic renderings interactively, in both desktop Web browsers and Windows application.
+    entry_type: software
+    license: Freemium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - blender
+        - blender-addon
+      platform:
+        - web
+        - win
+        - mac
+  - name: Sheep it Render Farm
+    url: https://www.sheepit-renderfarm.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free distributed renderfarm for Blender.
+    entry_type: tool
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      tech:
+        - blender
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: AMD Blender USD Hydra
+    url: https://gpuopen.com/learn/amd-usd-hydra-blender/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: With Pixar's USD system emerging as a tool for 3D graphics pipelines and interchange, this addon is meant to add first class support for USD and the USD Hydra rendering system to Blender.
+    license: Free
+    entry_type: software
+    best_for: USD Hydra in Blender
+    tags:
+      workflow:
+        - rendering
+      tech:
+        - usd
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - USD
+      - Blender
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Radeon ProRender
+    url: https://www.amd.com/en/technologies/radeon-prorender
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Physically-based engine, product by AMD.
+    license: Free
+    entry_type: software
+    best_for: AMD-backed PBR renderer
+    tags:
+      workflow:
+        - rendering
+    readme_tags:
+      - Renderer
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: AMD removed the ProRender page; redirects to amd.com home.
+    deprecated: true
+  - name: DreamWork's MoonRay
+    url: https://openmoonray.org/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Physically based path-tracing renderer with a USD Hydra delegate and Arras distributed/cloud rendering.
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - web
+  - name: Malt
+    url: https://malt3d.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Non-photorealistic rendering (NPR) framework. Real-time, customizable rendering for animation and illustration. Works as a Blender render engine.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - illustration
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - real-time
+        - blender-addon
+  - name: Chaos Vantage
+    url: https://www.chaos.com/vantage
+    description: Real-time ray-traced renderer for exploring large V-Ray, USD and MaterialX scenes.
+    pricing: Subscription, 30-day trial
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - rendering
+        - look-dev
+      output:
+        - archviz
+        - film-vfx
+        - product-viz
+      platform:
+        - win
+      tech:
+        - real-time
+        - ray-tracing
+        - usd
+    added_at: '2026-10-05T08:51:07.381Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Subscription
+      - V-Ray
+    best_for: Real-time V-Ray scene review
+    pricing_last_verified: '2026-10-05'
+  - name: Bella
+    url: https://bellarender.com/
+    description: Spectral path tracer with a standalone GUI, CLI and plugins for Rhino, Maya and SketchUp.
+    pricing: €240 perpetual
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - rendering
+        - look-dev
+      output:
+        - product-viz
+        - archviz
+        - jewelry
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+    added_at: '2026-10-05T08:51:07.388Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Spectral
+    best_for: Spectral product rendering
+    pricing_last_verified: '2026-10-05'
+  - name: 3Delight
+    url: https://www.3delight.com/
+    description: OSL-based path tracer with plugins for Maya, Houdini, Cinema 4D, Katana and Hydra.
+    pricing: Free up to 12 cores, paid unlimited
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - rendering
+        - look-dev
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - path-tracing
+        - offline
+    added_at: '2026-10-05T08:51:07.392Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - OSL
+    best_for: Film and animation rendering
+  - name: FStormRender
+    url: https://fstormrender.com/
+    description: GPU renderer plugin for 3ds Max that converts Corona, V-Ray and Octane scenes.
+    pricing: $30/mo
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+      tech:
+        - gpu
+    added_at: '2026-10-05T08:51:07.396Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Subscription
+      - 3ds Max
+    best_for: Archviz GPU rendering
+    pricing_last_verified: '2026-10-05'
+  - name: Thea Render
+    url: https://www.thearender.com/
+    description: CPU and GPU renderer with the real-time Nitro engine, standalone or as a SketchUp and Rhino plugin.
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+        - mac
+      tech:
+        - gpu
+    added_at: '2026-10-05T08:51:07.400Z'
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    readme_tags:
+      - Paid
+      - SketchUp
+    best_for: Archviz rendering
+  - name: Maverick Render
+    url: https://maverickrender.com/
+    description: CUDA GPU renderer for product visualization; Studio imports CAD and 3D models for drag-and-drop materials, lights and turntables, Indie targets Substance/ZBrush artists.
+    pricing: 30-day trial
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - rendering
+        - look-dev
+      output:
+        - product-viz
+        - automotive
+      skill:
+        - beginner
+      tech:
+        - gpu
+        - path-tracing
+    readme_tags:
+      - Product Viz
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.620Z'
+  - name: Felix Render
+    url: https://www.felixrender.com/home
+    description: Cloud real-time ray-traced rendering service for architects and designers, working on heavy scenes from any laptop browser.
+    pricing: Free tier; Pro €30/mo
+    license: Freemium
+    entry_type: service
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+      platform:
+        - web
+        - cloud
+      skill:
+        - beginner
+      tech:
+        - ray-tracing
+        - cloud-render
+        - real-time
+    readme_tags:
+      - Cloud Archviz
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.621Z'
+  - name: Typhoon (OpenUSD reference renderer)
+    url: https://github.com/NVIDIA-Omniverse/OpenUSD/tree/typhoon/main
+    description: NVIDIA's proposed OpenUSD reference path tracer, built on the hdEmbree Hydra delegate, giving a spec-faithful baseline for validating USD lighting and materials.
+    pricing: Free
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - rendering
+        - lighting
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - advanced
+      tech:
+        - usd
+        - path-tracing
+        - offline
+    readme_tags:
+      - Hydra
+      - Reference
+    dual_listed_in:
+      - tools-pipeline-utilities/usd
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.646Z'
+  - name: Gatling
+    url: https://github.com/pablode/gatling
+    description: Vulkan GPU path tracer exposed as an OpenUSD Hydra render delegate, supporting MaterialX, MDL, UsdPreviewSurface and OpenPBR, with a headless USD renderer.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - advanced
+      tech:
+        - usd
+        - gpu
+        - path-tracing
+    readme_tags:
+      - Hydra
+      - MaterialX
+    dual_listed_in:
+      - tools-pipeline-utilities/usd
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.655Z'
+  - name: Flair (Artineering)
+    url: https://artineering.io/software/flair
+    description: Real-time stylized NPR renderer for Maya 2023-2027 for art-directing watercolor, toon and painterly looks, rendering AOVs and EXRs for compositing; Unreal version coming.
+    pricing: Free (1280x800, watermark); Indie/Studio subscription or perpetual
+    license: Freemium
+    entry_type: plugin
+    tags:
+      workflow:
+        - rendering
+        - look-dev
+      output:
+        - film-vfx
+        - illustration
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - maya
+        - real-time
+        - gpu
+    readme_tags:
+      - NPR
+      - Stylized
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.666Z'

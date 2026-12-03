@@ -1,0 +1,524 @@
+studios:
+  - name: Anthill Studios
+    url: https://www.anthillstudios.com/
+    description: Lagos film studio offering animation, VFX, audio post and film production services.
+    hq:
+      city: Lagos
+      country: Nigeria
+    disciplines:
+      - 3d-animation
+      - vfx
+      - live-action
+    markets:
+      - film
+      - advertising
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://instagram.com/_anthillstudios
+      linkedin: https://www.linkedin.com/company/anthillstudios/
+      x: https://twitter.com/anthillstudios_
+      youtube: https://www.youtube.com/c/AnthillStudios
+  - name: Myrkott
+    url: https://www.myrkott.com/
+    description: Riyadh animation studio producing adult animated comedy series and films.
+    hq:
+      city: Riyadh
+      country: Saudi Arabia
+    disciplines:
+      - 2d-animation
+    markets:
+      - episodic
+      - film
+    size: small
+    founded: 2014
+    notable:
+      - Masameer County
+      - 'Masameer: The Movie'
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: DIGIC Pictures
+    url: https://digicgroup.com/pictures/
+    description: Budapest animation studio making CG cinematics and trailers for video games.
+    hq:
+      city: Budapest
+      country: Hungary
+    disciplines:
+      - cinematics
+      - 3d-animation
+    markets:
+      - games
+      - episodic
+    size: large
+    founded: 2001
+    notable:
+      - Assassin's Creed Shadows world premiere trailer
+      - Secret Level
+      - Rainbow Six Siege cinematic trailers
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://digicgroup.com/join-us/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/digicpictures
+      linkedin: https://www.linkedin.com/company/digic-pictures
+      vimeo: https://vimeo.com/digicpictures
+      youtube: https://www.youtube.com/user/TheDigicPictures
+  - name: Unit Image
+    url: https://www.unit-image.fr/
+    description: Paris animation and VFX studio making game trailers, cinematics and commercials.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - cinematics
+      - 3d-animation
+      - vfx
+      - motion-design
+    markets:
+      - games
+      - advertising
+      - episodic
+    notable:
+      - Secret Level
+      - 'Marvel Rivals: No One Rivals Doom'
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.unit-image.fr/fr/jobs/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/unit_image
+      linkedin: https://fr.linkedin.com/company/unit-image
+      vimeo: https://vimeo.com/user7515497
+      x: https://twitter.com/unit_image
+  - name: Brunch Studio
+    url: https://www.brunchstudio.tv/
+    description: Paris 2D and 3D animation studio making game cinematics, trailers and music videos.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - cinematics
+      - 3d-animation
+      - 2d-animation
+    markets:
+      - games
+      - advertising
+      - music-video
+      - episodic
+    notable:
+      - Valorant
+      - League of Legends
+      - Apex Legends
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.brunchstudio.tv/careers
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/brunch.studio.tv/
+      linkedin: https://www.linkedin.com/company/brunchstudio/
+  - name: Plastic Wax
+    url: https://www.plasticwax.com/
+    description: Sydney animation and VFX studio making game trailers and cinematics, with in-house motion capture.
+    hq:
+      city: Sydney
+      country: Australia
+    disciplines:
+      - cinematics
+      - 3d-animation
+      - vfx
+      - mocap
+    markets:
+      - games
+    notable:
+      - Subnautica 2 reveal trailer
+      - Hogwarts Legacy
+      - Mortal Kombat 1
+    added_at: '2026-10-30T21:40:17.280Z'
+    reel: https://www.plasticwax.com/sizzle-reel
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/plasticwax/
+      linkedin: https://www.linkedin.com/company/plastic-wax-animation/
+      vimeo: https://vimeo.com/plasticwax
+  - name: Squeeze
+    url: https://www.squeezestudio.com/
+    description: Québec City CG animation studio making series, features and game cinematics, with a mocap stage in Montreal.
+    hq:
+      city: Québec City
+      country: Canada
+    offices:
+      - city: Montreal
+        country: Canada
+    disciplines:
+      - 3d-animation
+      - cinematics
+      - mocap
+    markets:
+      - episodic
+      - film
+      - games
+    size: large
+    founded: 2011
+    notable:
+      - What If...?
+      - 'Invincible: Guarding the Globe cinematic'
+      - Rainbow Six Operation Twin Shells trailer
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.squeezestudio.com/en/careers
+    reel: https://youtu.be/QSZ2viDyslE
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/squeezestudio_animation/
+      linkedin: https://www.linkedin.com/company/2420548/
+      vimeo: https://vimeo.com/squeezestudio
+      youtube: https://www.youtube.com/user/SqueezeAnimation
+  - name: Brazen Animation
+    url: https://www.brazenanimation.com/
+    description: Dallas animation studio making game trailers and animated content for publishers and brands.
+    hq:
+      city: Dallas
+      country: United States
+    disciplines:
+      - 3d-animation
+      - cinematics
+    markets:
+      - games
+      - advertising
+    founded: 2013
+    notable:
+      - Valorant
+      - 'Fortnite: Save The World'
+      - Overwatch 2
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.brazenanimation.com/careers/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/brazenanimation/
+      linkedin: https://www.linkedin.com/company/brazen-animation/
+      vimeo: https://vimeo.com/brazenanimation
+      x: https://twitter.com/brazenanimation
+  - name: Brain Zoo Studios
+    url: https://www.brainzoostudios.com/
+    description: Los Angeles animation studio making game cinematics, with keyframe, motion capture and facial capture services.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - cinematics
+      - 3d-animation
+      - mocap
+    markets:
+      - games
+    founded: 1995
+    notable:
+      - Baldur's Gate 3
+      - Borderlands 3
+      - Mortal Kombat 11
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.brainzoostudios.com//
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/brainzoostudios/
+      linkedin: https://www.linkedin.com/company/brain-zoo-studios
+      youtube: https://www.youtube.com/@BrainZooStudiosTV
+  - name: Virtuos
+    url: https://www.virtuosgames.com/
+    description: Game co-development and art production company working with major publishers from studios across Asia, Europe and North America.
+    hq:
+      country: Singapore
+    disciplines:
+      - outsourcing
+    markets:
+      - games
+    size: large
+    founded: 2004
+    notable:
+      - Horizon Forbidden West
+      - Outriders
+      - 'Gears of War: E-Day'
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.virtuosgames.com/careers/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      x: https://twitter.com/virtuosgames
+      artstation: https://www.artstation.com/virtuosgames
+      instagram: https://www.instagram.com/virtuosgames/
+      linkedin: https://www.linkedin.com/company/virtuosgames/
+      youtube: https://www.youtube.com/@VirtuosGames
+  - name: Keywords Studios
+    url: https://www.keywordsstudios.com/
+    description: Dublin-based services group for the games industry covering art production, co-development, QA and localisation.
+    hq:
+      city: Dublin
+      country: Ireland
+    disciplines:
+      - outsourcing
+    markets:
+      - games
+    size: large
+    founded: 1998
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.keywordsstudios.com/en/careers/browse-careers/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/keywordsstudiosglobal/
+      linkedin: https://www.linkedin.com/company/keywordsstudios/
+      youtube: https://www.youtube.com/c/KeywordsStudios
+      x: https://twitter.com/KeywordsStudios
+  - name: Lakshya Digital
+    url: https://lakshyadigital.com/
+    description: Indian game art outsourcing studio producing 2D, 3D and animation for console, PC and mobile games.
+    hq:
+      city: Gurugram
+      country: India
+    offices:
+      - city: Pune
+        country: India
+      - city: Bengaluru
+        country: India
+      - city: Seattle
+        country: United States
+      - city: London
+        country: United Kingdom
+      - city: Manila
+        country: Philippines
+    disciplines:
+      - outsourcing
+    markets:
+      - games
+    size: large
+    founded: 2004
+    notable:
+      - Microsoft Flight Simulator
+      - Spyro Reignited Trilogy
+      - 'Middle-earth: Shadow of War'
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://lakshyadigital.com/careers/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/lakshya.digital
+      linkedin: https://www.linkedin.com/company/lakshya-digital/
+      youtube: https://www.youtube.com/@LakshyaDigitalOfficial
+  - name: Room 8 Group
+    url: https://room8studio.com/
+    description: External game development group founded in Kyiv, providing game art, co-development, trailers and animation.
+    hq:
+      city: Limassol
+      country: Cyprus
+    offices:
+      - city: Kyiv
+        country: Ukraine
+    disciplines:
+      - outsourcing
+      - cinematics
+    markets:
+      - games
+    size: large
+    notable:
+      - Age of Empires IV
+      - South of Midnight
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://room8studio.com/careers/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/room8.group/
+      linkedin: https://www.linkedin.com/company/room-8
+      x: https://x.com/Room8studio
+      artstation: https://www.artstation.com/room8studio
+  - name: Kevuru Games
+    url: https://kevurugames.com/
+    description: Ukrainian game art and development studio producing 2D, 3D and animation for game studios.
+    hq:
+      city: Kyiv
+      country: Ukraine
+    offices:
+      - city: San Francisco
+        country: United States
+    disciplines:
+      - outsourcing
+    markets:
+      - games
+    size: large
+    notable:
+      - Epic Games
+      - Lucasfilm
+      - Housemarque
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://kevurugames.com/career/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/kevurugames/
+      linkedin: https://www.linkedin.com/company/kevuru-games/
+      youtube: https://www.youtube.com/@kevurugames7064
+      x: https://x.com/kevurugames
+      behance: https://www.behance.net/kevuru-games
+      artstation: https://www.artstation.com/kevuru_games
+  - name: Lemon Sky Studios
+    url: https://www.lemonskystudios.com/
+    description: Kuala Lumpur game art, animation and cinematics studio working for game and entertainment studios worldwide.
+    hq:
+      city: Kuala Lumpur
+      country: Malaysia
+    disciplines:
+      - outsourcing
+      - cinematics
+      - 3d-animation
+    markets:
+      - games
+    size: large
+    founded: 2006
+    notable:
+      - Supervive
+      - Naughty Dog
+      - Riot Games
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.lemonskystudios.com/careers
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/lemonskystudios/
+      linkedin: https://www.linkedin.com/company/lemonskystudios/
+      youtube: https://www.youtube.com/channel/UC2tLWQGRd0isUmVf8anCdtg
+      artstation: https://www.artstation.com/lemonsky
+  - name: Liquid Development
+    url: https://www.liquiddevelopment.com/
+    description: Portland game art outsourcing studio for concept, character, environment and key art.
+    hq:
+      city: Portland
+      country: United States
+    disciplines:
+      - outsourcing
+    markets:
+      - games
+    notable:
+      - Halo Infinite
+      - Borderlands 3
+      - Valorant
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.liquiddevelopment.com/careers
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/liquid-development
+      x: https://twitter.com/LiquidDevArt
+      artstation: https://www.artstation.com/liquiddevelopment
+  - name: Sperasoft
+    url: https://sperasoft.com/
+    description: Game co-development studio providing engineering, art and live ops support, part of Keywords Studios.
+    hq:
+      city: Burbank
+      country: United States
+    offices:
+      - city: Abu Dhabi
+        country: United Arab Emirates
+    disciplines:
+      - outsourcing
+    markets:
+      - games
+    notable:
+      - Battlefield 6
+      - Borderlands 4
+      - Rainbow Six Siege
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://apply.workable.com/sperasoft/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Glass Egg
+    url: https://www.glassegg.com/
+    description: Vietnamese game art studio for vehicle and hard-surface art, now part of Virtuos.
+    hq:
+      city: Ho Chi Minh City
+      country: Vietnam
+    disciplines:
+      - outsourcing
+    markets:
+      - games
+    size: large
+    founded: 1999
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.glassegg.com/careers/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/glasseggvirtuos/
+      linkedin: https://www.linkedin.com/company/glasseggvirtuos/
+  - name: Atomhawk
+    url: https://atomhawk.com/
+    description: Concept art and game art outsourcing studio in Gateshead, part of Sumo Group.
+    hq:
+      city: Gateshead
+      country: United Kingdom
+    disciplines:
+      - outsourcing
+      - cinematics
+    markets:
+      - games
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://atomhawk.com/careers/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/atomhawkdesign/
+      linkedin: https://www.linkedin.com/company/atomhawk
+      artstation: https://www.artstation.com/atomhawk
+  - name: Original Force
+    url: https://www.of3d.com/en/
+    description: Nanjing studio providing 3D game art, animation and CG cinematics for game and film clients.
+    hq:
+      city: Nanjing
+      country: China
+    disciplines:
+      - outsourcing
+      - 3d-animation
+      - cinematics
+    markets:
+      - games
+      - film
+    founded: 1999
+    notable:
+      - Duck Duck Goose
+    added_at: '2026-10-30T21:40:17.280Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Winking Studios
+    url: https://www.winkingworks.com/
+    description: Singapore-headquartered game art outsourcing and development group with studios in China, Taiwan and Malaysia.
+    hq:
+      city: Singapore
+      country: Singapore
+    offices:
+      - city: Nanjing
+        country: China
+      - city: Shanghai
+        country: China
+      - city: Taipei
+        country: Taiwan
+      - city: Kuala Lumpur
+        country: Malaysia
+    disciplines:
+      - outsourcing
+    markets:
+      - games
+    size: large
+    added_at: '2026-10-30T21:40:17.280Z'
+    careers: https://www.winkingworks.com/careers/
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/winking_studios
+      linkedin: https://www.linkedin.com/company/winkingstudios
+      youtube: https://www.youtube.com/channel/UCqZmnpTja0F23VUivoHSaiA
+      x: https://twitter.com/winkingstudios
+      artstation: https://www.artstation.com/winkingart

@@ -1,0 +1,45 @@
+entries:
+  - name: Secondary Motion in H19
+    url: https://vimeo.com/649244909
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Paul Esteves. Secondary motion workflows.
+    entry_type: tutorial
+    readme_tags:
+      - Secondary Motion
+      - H19
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - rigging
+        - animation
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Space Girl Rigging
+    url: https://www.sidefx.com/learn/collections/space-girl-rigging/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Older SideFX tutorial series on rigging a character in Houdini.
+    entry_type: tutorial
+    readme_tags:
+      - Classic
+      - Legacy Rig
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - rigging
+        - animation
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini

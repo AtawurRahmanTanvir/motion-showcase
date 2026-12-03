@@ -1,0 +1,334 @@
+entries:
+  - name: Jolt Physics
+    url: https://github.com/jrouwe/JoltPhysics
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source 3D physics (used in Horizon Forbidden West).
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - creative-coding
+      tech:
+        - physics
+        - opensource-alt
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - 3D Physics
+      - AAA-proven
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Box2D v3
+    url: https://box2d.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 2D physics engine rewrite by Erin Catto.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - creative-coding
+      tech:
+        - physics
+        - opensource-alt
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - 2D Physics
+      - Erin Catto
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Rapier
+    url: https://rapier.rs/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Rust physics engine (2D/3D, used with Bevy).
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - creative-coding
+      tech:
+        - physics
+        - opensource-alt
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+    readme_tags:
+      - Rust
+      - 2D/3D
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Box2D.NET
+    url: https://github.com/ikpil/Box2D.NET
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A port of Box2D, is a 2D physics engine for games,.NET C#, Unity3D, servers.
+    license: Open Source
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - physics
+        - opensource-alt
+  - name: Lockstep Framework
+    url: https://github.com/SnpM/LockstepFramework
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: A framework designed for games that need lockstep simulations. It includes a deterministic 2D physics engine, pathfinding, behavior system. LSF is integrated with Unity.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - physics
+        - opensource-alt
+        - unity-plugin
+  - name: UnrealJolt
+    url: https://github.com/Yadhu-S/UnrealJolt
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Jolt physics integration (Plugin) for Unreal Engine 5 (UE5)
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - physics
+        - opensource-alt
+        - unreal-plugin
+      workflow:
+        - simulation
+  - name: Cannon.js
+    url: https://schteppe.github.io/cannon.js/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Lightweight and simple 3D physics engine for the web.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - physics
+  - name: Box3D
+    url: https://github.com/erincatto/box3d
+    description: C17 3D rigid-body physics engine from the Box2D author with continuous collision, a multithreaded SIMD solver and cross-platform determinism.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      skill:
+        - advanced
+      tech:
+        - physics
+        - real-time
+    readme_tags:
+      - C17
+      - Deterministic
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.675Z'
+  - name: NVIDIA PhysX
+    url: https://github.com/NVIDIA-Omniverse/PhysX
+    description: NVIDIA's open-source real-time physics SDK, shipped with the Blast destruction and Flow fluid and fire SDKs.
+    pricing: Free (BSD-3)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - physics
+        - gpu
+        - real-time
+    readme_tags:
+      - Destruction
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.724Z'
+  - name: Bullet Physics
+    url: https://github.com/bulletphysics/bullet3
+    description: C++ real-time collision detection and multiphysics SDK with PyBullet bindings, used in games, VFX and robotics.
+    pricing: Free (zlib)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - physics
+        - real-time
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.725Z'
+  - name: BEPUphysics v2
+    url: https://github.com/bepu/bepuphysics2
+    description: Pure C# 3D real-time physics library targeting .NET 8.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - physics
+        - real-time
+    readme_tags:
+      - C#
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.726Z'
+  - name: Avian
+    url: https://github.com/avianphysics/avian
+    description: ECS-driven 2D and 3D physics engine for the Bevy game engine.
+    pricing: Free (MIT/Apache-2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      skill:
+        - intermediate
+      tech:
+        - physics
+    readme_tags:
+      - Bevy
+      - Rust
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.727Z'
+  - name: Havok Physics
+    url: https://www.havok.com/havok-physics/
+    description: Commercial rigid-body physics SDK with ragdolls, character controllers and deterministic results; offers a drop-in Unreal plugin and a Babylon.js build.
+    license: Paid
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - physics
+        - unreal-plugin
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.728Z'
+  - name: ReactPhysics3D
+    url: https://github.com/DanielChappuis/reactphysics3d
+    description: Open-source C++ 3D physics engine library for simulations and games.
+    pricing: Free (zlib)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - physics
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.729Z'
+  - name: Matter.js
+    url: https://brm.io/matter-js/
+    description: 2D rigid-body physics engine for JavaScript with compound bodies, constraints, sleeping and static bodies.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - physics
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.730Z'
+  - name: Chipmunk2D
+    url: https://github.com/slembcke/Chipmunk2D
+    description: 2D physics library for games, MIT licensed.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      tech:
+        - physics
+        - real-time
+    added_at: '2026-11-10T11:10:44.329Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

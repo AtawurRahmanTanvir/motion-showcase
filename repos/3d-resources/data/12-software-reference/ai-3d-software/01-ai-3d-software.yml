@@ -1,0 +1,869 @@
+entries:
+  - name: Meshy 7
+    url: https://www.meshy.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Production-reliable, improved topology and PBR textures.
+    license: Freemium
+    entry_type: software
+    best_for: Production-ready AI 3D
+    tags:
+      tech:
+        - ai-generative
+        - pbr
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Production-Reliable
+      - PBR
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Tripo v3.0
+    url: https://www.tripo3d.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Sculpture-level precision, clean quad topology.
+    license: Freemium
+    entry_type: software
+    best_for: Clean topology AI 3D
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Clean Quads
+      - Sculpt-level
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Rodin Gen-2 (Hyper3D)
+    url: https://hyper3d.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 10B params, photorealistic, free generation tier.
+    license: Freemium
+    entry_type: software
+    best_for: Photorealistic AI 3D
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - 10B Params
+      - Free Tier
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: TRELLIS.2 (Microsoft)
+    url: https://huggingface.co/microsoft/TRELLIS.2-4B
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Full PBR materials, complex topologies.
+    license: Open Source
+    entry_type: software
+    best_for: PBR AI 3D (open source)
+    tags:
+      tech:
+        - ai-generative
+        - pbr
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Microsoft
+      - PBR + Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Luma Genie
+    url: https://lumalabs.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Text/image to 3D, integrated with Dream Machine.
+    license: Freemium
+    entry_type: software
+    best_for: Luma-integrated 3D gen
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Luma
+      - Integrated
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Kaedim
+    url: https://www.kaedim3d.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Image-to-3D with hybrid AI plus artist cleanup for production quality.
+    license: Paid
+    entry_type: software
+    best_for: Production-quality via hybrid AI+artist
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Hybrid AI+Artist
+      - Production
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Spline AI
+    url: https://spline.design/ai-generate
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Generate 3D objects and textures from text prompts in-editor.
+    license: Freemium
+    entry_type: software
+    best_for: In-editor AI 3D
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - In-Editor
+      - Text→3D
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Unique3D
+    url: https://github.com/AiuniAI/Unique3D
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: High-quality mesh from single image (NeurIPS 2024).
+    license: Open Source
+    entry_type: software
+    best_for: Single-image open-source 3D
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Single-Image
+      - NeurIPS
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Wonder3D++
+    url: https://github.com/xxlong0/Wonder3D
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cross-domain diffusion, textured meshes in 2-3min.
+    license: Open Source
+    entry_type: software
+    best_for: Fast textured mesh gen
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Fast
+      - Textured Mesh
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: InstantMesh
+    url: https://github.com/TencentARC/InstantMesh
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Fast single-image-to-3D reconstruction.
+    license: Open Source
+    entry_type: software
+    best_for: Fast image→3D
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Fast
+      - Image→3D
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: TripoSR
+    url: https://github.com/VAST-AI-Research/TripoSR
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Tripo/Stability collab. Fast open-source image-to-3D.
+    license: Open Source
+    entry_type: software
+    best_for: Fast open-source image→3D
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Open Source
+      - Fast
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Stability SPAR3D
+    url: https://stability.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source single-image 3D reconstruction.
+    license: Open Source
+    entry_type: software
+    best_for: Single-image open-source 3D
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Stability AI
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: 3DTopia
+    url: https://github.com/3DTopia/3DTopia
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source text-to-3D pipeline (coarse → refined).
+    license: Open Source
+    entry_type: software
+    best_for: Text-to-3D open-source
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Coarse→Refined
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2024-03-10'
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Sloyd
+    url: https://sloyd.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Procedural 3D generation with parametric control.
+    license: Freemium
+    entry_type: software
+    best_for: Parametric procedural 3D
+    tags:
+      tech:
+        - ai-generative
+        - procedural
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - Procedural
+      - Parametric
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Intangible
+    url: https://www.intangible.ai/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Prompt and drag-drop to 3D scenes for previz. No-code.
+    license: Freemium
+    entry_type: software
+    best_for: No-code 3D previz
+    tags:
+      output:
+        - film-vfx
+        - games
+      platform:
+        - web
+      tech:
+        - ai-generative
+      workflow:
+        - previs
+    readme_tags:
+      - Previz
+      - No-code
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Hunyuan3D 2.1 (Tencent)
+    url: https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1
+    description: Open-weight image-to-3D model that generates a mesh and paints PBR textures.
+    pricing: Free weights
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - ai-generative
+        - pbr
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    notes: Tencent community license excludes the EU, UK and South Korea.
+    added_at: '2026-10-05T08:51:06.963Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Open Weights
+    best_for: Image to textured 3D
+  - name: SAM 3D Objects (Meta)
+    url: https://github.com/facebookresearch/sam-3d-objects
+    description: Meta model that rebuilds a textured 3D object from one image and a mask.
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+        - xr
+      platform:
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.968Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Meta
+    best_for: Single-image object reconstruction
+  - name: Step1X-3D
+    url: https://github.com/stepfun-ai/Step1X-3D
+    description: StepFun open model that generates textured 3D assets from images in separate geometry and texture stages.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+      platform:
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.972Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Image to 3D
+    best_for: Textured asset generation
+  - name: Direct3D-S2
+    url: https://github.com/DreamTechAI/Direct3D-S2
+    description: Open image-to-3D model using sparse attention for high-resolution meshes.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      platform:
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.975Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Image to 3D
+    best_for: High-res mesh generation
+  - name: TripoSG
+    url: https://github.com/VAST-AI-Research/TripoSG
+    description: VAST open image-to-3D shape model built on rectified flow.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      platform:
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.978Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Image to 3D
+    best_for: Image to 3D shapes
+  - name: PartPacker (NVIDIA)
+    url: https://github.com/NVlabs/PartPacker
+    description: NVIDIA model that generates a 3D object from one image as separate editable parts.
+    license: Free NC
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+      platform:
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.981Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Non-Commercial
+      - NVIDIA
+    best_for: Part-based 3D generation
+  - name: Hi3D
+    url: https://www.hi3d.ai/
+    description: Web image-to-3D generator with watertight meshes, 8K PBR textures and 3D-print part splitting. Formerly Hitem3D.
+    pricing: Free credits, paid plans
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - product-viz
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - pbr
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.984Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - Web
+    best_for: Print-ready AI models
+    pricing_last_verified: '2026-10-05'
+  - name: 3D AI Studio
+    url: https://www.3daistudio.com/
+    description: Web app that runs several 3D generation models for text-to-3D, image-to-3D, texturing and quad remeshing.
+    pricing: Free signup credits, Basic $19/mo, Studio $29/mo, Pro $149/mo
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - texturing
+        - retopo
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.986Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Multi-Model
+    best_for: Comparing 3D generators
+    pricing_last_verified: '2026-11-14'
+  - name: Neural4D
+    url: https://www.neural4d.com/
+    description: Web generator that turns text, images or video into watertight 3D models with AI texturing and rigging.
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - texturing
+        - rigging
+      output:
+        - games
+        - product-viz
+      platform:
+        - web
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.988Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - Web
+    best_for: Rigged AI 3D models
+  - name: HunyuanWorld 1.0 (Tencent)
+    url: https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0
+    description: Open model that generates explorable mesh-based 3D scenes from text or an image.
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+      output:
+        - games
+        - xr
+      platform:
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    notes: Tencent community license excludes the EU, UK and South Korea.
+    added_at: '2026-10-05T08:51:06.990Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Tencent
+    best_for: Explorable 3D scenes
+  - name: Lyra (NVIDIA)
+    url: https://github.com/nv-tlabs/lyra
+    description: NVIDIA model that generates explorable 3D Gaussian scenes from one image or a video.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+      output:
+        - xr
+        - film-vfx
+      platform:
+        - linux
+      tech:
+        - ai-generative
+        - gaussian-splatting
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.992Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - NVIDIA
+    best_for: Image to 3D scenes
+  - name: Marble (World Labs)
+    url: https://marble.worldlabs.ai/
+    description: Web app that generates persistent 3D worlds from text, images or video, exported as Gaussian splats or meshes.
+    pricing: Free tier, from $20/mo
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+      output:
+        - games
+        - film-vfx
+        - xr
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - gaussian-splatting
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-10-05T08:51:06.995Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - Gaussian Splats
+    best_for: AI world generation
+  - name: Modly
+    url: https://github.com/lightningpixel/modly
+    description: Desktop app that turns photos into 3D meshes with open-source image-to-3D models running locally on your own GPU.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - linux
+        - mac
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Image-to-3D
+      - Local
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.230Z'
+  - name: AssetFurnace
+    url: https://assetfurnace.com/
+    description: Local pipeline that turns a text prompt or image into a rigged, animated humanoid GLB, logging the license of every model used in each file.
+    license: Open Source
+    entry_type: software
+    pricing: Free to run locally; optional cloud runs at $0.20 each
+    best_for: Prototype game characters on an Apple Silicon Mac or NVIDIA PC
+    tags:
+      workflow:
+        - modeling
+        - rigging
+        - animation
+      output:
+        - games
+      platform:
+        - mac
+        - linux
+        - win
+      tech:
+        - ai-generative
+        - glb
+    readme_tags:
+      - Text-to-3D
+      - Auto-Rig
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.235Z'
+  - name: Open3DStudio
+    url: https://github.com/FishWoWater/Open3DStudio
+    description: 'Self-hosted desktop app for local 3D AI workflows: text- and image-to-3D, texture generation, auto-rigging, part completion, retopology and UV unwrapping.'
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+        - texturing
+        - rigging
+        - retopo
+        - uv
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - linux
+        - mac
+      tech:
+        - ai-generative
+    readme_tags:
+      - Self-Hosted
+      - Image-to-3D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.241Z'
+  - name: Stable Fast 3D (SF3D)
+    url: https://github.com/Stability-AI/stable-fast-3d
+    description: Stability AI image-to-3D model based on TripoSR that outputs UV-unwrapped textured meshes with lighting removed from the texture.
+    license: Free
+    entry_type: tool
+    pricing: Free under Stability AI Community License (revenue cap for commercial use)
+    tags:
+      workflow:
+        - modeling
+        - uv
+      output:
+        - games
+        - generalist
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Image-to-3D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.294Z'
+  - name: TRELLIS.2 for Apple Silicon
+    url: https://github.com/shivampkumar/trellis-mac
+    description: Port of Microsoft's TRELLIS.2 image-to-3D model from CUDA to PyTorch MPS, producing GLB meshes with baked PBR textures on Macs.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (MIT)
+    best_for: Running TRELLIS.2 without an NVIDIA GPU
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - generalist
+      platform:
+        - mac
+      tech:
+        - ai-generative
+        - pbr
+        - glb
+    readme_tags:
+      - Image-to-3D
+      - Mac
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.303Z'
+  - name: Trify3D
+    url: https://trify3d.com/
+    description: Web app that runs Tripo3D, Meshy and Rodin side by side on the same text or image input and exports GLB, glTF, OBJ and STL.
+    pricing: 50 free credits, paid plans
+    license: Freemium
+    entry_type: software
+    best_for: Comparing AI 3D engines on one input
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - product-viz
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - pbr
+        - glb
+    readme_tags:
+      - Multi-Engine
+      - GLB
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-07T09:03:11Z'
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+  - name: Quady3D
+    url: https://quady3d.com/
+    added_at: '2026-11-09T09:26:53Z'
+    description: Browser workspace that runs several 3D generation models (Rodin, Hunyuan3D, Meshy, Tripo, TRELLIS) on text, images, sketches or multiple views, then exports the mesh.
+    pricing: From $24.99/mo, 7-day free trial
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - subscription
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Hunyuan3D-Omni (Tencent)
+    url: https://github.com/Tencent-Hunyuan/Hunyuan3D-Omni
+    description: Controllable 3D generation model on Hunyuan3D 2.1 that takes bounding boxes, skeletal poses, point clouds or voxels as extra conditions.
+    pricing: Free weights (Tencent community license; excludes EU, UK, South Korea)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Controllable 3D
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/3d-generation
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.452Z'
+  - name: Image3D
+    url: https://image3d.io/
+    description: Browser tool that turns one image or a text prompt into a 3D model, with in-browser preview and GLB, OBJ, STL or PLY export on paid plans.
+    license: Paid
+    entry_type: service
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - web
+      skill:
+        - beginner
+      tech:
+        - ai-generative
+        - subscription
+    added_at: '2026-11-10T11:10:44.134Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

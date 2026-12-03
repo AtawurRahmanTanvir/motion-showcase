@@ -1,0 +1,796 @@
+entries:
+  - name: Storyboarder (Wonder Unit)
+    url: https://wonderunit.com/storyboarder/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Free, fast sketch-first boarding tool with Shot Generator.
+    license: Open Source
+    entry_type: software
+    best_for: Free sketch-first storyboarding
+    tags:
+      workflow:
+        - storyboard
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Free
+      - MIT
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: FrameForge Storyboard Studio
+    url: https://www.storyboardsmarter.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: 3D previs/storyboard hybrid with accurate lens and camera simulation.
+    license: Paid
+    entry_type: software
+    best_for: 3D techvis-aware storyboarding
+    tags:
+      workflow:
+        - storyboard
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - 3D Storyboard
+      - Lens-Accurate
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Boords
+    url: https://boords.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Browser storyboard, animatic, and script sync for teams.
+    license: Paid
+    entry_type: software
+    best_for: Team browser storyboarding
+    tags:
+      workflow:
+        - storyboard
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Browser
+      - Team
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: StudioBinder
+    url: https://www.studiobinder.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Cloud production suite. Script breakdown, shotlists, storyboards, call sheets.
+    license: Paid
+    entry_type: software
+    best_for: Full pre-production suite
+    tags:
+      workflow:
+        - storyboard
+        - previs
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Pre-Prod Suite
+      - Cloud
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ShotPro
+    url: https://shotprofessional.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: iOS and desktop 3D storyboard and previs.
+    license: Paid
+    entry_type: software
+    best_for: 3D iOS storyboarding
+    tags:
+      workflow:
+        - storyboard
+        - previs
+      platform:
+        - ios
+        - ipad
+        - mac
+        - win
+    readme_tags:
+      - iOS
+      - 3D Storyboard
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: ShotDeck
+    url: https://shotdeck.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Searchable film still library for storyboards and references.
+    license: Paid
+    entry_type: reference
+    best_for: Film-still reference library
+    tags:
+      workflow:
+        - reference
+        - storyboard
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Film Stills
+      - Subscription
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - motion-graphics-video/motion-graphics-inspiration
+  - name: Cinetracer
+    url: https://www.cinetracer.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Real-time cinematography simulation on Unreal Engine. Lights, lenses, cameras.
+    license: Paid
+    entry_type: software
+    best_for: Pre-shoot lens/lighting blocking
+    tags:
+      workflow:
+        - previs
+        - look-dev
+      output:
+        - film-vfx
+      platform:
+        - win
+      tech:
+        - real-time
+    readme_tags:
+      - Cinematography Sim
+      - Unreal-based
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Domain now redirects to an unrelated spam/gambling site (checked 2026-10-05). Do not restore without a new official URL.
+    deprecated: true
+  - name: Cine Designer (C4D)
+    url: https://cinedesigner.tv/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Cinema 4D previs and techvis plugin for lights, lenses, set pieces.
+    license: Paid
+    entry_type: plugin
+    best_for: C4D previs/techvis
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - C4D Plugin
+      - Techvis
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    deprecated: true
+  - name: The Third Floor
+    url: https://thethirdfloorinc.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Previs and postvis studio blog with breakdowns from major features.
+    entry_type: channel
+    best_for: Previs case studies
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - advanced
+    readme_tags:
+      - Previs Studio
+      - Case Studies
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Halon Entertainment
+    url: https://halon.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Previs, VP, and virtual scouting case studies and tooling writeups.
+    entry_type: channel
+    best_for: Previs/VP writeups
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - advanced
+    readme_tags:
+      - Previs/VP
+      - Writeups
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Magnopus
+    url: https://www.magnopus.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: VP and XR studio. Tooling and case studies.
+    entry_type: channel
+    best_for: VP/XR case studies
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+        - xr
+      platform:
+        - web
+      skill:
+        - advanced
+    readme_tags:
+      - VP/XR
+      - Studio Blog
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Movie Magic Scheduling
+    url: https://www.ep.com/movie-magic-scheduling/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Industry-standard scheduling and stripboards.
+    license: Paid
+    entry_type: software
+    best_for: Film scheduling
+    tags:
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Industry Std
+      - Schedule
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Celtx
+    url: https://www.celtx.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Browser script + breakdown + pre-prod.
+    license: Paid
+    entry_type: software
+    best_for: Browser pre-prod
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Browser
+      - Pre-prod
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Final Draft
+    url: https://www.finaldraft.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Industry-standard screenwriting with breakdown tagging.
+    license: Paid
+    entry_type: software
+    best_for: Pro screenwriting
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Industry Std
+      - Screenwriting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Fade In
+    url: https://www.fadeinpro.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Pro screenwriting at a lower price point.
+    license: Paid
+    entry_type: software
+    best_for: Affordable pro screenwriting
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Screenwriting
+      - Affordable
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Highland
+    url: https://quoteunquoteapps.com/highland-pro/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Fountain-native Mac screenwriter.
+    license: Paid
+    entry_type: software
+    best_for: Mac Fountain screenwriting
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - mac
+    readme_tags:
+      - Fountain
+      - Mac
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: WriterDuet
+    url: https://writerduet.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Realtime collaborative screenwriting in the browser.
+    license: Freemium
+    entry_type: software
+    best_for: Collab screenwriting
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Collab
+      - Browser
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: PureRef
+    url: https://www.pureref.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Floating reference canvas. Standard for artists.
+    license: Freemium
+    entry_type: software
+    best_for: Reference canvas
+    tags:
+      workflow:
+        - reference
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Pay What You Want
+      - Std Artist Tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - software-reference/misc-3d-utilities-software
+  - name: Kuadro
+    url: http://kruelgames.com/tools/kuadro/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Minimal floating image viewer for references.
+    license: Free
+    entry_type: software
+    best_for: Lightweight ref viewer
+    tags:
+      workflow:
+        - reference
+      platform:
+        - win
+    readme_tags:
+      - Free
+      - Lightweight
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    notes: Site answers on http only; https is refused.
+  - name: Milanote
+    url: https://milanote.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Visual notes and moodboards for creative planning.
+    license: Freemium
+    entry_type: software
+    best_for: Visual moodboards
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+        - cloud
+    readme_tags:
+      - Moodboards
+      - Cloud
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ArtDeck
+    url: https://getartdeck.com/
+    added_at: '2026-08-10T09:08:54.000Z'
+    description: Reference boards for images, video, links, and notes. Study tools for value, color, composition, and motion.
+    pricing: $5.99 one-time
+    license: Paid
+    entry_type: software
+    best_for: Reference boards and image study
+    tags:
+      workflow:
+        - reference
+        - concept
+      output:
+        - illustration
+        - generalist
+      platform:
+        - ios
+        - ipad
+        - mac
+      tech:
+        - perpetual
+        - ipad-native
+        - stylus-support
+    readme_tags:
+      - Apple-only
+      - Study Tools
+    dual_listed_in:
+      - software-reference/misc-3d-utilities-software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Are.na
+    url: https://www.are.na/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Collaborative visual research blocks and channels.
+    license: Freemium
+    entry_type: community
+    best_for: Visual research network
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+    readme_tags:
+      - Research
+      - Network
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - art-design-visual-storytelling/design-tools
+  - name: FilmGrab
+    url: https://film-grab.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Curated film stills archive. Free.
+    entry_type: inspiration
+    best_for: Free film-still reference
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+    readme_tags:
+      - Free
+      - Film Stills
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - motion-graphics-video/motion-graphics-inspiration
+  - name: Shot.Cafe
+    url: https://shot.cafe/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Searchable film and TV frames.
+    entry_type: inspiration
+    best_for: Frame search
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+    readme_tags:
+      - Free
+      - Search
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Lessons from the Screenplay
+    url: https://www.youtube.com/@LessonsfromtheScreenplay
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Story and screenplay analysis on YouTube.
+    entry_type: channel
+    best_for: Story analysis
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - YouTube
+      - Story Analysis
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: VES (Visual Effects Society)
+    url: https://www.vesglobal.org/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: VES handbook, talks, and methodology resources for on-set VFX.
+    entry_type: reference
+    best_for: On-set VFX methodology
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - advanced
+    readme_tags:
+      - Handbook
+      - On-Set
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ASC Magazine
+    url: https://theasc.com/american-cinematographer
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: American Society of Cinematographers magazine. Cinematography and on-set VFX features.
+    entry_type: reference
+    best_for: DP + VFX-sup features
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - advanced
+    readme_tags:
+      - Cinematography
+      - Industry
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Cosmos
+    url: https://www.cosmos.so/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Visual discovery and moodboard curation tool.
+    license: Freemium
+    entry_type: tool
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Moodboard
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - art-design-visual-storytelling/design-tools
+  - name: EYECANDY
+    url: https://eycndy.com/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Library of visual techniques in film and motion.
+    license: Freemium
+    entry_type: inspiration
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Film Reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    deprecated: true
+  - name: Frame Set
+    url: https://frameset.app/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Searchable stills from films, commercials, and music videos.
+    license: Freemium
+    entry_type: inspiration
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Film Stills
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Refsee
+    url: https://refsee.com/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Video reference search across films and commercials.
+    license: Freemium
+    entry_type: inspiration
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Video Reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Same.Energy
+    url: https://same.energy/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Visual similarity image search engine.
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Image Search
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Spectacle.is
+    url: https://spectacle.is/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Search commercial and branded video.
+    license: Freemium
+    entry_type: inspiration
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Video Reference
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Domain now redirects to an unrelated site (startupvideos.com).
+    deprecated: true
+  - name: Yarn.co
+    url: https://yarn.co/
+    added_at: '2026-06-21T19:32:23.000Z'
+    description: Search movie and TV dialogue, export clips or GIFs.
+    license: Freemium
+    entry_type: tool
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Clip Search
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Trelby
+    url: https://www.trelby.org/
+    description: Free open-source screenwriting app that enforces standard script format and pagination, with reports, script compare and format import/export.
+    pricing: Free (GPL)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - storyboard
+      output:
+        - film-vfx
+      skill:
+        - beginner
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Screenwriting
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.471Z'
+  - name: Story Architect (STARC)
+    url: https://starc.app/
+    description: Open-source screenwriting app with script editor, corkboard, mind maps, character profiles and series support; free version plus paid tiers.
+    pricing: Free version; paid licences
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - storyboard
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - ios
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Screenwriting
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.472Z'
+  - name: Shot Designer
+    url: https://www.hollywoodcamerawork.com/shot-designer.html
+    description: Camera blocking app that links overhead diagrams, shot lists, animated previews and storyboards; free for one scene, Pro €19.99.
+    pricing: Free (1 scene); Pro €19.99
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+        - storyboard
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - ios
+        - android
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - Blocking
+    dual_listed_in:
+      - art-design-visual-storytelling/cinematography-camera
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.497Z'
+  - name: Previs Pro
+    url: https://www.previspro.com/
+    description: 3D storyboard and previs app for Mac, iPad and iPhone with real sensor formats, AR virtual camera, LiDAR sets, animatics and script import.
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+        - storyboard
+      output:
+        - film-vfx
+      platform:
+        - mac
+        - ipad
+        - ios
+      skill:
+        - beginner
+        - intermediate
+    readme_tags:
+      - 3D Storyboards
+    dual_listed_in:
+      - art-design-visual-storytelling/cinematography-camera
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.499Z'
+  - name: KaveLight
+    url: https://kavelight.com/
+    description: Mac previs app for planning film lighting, blocking and framing with real fixture data (ARRI, Aputure), 36 camera bodies and a path-traced camera monitor.
+    pricing: $24.95/mo; $249/yr; $819 perpetual
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+        - lighting
+      output:
+        - film-vfx
+      platform:
+        - mac
+      tech:
+        - path-tracing
+    readme_tags:
+      - Lighting Previs
+    dual_listed_in:
+      - lighting-rendering-shaders/lighting-production
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.890Z'
+  - name: CozyClay
+    url: https://cozyclay.org/
+    description: Open-source browser previs tool for blocking a scene, posing characters and authoring camera moves and cuts, then handing the shot to an AI video model.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - previs
+        - storyboard
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.266Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

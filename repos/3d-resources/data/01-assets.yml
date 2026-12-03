@@ -1,0 +1,68 @@
+slug: assets-libraries
+title: Assets & Libraries
+description: Models, textures, HDRIs, audio, stock. Everything downloadable. Asset-first lookup lives here.
+subsections:
+  - slug: model-libraries-free-general
+    title: "Model Libraries: Free & General"
+    description: General-purpose 3D model libraries with free downloads.
+    chunks: 1
+  - slug: model-libraries-specialized
+    title: "Model Libraries: Specialized"
+    description: 'Specialty model sources: characters, scans, anatomy, museums.'
+    chunks: 1
+  - slug: model-libraries-arch-furniture
+    title: "Model Libraries: Architecture & Furniture"
+    description: Arch-viz, furniture, and BIM asset libraries.
+    chunks: 1
+  - slug: asset-marketplaces
+    title: Asset Marketplaces
+    description: General asset marketplaces across multiple engines and tools.
+    chunks: 1
+  - slug: free-asset-giveaways
+    title: Free Asset Giveaways
+    description: Recurring free asset drops. Bookmark these.
+    chunks: 1
+  - slug: software-specific-libraries
+    title: Software-Specific Asset Libraries
+    description: Official asset libraries tied to specific DCCs.
+    chunks: 1
+  - slug: hdris
+    title: HDRIs
+    description: HDR environment maps for lighting and reflections.
+    chunks: 1
+  - slug: textures-free-pbr
+    title: "Textures & Materials: Free PBR Libraries"
+    description: Free PBR texture libraries for materials authoring.
+    chunks: 2
+  - slug: textures-specialized
+    title: "Textures: Specialized"
+    description: 'Specialty texture sources: displacement, patterns, sprites, terrain.'
+    chunks: 1
+  - slug: textures-premium
+    title: "Textures: Premium"
+    description: Professional paid texture libraries.
+    chunks: 1
+  - slug: stock-images
+    title: Stock Images & References
+    description: Free and public-domain stock images, and 2D references.
+    chunks: 1
+  - slug: stock-footage
+    title: Stock Footage
+    description: Free and archival video footage sources.
+    chunks: 1
+  - slug: audio-sfx-music
+    title: "Audio: SFX & Music Libraries"
+    description: Free and paid SFX and music libraries for games, reels, and film.
+    chunks: 1
+  - slug: fonts
+    title: Fonts
+    description: Font libraries, pairing tools, and type references.
+    chunks: 1
+  - slug: icons
+    title: Icons
+    description: Icon libraries and animation sets.
+    chunks: 1
+  - slug: game-assets
+    title: Game Assets
+    description: Free and paid game-ready asset sources. Also listed under Game Development.
+    chunks: 2

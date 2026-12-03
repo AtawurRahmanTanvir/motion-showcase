@@ -1,0 +1,988 @@
+entries:
+  - name: Video Magnification (MIT)
+    url: https://people.csail.mit.edu/mrub/vidmag/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Eulerian video magnification.
+    entry_type: reference
+    readme_tags:
+      - MIT Research
+      - Magnification
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - web
+  - name: Graphtoy
+    url: https://graphtoy.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Mathematical function grapher by Inigo Quilez.
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - Math Grapher
+      - iq
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - creative-coding
+      platform:
+        - web
+  - name: Jsplacement
+    url: https://windmillart.net/?p=jsplacement
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Procedural displacement map generator.
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      platform:
+        - win
+        - mac
+      tech:
+        - procedural
+    readme_tags:
+      - Displacement
+      - Procedural
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Math for Motion
+    url: https://soulwire.co.uk/math-for-motion/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Interactive math concepts for motion graphics.
+    entry_type: reference
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+    readme_tags:
+      - Math
+      - Interactive
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: City Roads
+    url: https://github.com/anvaka/city-roads
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Generate road maps of any city as vector art.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - City Maps
+      - Vector
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - illustration
+      platform:
+        - web
+      tech:
+        - opensource-alt
+  - name: SunCalc
+    url: https://www.suncalc.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Sun position, golden hour, and shadow visualization for any location and time.
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      workflow:
+        - lighting
+        - reference
+      platform:
+        - web
+    readme_tags:
+      - Sun Position
+      - Golden Hour
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Texture Extractor
+    url: https://berlinnights.itch.io/texture-extractor
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Extract textures and materials from photos (Godot-based, pre-1.0).
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+      platform:
+        - win
+    readme_tags:
+      - Pre-1.0
+      - Photo→Texture
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Sprite Stacker
+    url: https://berlinnights.itch.io/sprite-stacker
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Create pseudo-3D sprite stacks from pixel art with integrated voxel editor (Godot-based, pre-1.0).
+    entry_type: tool
+    tags:
+      output:
+        - games
+      platform:
+        - win
+    readme_tags:
+      - Sprite Stacks
+      - Pre-1.0
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Sorcar
+    url: https://aachman98.itch.io/sorcar
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A procedural modeling node-based system which uses Blender and its Python API to create a visual programming environment for artists and developers.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - node-based
+        - procedural
+        - opensource-alt
+    readme_tags:
+      - Blender
+      - Procedural
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Penzil
+    url: https://github.com/jacopocolo/Penzil
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A web application to sketch in 3d made in three.js and Vue.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      workflow:
+        - concept
+      platform:
+        - web
+      tech:
+        - opensource-alt
+    readme_tags:
+      - 3D Sketch
+      - Web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2023-04-17'
+  - name: Palladio
+    url: https://github.com/Esri/cityengine_for_houdini
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: CityEngine Plugin for Houdini.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - opensource-alt
+        - procedural
+    readme_tags:
+      - Houdini
+      - CityEngine
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: HDRI To Cube Map
+    url: https://matheowis.github.io/HDRI-to-CubeMap/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: A tool to convert your HDRI file into a Cube map.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - lighting
+      platform:
+        - web
+  - name: DEM Net Elevation API
+    url: https://elevationapi.com
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Live 3D textured terrain generation from real data - export height/normal maps, glTF, OBJ, STL.
+    license: Freemium
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - archviz
+      platform:
+        - web
+        - cloud
+  - name: DEM Net Elevation API C#
+    url: https://github.com/dem-net/DEM.Net
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Terrain generation from real data with textures, normal maps, glTF, OBJ, STL support.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - archviz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+  - name: WebGL Texture Tester
+    url: https://toji.github.io/texture-tester/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Attempts to load one of every texture format supported by WebGL, intended to quickly show which formats your browser/device supports.
+    entry_type: tool
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - games
+      platform:
+        - web
+  - name: Tangram Heightmapper
+    url: https://tangrams.github.io/heightmapper/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Interactive grayscale heightmap browser, which can generate heightmaps for use in 3D applications.
+    entry_type: tool
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - archviz
+      platform:
+        - web
+  - name: emojillate
+    url: https://github.com/notwaldorf/emojillate
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Pixellate an image into emoji.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - opensource-alt
+    stale: true
+    last_pushed: '2021-11-30'
+  - name: BlenderUpdater
+    url: https://github.com/overmindstudios/BlenderUpdater
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Download and install Blender nightly builds with one click.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Blender Updater CLI
+    url: https://github.com/overmindstudios/BlenderUpdaterCLI
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Command-line version of BlenderUpdater.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Blender Version Manager
+    url: https://github.com/DotBow/Blender-Version-Manager
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Minimal download manager for Blender builds.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    archived: true
+    stale: true
+    last_pushed: '2021-03-01'
+  - name: Blender Launcher
+    url: https://github.com/DotBow/Blender-Launcher
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Standalone client for managing official Blender builds.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    archived: true
+    stale: true
+    last_pushed: '2023-11-28'
+  - name: Blender Manager
+    url: https://github.com/verlorengest/BlenderManager
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Standalone app for Blender auto-update, project management, time tracking, addon control and render management.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Blender Scripting
+    url: https://github.com/njanakiev/blender-scripting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Python scripting examples for Blender, from simple to advanced.
+    entry_type: tutorial
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      skill:
+        - intermediate
+    stale: true
+    last_pushed: '2021-09-28'
+  - name: Fake Bpy Module
+    url: https://github.com/nutti/fake-bpy-module
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Fake Blender Python API modules for IDE code completion.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      workflow:
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Blender CLI Rendering
+    url: https://github.com/yuki-koyama/blender-cli-rendering
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Python scripts for rendering images with Blender from the command line.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      workflow:
+        - rendering
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2023-11-29'
+  - name: Blender Addon Tester
+    url: https://github.com/nangtani/blender-addon-tester
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Pytest-based test harness for running Blender addon tests inside a target Blender version.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      workflow:
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Advanced Blender Add-on
+    url: https://github.com/eliemichel/AdvancedBlenderAddon
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Starter kit and annotated design patterns for advanced Blender addon development.
+    entry_type: reference
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      skill:
+        - advanced
+    stale: true
+    last_pushed: '2020-10-11'
+  - name: 3DN BIP
+    url: https://github.com/bonjorno7/3dn-bip
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Fast image-preview Python library for Blender, a bpy.utils.previews drop-in replacement.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - opensource-alt
+      workflow:
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2023-07-26'
+  - name: Developer Documentation
+    url: https://developer.blender.org/docs/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 'Blender developer docs: development process, design, architecture, and build instructions.'
+    entry_type: reference
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      tech:
+        - blender
+  - name: Kiko
+    url: https://github.com/Toolchefs/kiko
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: DCC-agnostic animation-curve interchange. Transfers curves between Maya and Nuke.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - animation
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2024-07-30'
+  - name: EZGIF
+    url: https://ezgif.com/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Online GIF and video editing and conversion tools.
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - GIF
+      - Video
+    tags:
+      workflow:
+        - editing
+      output:
+        - generalist
+      platform:
+        - web
+    dual_listed_in:
+      - art-design-visual-storytelling/design-tools
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: RedKetchup Twitter Downloader
+    url: https://redketchup.io/twitter-downloader
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Save MP4 and GIF video from Twitter posts.
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - Downloader
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Wumbo Math Glossary
+    url: https://wumbo.net/glossary/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Visual glossary of math concepts useful for technical art.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Math
+      - Glossary
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      platform:
+        - web
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Meshory
+    url: https://meshory.com
+    added_at: '2026-09-18T00:00:00.000Z'
+    description: Local-first library manager for large 3D model folders, with rendered thumbnails, tagging, and duplicate detection across STL, 3MF, OBJ, FBX, and STEP.
+    pricing: $34.99 one-time ($39.99 from 2026-10-28), 14-day money-back guarantee, browser demo
+    license: Paid
+    entry_type: tool
+    readme_tags:
+      - Local-First
+      - Duplicate Detection
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - perpetual
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing_last_verified: '2026-10-05'
+  - name: collider-forge
+    url: https://github.com/hh-hang/collider-forge
+    description: Local web tool that builds collision meshes from glTF models, 3D Tiles and Gaussian splat or point cloud data and exports them as collider GLB.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+        - xr
+      platform:
+        - win
+        - web
+      tech:
+        - gaussian-splatting
+        - glb
+    readme_tags:
+      - Colliders
+      - GLB
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.533Z'
+  - name: BlenderQ
+    url: https://github.com/KyleTryon/BlenderQ
+    description: Terminal UI that queues local .blend files for batch rendering and tracks each job's progress.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender
+    readme_tags:
+      - Render Queue
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.537Z'
+  - name: rawtohdri
+    url: https://github.com/IBL-tools/rawtohdri
+    description: Terminal tool that stacks bracketed camera RAW files into a linear OpenEXR HDRI, with multi-threaded demosaicing and a queue browser.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - lighting
+      output:
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - HDRI
+      - EXR
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.546Z'
+  - name: hillsha.de
+    url: https://hillsha.de/
+    description: Browser tool that builds hillshade and relief maps from open LiDAR and elevation data, rasterizes point clouds to DTM or DSM, and saves GeoTIFF or PNG.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - reference
+        - modeling
+      output:
+        - archviz
+        - scientific-viz
+        - games
+      platform:
+        - web
+    readme_tags:
+      - LiDAR
+      - Terrain
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.610Z'
+  - name: PSXIFY
+    url: https://lil-qk.itch.io/psxify
+    description: Desktop tool that converts high-poly models with PBR texture sets into PS1-style assets with a few hundred triangles and one small palette-limited atlas.
+    license: Paid
+    entry_type: software
+    pricing: $12
+    tags:
+      workflow:
+        - retopo
+        - texturing
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - PS1 Style
+      - Low Poly
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.613Z'
+  - name: CGE Sculpt
+    url: https://cgelementary.gumroad.com/l/CGESculpt
+    description: GPU sculpting plugin inside Maya with multires and sculpt layers, cloth and pose brushes, trim tools, radial symmetry and an SDF system.
+    pricing: $98 edu; $144 indie; $348 studio
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - sculpting
+      output:
+        - film-vfx
+        - games
+      skill:
+        - intermediate
+      tech:
+        - maya
+        - gpu
+    readme_tags:
+      - Maya Sculpting
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.643Z'
+  - name: Wacom Cintiq Pro
+    url: https://www.wacom.com/en-us/products/pen-displays/wacom-cintiq-pro
+    description: 4K 120Hz pen displays in 17, 22 and 27 inch sizes with the battery-free Pro Pen 3 (8,192 pressure levels, 60° tilt); Windows, macOS and Linux.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - sculpting
+        - texturing
+        - concept
+      output:
+        - generalist
+        - illustration
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+    readme_tags:
+      - Pen Display
+      - Wacom
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.756Z'
+  - name: Wacom Intuos Pro
+    url: https://www.wacom.com/en-us/products/pen-tablets/wacom-intuos-pro
+    description: Screenless pen tablet in S, M and L sizes with Pro Pen 3, ExpressKeys and dials, USB-C or Bluetooth; 2025 refresh.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - sculpting
+        - texturing
+        - concept
+      output:
+        - generalist
+        - illustration
+      platform:
+        - win
+        - mac
+      skill:
+        - beginner
+    readme_tags:
+      - Pen Tablet
+      - Wacom
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.757Z'
+  - name: Huion Kamvas Pen Displays
+    url: https://www.huion.com/pen_display/
+    description: Pen display range from 12 to 27 inches, including the Kamvas Pro 27 (144Hz) and Kamvas Gen 3 models, plus Kamvas standalone tablets.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - sculpting
+        - texturing
+        - concept
+      output:
+        - generalist
+        - illustration
+      skill:
+        - beginner
+    readme_tags:
+      - Pen Display
+      - Budget
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.758Z'
+  - name: XPPen Artist Pro Series
+    url: https://www.xp-pen.com/series/artist-pro-series-drawing-display.html
+    description: Pen displays from 12 to 27 inches with X3 Pro styli (16K pressure levels); Gen 2 line includes 4K 120Hz and 165Hz models.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - sculpting
+        - texturing
+        - concept
+      output:
+        - generalist
+        - illustration
+      skill:
+        - beginner
+    readme_tags:
+      - Pen Display
+      - Budget
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.759Z'
+  - name: Xencelabs
+    url: https://www.xencelabs.com/
+    description: Pen displays (16 inch 4K OLED, 24 inch with Calman Ready), two-pen pen tablets and the Quick Keys shortcut remote.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - sculpting
+        - texturing
+        - concept
+      output:
+        - generalist
+        - illustration
+      skill:
+        - intermediate
+    readme_tags:
+      - Pen Display
+      - Pen Tablet
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.760Z'
+  - name: NVIDIA RTX PRO Blackwell GPUs
+    url: https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/
+    description: Workstation GPU line for rendering and VFX, from RTX PRO 2000 (16 GB) to RTX PRO 6000 (96 GB ECC GDDR7) with 4th-gen RT cores.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - rendering
+        - simulation
+      output:
+        - film-vfx
+        - archviz
+        - generalist
+      platform:
+        - win
+        - linux
+      skill:
+        - advanced
+      tech:
+        - gpu
+        - ray-tracing
+    readme_tags:
+      - Workstation GPU
+      - NVIDIA
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.771Z'
+  - name: Puget Systems
+    url: https://www.pugetsystems.com/
+    description: Custom workstation builder for VFX, rendering and game dev; Puget Labs publishes hardware test articles and the PugetBench benchmarks.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - rendering
+        - editing
+      output:
+        - film-vfx
+        - games
+        - generalist
+      skill:
+        - intermediate
+      tech:
+        - gpu
+    readme_tags:
+      - Workstations
+      - Benchmarks
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.772Z'
+  - name: Calibrite
+    url: https://calibrite.com/
+    description: Display colorimeters (Display Pro HL, Plus HL, 123), ColorChecker targets and PROFILER software for calibrating artist monitors.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - color-grading
+        - look-dev
+      output:
+        - generalist
+        - film-vfx
+      skill:
+        - intermediate
+    readme_tags:
+      - Color Calibration
+    dual_listed_in:
+      - art-design-visual-storytelling/color-theory-tools
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.780Z'
+  - name: trimesh
+    url: https://github.com/mikedh/trimesh
+    description: Python library for loading, processing and exporting triangle meshes, a common building block in 3D and ML pipelines.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - intermediate
+      tech:
+        - glb
+    readme_tags:
+      - Python
+    dual_listed_in:
+      - ai-ml-for-cg/ml-for-cg
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.872Z'

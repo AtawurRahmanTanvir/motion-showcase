@@ -1,0 +1,752 @@
+entries:
+  - name: XnView MP
+    url: https://www.xnview.com/en/xnviewmp/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free image viewer and converter (500+ formats).
+    license: Free
+    entry_type: software
+    best_for: Batch conversion, texture browsing
+    tags:
+      workflow:
+        - texturing
+        - reference
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Batch Convert
+      - 500+ Formats
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: DJV
+    url: https://github.com/grizzlypeak3d/DJV
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free professional image sequence viewer.
+    license: Open Source
+    entry_type: software
+    best_for: EXR/DPX playback, film pipeline
+    tags:
+      workflow:
+        - compositing
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Image Sequences
+      - Film Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: f3d
+    url: https://f3d.app/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Fast 3D file viewer (glTF, STL, OBJ, USD, etc.).
+    license: Open Source
+    entry_type: software
+    best_for: Quick 3D file preview
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+        - opensource-alt
+    readme_tags:
+      - 3D Preview
+      - USD Support
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: mrViewer
+    url: https://mrviewer.sourceforge.io/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Image sequence and EXR viewer.
+    license: Open Source
+    entry_type: software
+    best_for: VFX pipeline review
+    tags:
+      workflow:
+        - compositing
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - EXR Viewer
+      - VFX Pipeline
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: glb.gallery
+    url: https://glb.gallery
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Interactive 3D model gallery builder from GLB files, embeddable.
+    license: Freemium
+    entry_type: software
+    best_for: 3D portfolio, model showcase
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+        - xr
+      platform:
+        - web
+    readme_tags:
+      - Embeddable
+      - GLB
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OpenEXR Viewer
+    url: https://github.com/AcademySoftwareFoundation/openexr
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Academy Software Foundation repository for OpenEXR, including the reference library and command-line EXR tools.
+    license: Open Source
+    entry_type: software
+    best_for: EXR inspection
+    tags:
+      workflow:
+        - compositing
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Official EXR
+      - ASWF
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OpenRV
+    url: https://github.com/AcademySoftwareFoundation/openrv
+    added_at: '2026-06-03T06:28:47.000Z'
+    description: Open-source media review and playback player. Foundation of Autodesk RV, donated to ASWF.
+    license: Open Source
+    entry_type: software
+    best_for: Sequence review, dailies playback
+    tags:
+      workflow:
+        - compositing
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Review Player
+      - ASWF
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: xStudio
+    url: https://github.com/AcademySoftwareFoundation/xstudio
+    added_at: '2026-06-03T06:28:47.000Z'
+    description: Open-source playback and review tool by DNEG. Notes, sessions, and pipeline integration for dailies.
+    license: Open Source
+    entry_type: software
+    best_for: Dailies review, annotation
+    tags:
+      workflow:
+        - compositing
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - linux
+        - win
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Review Player
+      - ASWF
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Connecter
+    url: https://connecterapp.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free and visual creative assets management for 3d, AEC and design professionals.
+    license: Free
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - win
+        - mac
+  - name: XnConvert
+    url: https://www.xnview.com/en/xnconvert/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Batch image converter, 80+ actions.
+    license: Free
+    entry_type: software
+    best_for: Batch image conversion
+    readme_tags:
+      - Batch
+      - 80+ Actions
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - tools-pipeline-utilities/conversion-tools
+  - name: HandBrake
+    url: https://handbrake.fr/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free, open-source H.265/AV1 video encoder.
+    license: Open Source
+    entry_type: software
+    best_for: Video encoding
+    readme_tags:
+      - H.265/AV1
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - tools-pipeline-utilities/conversion-tools
+  - name: Shutter Encoder
+    url: https://www.shutterencoder.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: FFmpeg GUI with professional presets.
+    license: Free
+    entry_type: software
+    best_for: Pro video encoding GUI
+    readme_tags:
+      - FFmpeg GUI
+      - Pro Presets
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - tools-pipeline-utilities/conversion-tools
+  - name: fre:ac
+    url: https://www.freac.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free, open-source batch audio converter.
+    license: Open Source
+    entry_type: software
+    best_for: Batch audio conversion
+    readme_tags:
+      - Audio Batch
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    dual_listed_in:
+      - tools-pipeline-utilities/conversion-tools
+  - name: Luminance HDR
+    url: https://qtpfsgui.sourceforge.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: HDR workflow. Merge brackets, tonemap, convert EXR/HDR/RGBE.
+    license: Open Source
+    entry_type: software
+    best_for: HDR workflow
+    tags:
+      workflow:
+        - lighting
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - HDR Workflow
+      - EXR
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - tools-pipeline-utilities/conversion-tools
+      - tools-pipeline-utilities/photogrammetry-scanning
+  - name: tev
+    url: https://github.com/Tom94/tev
+    description: HDR image viewer for comparing EXRs with pixel inspection, exposure and error metrics.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - rendering
+        - compositing
+      output:
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.407Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - EXR
+    best_for: Comparing HDR renders
+  - name: Online 3D Viewer
+    url: https://3dviewer.net/
+    description: Browser viewer for OBJ, FBX, glTF, STL, 3DM, STEP and other 3D files.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    added_at: '2026-10-05T08:51:07.408Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Browser
+    best_for: Quick 3D file preview
+  - name: mrv2
+    url: https://mrv2.sourceforge.io/
+    description: Flipbook and review player for EXR sequences, video and USD with annotations and OCIO. Successor to mrViewer.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - compositing
+        - editing
+      output:
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - usd
+    added_at: '2026-10-05T08:51:07.410Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - OCIO
+    best_for: Dailies and shot review
+  - name: CADProps GLB Viewer
+    url: https://www.cadprops.com/tools/glb-viewer/
+    description: Browser-based viewer for static, uncompressed GLB geometry and approximate dimensions.
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+    added_at: '2026-10-06T12:05:00.201Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Browser
+      - GLB
+    best_for: Static model geometry inspection
+  - name: GLBKit
+    url: https://www.glbkit.com/
+    description: Browser toolkit that opens 19 3D formats, converts between GLB, glTF, OBJ, FBX and STL, and reports triangles, draw calls and texture memory.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - glb
+    readme_tags:
+      - GLB
+      - Viewer
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.509Z'
+  - name: 3D Lab Viewer
+    url: https://viewer.3dlab.id/
+    description: Browser viewer for STL, OBJ, STEP, 3MF and GLB with measuring, cross-sections and export to STL, OBJ, GLB or 3MF.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - product-viz
+        - generalist
+      platform:
+        - web
+        - win
+    readme_tags:
+      - STEP
+      - Viewer
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.511Z'
+  - name: Volum
+    url: https://volum.didac.dev/
+    description: Desktop library that indexes local STL, 3MF, OBJ and STEP folders into searchable, thumbnailed projects without moving files.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      output:
+        - product-viz
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Asset Manager
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.513Z'
+  - name: KTX Viewer
+    url: https://ktxviewer.com/
+    description: Browser viewer for KTX and KTX2 textures, including Basis Universal, BC1-BC7, ETC and ASTC, with mip, cubemap face and channel inspection.
+    license: Free
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - KTX2
+      - Textures
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.518Z'
+  - name: Trophy
+    url: https://github.com/taigrr/trophy
+    description: Terminal 3D viewer that renders OBJ, GLB and STL files with software rendering, including GLB textures and over SSH.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - glb
+    readme_tags:
+      - Terminal
+      - Viewer
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.548Z'
+  - name: <model-viewer>
+    url: https://modelviewer.dev/
+    description: Google web component that embeds interactive glTF/GLB models in a page, with AR mode and an editor for testing models.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - product-viz
+        - xr
+      platform:
+        - web
+        - ios
+        - android
+      tech:
+        - glb
+    readme_tags:
+      - GLB
+      - AR
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.554Z'
+  - name: Babylon.js Sandbox
+    url: https://sandbox.babylonjs.com/
+    description: Drag-and-drop browser viewer for glTF, GLB, OBJ and .babylon files built on the Babylon.js engine.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - glb
+        - pbr
+    readme_tags:
+      - GLB
+      - Viewer
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.566Z'
+  - name: glTF Sample Viewer
+    url: https://github.khronos.org/glTF-Sample-Viewer-Release/
+    description: Khronos reference viewer that renders glTF 2.0 files with physically based shading in WebGL.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - look-dev
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+        - glb
+    readme_tags:
+      - glTF
+      - Reference Viewer
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.647Z'
+  - name: PlayCanvas Model Viewer
+    url: https://playcanvas.com/viewer
+    description: Browser viewer for glTF 2.0 models and 3D Gaussian splats from PlayCanvas, built to follow the glTF spec closely.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - look-dev
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - glb
+        - gaussian-splatting
+    readme_tags:
+      - glTF
+      - 3DGS
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.649Z'
+  - name: CHCNAV CoViewer
+    url: https://geospatial.chcnav.com/products/chcnav-coviewer
+    description: Free Windows desktop viewer for 3D Gaussian Splatting models in PLY, 3D Tiles and CHCNAV HSC formats, built for review and offline presentation.
+    pricing: Free
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - reference
+      output:
+        - archviz
+        - scientific-viz
+      platform:
+        - win
+      skill:
+        - beginner
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - 3DGS Viewer
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.816Z'
+  - name: Kino Transcode
+    url: https://kino.ai/tools/transcode
+    description: Free in-browser converter that opens BRAW, R3D, ProRes and DNxHR files locally (nothing uploaded) and exports H.264 MP4 or ProRes MOV.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - editing
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+    readme_tags:
+      - BRAW
+      - R3D
+    dual_listed_in:
+      - software-reference/video-editing-software
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.923Z'
+  - name: HDRView
+    url: https://github.com/wkjarosz/hdrview
+    description: Research-oriented image viewer for examining and comparing high dynamic range images.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+        - compositing
+    added_at: '2026-11-10T11:10:44.274Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ImageViewer (kopaka1822)
+    url: https://github.com/kopaka1822/ImageViewer
+    description: Image viewer and manipulator for HDR, PFM, DDS, KTX, EXR, PNG, JPG and BMP files.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+    added_at: '2026-11-10T11:10:44.276Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SageThumbs
+    url: https://www.cherubicsoft.com/en/projects/sagethumbs/
+    description: Windows Explorer shell extension that adds image thumbnails and conversion, with AI, PS, EPS and PDF support. GPLv2.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      platform:
+        - win
+    added_at: '2026-11-10T11:10:44.439Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: EXR Converter
+    url: https://vfx.systems/exr-converter
+    added_at: '2026-11-13T18:05:00.000Z'
+    description: Desktop app and CLI for EXR-to-video and video-to-EXR conversion with OpenColorIO, slates, and camera RAW support.
+    license: Open Source
+    entry_type: software
+    best_for: VFX dailies and plate round-trips
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - compositing
+        - editing
+        - color-grading
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - OpenColorIO
+      - EXR
+    dual_listed_in:
+      - tools-pipeline-utilities/conversion-tools
+  - name: 3D Vision Art GLB Viewer
+    url: https://3dvisionart.net/glb-viewer/
+    added_at: '2026-11-16T06:00:00.000Z'
+    description: Browser viewer for GLB, glTF, FBX, OBJ and USDZ that shows polycount, texture RAM and extracted PBR maps.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - glb
+    readme_tags:
+      - Web
+      - glTF
+  - name: 3DLoom 3MF Viewer
+    url: https://3dloom.com/3mf-viewer
+    added_at: '2026-11-16T15:35:35.000Z'
+    description: Browser viewer for 3MF projects from Bambu Studio, OrcaSlicer and PrusaSlicer that shows painted filament colors and converts them to STL, with files kept on your device.
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - 3mf
+    readme_tags:
+      - Web
+      - 3MF
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Mint Polycount Checker
+    url: https://mint.gg/polycount-checker
+    added_at: '2026-11-24T00:00:00.000Z'
+    description: Browser tool that reports triangles, vertices, draw calls and texture memory for GLB and glTF files and checks them against web, AR and game budgets, with files kept on your device.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - glb
+    readme_tags:
+      - Web
+      - glTF

@@ -1,0 +1,59 @@
+entries:
+  - name: Steam Playtest
+    url: https://partner.steamgames.com/doc/features/playtest
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free playtesting on Steam.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Playtest
+      - Steam
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+  - name: Talo
+    url: https://trytalo.com/
+    description: Open-source, self-hostable game backend for Godot and Unity with event analytics, stats, leaderboards, cloud saves and live config.
+    pricing: Free self-hosted; cloud free to 10k players, from $24.99/mo
+    license: Open Source
+    entry_type: service
+    tags:
+      output:
+        - games
+      platform:
+        - cloud
+      skill:
+        - intermediate
+      tech:
+        - godot
+        - unity
+    readme_tags:
+      - Backend
+      - Leaderboards
+    dual_listed_in:
+      - game-development/game-dev-networking
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.722Z'
+  - name: PlaytestCloud
+    url: https://www.playtestcloud.com/
+    description: Remote playtesting service that recruits target players and records gameplay, voice and surveys for mobile, PC and Steam builds.
+    pricing: Free trial; from €1,025/mo (annual)
+    license: Paid
+    entry_type: service
+    tags:
+      output:
+        - games
+      platform:
+        - cloud
+      skill:
+        - intermediate
+    readme_tags:
+      - Playtesting
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.723Z'

@@ -1,0 +1,1138 @@
+entries:
+  - name: Blender Debugger For Vscode
+    url: https://github.com/AlansCodeLog/blender-debugger-for-vscode
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Addon for remote-debugging Blender from VS Code or Visual Studio.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - blender-addon
+        - opensource-alt
+      workflow:
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2022-12-20'
+  - name: Geometry Script
+    url: https://github.com/carson-katri/geometry-script
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Python scripting API for Blender Geometry Nodes, making node trees easier to build and share.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender
+        - blender-addon
+        - opensource-alt
+        - node-based
+        - procedural
+      workflow:
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Hi Phy Engine
+    url: https://hiphyengine.github.io/
+    added_at: '2026-04-19T20:40:29.000Z'
+    description: High-fidelity physics engine addon with a unified solver for rigid body, cloth, hair, soft body and MPM snow/sand, with intersection-free continuous collision detection.
+    license: Paid
+    entry_type: plugin
+    best_for: Accurate cloth/hair/soft-body sim in Blender
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - blender-addon
+        - blender
+        - physics
+      workflow:
+        - simulation
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Physics Sim
+      - Cloth/Hair/Soft Body
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CharMorph
+    url: https://blenderartists.org/t/charmorph-character-creation-tool-mb-lab-based/1252543
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open source character creation tool for Blender, a rewrite of the now-unmaintained MB-Lab.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - rigging
+        - modeling
+      tech:
+        - blender-addon
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: HDRI Sun Aligner
+    url: https://github.com/akej74/hdri-sun-aligner
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Automatically rotates a sun to match the brightest point in an HDRI environment texture.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - lighting
+      tech:
+        - opensource-alt
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2024-03-11'
+  - name: Geometry Nodes Pipes
+    url: https://raywakui.gumroad.com/l/pcxni
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Geometry Nodes addon for generating complex pipe layouts in Blender.
+    entry_type: plugin
+    license: Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+        - procedural
+        - node-based
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - blender-addon
+      - geometry-nodes
+  - name: Auto Terrainer
+    url: https://unicornhunter.gumroad.com/l/AutoTerrainer
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Turns any low-poly mesh into customizable terrain like mountains, valleys and islands in Blender.
+    entry_type: plugin
+    license: Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+        - procedural
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - blender-addon
+      - terrain
+  - name: Glsl Texture
+    url: https://github.com/patriciogonzalezvivo/glslTexture
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Create textures from GLSL fragment shaders in Blender.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - opensource-alt
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2023-02-11'
+  - name: Bystedts Blender Baker
+    url: https://3dbystedt.gumroad.com/l/JAqLT
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Streamlines texture baking in Blender.
+    license: Paid
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Sculpt Alphas Manager
+    url: https://blenderartists.org/t/sculpt-alphas-manager/1200725
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Quickly switch alpha textures for sculpt brushes in Blender.
+    license: Free
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - sculpting
+        - texturing
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Poliigon Blender Addon
+    url: https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Browse, download and import Poliigon textures, models and HDRs from inside Blender, with material generation from texture sets.
+    entry_type: plugin
+    license: Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: EasyBake
+    url: https://github.com/leukbaars/EasyBake
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: One-click texture baking UI in the Blender 3D viewport.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - opensource-alt
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2022-10-26'
+  - name: PBR Texture Mapper
+    url: https://github.com/jayanam/pbr_texture_mapper
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: One-click PBR node setup in Blender.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - opensource-alt
+        - blender-addon
+        - pbr
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2019-01-06'
+  - name: Principled Baker
+    url: https://github.com/danielenger/Principled-Baker
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Bake PBR textures from the Principled BSDF in a few clicks.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - opensource-alt
+        - blender-addon
+        - pbr
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2023-09-27'
+  - name: UcuPaint
+    url: https://github.com/ucupumar/ucupaint
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Manage texture layers for EEVEE and Cycles in Blender.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - opensource-alt
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: MPFB
+    url: https://static.makehumancommunity.org/mpfb.html
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open source human generator for Blender, a full rewrite of MakeHuman as an addon.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - Human Gen
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - modeling
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Welder
+    url: https://blenderartists.org/t/welder/672478
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Generates weld seams between meshes in Blender.
+    entry_type: plugin
+    license: Free
+    readme_tags:
+      - Blender Addon
+      - Welds
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - modeling
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Array Tools
+    url: https://blenderartists.org/t/array-tools-all-in-one-for-translation-scale-and-rotation-array/1170295?u=peetie
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Create translation, scale and rotation arrays with offset or global parameters in any direction.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - Array
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - modeling
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Mesh Heal
+    url: https://blenderartists.org/t/mesh-heal/1117095
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Extra Blender operators for healing and repairing surface meshes.
+    entry_type: plugin
+    license: Free
+    readme_tags:
+      - Blender Addon
+      - Mesh Repair
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - retopo
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Drop It
+    url: https://blenderartists.org/t/drop-it-free-addon/1244259/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Drops objects quickly onto the ground or a surface in Blender.
+    entry_type: plugin
+    license: Free
+    readme_tags:
+      - Blender Addon
+      - Physics Drop
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - modeling
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: JARCH Vis
+    url: https://blenderartists.org/t/addon-jarch-vis/642607
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Generates common architectural-visualization objects in Blender.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - Archviz
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - archviz
+  - name: Wiggle Bones
+    url: https://blenderartists.org/t/wiggle-2/1454788
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Jiggle-bone physics for Blender rigs.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - Rigging
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - rigging
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: TexTools
+    url: https://blenderartists.org/t/textools-for-blender/700811
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free UV and texturing toolset for Blender.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - UV Tools
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - uv
+        - texturing
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: EZ Baker
+    url: https://blenderartists.org/t/ez-baker/1245869
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Simpler alternative to Blender's default texture-bake system.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - Baking
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: V HACD
+    url: https://blenderartists.org/t/v-hacd-tool-for-creating-accurate-convex-collision-meshes-for-real-time-physics-in-games-etc/1156822
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Decomposes a 3D surface into near-convex parts for accurate collision meshes.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - Collision
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - games
+  - name: Multi User
+    url: https://blenderartists.org/t/multi-user/1187118
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Real-time collaborative editing inside Blender.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - Collaboration
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+        - collaborative
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Theme Switcher
+    url: https://blenderartists.org/t/theme-switcher/1211787
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Switch the active Blender theme without leaving the 3D View.
+    entry_type: plugin
+    license: Free
+    readme_tags:
+      - Blender Addon
+      - Theme
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Lodify
+    url: https://devtalk.blender.org/t/level-of-detail-addon/12840
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Level-of-detail and proxy system for Blender.
+    entry_type: plugin
+    license: Open Source
+    readme_tags:
+      - Blender Addon
+      - LOD
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      tech:
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - games
+  - name: Typewriter
+    url: https://github.com/doakey3/blender-typewriter-addon
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Typewriter text animation for font objects in Blender.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      output:
+        - motion-graphics
+      tech:
+        - blender-addon
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2024-02-05'
+  - name: FontSelector
+    url: https://github.com/samytichadou/FontSelector_blender_addon/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Font management inside Blender.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Engraver
+    url: https://johnniewooker.gumroad.com/l/qOyVO
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Carves decals into 3D models in Blender.
+    license: Paid
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+  - name: WoT Tank Viewer
+    url: https://bitbucket.org/SkepticalFox/bigworld-blender-tools-wot-wowp-wows
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender plugins to view 3D models from World of Tanks.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - blender-addon
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - games
+  - name: FaceBuilder
+    url: https://keentools.io/download/facebuilder-for-blender
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Builds photorealistic 3D face and head models from a few neutral-expression photos in Blender.
+    license: Paid
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+        - photogrammetry
+      workflow:
+        - modeling
+        - face-capture
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Sketchfab Blender Addon
+    url: https://github.com/sketchfab/blender-plugin
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Import and export models between Blender and Sketchfab.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      workflow:
+        - modeling
+      tech:
+        - blender-addon
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Curtis Holt Store
+    url: https://curtisholt.online/store
+    added_at: '2026-05-05T21:21:30.000Z'
+    description: Curtis Holt's storefront for Blender addons and learning products.
+    license: Paid
+    entry_type: marketplace
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - blender-addon
+      platform:
+        - web
+  - name: AutoRemesher Blender Bridge
+    url: https://github.com/adriflex/autoremesher-blender-bridge
+    added_at: '2026-07-17T07:01:34.000Z'
+    description: Blender addon that runs AutoRemesher on selected meshes and imports the quad result back into the scene.
+    license: Open Source
+    entry_type: plugin
+    best_for: Auto-retopology inside Blender
+    tags:
+      workflow:
+        - retopo
+        - modeling
+      tech:
+        - blender-addon
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - generalist
+    dual_listed_in:
+      - tools-pipeline-utilities/retopology-mesh-tools
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Hard Ops / BoxCutter
+    url: https://superhivemarket.com/products/hard-ops--boxcutter-ultimate-bundle
+    description: Hard-surface add-on pair for Blender. BoxCutter draws boolean cuts, Hard Ops handles bevels and cleanup.
+    pricing: $38 bundle
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - product-viz
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.043Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Hard-surface boolean modeling
+    pricing_last_verified: '2026-10-05'
+  - name: DECALmachine
+    url: https://machin3.io/DECALmachine/
+    description: Blender add-on for mesh decals and trim sheets, adds surface detail without UVs.
+    pricing: $54.99
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.045Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Decal and trim detailing
+    pricing_last_verified: '2026-10-05'
+  - name: MESHmachine
+    url: https://machin3.io/MESHmachine/
+    description: 'Blender add-on for hard-surface edits without subdivision: fuse, unfuse, fillets, unbevel.'
+    pricing: $44.99
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.048Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Hard-surface mesh fixes
+    pricing_last_verified: '2026-10-05'
+  - name: Geo-Scatter
+    url: https://www.geoscatter.com/
+    description: Blender scattering add-on with a biome system for vegetation, city and debris environments.
+    pricing: From $99
+    license: Paid
+    entry_type: plugin
+    tags:
+      output:
+        - archviz
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - procedural
+    added_at: '2026-10-05T08:51:07.050Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Large environment scattering
+    pricing_last_verified: '2026-10-05'
+  - name: botaniq
+    url: https://polygoniq.com/3d/botaniq/
+    description: Blender library of 700 tree, grass and plant assets with scatter presets and wind animation.
+    license: Paid
+    entry_type: plugin
+    tags:
+      output:
+        - archviz
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.052Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Vegetation asset scattering
+  - name: BagaPie
+    url: https://extensions.blender.org/add-ons/bagapie/
+    description: Free Blender extension with scattering, ivy, arrays, booleans and parametric architecture tools.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - procedural
+    added_at: '2026-10-05T08:51:07.055Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Free
+      - Blender
+    best_for: Quick scattering and arrays
+  - name: Human Generator
+    url: https://www.humgen3d.com/
+    description: Blender add-on that builds realistic human characters with hair, outfits, poses and expressions.
+    pricing: Free tier, $68 personal, $128 commercial
+    license: Freemium
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-05T08:51:07.057Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    readme_tags:
+      - Freemium
+      - Blender
+    best_for: Realistic human characters
+    pricing_last_verified: '2026-10-05'
+  - name: Simply Cloth
+    url: https://superhivemarket.com/products/simply-cloth
+    description: Blender add-on for fast cloth simulation and garment sewing, with wind and collision presets.
+    pricing: $36
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - simulation
+        - modeling
+      output:
+        - fashion
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - physics
+    added_at: '2026-10-05T08:51:07.060Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Garment and cloth simulation
+    pricing_last_verified: '2026-10-05'
+  - name: RBDLab
+    url: https://superhivemarket.com/products/rbdlab
+    description: 'Blender add-on for rigid-body destruction: fracturing, debris, dust and metal deformation.'
+    pricing: $73
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - simulation
+        - fx
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - physics
+    added_at: '2026-10-05T08:51:07.063Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Blender
+    best_for: Rigid-body destruction
+    pricing_last_verified: '2026-10-05'
+  - name: AquaGuard
+    url: https://github.com/registerqd/AquaGuard-BlenderBackup
+    description: External watchdog that keeps rotating A/B/C project snapshots and detects Blender freezes or power loss so the latest work can be reopened after a restart.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - sculpting
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-10-28T12:13:00Z'
+    readme_tags:
+      - Free
+      - Blender
+    best_for: Recovering work after a crash or power cut
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Nebula Forge for Blender
+    url: https://nebulakit.itch.io/nebula-forge-blender
+    description: Blender add-on that generates procedural nebula world skies and exports linear EXR or HDR panoramas.
+    license: Paid
+    entry_type: plugin
+    pricing: $5 on itch.io; free demo
+    tags:
+      workflow:
+        - lighting
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - procedural
+    readme_tags:
+      - Space Skies
+      - EXR
+    best_for: Procedural space backgrounds that light the scene
+    notes: 'Blender 3.6+; maker verified 4.5 LTS and 5.2 on Windows only. Code is AI-assisted (maker disclosure, issue #26).'
+    pricing_last_verified: '2026-10-31'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    added_at: '2026-10-30T20:38:59.341Z'
+  - name: Blender Lab MCP Server
+    url: https://www.blender.org/lab/mcp-server/
+    description: Official Blender Lab MCP server and add-on that lets an LLM client inspect scenes and run Python in Blender 5.1+.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - blender
+        - mcp
+    readme_tags:
+      - MCP
+      - Official
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.800Z'
+  - name: Brushstroke Tools
+    url: https://extensions.blender.org/add-ons/brushstroke-tools/
+    description: Blender Studio extension that generates painterly 3D brushstrokes with Geometry Nodes, as surface fills or curves drawn on a mesh.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - look-dev
+        - texturing
+      output:
+        - illustration
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - blender
+        - procedural
+        - node-based
+    readme_tags:
+      - NPR
+      - Official
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.850Z'
+  - name: Maya Workflow Kit for Blender
+    url: https://github.com/5hyuns/maya-workflow-kit-for-blender
+    description: 'Extension that brings Maya habits to Blender: hotbox, marking menus, Channel Box, Attribute Editor, menu sets and shelves.'
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+        - blender
+        - maya
+    readme_tags:
+      - Maya Keymap
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.853Z'

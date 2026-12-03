@@ -1,0 +1,217 @@
+entries:
+  - name: Flora
+    url: https://flora.ai/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Node canvas for image and video gen with 50+ models and Style DNA.
+    license: Freemium
+    entry_type: software
+    best_for: Visual node workflows
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - node-based
+    readme_tags:
+      - Node Canvas
+      - Multi-model
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Figma Weave
+    url: https://weave.figma.com/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Node canvas with pro editing for compositing, matte, and relighting. Formerly Weavy, now part of Figma.
+    license: Freemium
+    entry_type: software
+    best_for: Node canvas plus editing
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - node-based
+    readme_tags:
+      - Node Canvas
+      - Pro Editing
+    notes: Domain no longer resolves.
+    deprecated: true
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Higgsfield Canvas
+    url: https://higgsfield.ai/canvas-intro
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Node editor chaining prompts, style transfer, motion, and render across image and video.
+    license: Freemium
+    entry_type: software
+    best_for: Image to video pipeline
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - node-based
+    readme_tags:
+      - Node Editor
+      - Image + Video
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Freepik Spaces
+    url: https://www.freepik.com/spaces
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Node workflows tied to the Freepik stock library.
+    license: Freemium
+    entry_type: software
+    best_for: Node workflows with stock
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - node-based
+    readme_tags:
+      - Node Workflows
+      - Stock Library
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Wireflow
+    url: https://www.wireflow.ai/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: AI workflow canvas with a developer lean.
+    license: Freemium
+    entry_type: software
+    best_for: Dev-leaning AI canvas
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - node-based
+    readme_tags:
+      - Workflow Canvas
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Kaiber
+    url: https://kaiber.ai/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Unified canvas for image and video generation and editing. Superstudio.
+    license: Paid
+    entry_type: software
+    best_for: Unified gen canvas
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+    readme_tags:
+      - Unified Canvas
+      - Image + Video
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Omma
+    url: https://omma.build/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Prompt-driven builder from Spline that generates 3D scenes, sites, games, and decks. Accepts GLB, OBJ, and data files as input.
+    license: Freemium
+    entry_type: software
+    best_for: Prompt to interactive 3D scene
+    tags:
+      output:
+        - generalist
+        - xr
+      platform:
+        - web
+        - mac
+      tech:
+        - ai-generative
+        - real-time
+    readme_tags:
+      - Prompt to App
+      - Spline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Websim
+    url: https://websim.com/
+    added_at: '2026-08-03T19:44:41.000Z'
+    description: Generates and remixes interactive web pages and toys from a prompt or URL.
+    license: Freemium
+    entry_type: software
+    best_for: Prompt to interactive page
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+    readme_tags:
+      - Prompt to Web
+      - Remixable
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ArtCraft
+    url: https://getartcraft.com/
+    description: Desktop AI image and video app where you stage scenes in 3D, pose characters, turn images into meshes and set the camera before generating the shot.
+    license: Open Source
+    entry_type: software
+    pricing: Free, no subscription required
+    tags:
+      workflow:
+        - previs
+        - concept
+        - storyboard
+      output:
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+        - web
+      tech:
+        - ai-generative
+    readme_tags:
+      - Previs
+      - 3D Staging
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.306Z'
+  - name: Fuser
+    url: https://fuser.studio/
+    description: Web node canvas that chains 300+ image, video, audio and 3D models plus LLMs into reusable recipes and apps, with multiplayer editing for studio teams.
+    pricing: Free tier (1K images, 720p video); from $5/mo
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - concept
+        - storyboard
+      output:
+        - motion-graphics
+        - generalist
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - node-based
+        - collaborative
+    readme_tags:
+      - Node Canvas
+      - Multi-Model
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.444Z'

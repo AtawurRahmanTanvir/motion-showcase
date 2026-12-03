@@ -1,0 +1,70 @@
+entries:
+  - name: UE5 Product Viz. IPhone Lighting Breakdown
+    url: https://www.youtube.com/@ali.3d
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel of ali.3d with 3D tutorials, including a UE5 iPhone product lighting breakdown.
+    entry_type: channel
+    license: Free
+    tags:
+      output:
+        - product-viz
+      workflow:
+        - lighting
+      skill:
+        - advanced
+      platform:
+        - web
+    readme_tags:
+      - UE5
+      - Product Viz
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CNDL
+    url: https://cndl.io/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Web tool to create custom IES light profiles.
+    license: Freemium
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - lighting
+      platform:
+        - web
+  - name: Open Light
+    url: https://www.borjarama.com/tools
+    description: Standalone app that generates procedural 32-bit HDR light textures (softboxes, Kino Flos, gobos, Lee/Rosco gels) and exports EXR in ACEScg or sRGB Linear.
+    pricing: Free (beta)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - lighting
+      output:
+        - film-vfx
+        - product-viz
+      platform:
+        - win
+      tech:
+        - procedural
+    readme_tags:
+      - HDR Light Textures
+      - ACEScg
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.878Z'
+  - name: Xuan Prada Blog
+    url: https://www.xuanprada.com/blog
+    description: Long-running blog by a VFX artist with production notes, recently on hybrid AI pipelines. Linked to his Patreon.
+    entry_type: reference
+    tags:
+      workflow:
+        - look-dev
+        - lighting
+      output:
+        - film-vfx
+    added_at: '2026-11-10T11:10:44.260Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

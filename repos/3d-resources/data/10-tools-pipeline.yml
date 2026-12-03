@@ -1,0 +1,56 @@
+slug: tools-pipeline-utilities
+title: Tools, Pipeline & Utilities
+description: Viewers, converters, USD, plugin marketplaces, pipeline standards, and miscellaneous CG utilities.
+subsections:
+  - slug: usd
+    title: USD (Universal Scene Description)
+    description: OpenUSD resources, specifications, and guides.
+    chunks: 1
+  - slug: scene-pipeline-tools
+    title: Scene & Pipeline Tools
+    description: Production pipelines, render management, look dev.
+    chunks: 1
+  - slug: gaussian-splatting-nerf
+    title: Gaussian Splatting & NeRF
+    description: Neural and splatting reconstruction.
+    chunks: 1
+  - slug: photogrammetry-scanning
+    title: Photogrammetry & 3D Scanning
+    description: Photogrammetry, LiDAR, and Gaussian splat capture.
+    chunks: 3
+  - slug: retopology-mesh-tools
+    title: Retopology & Mesh Tools
+    description: Retopology and mesh processing.
+    chunks: 1
+  - slug: uv-tools
+    title: UV Tools
+    description: UV unwrapping, packing, and UDIM tools.
+    chunks: 1
+  - slug: rigging-animation-tools
+    title: Rigging & Animation Tools
+    description: Auto-rig, retargeting, and animation middleware.
+    chunks: 1
+  - slug: matchmoving-tracking
+    title: Matchmoving & Camera Tracking
+    description: Camera tracking, object tracking, and camera matching tools.
+    chunks: 1
+  - slug: misc-3d-utilities
+    title: Miscellaneous 3D Tools & Utilities
+    description: Assorted CG utilities and specialty tools.
+    chunks: 1
+  - slug: plugin-marketplaces
+    title: Plugin & Addon Marketplaces
+    description: Per-software plugin marketplaces.
+    chunks: 2
+  - slug: conversion-tools
+    title: Conversion Tools
+    description: Format conversion across image, video, audio, and 3D.
+    chunks: 1
+  - slug: pipeline-standards
+    title: Pipeline Standards
+    description: Interchange formats and standards.
+    chunks: 1
+  - slug: pipeline-overview
+    title: Pipeline Overview
+    description: Industry-to-software quick reference.
+    chunks: 1

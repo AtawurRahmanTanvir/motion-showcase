@@ -1,0 +1,237 @@
+entries:
+  - name: Yarn Spinner
+    url: https://yarnspinner.dev/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Dialogue tool for Unity/Godot (Night in the Woods).
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Dialogue
+      - Unity/Godot
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ink
+    url: https://www.inklestudios.com/ink/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Narrative scripting by Inkle (Heaven's Vault, Sable).
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Narrative Script
+      - Inkle
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Twine
+    url: https://twinery.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free, open-source interactive fiction.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - Interactive Fiction
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      tech:
+        - opensource-alt
+  - name: Prototype
+    url: https://github.com/inkle/prototype
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Prototype component pattern for Unity.
+    license: Open Source
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2017-10-17'
+  - name: Ink Unity Integration
+    url: https://github.com/inkle/ink-unity-integration
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity integration for the open source ink narrative scripting language.
+    license: Open Source
+    entry_type: plugin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+  - name: Arcweave
+    url: https://arcweave.com/
+    description: Browser-based collaborative tool for branching game narrative with in-app playtesting, open-source Unity, Unreal and Godot plugins, REST API and MCP server.
+    pricing: Free tier (non-commercial); Pro $15/mo
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - concept
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - beginner
+      tech:
+        - collaborative
+        - mcp
+    readme_tags:
+      - Narrative Design
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.705Z'
+  - name: Inky
+    url: https://github.com/inkle/inky
+    description: Desktop IDE from inkle for writing interactive narrative in the ink scripting language.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+    readme_tags:
+      - ink
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.706Z'
+  - name: Narrat
+    url: https://narrat.dev/
+    description: Narrative game engine for RPGs and visual novels with a simple script language, skill checks, inventory, quests and web or PC export.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - web
+        - win
+      skill:
+        - beginner
+    readme_tags:
+      - Visual Novel
+      - Narrative RPG
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.707Z'
+  - name: Dialogue System for Unity (Pixel Crushers)
+    url: https://www.pixelcrushers.com/dialogue-system/
+    description: Unity dialogue framework with node editor, barks, cutscene sequencer, quests and save system; imports articy, Ink, Yarn, Twine and Chat Mapper.
+    license: Paid
+    entry_type: plugin
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      tech:
+        - unity-plugin
+        - unity
+    readme_tags:
+      - Dialogue
+      - Quests
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.708Z'
+  - name: ChatMapper
+    url: https://www.chatmapper.com/
+    description: Browser and desktop tool for designing and testing branching conversations with Lua simulation; exports JSON, Yarn and Unity XML.
+    pricing: Free (3 projects); Creator $19/mo
+    license: Freemium
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - beginner
+      tech:
+        - collaborative
+    readme_tags:
+      - Branching Dialogue
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.709Z'
+  - name: Dialogger
+    url: https://github.com/etodd/dialogger
+    description: Cross-platform graph editor for writing branching game dialogue.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - games
+      tech:
+        - node-based
+    added_at: '2026-11-10T11:10:44.408Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Game Narrative Resources
+    url: https://sashakirlee.com/game-narrative-resources
+    description: Curated list of books, tools, videos, job-hunting advice and Discord communities for narrative designers and game writers.
+    entry_type: reference
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    added_at: '2026-11-10T11:10:44.456Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Emily Short's Interactive Storytelling
+    url: https://emshort.blog/
+    description: Blog on narrative in games and new media.
+    entry_type: reference
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    added_at: '2026-11-10T11:10:44.457Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

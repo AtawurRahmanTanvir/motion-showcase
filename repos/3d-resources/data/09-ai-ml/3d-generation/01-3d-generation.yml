@@ -1,0 +1,525 @@
+entries:
+  - name: Threestudio
+    url: https://github.com/threestudio-project/threestudio
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A unified framework for 3D content generation.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+  - name: Pixal3D
+    url: https://github.com/TencentARC/Pixal3D
+    added_at: '2026-05-18T15:42:40.000Z'
+    description: Single-image to 3D asset generation via pixel-feature back-projection. Outputs geometry and PBR textures.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+        - texturing
+      platform:
+        - win
+        - mac
+        - linux
+  - name: NativeBlend CLI
+    url: https://github.com/addy999/nativeblend-cli
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: AI CLI to generate and edit low-poly 3D game assets in Blender from text prompts.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - ai-generative
+        - blender-addon
+      workflow:
+        - modeling
+  - name: Point-E (OpenAI)
+    url: https://github.com/openai/point-e
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: OpenAI point-cloud diffusion for text and image to 3D synthesis.
+    license: Open Source
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2024-07-04'
+  - name: Transforming 2D Images into 3D with AdaMPI
+    url: https://notes.aimodels.fyi/transforming-2d-images-into-3d-with-the-adampi-ai-model/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Guide to using the AdaMPI model to create 3D photos from 2D images.
+    license: Free
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+      workflow:
+        - modeling
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Ashawkey/stable Dreamfusion
+    url: https://github.com/ashawkey/stable-dreamfusion
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: A pytorch implementation of text-to-3D dreamfusion, powered by stable diffusion.
+    license: Open Source
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+    stale: true
+    last_pushed: '2023-12-10'
+  - name: KeenFace
+    url: https://keenface.ai/
+    description: Photo-to-3D-head service. Turns a few face photos into a MetaHuman-compatible GLB with 4K PBR maps and 51 fitted ARKit blendshapes, via web Studio or REST API.
+    license: Paid
+    entry_type: tool
+    pricing: EUR 0.10/credit, 150 credits per head; 450 free credits on sign-up
+    pricing_last_verified: '2026-11-02'
+    best_for: Digital doubles and avatar heads from photos at scale
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - film-vfx
+      platform:
+        - web
+        - cloud
+      tech:
+        - ai-generative
+        - pbr
+    readme_tags:
+      - Digital Doubles
+      - MetaHuman
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:18:43.748Z'
+  - name: LHM (Large Animatable Human Model)
+    url: https://github.com/aigc3d/LHM
+    description: Model that reconstructs an animatable 3D human from a single image in seconds, with ComfyUI nodes for motion extraction and video-driven animation. ICCV 2025.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (Apache-2.0)
+    tags:
+      workflow:
+        - modeling
+        - animation
+      output:
+        - games
+        - film-vfx
+      tech:
+        - gaussian-splatting
+        - ai-generative
+    readme_tags:
+      - Digital Human
+      - Image-to-3D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.288Z'
+  - name: Pixel3DMM
+    url: https://github.com/SimonGiebenhain/pixel3dmm
+    description: Single-image 3D face reconstruction that predicts screen-space priors and fits a FLAME head model to them.
+    license: Free NC
+    entry_type: tool
+    pricing: Free for non-commercial use (CC BY-NC 4.0)
+    tags:
+      workflow:
+        - modeling
+        - face-capture
+      output:
+        - film-vfx
+        - games
+      tech:
+        - gpu
+    readme_tags:
+      - Face
+      - FLAME
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.289Z'
+  - name: PartCrafter
+    url: https://github.com/wgsxm/PartCrafter
+    description: Image-to-3D model that generates an object as several separate part meshes from a single RGB image in one pass. NeurIPS 2025.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Image-to-3D
+      - Parts
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.291Z'
+  - name: HoloPart
+    url: https://github.com/VAST-AI-Research/HoloPart
+    description: VAST model that splits an existing 3D mesh into complete, semantically meaningful parts, filling in geometry hidden by other parts.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Parts
+      - Mesh
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.292Z'
+  - name: Cube (Roblox)
+    url: https://github.com/Roblox/cube
+    description: Roblox foundation model for text-to-3D shape generation with bounding-box conditioning, plus CubePart for part-controlled mesh synthesis.
+    license: Free NC
+    entry_type: tool
+    pricing: Free for research (Cube3D research-only RAIL-MS license)
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Text-to-3D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.297Z'
+  - name: TripoSplat
+    url: https://github.com/VAST-AI-Research/TripoSplat
+    description: TripoAI model that converts a single image into up to 262k 3D Gaussians, with an official ComfyUI workflow template.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (MIT)
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - xr
+      tech:
+        - gaussian-splatting
+        - ai-generative
+    readme_tags:
+      - Image-to-Splat
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.298Z'
+  - name: 3D Valley
+    url: https://3dvalley.com/
+    description: Web hub with image-to-3D and text-to-3D generation plus in-browser retexture, remesh, repair and reduce tools for GLB, OBJ and STL files.
+    license: Freemium
+    entry_type: tool
+    pricing: Free daily runs / credits at 1 cent each, about 5 cents per model
+    tags:
+      workflow:
+        - modeling
+        - retopo
+      output:
+        - games
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+    readme_tags:
+      - Image to 3D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.581Z'
+  - name: objekto.io
+    url: https://objekto.io/en
+    description: Web service that turns a text prompt, photo or sketch into a multi-part parametric CAD model checked for 3D printing, with an assembly guide and optional print-and-ship (France only).
+    license: Freemium
+    entry_type: tool
+    pricing: 2,000 free credits at signup, plans from $29/mo
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+        - generalist
+      platform:
+        - web
+      tech:
+        - ai-generative
+    readme_tags:
+      - CAD
+      - 3D Print
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T08:21:25.000Z'
+  - name: Idol (Speridlabs)
+    url: https://huggingface.co/speridlabs/idol
+    description: Image-to-3D model that turns one picture of an object into a Gaussian splat of up to 1M Gaussians as standard 3DGS .ply; 7.2 GB VRAM, under 2 s.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - generalist
+      platform:
+        - linux
+        - win
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - gaussian-splatting
+    readme_tags:
+      - Image-to-3D
+      - Gaussian Splatting
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.397Z'
+  - name: HairDeck
+    url: https://github.com/hyz317/HairDeck
+    description: Generates stylized hair cards with per-card UVs, colors and spring-bone chains from a single character image; exports GLB and VRM 0.x avatars.
+    pricing: Free (Apache 2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+        - rigging
+      output:
+        - games
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+        - glb
+    readme_tags:
+      - Hair Cards
+      - Image-to-3D
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.398Z'
+  - name: UniForge3D
+    url: https://github.com/xibushu/UniForge3D
+    description: Generates complete 3D assets from sparse, unposed multi-view photos by joining reconstruction and generation in one anchor-guided latent space.
+    pricing: Free (code MIT; weights CC BY-NC 4.0)
+    license: Free NC
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Multi-View to 3D
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.399Z'
+  - name: Hi3D v1.0 (open weights)
+    url: https://github.com/hi3d-official/Hi3Dv1.0
+    description: Open-weights mesh refiner built on Sparc3D that upgrades a coarse mesh to high-resolution geometry (up to 1536^3 grid) guided by a reference image.
+    pricing: Free weights (Hi3D Open License; separate license above 200K MAU or $1M/mo)
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+        - sculpting
+      output:
+        - games
+        - generalist
+      platform:
+        - linux
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    readme_tags:
+      - Mesh Refinement
+      - Open Weights
+    dual_listed_in:
+      - software-reference/ai-3d-software
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.400Z'
+  - name: LocalMesh Engine
+    url: https://github.com/Quentincls/localmesh-engine
+    description: Offline pipeline that turns one photo, or four sides of a subject, into a textured GLB on a single 8 GB NVIDIA GPU; built on TRELLIS.2 with photo texture projection.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - product-viz
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - glb
+        - gpu
+    readme_tags:
+      - Image-to-3D
+      - Open Weights
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.827Z'
+  - name: Sat3DGen
+    url: https://github.com/qianmingduowan/Sat3DGen
+    description: ICLR 2026 code that builds a street-level 3D scene mesh from a single satellite image. A Hugging Face demo exports OBJ and renders walkthrough video.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.120Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 404-GEN Blender Add-on
+    url: https://github.com/404-Repo/404-gen-blender-add-on
+    description: Blender add-on that calls the 404-GEN 3D generator, which runs on the Bittensor network.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      skill:
+        - beginner
+      tech:
+        - blender-addon
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.138Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: AnyScene
+    url: https://github.com/apekshik/anyscene
+    description: Agent pipeline that builds a dressed, lit Blender scene from reference images or a short brief, generating each prop through image-to-3D models on fal.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+        - lighting
+        - look-dev
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.186Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Blender AI Arena
+    url: https://blenderai.org/
+    description: Blind side-by-side voting site and Glicko-2 leaderboard comparing AI models that write Blender Python scripts for 3D modeling prompts, with a public prompt set.
+    entry_type: reference
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - web
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.193Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: img2threejs
+    url: https://github.com/img2threejs/img2threejs
+    description: Coding-agent workflow that rebuilds the object in a reference image as a procedural, code-only Three.js model in TypeScript, with no mesh files.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+        - creative-coding
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - procedural
+        - real-time
+    added_at: '2026-11-10T11:10:44.580Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

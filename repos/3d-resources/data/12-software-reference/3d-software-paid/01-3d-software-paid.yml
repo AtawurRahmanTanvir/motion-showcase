@@ -1,0 +1,995 @@
+entries:
+  - name: Maya
+    url: https://www.autodesk.com/products/maya/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Film-industry animation and VFX DCC.
+    pricing: $255/mo (Indie $330/yr)
+    license: Paid
+    entry_type: software
+    best_for: Film VFX, CG animation
+    tags:
+      workflow:
+        - modeling
+        - rigging
+        - animation
+        - simulation
+        - rendering
+        - lighting
+      output:
+        - film-vfx
+        - broadcast
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - indie-license
+    readme_tags:
+      - Industry Standard
+      - Film Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Houdini
+    url: https://www.sidefx.com/products/houdini/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Procedural node-based DCC for VFX, simulation, and FX.
+    pricing: Indie $269/yr, Core $1995, FX $4495
+    license: Paid
+    entry_type: software
+    best_for: Procedural FX, simulation, VFX
+    dual_listed_in:
+      - lighting-rendering-shaders/rendering-shader-theory
+    tags:
+      workflow:
+        - modeling
+        - simulation
+        - rendering
+        - lighting
+        - animation
+      output:
+        - film-vfx
+        - broadcast
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - indie-license
+        - procedural
+    readme_tags:
+      - Industry Standard
+      - Procedural FX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ZBrush
+    url: https://www.maxon.net/en/zbrush
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry-standard digital sculpting from Maxon.
+    pricing: ~$27/mo annual
+    license: Paid
+    entry_type: software
+    best_for: Sculpting, characters
+    tags:
+      workflow:
+        - sculpting
+        - modeling
+        - texturing
+      output:
+        - games
+        - film-vfx
+        - illustration
+      platform:
+        - win
+        - mac
+        - ipad
+    readme_tags:
+      - Industry Standard
+      - iPad Version
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Marvelous Designer
+    url: https://www.marvelousdesigner.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cloth simulation and garment design software.
+    pricing: Subscription
+    license: Paid
+    entry_type: software
+    best_for: Cloth simulation, garment design
+    tags:
+      workflow:
+        - modeling
+        - simulation
+      output:
+        - film-vfx
+        - games
+        - illustration
+      platform:
+        - win
+        - mac
+      tech:
+        - physics
+    readme_tags:
+      - Garment Sim
+      - Cloth
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Style3D
+    url: https://atelier.style3d.com/en/home
+    added_at: '2026-05-20T20:06:27.000Z'
+    description: 3D garment design and cloth simulation. Clo3D/Marvelous competitor with FBX/OBJ export to standard CG pipelines.
+    pricing: Subscription
+    license: Paid
+    entry_type: software
+    best_for: 3D garment design, cloth simulation, fashion-to-CG pipeline
+    tags:
+      workflow:
+        - modeling
+        - simulation
+      output:
+        - product-viz
+        - illustration
+      platform:
+        - win
+        - mac
+      tech:
+        - physics
+    readme_tags:
+      - Fashion
+      - Garment Sim
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Substance 3D Modeler
+    url: https://www.adobe.com/products/substance3d/apps/modeler.html
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Adobe's VR and desktop sculpting tool.
+    pricing: $49.99/mo collection
+    license: Paid
+    entry_type: software
+    best_for: VR/desktop sculpting
+    tags:
+      workflow:
+        - sculpting
+        - modeling
+      output:
+        - generalist
+      platform:
+        - win
+      tech:
+        - xr
+        - subscription
+    readme_tags:
+      - VR Sculpt
+      - Adobe Suite
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Moi3D
+    url: https://moi3d.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: NURBS modeler for industrial and product design.
+    pricing: $295 perpetual (90-day trial)
+    license: Paid
+    entry_type: software
+    best_for: NURBS modeling, industrial design
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+        - archviz
+      platform:
+        - win
+        - mac
+      tech:
+        - perpetual
+    readme_tags:
+      - NURBS
+      - Perpetual License
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Nomad Sculpt
+    url: https://nomadsculpt.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Mobile digital sculpting for iPad and Android.
+    pricing: $19.99 one-time (mobile)
+    license: Paid
+    entry_type: software
+    best_for: Mobile sculpting
+    tags:
+      workflow:
+        - sculpting
+        - modeling
+      output:
+        - illustration
+        - games
+      platform:
+        - ios
+        - ipad
+        - android
+      tech:
+        - perpetual
+        - stylus-support
+        - ipad-native
+    readme_tags:
+      - iPad Sculpt
+      - One-time Purchase
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SketchUp
+    url: https://sketchup.trimble.com/en
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Architectural and interior-design-oriented 3D modeler.
+    pricing: Go $10.75/mo, Pro $33.25/mo, Studio $68.25/mo (annual)
+    license: Paid
+    entry_type: software
+    best_for: Architecture, interior design
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+        - mac
+        - web
+        - ipad
+    readme_tags:
+      - Arch-Viz
+      - Easy Learning Curve
+    notes: SketchUp for Schools free for K-12 students/educators. No general free tier as of 2026.
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Modo
+    url: https://www.foundry.com/products/modo
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Foundry's 3D modeling, texturing, rendering package.
+    license: Paid
+    entry_type: software
+    best_for: Modeling, product viz
+    tags:
+      workflow:
+        - modeling
+        - texturing
+        - rendering
+      output:
+        - product-viz
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Foundry
+      - Modeling Focus
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Foundry wound down Modo development; product page redirects to the announcement.
+    deprecated: true
+  - name: Daz 3D
+    url: https://www.daz3d.com/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Character-focused 3D software w/ large marketplace of figures and morphs. Free core app.
+    license: Paid
+    entry_type: software
+    best_for: Character-centric scenes
+    tags:
+      workflow:
+        - modeling
+        - animation
+      output:
+        - illustration
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Characters
+      - Huge Marketplace
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Crocotile 3D
+    url: https://prominent.itch.io/crocotile3d
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Use 2d tiles to create 3d models!
+    license: Paid
+    entry_type: software
+    best_for: 2D-tile to 3D modeling
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Pixel/Tile 3D
+      - Indie
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cinema 4D
+    url: https://www.maxon.net/en/cinema-4d
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Maxon's motion-graphics and procedural 3D DCC; ships with Redshift and 5 Team Render nodes.
+    pricing: $69.91/mo annual (Maxon One bundle $99.91/mo)
+    license: Paid
+    entry_type: software
+    best_for: Motion graphics, broadcast, design-led 3D
+    tags:
+      workflow:
+        - modeling
+        - animation
+        - rendering
+        - lighting
+        - simulation
+      output:
+        - motion-graphics
+        - broadcast
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Industry Standard
+      - Motion Graphics
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 3ds Max
+    url: https://www.autodesk.com/products/3ds-max
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Autodesk polygonal DCC widely used in archviz, games, and broadcast VFX.
+    pricing: $255/mo or $2,010/yr (Indie $330/yr)
+    license: Paid
+    entry_type: software
+    best_for: Archviz, games, broadcast VFX
+    tags:
+      workflow:
+        - modeling
+        - animation
+        - rendering
+        - lighting
+      output:
+        - archviz
+        - games
+        - broadcast
+        - film-vfx
+      platform:
+        - win
+      tech:
+        - indie-license
+    readme_tags:
+      - Industry Standard
+      - Archviz/Games
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: MotionBuilder
+    url: https://www.autodesk.com/products/motionbuilder
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Autodesk real-time character animation and mocap editing platform.
+    pricing: $2,225/yr
+    license: Paid
+    entry_type: software
+    best_for: Mocap cleanup, real-time character animation
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - film-vfx
+        - games
+        - broadcast
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Industry Standard
+      - Mocap
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - software-reference/virtual-production-software
+  - name: Reallusion iClone
+    url: https://www.reallusion.com/iclone/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Real-time character animation and cinematic creation; pairs with Character Creator.
+    pricing: Free Personal tier; $59/mo, $199/yr or $599 perpetual
+    license: Freemium
+    entry_type: software
+    best_for: Real-time previs, indie cinematics
+    tags:
+      workflow:
+        - animation
+        - rigging
+      output:
+        - film-vfx
+        - games
+        - broadcast
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Real-time
+      - Character Anim
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Reallusion Character Creator
+    url: https://www.reallusion.com/character-creator/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Character creation and auto-rigging pipeline feeding iClone, Unreal, Unity, Blender, Omniverse.
+    pricing: From $8.30/mo (3D Suite 365 $49.92/mo with iClone)
+    license: Paid
+    entry_type: software
+    best_for: Production-ready character pipelines
+    tags:
+      workflow:
+        - modeling
+        - rigging
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Character Pipeline
+      - Auto-Rig
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Plasticity
+    url: https://www.plasticity.xyz/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: NURBS/CAD-style modeler tuned for artists and concept work; perpetual license w/ 12-month maintenance.
+    pricing: Indie/Studio perpetual; Indie→Studio upgrade $125
+    license: Paid
+    entry_type: software
+    best_for: Hard-surface concept, product design
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - product-viz
+        - illustration
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - NURBS
+      - Concept/Hard-Surface
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - software-reference/misc-3d-utilities-software
+  - name: LightWave 3D
+    url: https://lightwave3d.com/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Veteran modeling, animation, and rendering DCC with a long film/broadcast legacy.
+    license: Paid
+    entry_type: software
+    best_for: Broadcast, motion graphics, indie VFX
+    tags:
+      workflow:
+        - modeling
+        - animation
+        - rendering
+        - lighting
+      output:
+        - broadcast
+        - film-vfx
+        - motion-graphics
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Veteran DCC
+      - Broadcast/VFX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Autodesk VRED
+    url: https://www.autodesk.com/products/vred
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: OEM-standard automotive design review and photoreal viz.
+    license: Paid
+    entry_type: software
+    best_for: Automotive design review
+    tags:
+      workflow:
+        - lighting
+        - rendering
+        - look-dev
+      output:
+        - automotive
+        - product-viz
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Automotive Std
+      - OEM
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Autodesk Alias
+    url: https://www.autodesk.com/products/alias
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Class-A surface modeling standard for automotive exterior design.
+    license: Paid
+    entry_type: software
+    best_for: Class-A surface modeling
+    tags:
+      workflow:
+        - modeling
+      output:
+        - automotive
+        - product-viz
+      platform:
+        - win
+    readme_tags:
+      - Class-A Surfacing
+      - Auto Std
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: ICEM Surf
+    url: https://www.3ds.com/products/catia/icem-surf
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Class-A surfacing for automotive exteriors. Part of Dassault Systemes CATIA.
+    license: Paid
+    entry_type: software
+    best_for: Class-A automotive surfacing
+    tags:
+      workflow:
+        - modeling
+      output:
+        - automotive
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Class-A
+      - CATIA
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Lumiscaphe Patchwork 3D
+    url: https://www.lumiscaphe.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Real-time automotive configurator and viz, OEM clientele.
+    license: Paid
+    entry_type: software
+    best_for: Real-time auto config
+    tags:
+      workflow:
+        - rendering
+      output:
+        - automotive
+        - product-viz
+      platform:
+        - win
+      tech:
+        - real-time
+    readme_tags:
+      - Auto Config
+      - Real-time
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: MatrixGold (Gemvision)
+    url: https://gemvision.com/matrixgold/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Rhino-based parametric jewelry CAD. Successor to Matrix/RhinoGold.
+    license: Paid
+    entry_type: software
+    best_for: Parametric jewelry CAD
+    tags:
+      workflow:
+        - modeling
+      output:
+        - jewelry
+        - product-viz
+      platform:
+        - win
+    readme_tags:
+      - Jewelry CAD
+      - Rhino-based
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: JewelCAD
+    url: https://jewelcadpro.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Long-standing dedicated jewelry CAD package.
+    license: Paid
+    entry_type: software
+    best_for: Jewelry CAD
+    tags:
+      workflow:
+        - modeling
+      output:
+        - jewelry
+      platform:
+        - win
+    readme_tags:
+      - Jewelry CAD
+      - Classic
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+  - name: 3Design
+    url: https://www.3design.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Parametric jewelry CAD with rendering.
+    license: Paid
+    entry_type: software
+    best_for: Parametric jewelry design + render
+    tags:
+      workflow:
+        - modeling
+        - rendering
+      output:
+        - jewelry
+      platform:
+        - win
+    readme_tags:
+      - Jewelry CAD
+      - Parametric
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Clayoo
+    url: https://www.food4rhino.com/en/app/clayoo-freeform-organic-modeling
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: SubD modeling plugin for Rhino. Common for jewelry organic forms.
+    license: Paid
+    entry_type: plugin
+    best_for: Rhino SubD for jewelry
+    tags:
+      workflow:
+        - modeling
+        - sculpting
+      output:
+        - jewelry
+        - product-viz
+      platform:
+        - win
+    readme_tags:
+      - Rhino SubD
+      - Organic
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Marmoset Toolbag
+    url: https://marmoset.co/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Real-time PBR viewer, baker, and renderer. Common in game/jewelry portfolios.
+    license: Paid
+    entry_type: software
+    best_for: PBR portfolio rendering + baking
+    tags:
+      workflow:
+        - rendering
+        - texturing
+      output:
+        - games
+        - product-viz
+        - jewelry
+      platform:
+        - win
+        - mac
+      tech:
+        - real-time
+        - pbr
+    readme_tags:
+      - PBR Viewer
+      - Baking
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - software-reference/render-engines
+  - name: CLO 3D
+    url: https://www.clo3d.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Garment design and simulation for the fashion industry. Pattern-based 3D.
+    license: Paid
+    entry_type: software
+    best_for: Fashion garment design + sim
+    tags:
+      workflow:
+        - modeling
+        - simulation
+      output:
+        - fashion
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Fashion Std
+      - Garment Sim
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Browzwear VStitcher
+    url: https://browzwear.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Enterprise 3D garment design and tech-pack pipeline.
+    license: Paid
+    entry_type: software
+    best_for: Enterprise fashion pipeline
+    tags:
+      workflow:
+        - modeling
+        - simulation
+      output:
+        - fashion
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Enterprise
+      - Tech Packs
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Optitex
+    url: https://www.optitex.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: 2D/3D pattern-making and virtual fit.
+    license: Paid
+    entry_type: software
+    best_for: 2D/3D pattern + virtual fit
+    tags:
+      workflow:
+        - modeling
+      output:
+        - fashion
+      platform:
+        - win
+    readme_tags:
+      - Pattern + Fit
+      - Industrial
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: ChyronHego (Chyron)
+    url: https://chyron.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: PRIME graphics engine. News and sports lower-thirds, AR/VR studio.
+    license: Paid
+    entry_type: software
+    best_for: Broadcast lower-thirds + AR studio
+    tags:
+      output:
+        - broadcast
+      platform:
+        - win
+      tech:
+        - real-time
+    readme_tags:
+      - Broadcast Graphics
+      - PRIME
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ross XPression
+    url: https://www.rossvideo.com/products/graphics-and-virtual/xpression/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Real-time motion graphics and data-driven CG for live broadcast.
+    license: Paid
+    entry_type: software
+    best_for: Real-time broadcast CG
+    tags:
+      output:
+        - broadcast
+      platform:
+        - win
+      tech:
+        - real-time
+    readme_tags:
+      - Broadcast
+      - Data-Driven
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Avid Maestro
+    url: https://www.avid.com/maestro
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Avid's virtual sets, AR, and data-driven graphics platform for live news and sports.
+    license: Paid
+    entry_type: software
+    best_for: Avid broadcast virtual sets
+    tags:
+      output:
+        - broadcast
+      platform:
+        - win
+      tech:
+        - real-time
+    readme_tags:
+      - Avid
+      - Virtual Sets
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Unreal MetaHuman Animator
+    url: https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-animator-in-unreal-engine
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: iPhone/HMC-driven facial performance capture targeting MetaHuman characters. Free with Unreal.
+    license: Free
+    entry_type: software
+    best_for: MetaHuman facial performance
+    tags:
+      workflow:
+        - face-capture
+        - animation
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+        - mac
+        - ios
+    readme_tags:
+      - MetaHuman
+      - Free w/ Unreal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Faceware Studio
+    url: https://facewaretech.com/software/studio/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Real-time face capture and streaming software.
+    license: Paid
+    entry_type: software
+    best_for: Real-time face capture
+    tags:
+      workflow:
+        - face-capture
+      output:
+        - film-vfx
+        - games
+      platform:
+        - win
+    readme_tags:
+      - Face Cap
+      - Real-time
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SpeedTree
+    url: https://unity.com/products/speedtree
+    description: Procedural tree and vegetation modeler with a runtime SDK, used for game and film foliage.
+    pricing: Indie $19/mo, Pro $899/yr
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - film-vfx
+        - archviz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - procedural
+    added_at: '2026-10-05T08:51:07.093Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Industry Standard
+      - Vegetation
+    best_for: Game and film foliage
+    pricing_last_verified: '2026-10-05'
+  - name: Shapelab
+    url: https://shapelabvr.com/
+    description: VR and desktop sculpting app for characters, props and concepts.
+    pricing: Lite $34.99, Max $49.99/yr
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - sculpting
+        - concept
+      output:
+        - games
+        - illustration
+      platform:
+        - win
+        - vr
+    added_at: '2026-10-05T08:51:07.097Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - VR
+    best_for: VR sculpting
+    pricing_last_verified: '2026-10-05'
+  - name: Feather
+    url: https://www.feather.art/
+    description: iPad 3D drawing app that turns pen strokes into 3D curves on guide surfaces.
+    pricing: $14.99 one-time
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+        - product-viz
+      platform:
+        - ipad
+    added_at: '2026-10-05T08:51:07.099Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - iPad
+    best_for: 3D sketching on iPad
+    pricing_last_verified: '2026-10-05'
+  - name: picoCAD 2
+    url: https://johanpeitz.itch.io/picocad2
+    description: Low-poly modeler built around a small, focused toolset for making retro-style textured models in a few clicks.
+    license: Paid
+    entry_type: software
+    pricing: $14.95
+    tags:
+      workflow:
+        - modeling
+        - texturing
+      output:
+        - games
+        - illustration
+      platform:
+        - win
+        - mac
+      skill:
+        - beginner
+    readme_tags:
+      - Low Poly
+      - Retro
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.617Z'
+  - name: Silo
+    url: https://nevercenter.com/silo/
+    description: Polygon and subdivision modeler with live LSCM UV unwrapping, a topology brush and GoZ link; ships with the Unreal-based Milo renderer.
+    pricing: $159 perpetual (1 yr updates)
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+        - retopo
+        - uv
+      output:
+        - games
+        - generalist
+      platform:
+        - win
+        - mac
+      skill:
+        - intermediate
+      tech:
+        - perpetual
+    readme_tags:
+      - Poly Modeling
+    dual_listed_in:
+      - software-reference/retopo-uv-software
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.614Z'
+  - name: ArcGIS CityEngine
+    url: https://www.esri.com/en-us/arcgis/products/esri-cityengine/overview
+    description: Esri's rule-based procedural city generator for urban planning, VFX and games; builds cities from GIS or synthetic data and exports FBX, Alembic and USD.
+    pricing: Via ArcGIS Professional, from $2,200/yr
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - film-vfx
+        - games
+      platform:
+        - win
+        - linux
+      skill:
+        - advanced
+      tech:
+        - procedural
+        - usd
+        - subscription
+    readme_tags:
+      - Procedural Cities
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.653Z'

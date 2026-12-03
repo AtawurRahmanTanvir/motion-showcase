@@ -1,0 +1,833 @@
+entries:
+  - name: Open Game Art
+    url: https://opengameart.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Community hub for free game art.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Community
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Kenney
+    url: https://kenney.nl/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CC0 game assets ("Asset Jesus").
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - cc0
+    readme_tags:
+      - CC0
+      - Beloved
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: itch.io Assets
+    url: https://itch.io/game-assets
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Indie game asset marketplace.
+    license: Freemium
+    entry_type: marketplace
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Indie
+      - Mixed Free/Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Kay Lousberg
+    url: https://kaylousberg.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: CC0 low-poly game assets.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - cc0
+    readme_tags:
+      - CC0
+      - Low-Poly
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pixel Frog
+    url: https://pixelfrog-assets.itch.io/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: itch.io page of Pixel Frog with free and paid pixel art game asset packs.
+    license: Freemium
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - High-Quality
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Craftpix
+    url: https://craftpix.net/freebies/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 2D game assets, free and paid.
+    license: Freemium
+    entry_type: marketplace
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - 2D Assets
+      - Freemium
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Synty Studios
+    url: https://syntystore.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Stylized low-poly asset packs.
+    license: Paid
+    entry_type: marketplace
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Stylized
+      - Low-Poly
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: GameDev Market
+    url: https://www.gamedevmarket.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Game dev asset marketplace.
+    license: Freemium
+    entry_type: marketplace
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Marketplace
+      - Varied
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Humble Bundle Game Dev
+    url: https://www.humblebundle.com/software
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Periodic game dev bundles.
+    license: Paid
+    entry_type: marketplace
+    readme_tags:
+      - Bundles
+      - Periodic Deals
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+  - name: Free Game Assets
+    url: https://www.freegameassets.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Curated free 2D/3D/audio assets.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Curated
+      - 2D/3D/Audio
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Liberated Pixel Cup assets
+    url: https://lpc.opengameart.org
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Free graphic assets from the Liberated Pixel Cup (LPC) on the OpenGameArt forums.
+    license: Free
+    entry_type: asset-source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+  - name: Tilemancer
+    url: https://led.itch.io/tilemancer
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Procedural tile creator for pixel-art games.
+    license: Free
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - procedural
+  - name: GameArt2D
+    url: https://www.gameart2d.com/freebies.html
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Free 2D game art pack collection.
+    entry_type: asset-source
+    license: Free
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Free
+      - 2D
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Oryx Design Lab
+    url: https://oryxdesignlab.com/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Cheap royalty-free sprite packs.
+    license: Paid
+    entry_type: marketplace
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Cheap
+      - Royalty-Free
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: UnluckyStudio
+    url: https://unluckystudio.com/category/freegameart/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Free game art for 2D games.
+    entry_type: asset-source
+    license: Free
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Free
+      - 2D
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Reiner's Tilesets
+    url: https://www.reinerstilesets.de/
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Free 2D and 3D graphics, classic game assets blog.
+    entry_type: asset-source
+    license: Free
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Classic
+      - 2D + 3D
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 420 Pixel Art Icons for RPGs
+    url: https://www.deviantart.com/7soul1/art/420-Pixel-Art-Icons-for-RPG-129892453
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Set of 420 RPG icons, free for commercial use.
+    entry_type: asset-source
+    license: Free
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - RPG Icons
+      - Commercial-OK
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Asset Creation Toolset
+    url: https://mrven.gumroad.com/l/hPXIh
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender addon bundling tools for game asset creation.
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+  - name: 8000+ Raven Fantasy Icons - RPG Icons, Pixel Art Icons, Textures and Sprites
+    url: https://clockworkraven.itch.io/raven-fantasy-icons
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 8000+ colorful pixel art icons for fantasy and RPG games.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Kenney Game Assets All-in-1
+    url: https://kenney.itch.io/kenney-game-assets
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 60,000+ game assets including 2D sprites and 3D models.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - 2D + 3D
+      - Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Sprout Lands - Asset Pack
+    url: https://cupnooble.itch.io/sprout-lands-asset-pack
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Cute pixel pastel farming asset pack.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Tiny RPG Character Asset Pack v1.03
+    url: https://zerie.itch.io/tiny-rpg-character-asset-pack
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 20 animated pixel-art characters for your game.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Tiny Farm RPG - Asset Pack
+    url: https://maevedevs.itch.io/farm-rpg
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Pixel-art farming RPG asset pack.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 2D Pixel Art Character Template Asset Pack
+    url: https://zegley.itch.io/2d-platformermetroidvania-asset-pack
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 2D character art for sidescrollers, platformers, and metroidvania.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Universal Animation Library
+    url: https://quaternius.itch.io/universal-animation-library
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 120+ animations ready to retarget in any engine.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      workflow:
+        - animation
+        - rigging
+      platform:
+        - web
+    readme_tags:
+      - Animations
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Brackeys' Platformer Bundle
+    url: https://brackeysgames.itch.io/brackeys-platformer-bundle
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Pixel-art characters, tiles, sounds, and music for a first game.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 'KayKit - Character Pack : Adventurers'
+    url: https://kaylousberg.itch.io/kaykit-adventurers
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 3D low-poly rigged and animated character game assets.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      workflow:
+        - modeling
+        - rigging
+      platform:
+        - web
+    readme_tags:
+      - 3D Low-Poly
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 'Fx Effects Pixel Art #91 - 64x64 | 32x32'
+    url: https://fx-express.itch.io/fx-effects-pixel-art-91-64x64-32x32
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: RPG pixel-art FX effects pack. 64x64 and 32x32.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cute Fantasy RPG - 16x16 top down pixel art asset pack
+    url: https://kenmi-art.itch.io/cute-fantasy-rpg
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 16x16 assets for your top-down game.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ninja Adventure - Asset Pack
+    url: https://pixel-boy.itch.io/ninja-adventure-asset-pack
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Assets for a top-down game with a ninja theme.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Mystic Woods - 16x16 Pixel Art Asset Pack
+    url: https://game-endeavor.itch.io/mystic-woods
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Playful 16x16 pixel-art asset pack.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pixel Art Top Down - Basic
+    url: https://cainos.itch.io/pixel-art-top-down-basic
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 32x32 sprites and tilesets for top-down games.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 2D Pixel Dungeon Asset Pack
+    url: https://pixel-poem.itch.io/dungeon-assetpuck
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 16x16 pixel character and tileset.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 'Tech Dungeon: Roguelite - Asset Pack'
+    url: https://trevor-pupkin.itch.io/tech-dungeon-roguelite
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Animated top-down assets for a futuristic project.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Stylized Nature MegaKit
+    url: https://quaternius.itch.io/stylized-nature-megakit
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 110+ stylized 3D nature models for Ghibli-inspired scenes. Projects for UE, Godot, and Unity.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - 3D Models
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pixel Planet Generator
+    url: https://deep-fold.itch.io/pixel-planet-generator
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Procedural pixel planet generator with Godot shader source.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Free - Pixel Art Asset Pack - Topdown Tileset - 16x16 Sprites
+    url: https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 500 sprites, 3 heroes, 8 enemies, 50 weapons.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: KayKit - Forest Nature Pack
+    url: https://kaylousberg.itch.io/kaykit-forest
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: 3D stylized low-poly trees, rocks, and grass.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      workflow:
+        - modeling
+      platform:
+        - web
+    readme_tags:
+      - 3D Low-Poly
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ansimuz Legacy Collection
+    url: https://ansimuz.itch.io/gothicvania-patreon-collection
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Free 16-bit pixel-art assets.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Modern Farm - RPG Tileset
+    url: https://limezu.itch.io/modernfarm
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Props, animals, and a character generator for a farm RPG.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pixel Adventure
+    url: https://pixelfrog-assets.itch.io/pixel-adventure-1
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Assets for a platform adventure game.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Sprout Lands - UI Pack
+    url: https://cupnooble.itch.io/sprout-lands-ui-pack
+    added_at: '2026-05-01T15:46:53.000Z'
+    description: Cute pixel pastel UI pack.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Cup Nooble
+    url: https://cupnooble.itch.io/
+    added_at: '2026-06-05T08:11:31.000Z'
+    description: Creator of the Sprout Lands pixel art packs, cozy farming style.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel Art
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 16x16 DungeonTileset II
+    url: https://0x72.itch.io/dungeontileset-ii
+    description: CC0 16x16 pixel-art dungeon tileset for roguelikes and top-down games.
+    license: Free
+    entry_type: asset-source
+    pricing: Name your own price
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - cc0
+    readme_tags:
+      - Pixel Art
+      - CC0
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.366Z'
+  - name: Urizen 1Bit Tileset
+    url: https://vurmux.itch.io/urizen-onebit-tileset
+    description: CC0 set of 5,500+ one-bit 12x12 tiles for roguelikes and retro games.
+    license: Free
+    entry_type: asset-source
+    pricing: Name your own price
+    tags:
+      workflow:
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - cc0
+    readme_tags:
+      - 1-Bit
+      - CC0
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.369Z'
+  - name: polyperfect
+    url: https://www.polyperfect.com/
+    description: Indie studio selling low-poly Unity asset packs such as Low Poly Ultimate Pack, animated animals and animated people.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      workflow:
+        - modeling
+        - animation
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - unity
+    readme_tags:
+      - Low Poly
+      - Unity
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.448Z'
+  - name: GameDeveloperStudio
+    url: https://www.gamedeveloperstudio.com/
+    description: '50,000+ hand-drawn 2D game assets in one consistent style: animated sprites, top-down tilesets, props and GUI packs, free and paid under one license.'
+    license: Freemium
+    entry_type: asset-source
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - 2D Sprites
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.451Z'
+  - name: Super Game Asset
+    url: https://www.supergameasset.com/
+    description: 'Store of 2D game art: sprites, RPG icons, isometric buildings, portraits and maps, with several free icon sets.'
+    license: Freemium
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - 2D Game Art
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.454Z'
+  - name: Pimen
+    url: https://pimen.itch.io/
+    description: 'itch.io creator of low-cost pixel-art VFX animation packs: spells, slashes, smoke, hit sparks and status effects, some free.'
+    license: Freemium
+    entry_type: asset-source
+    tags:
+      workflow:
+        - fx
+        - animation
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel VFX
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.456Z'
+  - name: Super Pixel Effects Gigapack
+    url: https://untiedgames.itch.io/super-pixel-effects-gigapack
+    description: Hand-pixeled 2D effect animations with parsable metadata; free sample, and the full set in all sizes and color themes from $4.99.
+    license: Freemium
+    entry_type: asset-source
+    pricing: Free sample; full pack $4.99+
+    tags:
+      workflow:
+        - fx
+        - animation
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Pixel VFX
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:50:36.459Z'

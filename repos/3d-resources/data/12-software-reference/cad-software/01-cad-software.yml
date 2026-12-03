@@ -1,0 +1,597 @@
+entries:
+  - name: Autodesk Inventor
+    url: https://www.autodesk.com/products/inventor
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Mechanical 3D CAD for product design, simulation, and tooling.
+    pricing: $310/mo or $2,500/yr
+    license: Paid
+    entry_type: software
+    best_for: Mechanical engineering and product design
+    tags:
+      output:
+        - product-viz
+      platform:
+        - win
+    readme_tags:
+      - Mechanical CAD
+      - Industry Standard
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: PTC Creo
+    url: https://www.ptc.com/en/products/creo
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Parametric mechanical CAD with simulation, generative design, and additive workflows.
+    pricing: Quote-based; perpetual ~$2,200-$16,000; subs $200-$1,500/mo
+    license: Paid
+    entry_type: software
+    best_for: High-end mechanical engineering
+    tags:
+      output:
+        - product-viz
+      platform:
+        - win
+    readme_tags:
+      - Parametric CAD
+      - Industry Standard
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Siemens NX
+    url: https://plm.sw.siemens.com/en-US/nx/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: High-end product engineering CAD/CAM/CAE; NX X is the cloud SaaS variant.
+    pricing: Quote-based (perpetual, subscription, or token)
+    license: Paid
+    entry_type: software
+    best_for: Enterprise PLM and engineering
+    tags:
+      output:
+        - product-viz
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - PLM
+      - Industry Standard
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: BricsCAD
+    url: https://bricscad.octave.com/bricscad
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: AutoCAD-compatible DWG CAD; offers both perpetual and subscription licensing.
+    pricing: Lite from €314; Pro $1,752 perpetual; Ultimate from €1,176/yr
+    license: Paid
+    entry_type: software
+    best_for: DWG-compatible CAD on Mac/Linux
+    tags:
+      output:
+        - product-viz
+        - archviz
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - DWG-Compatible
+      - Cross-Platform
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Shapr3D
+    url: https://www.shapr3d.com/
+    added_at: '2026-05-05T11:50:37.000Z'
+    description: Touch-first parametric/direct CAD on iPad, Vision Pro, Mac, and Windows.
+    pricing: Pro $299/yr
+    license: Paid
+    entry_type: software
+    best_for: Tablet-first concept and product CAD
+    tags:
+      output:
+        - product-viz
+      platform:
+        - win
+        - mac
+        - ios
+    readme_tags:
+      - Touch-first
+      - Cross-Platform
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: FreeCAD
+    url: https://www.freecad.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source parametric CAD.
+    license: Open Source
+    entry_type: software
+    best_for: Parametric CAD, engineering
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+        - scientific-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Parametric
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Onshape Free
+    url: https://www.onshape.com/en/products/free
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cloud-based CAD with free hobbyist tier (public projects).
+    license: Freemium
+    entry_type: software
+    best_for: Collaborative CAD, hobbyists
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - web
+        - cloud
+      tech:
+        - collaborative
+    readme_tags:
+      - Cloud CAD
+      - Collaborative
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Fusion 360 Personal
+    url: https://www.autodesk.com/products/fusion-360/personal
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Autodesk's CAD/CAM free for personal hobbyist use.
+    license: Free NC
+    entry_type: software
+    best_for: Hobbyist CAD, 3D printing
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - win
+        - mac
+      tech:
+        - cloud
+    readme_tags:
+      - CAD/CAM
+      - Personal Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OpenSCAD
+    url: https://openscad.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Code-based CAD for parametric design.
+    license: Open Source
+    entry_type: software
+    best_for: Script-based CAD
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+        - scientific-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - procedural
+        - opensource-alt
+    readme_tags:
+      - Script-Based
+      - Parametric
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: LibreCAD
+    url: https://librecad.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free open-source 2D CAD application for technical drawings, with DXF support.
+    license: Open Source
+    entry_type: software
+    best_for: 2D drafting
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - 2D CAD
+      - Drafting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: AutoCAD
+    url: https://www.autodesk.com/products/autocad
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Industry-standard 2D/3D CAD.
+    pricing: $210/mo
+    license: Paid
+    entry_type: software
+    best_for: Architecture, engineering, drafting
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Industry Standard
+      - 2D/3D Drafting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: SolidWorks
+    url: https://www.solidworks.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Mechanical CAD for engineers.
+    pricing: $2,820/yr
+    license: Paid
+    entry_type: software
+    best_for: Mechanical engineering
+    tags:
+      workflow:
+        - modeling
+        - simulation
+      output:
+        - product-viz
+      platform:
+        - win
+    readme_tags:
+      - Mechanical CAD
+      - Simulation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CATIA
+    url: https://www.3ds.com/products/catia
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Dassault Systèmes CAD for aerospace and automotive.
+    license: Paid
+    entry_type: software
+    best_for: Aerospace, automotive
+    tags:
+      workflow:
+        - modeling
+        - simulation
+      output:
+        - product-viz
+      platform:
+        - win
+    readme_tags:
+      - Aerospace
+      - Automotive
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Rhino
+    url: https://www.rhino3d.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: NURBS-focused 3D modeling for architecture and product design.
+    pricing: $995 perpetual
+    license: Paid
+    entry_type: software
+    best_for: NURBS modeling, architecture
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - product-viz
+      platform:
+        - win
+        - mac
+      tech:
+        - perpetual
+    readme_tags:
+      - NURBS
+      - Grasshopper
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Solvespace
+    url: https://solvespace.com/index.pl
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Parametric 3D CAD modeling tool.
+    license: Open Source
+    entry_type: software
+    best_for: Lightweight parametric CAD
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Parametric
+      - Lightweight
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Bitbybit
+    url: https://bitbybit.dev/
+    added_at: '2026-05-22T16:48:26.000Z'
+    description: Browser parametric CAD via visual nodes (Rete, Blockly) or Monaco code editor. OCCT, JSCAD, Manifold backends.
+    license: Freemium
+    entry_type: software
+    best_for: Parametric web CAD, generative geometry, 3D printing
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+        - jewelry
+      platform:
+        - web
+      tech:
+        - node-based
+        - procedural
+        - opensource-alt
+    readme_tags:
+      - Browser
+      - Parametric
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: PackCAD
+    url: https://packcad.com/
+    added_at: '2026-06-16T19:02:30.000Z'
+    description: Browser 3D CAD for packaging. Models folded/origami structures with folding simulation.
+    license: Freemium
+    entry_type: software
+    best_for: Packaging and dieline design
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - web
+    readme_tags:
+      - Browser
+      - Packaging
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pascal Editor
+    url: https://editor.pascal.app/
+    added_at: '2026-07-21T19:27:45.000Z'
+    description: Open-source browser editor for 3D buildings, floor plans, rooms, roofs, furniture, and interiors.
+    license: Open Source
+    entry_type: software
+    best_for: Browser-based building and interior planning
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      platform:
+        - web
+      tech:
+        - collaborative
+        - opensource-alt
+    readme_tags:
+      - Browser
+      - Building Editor
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Vectorworks
+    url: https://www.vectorworks.net/
+    description: CAD and BIM software line for architecture, landscape and stage lighting design.
+    pricing: Subscription
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+        - event-experiential
+      platform:
+        - win
+        - mac
+    added_at: '2026-10-05T08:51:07.135Z'
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    readme_tags:
+      - Subscription
+      - BIM
+    best_for: Architecture and stage design
+  - name: Zoo Design Studio
+    url: https://zoo.dev/
+    description: Code-and-UI CAD app with the KCL modeling language on Zoo's own geometry engine.
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+        - automotive
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+    added_at: '2026-10-05T08:51:07.136Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - Code CAD
+    best_for: Code-based CAD design
+  - name: build123d
+    url: https://build123d.readthedocs.io/
+    description: Python parametric CAD library on OpenCascade that exports STEP and STL.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.138Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    readme_tags:
+      - Open Source
+      - Python
+    best_for: Code-based parametric CAD
+  - name: CadQuery
+    url: https://cadquery.github.io/
+    description: Python library for parametric CAD models on the OpenCascade kernel.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+    added_at: '2026-10-05T08:51:07.140Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Python
+    best_for: Scripted parametric CAD
+  - name: Dune 3D
+    url: https://dune3d.org/
+    description: Open-source parametric CAD app with a SolveSpace-derived constraint solver and STEP support.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - win
+        - linux
+    added_at: '2026-10-05T08:51:07.141Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - CAD
+    best_for: Parametric mechanical parts
+  - name: SolidCraft
+    url: https://solidcraft.io/
+    description: Open-source parametric 3D CAD app written in Rust, with dimensioned sketches and an editable feature history, on desktop, in the browser and through MCP.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      tech:
+        - mcp
+    added_at: '2026-11-05T15:02:34Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Rust
+    best_for: Parametric parts with MCP automation
+  - name: IngeTrazo
+    url: https://ingetrazo.com/en/
+    description: Open-source push/pull 3D modeler for architecture and engineering, a SketchUp alternative with terrain import, scaled PDF sheets, DWG/SKP import and IFC export.
+    pricing: Free (GPL-3.0)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      output:
+        - archviz
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+      tech:
+        - opensource-alt
+        - mcp
+    readme_tags:
+      - SketchUp Alt
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.640Z'
+  - name: JSCAD
+    url: https://openjscad.xyz/
+    description: Open-source browser and command-line tools for creating parametric 2D and 3D CAD designs with JavaScript code.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+        - creative-coding
+      output:
+        - product-viz
+      platform:
+        - web
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - procedural
+    added_at: '2026-11-10T11:10:44.597Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: BoxesModel
+    url: https://boxesmodel.com/
+    description: Browser-based parametric generators and a library of about 800 3D-printable boxes, drawer organizers, pegboards and Gridfinity bins, exported as STL and STEP.
+    license: Freemium
+    entry_type: tool
+    pricing: Default-size downloads free with account; custom sizes $1.90/model or $9.90/mo
+    pricing_last_verified: '2026-11-23'
+    best_for: Sized storage boxes and Gridfinity bins for 3D printing
+    tags:
+      workflow:
+        - modeling
+      output:
+        - product-viz
+      platform:
+        - web
+      skill:
+        - beginner
+      tech:
+        - procedural
+        - mcp
+    readme_tags:
+      - 3D Printing
+      - Gridfinity
+    notes: Vendor email suggestion 2026-11-23. Terms effective 2026-10-14, operator is an individual business in China. Licence allows personal prints and selling physical prints; redistributing model files is not allowed.
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-23T12:00:00.000Z'

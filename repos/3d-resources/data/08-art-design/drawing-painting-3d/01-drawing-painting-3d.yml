@@ -1,0 +1,308 @@
+entries:
+  - name: Line of Action
+    url: https://line-of-action.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free timed gesture drawing (figures, animals, hands, faces).
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - Gesture Drawing
+      - Timed
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+  - name: QuickPoses
+    url: https://quickposes.com/en
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Timed drawing practice with huge photo library.
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - Timed Practice
+      - Photo Library
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+  - name: SketchDaily Reference
+    url: https://www.sketchdaily.net/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Timed drawing sessions across categories.
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - Timed
+      - Reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Posemaniacs
+    url: https://www.posemaniacs.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Rotatable 3D pose reference with muscle groups.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - 3D Poses
+      - Muscle Ref
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+  - name: Human Anatomy for Artists
+    url: https://human-anatomy-for-artist.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Massive free photo reference by body part and angle.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Anatomy
+      - Free Photos
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      output:
+        - illustration
+      platform:
+        - web
+  - name: BodyVisualizer
+    url: https://me.meshcapade.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 3D body shape visualizer for proportion reference.
+    license: Free
+    entry_type: tool
+    readme_tags:
+      - Body Proportions
+      - Interactive
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - reference
+      platform:
+        - web
+  - name: Ctrl+Paint
+    url: https://www.ctrlpaint.com/library
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Structured free video library. Digital painting fundamentals, value studies, color.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Free Library
+      - Structured
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Proko Free Library
+    url: https://www.proko.com/browse/lessons
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Anatomy, figure drawing, portrait (substantial free tier).
+    license: Freemium
+    entry_type: tutorial
+    readme_tags:
+      - Anatomy
+      - Free Tier
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: ArtStation Learning
+    url: https://www.artstation.com/learning
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free courses from Blizzard, Riot, Pixar pros.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Pro Instructors
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Graphite 3D
+    url: https://apps.apple.com/us/app/graphite-3d/id1523391511
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: A collaborative drawing tool for modeling precise shapes in real spaces.
+    license: Paid
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - ios
+        - ipad
+      tech:
+        - collaborative
+        - xr
+  - name: Learn HTML5 Graphics and Animation
+    url: https://egghead.io/courses/learn-html5-graphics-and-animation
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Introduction to the canvas 2D drawing API.
+    license: Freemium
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: 'Intro to JS: Drawing & Animation'
+    url: https://www.khanacademy.org/computing/computer-programming/programming
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Use JavaScript and the ProcessingJS library to create drawings and animations.
+    license: Free
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Animation with Dall-e + AE | Reddit
+    url: https://www.reddit.com/r/MediaSynthesis/comments/xgeehe/animation_with_dalle_ae_patent_drawing_of_an/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Reddit thread on AI-assisted animation with DALL-E and After Effects.
+    entry_type: community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+      tech:
+        - ai-generative
+  - name: Instanced Line Rendering Part I
+    url: https://wwwtyro.net/2019/11/18/instanced-lines.html
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Builds on "Drawing Lines is Hard" to draw lines via instanced rendering.
+    license: Free
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - web
+      skill:
+        - advanced
+      tech:
+        - gpu
+        - real-time
+  - name: SetPose
+    url: https://setpose.com/
+    description: Browser 3D mannequin poser for artists with IK limbs, hand poses, props, image capture and 3D export.
+    license: Freemium
+    entry_type: tool
+    pricing: Free with ads / Pro tier
+    tags:
+      workflow:
+        - reference
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+    readme_tags:
+      - Pose Reference
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.498Z'
+  - name: JustSketchMe
+    url: https://justsketch.me/
+    description: 3D character posing app for artists that runs in the browser and on iOS, Mac, Windows and Android, with a Pro tier.
+    license: Freemium
+    entry_type: tool
+    pricing: Free / Pro
+    tags:
+      workflow:
+        - reference
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+        - ios
+        - mac
+        - win
+        - android
+    readme_tags:
+      - Pose Reference
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.653Z'
+  - name: Figure Drawing for All It's Worth
+    url: https://archive.org/details/loomis_FIGURE_draw
+    description: Andrew Loomis's 1943 figure drawing book, readable and downloadable on the Internet Archive.
+    license: Free
+    entry_type: book
+    tags:
+      workflow:
+        - concept
+      output:
+        - illustration
+      platform:
+        - web
+      skill:
+        - beginner
+    added_at: '2026-11-10T11:10:44.444Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

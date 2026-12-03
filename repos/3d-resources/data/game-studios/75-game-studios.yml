@@ -1,0 +1,909 @@
+studios:
+  - name: Galsen Games Studio
+    url: https://www.galsengames.com/
+    description: Dakar indie studio adapting Senegalese street games for mobile, Windows and web, starting with Ludo Sénégal.
+    hq:
+      city: Dakar
+      country: Senegal
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - mobile
+      - pc
+      - web
+    notable:
+      - Ludo Sénégal (Ludo Lokati)
+    social:
+      instagram: https://instagram.com/galsengamestudio
+      linkedin: https://linkedin.com/company/galsengamestudio
+      youtube: https://www.youtube.com/channel/UClHC3Os9Db5q13DybVVFdww
+    added_at: '2026-11-09T00:44:05.455Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: AJB Games Studio
+    url: https://ajbgamesstudio.com/
+    description: Moroccan indie studio making first-person horror games for PC, released on Steam and itch.io.
+    hq:
+      country: Morocco
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Martha's Dolls
+      - Martha's Dolls 2
+      - UNCURSED
+      - BOKKIE
+    added_at: '2026-11-09T00:44:05.456Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Medinova Studio
+    url: https://www.medinovastudio.com/en
+    description: Rabat studio making Unity mobile and WebGL games, with AR/VR work and an online coding academy on the side.
+    hq:
+      city: Rabat
+      country: Morocco
+    segments:
+      - mobile
+      - indie
+    platforms:
+      - mobile
+      - web
+    notable:
+      - 'Pharaoh''s Guardian: Mummies'
+      - Sniper Elimination Challenge
+      - 'Chameleon Outbreak: Camo Hunt'
+      - Blitz Combat Race
+    social:
+      instagram: https://www.instagram.com/medinova.studio
+      linkedin: https://www.linkedin.com/company/medinova-studio/
+      youtube: https://www.youtube.com/@MedinovaStudio
+    added_at: '2026-11-09T00:44:05.457Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Hyperodys
+    url: https://hyperodys.com/
+    description: Moroccan mobile game studio making puzzle and sports games and offering game dev outsourcing.
+    hq:
+      country: Morocco
+    segments:
+      - mobile
+      - co-dev
+    platforms:
+      - mobile
+    notable:
+      - Royale Goal
+      - Airborne Strike
+      - Room Jam 3D
+      - Block Zone 3D
+    social:
+      instagram: https://www.instagram.com/hyperodys/
+      linkedin: https://www.linkedin.com/company/111120950
+    added_at: '2026-11-09T00:44:05.458Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Jana Games Studios
+    url: https://jana.games/
+    description: Sétif studio making PC and mobile indie games, including puzzle, tactics and detective titles.
+    hq:
+      city: Sétif
+      country: Algeria
+    segments:
+      - indie
+    platforms:
+      - pc
+      - mobile
+    founded: 2014
+    notable:
+      - The Breakable Spiral
+      - Atomica
+    added_at: '2026-11-09T00:44:05.459Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: QasbahLabs
+    url: https://www.qasbahlabs.com/
+    description: Franco-Moroccan studio developing Rivaldom, a turn-based mobile strategy game in early access, alongside software and gamification work.
+    hq:
+      country: Morocco
+    segments:
+      - mobile
+      - indie
+    platforms:
+      - mobile
+    notable:
+      - Rivaldom (early access)
+    social:
+      linkedin: https://www.linkedin.com/company/qasbahlabs/
+    added_at: '2026-11-09T00:44:05.460Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Atrybute
+    url: https://www.atrybute.co.za/
+    description: Unreal Engine studio making its own games and doing co-production and game work for clients on PC and mobile.
+    hq:
+      country: South Africa
+    segments:
+      - indie
+      - co-dev
+    platforms:
+      - pc
+      - mobile
+    notable:
+      - Fat Pack Joe
+    social:
+      instagram: https://www.instagram.com/atrybutegraphics/
+      linkedin: https://www.linkedin.com/company/atrybute-graphics/
+    added_at: '2026-11-09T00:44:05.461Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Rogue Moon Studios
+    url: https://roguemoonstudio.com/
+    description: Small indie studio making cyberpunk card-battle role-playing games for PC.
+    hq:
+      country: South Africa
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - System Crash
+      - 'System Crash: Underworld'
+    added_at: '2026-11-09T00:44:05.462Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Silvernode Games
+    url: https://www.nnlgame.com/
+    description: Indie studio behind Nine Noir Lives, a comedy-noir point-and-click adventure about cat detectives.
+    hq:
+      country: South Africa
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Nine Noir Lives
+    added_at: '2026-11-09T00:44:05.463Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Made With Monster Love
+    url: https://www.madewithmonsterlove.com/
+    description: Solo indie studio that released Cadence, a music-making logic puzzle game for PC and Mac, in 2026.
+    hq:
+      country: South Africa
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Cadence
+    added_at: '2026-11-09T00:44:05.464Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Every Single Soldier
+    url: https://www.everysinglesoldier.com/
+    description: Cape Town studio making turn-based and real-time strategy games for PC and iPad.
+    hq:
+      city: Cape Town
+      country: South Africa
+    segments:
+      - indie
+    platforms:
+      - pc
+      - mobile
+    notable:
+      - Vietnam '65
+      - Angola '86
+    social:
+      instagram: https://www.instagram.com/everysinglesoldier/
+    added_at: '2026-11-09T00:44:05.465Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: STANDER Games
+    url: https://stander.games/
+    description: Cape Town indie studio making illustrated isometric adventure games for PC, Mac and Linux.
+    hq:
+      city: Cape Town
+      country: South Africa
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - The Spirit of Twelve
+      - Wildmark
+    added_at: '2026-11-09T00:44:05.466Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Impossible Object Games
+    url: https://impossibleobject.co.za/
+    description: Indie studio behind Organosphere, a sci-fi adventure game set in a virus-ravaged future South Africa.
+    hq:
+      country: South Africa
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Organosphere
+    added_at: '2026-11-09T00:44:05.467Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Red Raketa Studio
+    url: https://redraketa.studio/
+    description: Malagasy indie game studio behind Kalanoro, a PC action-adventure game published by New Tales.
+    hq:
+      country: Madagascar
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Kalanoro (2026)
+    social:
+      instagram: https://www.instagram.com/redraketastudio/
+      linkedin: https://www.linkedin.com/company/red-raketa-studio/
+      x: https://x.com/redraketastudio
+    added_at: '2026-11-09T00:44:05.468Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: 13AM Games
+    url: https://www.13amgames.com/
+    description: Toronto indie studio behind the party platformer Runbow, released on PC and consoles.
+    hq:
+      city: Toronto
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Runbow
+      - Pirate Pop Plus
+    added_at: '2026-11-09T02:47:52.318Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: 270sims
+    url: https://270sims.com/
+    description: Developer of political strategy and election simulation games for PC.
+    hq:
+      country: Canada
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - President Infinity 2024
+      - President Forever 2028
+      - Elections Forever
+      - A More Perfect Union
+    added_at: '2026-11-09T02:47:52.319Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Alblune
+    url: https://alblune.com/
+    description: Montreal two-person studio making cozy games about rodents for PC and consoles.
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    founded: 2020
+    notable:
+      - The Spirit and the Mouse
+      - 'Squeakross: Home Squeak Home'
+    social:
+      instagram: http://instagram.com/alblune
+    added_at: '2026-11-09T02:47:52.320Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Apparition Games
+    url: https://apparitiongames.com/
+    description: Oakville indie studio run by two brothers, maker of the pinball adventure Pinball Spire and the rhythm puzzler Micron.
+    hq:
+      city: Oakville
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2011
+    notable:
+      - Pinball Spire
+      - Micron
+    added_at: '2026-11-09T02:47:52.321Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Artifice Studio
+    url: https://www.artificestudio.com/
+    description: 'Canadian indie studio behind the folk-tale action game Sang-Froid: Tales of Werewolves and Legends of the Round Table.'
+    hq:
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'Sang-Froid: Tales of Werewolves'
+      - Legends of the Round Table
+      - Conflicks
+    added_at: '2026-11-09T02:47:52.322Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Bacon Bandit Games
+    url: https://www.baconbanditgames.com/
+    description: Winnipeg indie studio making casual word and digging games for PC, consoles and mobile.
+    hq:
+      city: Winnipeg
+      country: Canada
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - pc
+      - console
+      - mobile
+    founded: 2012
+    notable:
+      - 'Letter Quest: Grimm''s Journey Remastered'
+      - Tap Tap Dig 2
+      - Mr. Ghost's Journey
+    added_at: '2026-11-09T02:47:52.323Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: BancyCo
+    url: https://www.bancy.co/
+    description: Toronto two-person studio making story-rich adventure and horror games.
+    hq:
+      city: Toronto
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+      - mobile
+    notable:
+      - Home
+      - Alone With You
+      - Worse Than Death
+      - Neo Harbor Rescue Squad
+    social:
+      instagram: https://www.instagram.com/bancyco
+    added_at: '2026-11-09T02:47:52.324Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: BattleGoat Studios
+    url: https://www.battlegoat.com/
+    description: Canadian developer of the Supreme Ruler grand strategy series.
+    hq:
+      country: Canada
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Supreme Ruler 2030
+      - Supreme Ruler Ultimate
+    added_at: '2026-11-09T02:47:52.325Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: BKOM Studios
+    url: https://www.bkom.com/
+    description: Quebec City studio making mobile, PC and console games and co-developing titles for publishers.
+    hq:
+      city: Quebec City
+      country: Canada
+    segments:
+      - co-dev
+      - mobile
+    platforms:
+      - pc
+      - mobile
+    parent: Aonic
+    careers: https://jobs.bkom.com/jobs/Careers
+    added_at: '2026-11-09T02:47:52.326Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Borealys Games
+    url: https://borealysgames.com/
+    description: Montreal indie studio of 25+ people, developer of the spell-crafting action game Mages of Mystralia.
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    founded: 2014
+    notable:
+      - Mages of Mystralia
+    social:
+      instagram: https://www.instagram.com/borealysgames
+      linkedin: https://www.linkedin.com/company/jeux-borealys
+    added_at: '2026-11-09T02:47:52.327Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Caldera Interactive
+    url: https://calderainteractive.com/
+    description: Edmonton bilingual indie studio making wholesome games, including the tower-defense action game The Rabbit Haul.
+    hq:
+      city: Edmonton
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2018
+    notable:
+      - The Rabbit Haul
+    social:
+      instagram: https://www.instagram.com/calderainteractive
+    added_at: '2026-11-09T02:47:52.328Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Chainsawesome Games
+    url: https://www.chainsawesomegames.com/
+    description: Quebec City indie studio known for the party brawler series Knight Squad.
+    hq:
+      city: Quebec City
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    founded: 2012
+    notable:
+      - Knight Squad
+      - Knight Squad 2
+      - BeatBlasters III
+    added_at: '2026-11-09T02:47:52.329Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: City From Naught
+    url: https://www.cityfromnaught.com/
+    description: Toronto indie studio making narrative and AI-driven games, including the Keyword series and Brave New Wonders.
+    hq:
+      city: Toronto
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2019
+    notable:
+      - 'Keyword: A Spider''s Thread'
+      - Brave New Wonders
+    added_at: '2026-11-09T02:47:52.330Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Clever Plays
+    url: https://clever-plays.com/
+    description: 'Montreal studio behind the co-op spy puzzler Operation: Tango and action game Leap of Fate.'
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - 'Operation: Tango'
+      - Leap of Fate
+      - Happy Bastards
+    social:
+      linkedin: https://www.linkedin.com/company/clever-plays-studio
+    added_at: '2026-11-09T02:47:52.331Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Crimson Herring Studios
+    url: https://www.crimsonherring.com/
+    description: Edmonton narrative RPG studio of 20+ developers, maker of the steampunk cRPG Sovereign Syndicate.
+    hq:
+      city: Edmonton
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2020
+    careers: https://www.crimsonherring.com/careers/
+    notable:
+      - Sovereign Syndicate
+    added_at: '2026-11-09T02:47:52.332Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Dragon Slumber
+    url: https://www.dragonslumber.com/
+    description: Quebec City indie studio making space and sci-fi adventure games such as Aethernaut and Arelite Core.
+    hq:
+      city: Quebec City
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2013
+    notable:
+      - Aethernaut
+      - Arelite Core
+      - Astral Traveler
+    added_at: '2026-11-09T02:47:52.333Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Evil Objective
+    url: http://evilobjective.com/
+    description: Calgary indie developer of the Big Tower Tiny Square platformer series.
+    hq:
+      city: Calgary
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - web
+      - mobile
+    notable:
+      - Big Tower Tiny Square
+      - Big Tower Tiny Square 2
+      - Big NEON Tower VS Tiny Square
+    added_at: '2026-11-09T02:47:52.334Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Falling Squirrel Games
+    url: https://www.fallingsquirrel.com/
+    description: 'St. Catharines studio behind The Vale: Shadow of the Crown, an audio-first adventure game.'
+    hq:
+      city: St. Catharines
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'The Vale: Shadow of the Crown'
+    added_at: '2026-11-09T02:47:52.335Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Game Hive
+    url: https://www.gamehive.com/
+    description: Toronto mobile studio behind the idle RPG Tap Titans 2 and the Beat the Boss series.
+    hq:
+      city: Toronto
+      country: Canada
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2009
+    notable:
+      - Tap Titans 2
+      - Beat the Boss 4
+      - Battle Run
+      - Tap Tycoon
+    added_at: '2026-11-09T02:47:52.336Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Gasket Games
+    url: https://www.gasketgames.com/
+    description: 'Vancouver studio making connected games, developer of Warhammer Age of Sigmar: Storm Ground.'
+    hq:
+      city: Vancouver
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2018
+    careers: https://gasketgames.bamboohr.com/jobs/
+    notable:
+      - 'Warhammer Age of Sigmar: Storm Ground'
+    added_at: '2026-11-09T02:47:52.337Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Highdive
+    url: https://highdivegames.com/en
+    description: Montreal development studio of NetEase Games ThunderFire making emotion-driven multiplayer games.
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - aa
+    platforms:
+      - pc
+    parent: NetEase Games
+    careers: https://highdivegames.com/en/careers
+    notable:
+      - Blood Message
+    social:
+      instagram: https://www.instagram.com/highdivegames
+      linkedin: https://www.linkedin.com/company/highdivegames
+    added_at: '2026-11-09T02:47:52.338Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Impossible
+    url: https://impossible.dev/
+    description: Montreal indie studio of about a dozen people, maker of the painting adventure game Été.
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2016
+    notable:
+      - Été
+    social:
+      instagram: https://www.instagram.com/impossible_dev
+    added_at: '2026-11-09T02:47:52.339Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: IronOak Games
+    url: https://ironoakgames.com/
+    description: Vancouver studio of the Curve Games group, developer of the tabletop-style roguelike RPG For The King II.
+    hq:
+      city: Vancouver
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    parent: Curve Games
+    careers: https://ironoakgames.com/careers/
+    notable:
+      - For The King II
+      - For The King
+    social:
+      instagram: https://www.instagram.com/ironoakgames
+    added_at: '2026-11-09T02:47:52.340Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Itzy Interactive
+    url: https://itzyinteractive.com/
+    description: Edmonton indie developer that moved from mobile games to PC and console titles.
+    hq:
+      city: Edmonton
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+      - mobile
+    notable:
+      - Mad Devils
+      - 'Weird O''s: Chaos Royale'
+    social:
+      instagram: https://www.instagram.com/itzyinteractive
+      linkedin: https://www.linkedin.com/company/itzy-interactive
+    added_at: '2026-11-09T02:47:52.341Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Jamhammer Games
+    url: https://jamhammer.ca/
+    description: Toronto two-founder indie studio behind the twin-stick action game Shwip.
+    hq:
+      city: Toronto
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2015
+    notable:
+      - Shwip
+    social:
+      instagram: https://instagram.com/jamhammergames
+    added_at: '2026-11-09T02:47:52.342Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Journey Bound Games
+    url: https://www.pathofgiants.com/
+    description: Vancouver indie studio behind the co-op puzzle game Path of Giants for PC, Switch and mobile.
+    hq:
+      city: Vancouver
+      country: Canada
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - pc
+      - console
+      - mobile
+    notable:
+      - Path of Giants
+    social:
+      instagram: http://instagram.com/journeyboundgames
+    added_at: '2026-11-09T02:47:52.343Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Juicy Beast
+    url: https://www.juicybeast.com/
+    description: Montreal studio of six friends making colorful action games since 2009, with over 10 released titles.
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+      - mobile
+    founded: 2009
+    notable:
+      - Knightmare Tower
+      - Deviled Dice
+    social:
+      instagram: https://www.instagram.com/juicybeast
+    added_at: '2026-11-09T02:47:52.344Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: k-Critical
+    url: https://k-critical.com/
+    description: Edmonton indie studio with a three-person core team, maker of the strategy game Command Deck.
+    hq:
+      city: Edmonton
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Command Deck
+    added_at: '2026-11-09T02:47:52.345Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Koolhaus Games
+    url: https://koolhausgames.com/
+    description: Vancouver work-for-hire studio developing desktop, console and mobile games for publishers, with 22 releases.
+    hq:
+      city: Vancouver
+      country: Canada
+    segments:
+      - co-dev
+    platforms:
+      - pc
+      - console
+      - mobile
+    careers: https://koolhausgames.com/career/
+    added_at: '2026-11-09T02:47:52.346Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: KRAFTON Montréal
+    url: https://kraftonmontreal.com/
+    description: Montreal studio of KRAFTON working on new game projects with a hybrid team.
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - aa
+    platforms:
+      - pc
+    parent: KRAFTON
+    careers: https://kraftonmontreal.com/
+    added_at: '2026-11-09T02:47:52.347Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: LBC Studios
+    url: https://lbcstudios.ca/
+    description: Vancouver mobile studio and publisher of 40+ people making free-to-play growing sims such as Hempire and Brewtopia.
+    hq:
+      city: Vancouver
+      country: Canada
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    founded: 2015
+    careers: https://lbcstudios.ca/careers/
+    notable:
+      - Hempire
+      - Brewtopia
+      - Shroomtopia
+      - Tasty Buds
+    social:
+      instagram: https://www.instagram.com/lbcstudiosca
+      linkedin: https://www.linkedin.com/company/lbcstudios
+    added_at: '2026-11-09T02:47:52.348Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Lithic Entertainment
+    url: https://www.lithicentertainment.com/
+    description: Small Toronto team behind the peaceful town-building adventure Dwarrows.
+    hq:
+      city: Toronto
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Dwarrows
+    added_at: '2026-11-09T02:47:52.349Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Massive Corporation Game Studios
+    url: https://massivecorp.ca/
+    description: Regina studio making original games, educational products and custom game work for clients.
+    hq:
+      city: Regina
+      country: Canada
+    segments:
+      - indie
+      - kids-edu
+    platforms:
+      - pc
+    founded: 2018
+    notable:
+      - Brandin's Buttons
+      - Cheese Runner
+    added_at: '2026-11-09T02:47:52.350Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Metric Empire
+    url: https://www.metricempire.com/
+    description: Montreal independent studio making highly replayable games, including Battle Shapers.
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Battle Shapers
+    social:
+      linkedin: http://www.linkedin.com/company/MetricEmpire
+    added_at: '2026-11-09T02:47:52.351Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Milkbag Games
+    url: https://milkbag.me/
+    description: Southern Ontario two-person studio behind the racing game FutureGrind and the mobile hit Disco Zoo.
+    hq:
+      country: Canada
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - pc
+      - console
+      - mobile
+    founded: 2012
+    notable:
+      - FutureGrind
+      - Disco Zoo
+      - SantaCraft
+      - Potion Pipeline
+    added_at: '2026-11-09T02:47:52.352Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'
+  - name: Mooncube Games
+    url: https://mooncubegames.com/
+    description: 'Montreal indie studio behind the cozy focus app game Spirit City: Lofi Sessions.'
+    hq:
+      city: Montreal
+      country: Canada
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'Spirit City: Lofi Sessions'
+    added_at: '2026-11-09T02:47:52.353Z'
+    url_status: ok
+    url_last_verified: '2026-12-02'

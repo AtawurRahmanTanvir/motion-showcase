@@ -1,0 +1,925 @@
+entries:
+  - name: MOPS
+    url: https://www.motionoperators.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Motion graphics toolkit by Toadstorm.
+    license: Free
+    entry_type: plugin
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+    readme_tags:
+      - Motion Graphics
+      - Toadstorm
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - learning-community-industry/communities-forums
+  - name: SideFX Labs
+    url: https://github.com/sideeffects/SideFXLabs
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Extended official toolset.
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Official
+      - Extended Tools
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - opensource-alt
+  - name: qLib
+    url: https://github.com/qLab/qLib
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source library of Houdini digital assets for modeling, FX and pipeline tasks.
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Open Source
+      - HDAs
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - opensource-alt
+  - name: AElib
+    url: https://github.com/Aeoll/Aelib
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Free tools by Nick Taylor (ManVsMachine).
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Free Tools
+      - MvM
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - opensource-alt
+  - name: ODTools
+    url: https://origamidigital.com/cart/index.php?route=product/product&path=59_63&product_id=64
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Pipeline tools by Oliver Hotz.
+    license: Paid
+    entry_type: plugin
+    readme_tags:
+      - Pipeline
+      - Oliver Hotz
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+  - name: Houdini Engine for Unreal (AdrianPan optimized fork)
+    url: https://github.com/AdrianPanGithub/HoudiniEngineForUnreal
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Rebuilt Houdini Engine for UE, 2x-15x faster.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unreal-plugin
+        - houdini-addon
+        - opensource-alt
+    readme_tags:
+      - UE Bridge
+      - Performance
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: EarthMesh Houdini
+    url: https://github.com/xjorma/EarthMeshHoudini
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Real-world meshes via Google API.
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Google Earth
+      - Real-world
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - opensource-alt
+  - name: Axiom
+    url: https://www.theoryaccelerated.com/axiom
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Sparse fluid solver by Matthew Puchala.
+    license: Paid
+    entry_type: plugin
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - simulation
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+    readme_tags:
+      - Sparse Fluids
+      - GPU
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Tighe Rzankowski's Tools
+    url: https://trzanko.gumroad.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Gumroad store of Tighe Rzankowski with Houdini tools, including feather grooming setups.
+    license: Paid
+    entry_type: plugin
+    readme_tags:
+      - Feathers
+      - Grooming
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+  - name: Rich Lord's Tools
+    url: https://www.richlord.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Tools from ex-Valve animator.
+    license: Free
+    entry_type: plugin
+    readme_tags:
+      - Animation Tools
+      - Valve Alum
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - animation
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+  - name: .hips
+    url: https://github.com/lcrs/_.hips
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: GitHub repo of assorted Houdini experiments and example files by lcrs.
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Misc Tools
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - opensource-alt
+  - name: Ffmpeg
+    url: https://ffmpeg.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Command-line tool for converting video and audio, often used to turn Houdini flipbooks into MP4.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - Flipbook→MP4
+      - CLI
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - editing
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - cli
+  - name: VFX Fractal Toolkit
+    url: https://github.com/jtomori/vft
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Set of tools for generating fractal and generative art.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - Fractals
+      - Generative
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - opensource-alt
+    archived: true
+    stale: true
+    last_pushed: '2019-08-23'
+  - name: ZENO
+    url: https://github.com/zenustech/zeno
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Node-based 3D system for cinematic physics effects. Standalone open-source Houdini alternative.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - Node-based
+      - Physics
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - simulation
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - node-based
+        - physics
+        - opensource-alt
+  - name: Houdini Tech Art Challenge Winners 2021
+    url: https://www.sidefx.com/tech-art-challenge-2021/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 'Winning tech-art tools: HPaint, Polyline Creator, Poly Slice Tool.'
+    license: Free
+    entry_type: plugin
+    readme_tags:
+      - Tech Art
+      - SideFX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+  - name: JDB Houdini Toolkit
+    url: https://bitbucket.org/jcdeblok/workspace/projects/PROJ
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Set of Houdini tools and utilities shared on Bitbucket by jcdeblok.
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Toolkit
+      - JDB
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - opensource-alt
+  - name: Houdini Attributes Cheatsheet
+    url: https://gist.github.com/iinfin/2caf4e2ccb2545477670e88ddacee1e2
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Quick reference of common Houdini geometry attributes.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Cheatsheet
+      - Attributes
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Microbot VDB Painter
+    url: https://microbot.ch/new/vdb-painter/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Interactive painting and manipulation of OpenVDB SDF volumes in Houdini.
+    license: Paid
+    entry_type: plugin
+    readme_tags:
+      - VDB
+      - Painter
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+  - name: TrembleFX
+    url: https://shirmanor.gumroad.com/l/TrembleFX
+    added_at: '2026-04-27T10:57:58.000Z'
+    description: Procedural noise generator HDA by Shir Manor.
+    license: Paid
+    entry_type: plugin
+    readme_tags:
+      - FX
+      - Shir Manor
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - houdini-addon
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CamRig Pro
+    url: https://shirmanor.gumroad.com/l/camrigpro
+    added_at: '2026-04-27T10:57:58.000Z'
+    description: Camera rigging tool HDA by Shir Manor.
+    license: Paid
+    entry_type: plugin
+    readme_tags:
+      - Camera Rig
+      - Shir Manor
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - houdini-addon
+      workflow:
+        - animation
+      platform:
+        - win
+        - mac
+        - linux
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: VEX Manager
+    url: https://shirmanor.gumroad.com/l/vex_manager_v1
+    added_at: '2026-04-27T10:57:58.000Z'
+    description: VEX snippet/code manager HDA by Shir Manor.
+    license: Paid
+    entry_type: plugin
+    readme_tags:
+      - VEX
+      - Shir Manor
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - vex
+    dual_listed_in:
+      - modeling-sculpting-texturing/houdini-vex-coding
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Wormhole Content Browser
+    url: https://wormholetools.gumroad.com/l/whbrowser
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Custom Houdini UI for browsing, previewing, and importing content.
+    entry_type: tool
+    license: Paid
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+    readme_tags:
+      - houdini-tool
+      - asset-browser
+  - name: cb-houdini-tools (conlen-b)
+    url: https://github.com/conlen-b/cb-houdini-tools
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Collection of Houdini utility tools and HDAs.
+    license: Open Source
+    entry_type: plugin
+    readme_tags:
+      - Tools
+      - HDAs
+    tags:
+      platform:
+        - web
+      tech:
+        - houdini
+        - houdini-addon
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Houdini-scripts (JoseZalez)
+    url: https://github.com/JoseZalez/Houdini-scripts
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Python scripts and utilities for Houdini.
+    license: Open Source
+    entry_type: tool
+    readme_tags:
+      - Scripts
+      - Python
+    tags:
+      platform:
+        - web
+      tech:
+        - houdini
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    stale: true
+    last_pushed: '2022-09-26'
+  - name: FXHoudiniMCP
+    url: https://github.com/healkeiser/fxhoudinimcp
+    description: MCP server for Houdini with 215 tools that build node networks, set up simulations, inspect USD stages and render.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - fx
+        - simulation
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+        - mcp
+    readme_tags:
+      - MCP
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.823Z'
+  - name: HoudiniMCP
+    url: https://github.com/capoomgit/houdini-mcp
+    description: Houdini Python plugin plus MCP bridge that lets Claude create and modify nodes and run code in a live Houdini session.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+        - mcp
+    readme_tags:
+      - MCP
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.826Z'
+  - name: GSOPs
+    url: https://github.com/cgnomads/GSOPs
+    description: Gaussian Splatting Operators for Houdini that import, edit, relight and render 3D Gaussian splats as SOP geometry.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - fx
+        - rendering
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+        - gaussian-splatting
+    readme_tags:
+      - Gaussian Splats
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.934Z'
+  - name: MotionCOPs
+    url: https://github.com/Boning1011/motion-cops
+    description: Free toolkit of Copernicus HDAs for motion design in Houdini, with batch media paste, LUT grading and animation tools.
+    license: Free
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - compositing
+        - animation
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+        - node-based
+    readme_tags:
+      - Copernicus
+      - COPs
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.936Z'
+  - name: Houdini VBD
+    url: https://github.com/MysteryPancake/Houdini-VBD
+    description: OpenCL port of Vertex Block Descent and Augmented VBD soft body solvers that runs natively in Houdini.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - simulation
+        - fx
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+        - physics
+        - gpu
+    readme_tags:
+      - Solver
+      - OpenCL
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.938Z'
+  - name: NodebookMD
+    url: https://nodebook.md/
+    description: Free offline desktop app that indexes the docs of your installed Houdini version and shows them in a fast searchable viewer.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini
+    readme_tags:
+      - Docs
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.940Z'
+  - name: hpaste
+    url: https://github.com/permahorse/hpaste
+    description: Houdini tool that copies node networks as plain-text snippets you can paste through any messenger.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+    readme_tags:
+      - Snippets
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.942Z'
+  - name: HPaint
+    url: https://github.com/aaronsmithtv/hpaint
+    description: Viewport drawing tool for Houdini that paints UV'd 3D stroke cards on any geometry, similar to Grease Pencil.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - animation
+        - concept
+      output:
+        - motion-graphics
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+    readme_tags:
+      - Drawing
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.944Z'
+  - name: egMatLib
+    url: https://github.com/eglaubauf/egMatLib
+    description: Material library panel for Houdini that stores and loads Karma, Mantra, Redshift, Arnold and Octane shader networks.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - look-dev
+        - material-authoring
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+        - redshift
+    readme_tags:
+      - Materials
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.946Z'
+  - name: ZENV
+    url: https://github.com/CorvaeOboro/zenv
+    description: CC0 collection of Houdini HDAs for procedural environment modeling.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini-addon
+        - houdini
+        - procedural
+        - cc0
+    readme_tags:
+      - HDA
+      - Environments
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:35:14.948Z'
+  - name: Modeler for Houdini
+    url: https://alexeyvanzhula.gumroad.com/l/btsuc
+    description: Interactive polygon, subdivision and retopology toolkit that makes Houdini model like a conventional DCC; PolyPen, Booleans, Bezier Deform and tool search.
+    pricing: $100 individual; $500 studio
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+        - retopo
+      output:
+        - games
+        - film-vfx
+      skill:
+        - intermediate
+      tech:
+        - houdini-addon
+    readme_tags:
+      - Hard Surface
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.615Z'
+  - name: Golaem for Houdini
+    url: https://github.com/Autodesk/GolaemForHoudini
+    description: Autodesk plugin that loads Golaem crowd simulation caches procedurally in Houdini without baking geometry; open-sourced in 2026.
+    pricing: Free (Apache-2.0)
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - simulation
+        - rendering
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - houdini-addon
+        - procedural
+    readme_tags:
+      - Crowds
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.624Z'
+  - name: Procedural Canvas for Houdini
+    url: https://alexanderklymak.com/tools/procedural-canvas/
+    description: Reference board inside Houdini 20.5+ that stores images, notes, sketches, VEX snippets and viewport snapshots in the .hip file, with frames and F5 slides.
+    pricing: $20 one-time
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - reference
+      output:
+        - film-vfx
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - beginner
+      tech:
+        - houdini-addon
+    readme_tags:
+      - Ref Board
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.637Z'
+  - name: Fibric Toolset
+    url: https://www.fibrictoolset.com/
+    description: Curve-based procedural clothing system for Houdini that builds knitted and woven fabric with stitches, fuzz and damage, plus a Husk procedural that tears and burns cloth at render time.
+    pricing: $59 Indie; $159 Core
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+        - look-dev
+      output:
+        - film-vfx
+        - fashion
+      skill:
+        - advanced
+      tech:
+        - houdini-addon
+        - procedural
+    readme_tags:
+      - Procedural Cloth
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.638Z'
+  - name: Gaussian Splat Cleanup HDA (NodeConnector)
+    url: https://nodeconnector.gumroad.com/l/mrdwo
+    description: Free Houdini SOP that cleans raw 3D Gaussian splats before baking by removing duplicates, floaters, low-alpha noise and orientation outliers.
+    pricing: Free
+    license: Free
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      output:
+        - film-vfx
+        - generalist
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+        - houdini-addon
+        - houdini
+    readme_tags:
+      - Houdini 22
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.877Z'
+  - name: Simple Tree Tools
+    url: https://nwestfelt.gumroad.com/l/nEGYe
+    description: Set of procedural tree modeling tools for Houdini.
+    license: Free
+    entry_type: plugin
+    pricing: Free (pay what you want)
+    tags:
+      workflow:
+        - modeling
+      tech:
+        - houdini-addon
+        - procedural
+    added_at: '2026-11-10T11:10:44.235Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Houdini Layout
+    url: https://github.com/beatreichenbach/houdini-layout
+    description: Solaris LOP HDA for transforming and duplicating stage primitives, with edits stored in editable parameters.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - houdini-addon
+        - usd
+    added_at: '2026-11-10T11:10:44.284Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Meadow
+    url: https://github.com/beatreichenbach/houdini-meadow
+    description: Scattering node toolkit for environment creation in Houdini, installed as a Houdini package.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      output:
+        - film-vfx
+      tech:
+        - houdini-addon
+        - procedural
+    added_at: '2026-11-10T11:10:44.287Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

@@ -1,0 +1,513 @@
+repo,removed_path,size_bytes,reason
+CC0-1.0-Music,repos/CC0-1.0-Music,378498,"broken partial clone: empty working tree, only .git shell; real music lives in assets/music/cc0-music/"
+remotion,repos/remotion/packages/.cargo,207,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/.monorepo,31292,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/agent-plugin,134650,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/animated-emoji,74895,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/animation-utils,45835,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/babel-loader,3795,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/brand,29670797,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/browser-bundler,81657,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/browser-studio,470708,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/bugs,12417,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/bundler,235210,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/canvas-capture-extension,158173,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/captions,34635,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/chrome-compile,321647,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/claude-code-plugin,49488,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/cli,562410,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/cloudrun,268940,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/codemods,1285662,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compliance,153238,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compositor,8380412,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compositor-darwin-arm64,18034380,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compositor-darwin-x64,25453860,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compositor-linux-arm64-gnu,14968730,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compositor-linux-arm64-musl,17938523,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compositor-linux-x64-gnu,27216706,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compositor-linux-x64-musl,28453019,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/compositor-win32-x64-msvc,29817645,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/convert,868488,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/core,1467476,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/create-video,107820,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/design,41893,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/discord-poster,2020,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/dockerfiles,12532,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/docusaurus-plugin,80943,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/effects,1800450,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/elevenlabs,121828,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/enable-scss,3664,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/eslint-config,30021,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/eslint-config-flat,6638,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/eslint-config-internal,24170,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/eslint-plugin,68780,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/fonts,6144,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/gif,86863,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/google-fonts,25682396,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/gsap,65518,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/install-whisper-cpp,125982,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/it-tests,353072,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/jonnys-videos,1317555,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/kimi-code-plugin,9529,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/lambda,7276072,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/lambda-binaries,38753,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/lambda-client,350920,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/lambda-go,77791,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/lambda-php,8843775,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/lambda-python,116293,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/lambda-ruby,27188,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/layout-utils,20070,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/licensing,18843,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/light-leaks,12901,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/lottie,19545,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/mac-cursors,80788,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/maptiler,87908,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/media,744492,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/media-parser,1263503,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/media-utils,61255,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/motion-blur,34191,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/noise,5221,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/openai-whisper,82367,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/paths,171393,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/player,328175,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/player-a11y,11742,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/preload,5935,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/promo-pages,20879583,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/react18-tests,7923,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/remotion-media,24795178,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/renderer,1465347,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/rive,18513,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/rough-notation,45584,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/rounded-text-box,8934,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/sdk,379587,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/sfx,4887,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/shapes,113068,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/skia,6944,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/skills,372318,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/skills-evals,135338,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/starburst,16443,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/streaming,17203,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/studio,5754449,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/studio-protocol,172023,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/studio-server,1840177,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/studio-shared,374999,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/svg-3d-engine,26739,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/tailwind,3843,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/tailwind-v4,3897,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/test-utils,2577,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/three,23258,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/timeline-utils,119663,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/transitions,256159,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/typescript-tools,1040,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/vercel,52845,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/video-matting,116227,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/web-renderer,11931080,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/webcodecs,344630,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/whisper-web,1468555,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/whisper-webgpu,65432,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/zod-types,3830,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/packages/zod-types-v3,3675,framework engine package source (npm-available); only docs/examples/templates kept
+remotion,repos/remotion/scripts,2188,repo maintenance machinery
+remotion,repos/remotion/patches,498,repo maintenance machinery
+remotion,repos/remotion/new,6672,repo maintenance machinery
+remotion,repos/remotion/bunfig.toml,30,build/release tooling config
+remotion,repos/remotion/turbo.json,7770,build/release tooling config
+remotion,repos/remotion/publish.ts,7053,build/release tooling config
+remotion,repos/remotion/set-version.ts,4660,build/release tooling config
+remotion,repos/remotion/pre-commit.ts,1306,build/release tooling config
+remotion,repos/remotion/tsconfig.json,4824,build/release tooling config
+three.js,repos/three.js/src,4812638,engine source/build output/unit tests (npm-available); examples+docs kept
+three.js,repos/three.js/build,4630943,engine source/build output/unit tests (npm-available); examples+docs kept
+three.js,repos/three.js/test,1421020,engine source/build output/unit tests (npm-available); examples+docs kept
+three.js,repos/three.js/tsl,680033,engine source/build output/unit tests (npm-available); examples+docs kept
+three.js,repos/three.js/utils,332575,engine source/build output/unit tests (npm-available); examples+docs kept
+three.js,repos/three.js/devtools,842089,engine source/build output/unit tests (npm-available); examples+docs kept
+motion,repos/motion/.yarn,280633849,dependency cache / engine package source / internal machinery (npm-available); dev examples kept
+motion,repos/motion/packages,4216182,dependency cache / engine package source / internal machinery (npm-available); dev examples kept
+motion,repos/motion/tests,486592,dependency cache / engine package source / internal machinery (npm-available); dev examples kept
+motion,repos/motion/scripts,11627,dependency cache / engine package source / internal machinery (npm-available); dev examples kept
+motion,repos/motion/plans,1248087,dependency cache / engine package source / internal machinery (npm-available); dev examples kept
+motion,repos/motion/turbo.json,1233,build/test tooling config
+motion,repos/motion/lerna.json,164,build/test tooling config
+motion,repos/motion/playwright.config.ts,3968,build/test tooling config
+motion,repos/motion/Makefile,4254,build/test tooling config
+lottie-web,repos/lottie-web/player,740193,player source/tests/build tasks/README demo gifs; built library kept in build/
+lottie-web,repos/lottie-web/test,10471312,player source/tests/build tasks/README demo gifs; built library kept in build/
+lottie-web,repos/lottie-web/tasks,22983,player source/tests/build tasks/README demo gifs; built library kept in build/
+lottie-web,repos/lottie-web/gifs,4355258,player source/tests/build tasks/README demo gifs; built library kept in build/
+lottie-web,repos/lottie-web/rollup.config.js,4804,build/packaging config
+lottie-web,repos/lottie-web/bower.json,650,build/packaging config
+theatre,repos/theatre/compat-tests,87313,test/dev-environment machinery
+theatre,repos/theatre/devEnv,38166,test/dev-environment machinery
+theatre,repos/theatre/jest.config.js,1362,test/deploy tooling config
+theatre,repos/theatre/jest.compat-tests.config.js,1126,test/deploy tooling config
+theatre,repos/theatre/wallaby.conf.js,250,test/deploy tooling config
+theatre,repos/theatre/knip.config.json,347,test/deploy tooling config
+theatre,repos/theatre/render.yaml,2393,test/deploy tooling config
+theatre,repos/theatre/lerna.json,122,test/deploy tooling config
+visx,repos/visx/config-eslint,11372,lint config package / maintenance scripts
+visx,repos/visx/scripts,60320,lint config package / maintenance scripts
+visx,repos/visx/babel.config.js,1085,build/test tooling config
+visx,repos/visx/prettier.config.js,255,build/test tooling config
+visx,repos/visx/vitest.config.ts,2152,build/test tooling config
+visx,repos/visx/tsconfig.json,58,build/test tooling config
+visx,repos/visx/tsconfig.eslint.json,291,build/test tooling config
+visx,repos/visx/tsconfig.node.json,696,build/test tooling config
+visx,repos/visx/tsconfig.options.json,661,build/test tooling config
+visx,repos/visx/lerna.json,196,build/test tooling config
+d3,repos/d3/test,3220,unit tests
+d3,repos/d3/eslint.config.js,474,build/test tooling config
+d3,repos/d3/rollup.config.js,1886,build/test tooling config
+d3,repos/d3/prebuild.sh,55315,build/test tooling config
+drei,repos/drei/test,33052,unit tests
+drei,repos/drei/chromatic.config.json,179,build/test tooling config
+drei,repos/drei/release.config.js,464,build/test tooling config
+drei,repos/drei/rollup.config.js,2649,build/test tooling config
+drei,repos/drei/vite.config.ts,186,build/test tooling config
+drei,repos/drei/eslint.config.mjs,1261,build/test tooling config
+drei,repos/drei/tsconfig.json,556,build/test tooling config
+ali-abassi-remotion-templates,repos/ali-abassi-remotion-templates/site/thumbnails,336235150,demo preview thumbnails for catalogue site (templates themselves are in src/)
+ali-abassi-remotion-templates,repos/ali-abassi-remotion-templates/site/previews,26563067,demo preview videos for catalogue site (templates themselves are in src/)
+ali-abassi-remotion-templates,repos/ali-abassi-remotion-templates/scripts,43063,site build scripts
+remocn,repos/remocn/evals,86949,evaluation machinery
+icon-sets,repos/icon-sets/jest,471,test fixtures
+icon-sets,repos/icon-sets/build.config.ts,255,build/test/packaging tooling
+icon-sets,repos/icon-sets/vitest.config.cjs,245,build/test/packaging tooling
+icon-sets,repos/icon-sets/vitest.config.mjs,165,build/test/packaging tooling
+icon-sets,repos/icon-sets/tsconfig.json,353,build/test/packaging tooling
+icon-sets,repos/icon-sets/sync-version.cjs,602,build/test/packaging tooling
+icon-sets,repos/icon-sets/composer.json,267,build/test/packaging tooling
+3d-interactive-portfolio,repos/3d-interactive-portfolio/preview_video.gif,104526843,README demo preview media only
+3d-interactive-portfolio,repos/3d-interactive-portfolio/preview_video.mp4,79468431,README demo preview media only
+website-templates,repos/website-templates/_config.yml,26,catalogue site (Jekyll) config
+3d-interactive-portfolio,repos/3d-interactive-portfolio/.git,168161731,nested .git directory (repo-in-repo bulk)
+3d-interactive-portfolio,repos/3d-interactive-portfolio/.eslintrc.json,40,machinery file (CI/editor/changelog/community config)
+3d-interactive-portfolio,repos/3d-interactive-portfolio/.gitignore,668,machinery file (CI/editor/changelog/community config)
+3d-interactive-portfolio,repos/3d-interactive-portfolio/package-lock.json,247644,upstream lockfile
+3d-portfolio-hasnain,repos/3d-portfolio-hasnain/.git,1831074,nested .git directory (repo-in-repo bulk)
+3d-portfolio-hasnain,repos/3d-portfolio-hasnain/.gitignore,494,machinery file (CI/editor/changelog/community config)
+3d-portfolio-hasnain,repos/3d-portfolio-hasnain/CONTRIBUTING.md,3364,machinery file (CI/editor/changelog/community config)
+3d-portfolio-hasnain,repos/3d-portfolio-hasnain/eslint.config.mjs,395,machinery file (CI/editor/changelog/community config)
+3d-portfolio-hasnain,repos/3d-portfolio-hasnain/package-lock.json,263793,upstream lockfile
+3d-resources,repos/3d-resources/.git,2697875,nested .git directory (repo-in-repo bulk)
+3d-resources,repos/3d-resources/.github,18123,machinery folder (.github)
+3d-resources,repos/3d-resources/.gitattributes,133,machinery file (CI/editor/changelog/community config)
+3d-resources,repos/3d-resources/.gitignore,923,machinery file (CI/editor/changelog/community config)
+3d-resources,repos/3d-resources/CHANGELOG.md,88718,machinery file (CI/editor/changelog/community config)
+3d-resources,repos/3d-resources/CODE_OF_CONDUCT.md,544,machinery file (CI/editor/changelog/community config)
+3d-resources,repos/3d-resources/CONTRIBUTING.md,6693,machinery file (CI/editor/changelog/community config)
+3d-resources,repos/3d-resources/package-lock.json,11716,upstream lockfile
+Celebrity-Face-Recognition-Dataset,repos/Celebrity-Face-Recognition-Dataset/.git,46165,nested .git directory (repo-in-repo bulk)
+GSAP,repos/GSAP/.gitignore,260,machinery file (CI/editor/changelog/community config)
+ali-abassi-remotion-templates,repos/ali-abassi-remotion-templates/.gitignore,83,machinery file (CI/editor/changelog/community config)
+ali-abassi-remotion-templates,repos/ali-abassi-remotion-templates/package-lock.json,140313,upstream lockfile
+anything2explainer,repos/anything2explainer/.github,91,machinery folder (.github)
+anything2explainer,repos/anything2explainer/.gitignore,397,machinery file (CI/editor/changelog/community config)
+awesome-cc0,repos/awesome-cc0/.git,34491,nested .git directory (repo-in-repo bulk)
+awesome-landing-pages,repos/awesome-landing-pages/.git,32988647,nested .git directory (repo-in-repo bulk)
+awesome-landing-pages,repos/awesome-landing-pages/.github,5624,machinery folder (.github)
+awesome-landing-pages,repos/awesome-landing-pages/.gitignore,20,machinery file (CI/editor/changelog/community config)
+awesome-landing-pages,repos/awesome-landing-pages/.prettierrc.json,158,machinery file (CI/editor/changelog/community config)
+awesome-landing-pages,repos/awesome-landing-pages/package-lock.json,54331,upstream lockfile
+base-meshes,repos/base-meshes/.git,91819030,nested .git directory (repo-in-repo bulk)
+bezier-easing,repos/bezier-easing/.github,1054,machinery folder (.github)
+bezier-easing,repos/bezier-easing/test,14671,machinery folder (test)
+bezier-easing,repos/bezier-easing/.gitignore,20,machinery file (CI/editor/changelog/community config)
+bezier-easing,repos/bezier-easing/.prettierrc,107,machinery file (CI/editor/changelog/community config)
+bezier-easing,repos/bezier-easing/eslint.config.mjs,532,machinery file (CI/editor/changelog/community config)
+bezier-easing,repos/bezier-easing/package-lock.json,90991,upstream lockfile
+cc0-models-Polygonal-Mind,repos/cc0-models-Polygonal-Mind/.git,1659143778,nested .git directory (repo-in-repo bulk)
+cc0-models-Polygonal-Mind,repos/cc0-models-Polygonal-Mind/.gitignore,146,machinery file (CI/editor/changelog/community config)
+d3,repos/d3/.github,1821,machinery folder (.github)
+d3,repos/d3/.gitignore,22122,machinery file (CI/editor/changelog/community config)
+d3,repos/d3/CHANGES.md,161889,machinery file (CI/editor/changelog/community config)
+d3,repos/d3/pnpm-lock.yaml,111163,upstream lockfile
+digital-car-3d,repos/digital-car-3d/.git,89601,nested .git directory (repo-in-repo bulk)
+digital-car-3d,repos/digital-car-3d/.github,3325,machinery folder (.github)
+digital-car-3d,repos/digital-car-3d/.gitattributes,918,machinery file (CI/editor/changelog/community config)
+drei,repos/drei/.github,9712,machinery folder (.github)
+drei,repos/drei/.husky,57,machinery folder (.husky)
+drei,repos/drei/.gitignore,418,machinery file (CI/editor/changelog/community config)
+drei,repos/drei/.nvmrc,7,machinery file (CI/editor/changelog/community config)
+drei,repos/drei/.prettierignore,142,machinery file (CI/editor/changelog/community config)
+drei,repos/drei/.prettierrc,150,machinery file (CI/editor/changelog/community config)
+drei,repos/drei/.yarnrc.yml,25,machinery file (CI/editor/changelog/community config)
+drei,repos/drei/CODE_OF_CONDUCT.md,3355,machinery file (CI/editor/changelog/community config)
+drei,repos/drei/CONTRIBUTING.md,2326,machinery file (CI/editor/changelog/community config)
+drei,repos/drei/yarn.lock,504133,upstream lockfile
+explainer-3d,repos/explainer-3d/.github,5880,machinery folder (.github)
+explainer-3d,repos/explainer-3d/tests,14218,machinery folder (tests)
+explainer-3d,repos/explainer-3d/.eslintrc.cjs,114,machinery file (CI/editor/changelog/community config)
+explainer-3d,repos/explainer-3d/.gitignore,58,machinery file (CI/editor/changelog/community config)
+explainer-3d,repos/explainer-3d/.prettierrc,90,machinery file (CI/editor/changelog/community config)
+explainer-3d,repos/explainer-3d/package-lock.json,442381,upstream lockfile
+flag-icons,repos/flag-icons/.github,1761,machinery folder (.github)
+flag-icons,repos/flag-icons/.gitignore,57,machinery file (CI/editor/changelog/community config)
+flag-icons,repos/flag-icons/.prettierignore,31,machinery file (CI/editor/changelog/community config)
+flag-icons,repos/flag-icons/.prettierrc.json,3,machinery file (CI/editor/changelog/community config)
+flag-icons,repos/flag-icons/CHANGELOG.md,4067,machinery file (CI/editor/changelog/community config)
+flag-icons,repos/flag-icons/yarn.lock,29285,upstream lockfile
+flubber,repos/flubber/test,27428,machinery folder (test)
+flubber,repos/flubber/.gitignore,38,machinery file (CI/editor/changelog/community config)
+flubber,repos/flubber/.travis.yml,59,machinery file (CI/editor/changelog/community config)
+free-3d-models,repos/free-3d-models/.git,172618,nested .git directory (repo-in-repo bulk)
+free-website-templates,repos/free-website-templates/.git,11338840,nested .git directory (repo-in-repo bulk)
+free-website-templates,repos/free-website-templates/.github,5575,machinery folder (.github)
+free-website-templates,repos/free-website-templates/.gitignore,48,machinery file (CI/editor/changelog/community config)
+free-website-templates,repos/free-website-templates/CONTRIBUTING.md,9169,machinery file (CI/editor/changelog/community config)
+free-website-templates,repos/free-website-templates/package-lock.json,1780,upstream lockfile
+gilbarbara-logos,repos/gilbarbara-logos/.git,7179789,nested .git directory (repo-in-repo bulk)
+gilbarbara-logos,repos/gilbarbara-logos/.github,572,machinery folder (.github)
+gilbarbara-logos,repos/gilbarbara-logos/.gitattributes,83,machinery file (CI/editor/changelog/community config)
+gilbarbara-logos,repos/gilbarbara-logos/CONTRIBUTING.md,598,machinery file (CI/editor/changelog/community config)
+github-unwrapped,repos/github-unwrapped/.vscode,106,machinery folder (.vscode)
+github-unwrapped,repos/github-unwrapped/.eslintignore,5,machinery file (CI/editor/changelog/community config)
+github-unwrapped,repos/github-unwrapped/.eslintrc.json,282,machinery file (CI/editor/changelog/community config)
+github-unwrapped,repos/github-unwrapped/.gitignore,476,machinery file (CI/editor/changelog/community config)
+github-unwrapped,repos/github-unwrapped/.prettierrc.mjs,69,machinery file (CI/editor/changelog/community config)
+github-unwrapped,repos/github-unwrapped/package-lock.json,739373,upstream lockfile
+glTF-Sample-Assets,repos/glTF-Sample-Assets/.git,1056258751,nested .git directory (repo-in-repo bulk)
+glTF-Sample-Assets,repos/glTF-Sample-Assets/.github,12441,machinery folder (.github)
+glTF-Sample-Assets,repos/glTF-Sample-Assets/.editorconfig,212,machinery file (CI/editor/changelog/community config)
+glTF-Sample-Assets,repos/glTF-Sample-Assets/.gitattributes,80,machinery file (CI/editor/changelog/community config)
+glTF-Sample-Assets,repos/glTF-Sample-Assets/.gitignore,203,machinery file (CI/editor/changelog/community config)
+glTF-Sample-Assets,repos/glTF-Sample-Assets/.pre-commit-config.yaml,917,machinery file (CI/editor/changelog/community config)
+glTF-Sample-Assets,repos/glTF-Sample-Assets/CODE_OF_CONDUCT.md,280,machinery file (CI/editor/changelog/community config)
+glTF-Sample-Assets,repos/glTF-Sample-Assets/CONTRIBUTING.md,11259,machinery file (CI/editor/changelog/community config)
+homecraft,repos/homecraft/.git,6087154,nested .git directory (repo-in-repo bulk)
+homecraft,repos/homecraft/.github,15589,machinery folder (.github)
+homecraft,repos/homecraft/.gitattributes,110,machinery file (CI/editor/changelog/community config)
+homecraft,repos/homecraft/.gitignore,110,machinery file (CI/editor/changelog/community config)
+homecraft,repos/homecraft/CONTRIBUTING.md,2406,machinery file (CI/editor/changelog/community config)
+homecraft,repos/homecraft/package-lock.json,1258,upstream lockfile
+html-video,repos/html-video/packages/adapter-remotion/test,2612,machinery folder (test)
+html-video,repos/html-video/packages/cli/test,3713,machinery folder (test)
+html-video,repos/html-video/packages/runtime/test,3402,machinery folder (test)
+html-video,repos/html-video/.gitignore,755,machinery file (CI/editor/changelog/community config)
+html-video,repos/html-video/.npmrc,109,machinery file (CI/editor/changelog/community config)
+html-video,repos/html-video/CONTRIBUTING.md,19216,machinery file (CI/editor/changelog/community config)
+icon-sets,repos/icon-sets/.git,163205154,nested .git directory (repo-in-repo bulk)
+icon-sets,repos/icon-sets/.vscode,114,machinery folder (.vscode)
+icon-sets,repos/icon-sets/.editorconfig,195,machinery file (CI/editor/changelog/community config)
+icon-sets,repos/icon-sets/.eslintignore,34,machinery file (CI/editor/changelog/community config)
+icon-sets,repos/icon-sets/.eslintrc.json,37,machinery file (CI/editor/changelog/community config)
+icon-sets,repos/icon-sets/.gitignore,37,machinery file (CI/editor/changelog/community config)
+icon-sets,repos/icon-sets/.prettierignore,7,machinery file (CI/editor/changelog/community config)
+icon-sets,repos/icon-sets/.prettierrc,119,machinery file (CI/editor/changelog/community config)
+icon-sets,repos/icon-sets/CONTRIBUTING.md,3420,machinery file (CI/editor/changelog/community config)
+icon-sets,repos/icon-sets/package-lock.json,294499,upstream lockfile
+icon-sets,repos/icon-sets/renovate.json,135,machinery file (CI/editor/changelog/community config)
+images-of-celebs,repos/images-of-celebs/.git,30141,nested .git directory (repo-in-repo bulk)
+lottie-web,repos/lottie-web/.github,1549,machinery folder (.github)
+lottie-web,repos/lottie-web/.eslintrc.json,1249,machinery file (CI/editor/changelog/community config)
+lottie-web,repos/lottie-web/.gitignore,165,machinery file (CI/editor/changelog/community config)
+lottie-web,repos/lottie-web/CHANGELOG.md,21777,machinery file (CI/editor/changelog/community config)
+lottie-web,repos/lottie-web/History.md,40630,machinery file (CI/editor/changelog/community config)
+maath,repos/maath/.github,4655,machinery folder (.github)
+maath,repos/maath/.vscode,169,machinery folder (.vscode)
+maath,repos/maath/.gitignore,139,machinery file (CI/editor/changelog/community config)
+maath,repos/maath/pnpm-lock.yaml,71547,upstream lockfile
+motion,repos/motion/.circleci,4446,machinery folder (.circleci)
+motion,repos/motion/.github,5863,machinery folder (.github)
+motion,repos/motion/.vscode,57,machinery folder (.vscode)
+motion,repos/motion/.gitignore,672,machinery file (CI/editor/changelog/community config)
+motion,repos/motion/.nvmrc,4,machinery file (CI/editor/changelog/community config)
+motion,repos/motion/.prettierrc.json,91,machinery file (CI/editor/changelog/community config)
+motion,repos/motion/.yarnrc.yml,91,machinery file (CI/editor/changelog/community config)
+motion,repos/motion/CHANGELOG.md,136204,machinery file (CI/editor/changelog/community config)
+motion,repos/motion/CONTRIBUTING.md,1308,machinery file (CI/editor/changelog/community config)
+motion,repos/motion/skills-lock.json,260,upstream lockfile
+motion,repos/motion/yarn.lock,493824,upstream lockfile
+open-lofi,repos/open-lofi/.git,1645104,nested .git directory (repo-in-repo bulk)
+open-lofi,repos/open-lofi/.gitignore,109,machinery file (CI/editor/changelog/community config)
+open-source-3D-assets,repos/open-source-3D-assets/.git,96842,nested .git directory (repo-in-repo bulk)
+open-source-3D-assets,repos/open-source-3D-assets/.gitignore,390,machinery file (CI/editor/changelog/community config)
+open-source-avatars,repos/open-source-avatars/.git,1125292,nested .git directory (repo-in-repo bulk)
+open-source-avatars,repos/open-source-avatars/.gitignore,390,machinery file (CI/editor/changelog/community config)
+react-postprocessing,repos/react-postprocessing/.github,3705,machinery folder (.github)
+react-postprocessing,repos/react-postprocessing/.gitignore,231,machinery file (CI/editor/changelog/community config)
+react-postprocessing,repos/react-postprocessing/.prettierrc,129,machinery file (CI/editor/changelog/community config)
+react-postprocessing,repos/react-postprocessing/CODE_OF_CONDUCT.md,3355,machinery file (CI/editor/changelog/community config)
+react-postprocessing,repos/react-postprocessing/CONTRIBUTING.md,1046,machinery file (CI/editor/changelog/community config)
+react-postprocessing,repos/react-postprocessing/eslint.config.mjs,3557,machinery file (CI/editor/changelog/community config)
+react-postprocessing,repos/react-postprocessing/pnpm-lock.yaml,122789,upstream lockfile
+react-three-fiber,repos/react-three-fiber/.github,13551,machinery folder (.github)
+react-three-fiber,repos/react-three-fiber/.husky,70,machinery folder (.husky)
+react-three-fiber,repos/react-three-fiber/packages/eslint-plugin/tests,1698,machinery folder (tests)
+react-three-fiber,repos/react-three-fiber/packages/fiber/tests,184709,machinery folder (tests)
+react-three-fiber,repos/react-three-fiber/.eslintignore,26,machinery file (CI/editor/changelog/community config)
+react-three-fiber,repos/react-three-fiber/.eslintrc.json,2027,machinery file (CI/editor/changelog/community config)
+react-three-fiber,repos/react-three-fiber/.gitignore,331,machinery file (CI/editor/changelog/community config)
+react-three-fiber,repos/react-three-fiber/.prettierignore,82,machinery file (CI/editor/changelog/community config)
+react-three-fiber,repos/react-three-fiber/.prettierrc,157,machinery file (CI/editor/changelog/community config)
+react-three-fiber,repos/react-three-fiber/CONTRIBUTING.md,2771,machinery file (CI/editor/changelog/community config)
+react-three-fiber,repos/react-three-fiber/babel.config.js,650,machinery file (CI/editor/changelog/community config)
+react-three-fiber,repos/react-three-fiber/yarn.lock,537152,upstream lockfile
+remocn,repos/remocn/.github,6129,machinery folder (.github)
+remocn,repos/remocn/test,898,machinery folder (test)
+remocn,repos/remocn/app/api/[...path]/__tests__,812,machinery folder (__tests__)
+remocn,repos/remocn/app/api/stargazers/__tests__,8411,machinery folder (__tests__)
+remocn,repos/remocn/app/index.md/__tests__,2485,machinery folder (__tests__)
+remocn,repos/remocn/app/missing.md/[[...path]]/__tests__,759,machinery folder (__tests__)
+remocn,repos/remocn/app/openapi.json/__tests__,484,machinery folder (__tests__)
+remocn,repos/remocn/app/r/[file]/__tests__,5749,machinery folder (__tests__)
+remocn,repos/remocn/lib/__tests__,12439,machinery folder (__tests__)
+remocn,repos/remocn/.gitignore,994,machinery file (CI/editor/changelog/community config)
+remocn,repos/remocn/Dockerfile,2149,machinery file (CI/editor/changelog/community config)
+remocn,repos/remocn/bun.lock,319511,upstream lockfile
+remotion,repos/remotion/.circleci,5907,machinery folder (.circleci)
+remotion,repos/remotion/.github,61824,machinery folder (.github)
+remotion,repos/remotion/.vscode,1604,machinery folder (.vscode)
+remotion,repos/remotion/packages/template-recorder/tests,9500,machinery folder (tests)
+remotion,repos/remotion/packages/template-stargazer/.github,2041,machinery folder (.github)
+remotion,repos/remotion/.gitattributes,229,machinery file (CI/editor/changelog/community config)
+remotion,repos/remotion/.gitignore,1742,machinery file (CI/editor/changelog/community config)
+remotion,repos/remotion/.prettierrc.js,273,machinery file (CI/editor/changelog/community config)
+remotion,repos/remotion/CODE-OF-CONDUCT.md,5195,machinery file (CI/editor/changelog/community config)
+remotion,repos/remotion/CONTRIBUTING.md,414,machinery file (CI/editor/changelog/community config)
+remotion,repos/remotion/bun.lock,4203269,upstream lockfile
+remotion,repos/remotion/go.work,66,upstream lockfile
+remotion,repos/remotion/go.work.sum,4255,upstream lockfile
+remotion-animated,repos/remotion-animated/.gitignore,343,machinery file (CI/editor/changelog/community config)
+remotion-animated,repos/remotion-animated/.prettierrc,57,machinery file (CI/editor/changelog/community config)
+remotion-animated,repos/remotion-animated/yarn.lock,481448,upstream lockfile
+remotion-bits,repos/remotion-bits/.github,4835,machinery folder (.github)
+remotion-bits,repos/remotion-bits/scripts/__tests__,14604,machinery folder (__tests__)
+remotion-bits,repos/remotion-bits/.gitignore,232,machinery file (CI/editor/changelog/community config)
+remotion-bits,repos/remotion-bits/CHANGELOG.md,6884,machinery file (CI/editor/changelog/community config)
+remotion-bits,repos/remotion-bits/eslint.config.js,1505,machinery file (CI/editor/changelog/community config)
+remotion-bits,repos/remotion-bits/package-lock.json,196269,upstream lockfile
+remotion-three,repos/remotion-three/.gitattributes,229,machinery file (CI/editor/changelog/community config)
+remotion-three,repos/remotion-three/.gitignore,1742,machinery file (CI/editor/changelog/community config)
+remotion-three,repos/remotion-three/.prettierrc.js,273,machinery file (CI/editor/changelog/community config)
+remotion-three,repos/remotion-three/CODE-OF-CONDUCT.md,5195,machinery file (CI/editor/changelog/community config)
+remotion-three,repos/remotion-three/CONTRIBUTING.md,414,machinery file (CI/editor/changelog/community config)
+remotion-three,repos/remotion-three/bun.lock,4203269,upstream lockfile
+remotion-three,repos/remotion-three/go.work,66,upstream lockfile
+remotion-three,repos/remotion-three/go.work.sum,4255,upstream lockfile
+rendercomp-free,repos/rendercomp-free/.gitignore,46,machinery file (CI/editor/changelog/community config)
+rendercomp-free,repos/rendercomp-free/package-lock.json,87214,upstream lockfile
+retro3d-assets,repos/retro3d-assets/.git,244261569,nested .git directory (repo-in-repo bulk)
+simple-icons,repos/simple-icons/.git,3312489,nested .git directory (repo-in-repo bulk)
+simple-icons,repos/simple-icons/.github,45088,machinery folder (.github)
+simple-icons,repos/simple-icons/tests,4674,machinery folder (tests)
+simple-icons,repos/simple-icons/.editorconfig,316,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/.gitattributes,284,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/.gitignore,815,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/.npmrc,70,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/.nvmrc,13,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/.prettierignore,259,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/.prettierrc.json,175,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/CODE_OF_CONDUCT.md,5224,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/CONTRIBUTING.md,32127,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/Dockerfile,202,machinery file (CI/editor/changelog/community config)
+simple-icons,repos/simple-icons/package-lock.json,341402,upstream lockfile
+swiftclip,repos/swiftclip/.gitignore,502,machinery file (CI/editor/changelog/community config)
+swiftclip,repos/swiftclip/eslint.config.mjs,238,machinery file (CI/editor/changelog/community config)
+swiftclip,repos/swiftclip/package-lock.json,398219,upstream lockfile
+theatre,repos/theatre/.github,11788,machinery folder (.github)
+theatre,repos/theatre/.husky,343,machinery folder (.husky)
+theatre,repos/theatre/.vscode,1506,machinery folder (.vscode)
+theatre,repos/theatre/packages/app/.vscode,105,machinery folder (.vscode)
+theatre,repos/theatre/.editorconfig,53,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/.eslintignore,72,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/.eslintrc.js,2491,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/.gitignore,349,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/.prettierignore,60,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/.prettierrc,141,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/.yarnrc.yml,270,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/CHANGELOG.md,1603,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/CONTRIBUTING.md,7676,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/docker-compose.yml,2397,machinery file (CI/editor/changelog/community config)
+theatre,repos/theatre/yarn.lock,1364567,upstream lockfile
+thesvg,repos/thesvg/.git,39823443,nested .git directory (repo-in-repo bulk)
+thesvg,repos/thesvg/.github,109950,machinery folder (.github)
+thesvg,repos/thesvg/packages/cli/tests,10413,machinery folder (tests)
+thesvg,repos/thesvg/packages/flags/tests,27979,machinery folder (tests)
+thesvg,repos/thesvg/packages/mcp/tests,6569,machinery folder (tests)
+thesvg,repos/thesvg/packages/web/test,6919,machinery folder (test)
+thesvg,repos/thesvg/.gitignore,1165,machinery file (CI/editor/changelog/community config)
+thesvg,repos/thesvg/CODE_OF_CONDUCT.md,1416,machinery file (CI/editor/changelog/community config)
+thesvg,repos/thesvg/CONTRIBUTING.md,15050,machinery file (CI/editor/changelog/community config)
+thesvg,repos/thesvg/eslint.config.mjs,5432,machinery file (CI/editor/changelog/community config)
+thesvg,repos/thesvg/pnpm-lock.yaml,422382,upstream lockfile
+three-stdlib,repos/three-stdlib/.github,4872,machinery folder (.github)
+three-stdlib,repos/three-stdlib/.gitignore,110,machinery file (CI/editor/changelog/community config)
+three-stdlib,repos/three-stdlib/.prettierrc,130,machinery file (CI/editor/changelog/community config)
+three-stdlib,repos/three-stdlib/yarn.lock,25226,upstream lockfile
+three.js,repos/three.js/.github,51955,machinery folder (.github)
+three.js,repos/three.js/.editorconfig,187,machinery file (CI/editor/changelog/community config)
+three.js,repos/three.js/.gitattributes,86,machinery file (CI/editor/changelog/community config)
+three.js,repos/three.js/.gitignore,488,machinery file (CI/editor/changelog/community config)
+three.js,repos/three.js/eslint.config.js,3622,machinery file (CI/editor/changelog/community config)
+three.js,repos/three.js/package-lock.json,120759,upstream lockfile
+uiGradients,repos/uiGradients/test,10856,machinery folder (test)
+uiGradients,repos/uiGradients/.babelrc,234,machinery file (CI/editor/changelog/community config)
+uiGradients,repos/uiGradients/.editorconfig,147,machinery file (CI/editor/changelog/community config)
+uiGradients,repos/uiGradients/.eslintignore,23,machinery file (CI/editor/changelog/community config)
+uiGradients,repos/uiGradients/.eslintrc.js,860,machinery file (CI/editor/changelog/community config)
+uiGradients,repos/uiGradients/.gitignore,154,machinery file (CI/editor/changelog/community config)
+uiGradients,repos/uiGradients/.travis.yml,426,machinery file (CI/editor/changelog/community config)
+uiGradients,repos/uiGradients/bun.lock,433859,upstream lockfile
+visx,repos/visx/.github,7865,machinery folder (.github)
+visx,repos/visx/packages/visx-a11y/test,25178,machinery folder (test)
+visx,repos/visx/packages/visx-annotation/test,7886,machinery folder (test)
+visx,repos/visx/packages/visx-axis/test,32218,machinery folder (test)
+visx,repos/visx/packages/visx-bounds/test,4464,machinery folder (test)
+visx,repos/visx/packages/visx-brush/test,2938,machinery folder (test)
+visx,repos/visx/packages/visx-chart/test,7331,machinery folder (test)
+visx,repos/visx/packages/visx-chord/test,1738,machinery folder (test)
+visx,repos/visx/packages/visx-clip-path/test,3511,machinery folder (test)
+visx,repos/visx/packages/visx-curve/test,2209,machinery folder (test)
+visx,repos/visx/packages/visx-delaunay/test,3276,machinery folder (test)
+visx,repos/visx/packages/visx-drag/test,2321,machinery folder (test)
+visx,repos/visx/packages/visx-event/test,3427,machinery folder (test)
+visx,repos/visx/packages/visx-geo/test,4774,machinery folder (test)
+visx,repos/visx/packages/visx-glyph/test,13376,machinery folder (test)
+visx,repos/visx/packages/visx-gradient/test,4900,machinery folder (test)
+visx,repos/visx/packages/visx-grid/test,10486,machinery folder (test)
+visx,repos/visx/packages/visx-group/test,1842,machinery folder (test)
+visx,repos/visx/packages/visx-heatmap/test,3427,machinery folder (test)
+visx,repos/visx/packages/visx-hierarchy/test,3260,machinery folder (test)
+visx,repos/visx/packages/visx-kernel/test,17860,machinery folder (test)
+visx,repos/visx/packages/visx-legend/test,8980,machinery folder (test)
+visx,repos/visx/packages/visx-marker/test,7701,machinery folder (test)
+visx,repos/visx/packages/visx-mock-data/test,9403,machinery folder (test)
+visx,repos/visx/packages/visx-network/test,469,machinery folder (test)
+visx,repos/visx/packages/visx-pattern/test,4824,machinery folder (test)
+visx,repos/visx/packages/visx-point/test,1001,machinery folder (test)
+visx,repos/visx/packages/visx-react-spring/test,9232,machinery folder (test)
+visx,repos/visx/packages/visx-registry/test,22221,machinery folder (test)
+visx,repos/visx/packages/visx-responsive/test,22644,machinery folder (test)
+visx,repos/visx/packages/visx-sankey/test,1977,machinery folder (test)
+visx,repos/visx/packages/visx-scale/test,38926,machinery folder (test)
+visx,repos/visx/packages/visx-shape/test,51509,machinery folder (test)
+visx,repos/visx/packages/visx-stats/test,3891,machinery folder (test)
+visx,repos/visx/packages/visx-text/test,6565,machinery folder (test)
+visx,repos/visx/packages/visx-theme/test,41739,machinery folder (test)
+visx,repos/visx/packages/visx-threshold/test,2025,machinery folder (test)
+visx,repos/visx/packages/visx-tooltip/test,48074,machinery folder (test)
+visx,repos/visx/packages/visx-vendor/test,4946,machinery folder (test)
+visx,repos/visx/packages/visx-visx/test,3081,machinery folder (test)
+visx,repos/visx/packages/visx-voronoi/test,4043,machinery folder (test)
+visx,repos/visx/packages/visx-wordcloud/test,3452,machinery folder (test)
+visx,repos/visx/packages/visx-xychart/test,95180,machinery folder (test)
+visx,repos/visx/packages/visx-zoom/test,1486,machinery folder (test)
+visx,repos/visx/.eslintignore,147,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/.eslintrc.js,3054,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/.gitignore,476,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/.npmrc,60,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/.nvmrc,3,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/.prettierignore,223,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/.yarnrc.yml,422,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/CHANGELOG.md,158828,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/CODE_OF_CONDUCT.md,651,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/CONTRIBUTING.md,2245,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/PULL_REQUEST_TEMPLATE.md,142,machinery file (CI/editor/changelog/community config)
+visx,repos/visx/yarn.lock,601884,upstream lockfile
+web-templates,repos/web-templates/.git,6480556,nested .git directory (repo-in-repo bulk)
+web-templates,repos/web-templates/.gitignore,360,machinery file (CI/editor/changelog/community config)
+website-templates,repos/website-templates/.git,151953962,nested .git directory (repo-in-repo bulk)
+website-templates,repos/website-templates/.gitattributes,66,machinery file (CI/editor/changelog/community config)
+world-atlas,repos/world-atlas/.gitignore,98,machinery file (CI/editor/changelog/community config)
+world-atlas,repos/world-atlas/yarn.lock,5357,upstream lockfile

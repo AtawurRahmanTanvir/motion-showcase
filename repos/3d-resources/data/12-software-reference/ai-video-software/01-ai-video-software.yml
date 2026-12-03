@@ -1,0 +1,788 @@
+entries:
+  - name: Veo 3.1 (Google DeepMind)
+    url: https://deepmind.google/models/veo/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Top leaderboard, native audio, 60s+ clips.
+    license: Paid
+    entry_type: software
+    best_for: Top-quality video gen
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Top Leaderboard
+      - Native Audio
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Runway Gen-4.5
+    url: https://runway.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Motion brushes and scene consistency on the GWM-1 world model.
+    license: Freemium
+    entry_type: software
+    best_for: Motion control
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Motion Brushes
+      - Consistency
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Sora (OpenAI)
+    url: https://sora.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: OpenAI video model. App and web discontinued Apr 2026, API sunsets Sep 2026.
+    license: Paid
+    entry_type: software
+    best_for: Coherent video clips
+    deprecated: true
+    tags:
+      tech:
+        - ai-generative
+    readme_tags:
+      - OpenAI
+      - Sunsetting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Kling 3.0
+    url: https://kling.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Up to 5min clips, strong human motion. Motion Brush control.
+    license: Freemium
+    entry_type: software
+    best_for: Long clips, human motion
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - 5min Clips
+      - Motion Brush
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Pika 2.0
+    url: https://pika.art/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Extended video gen with improved consistency.
+    license: Freemium
+    entry_type: software
+    best_for: Stylized video
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Extended Gen
+      - Stylized
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Hailuo AI / MiniMax
+    url: https://hailuoai.video/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: '"Director" model. Strong motion and character consistency.'
+    license: Freemium
+    entry_type: software
+    best_for: Directed motion
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Director Model
+      - Character Consist
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Luma Dream Machine
+    url: https://lumalabs.ai/app
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Atmospheric image-to-video. Ray3 is the first native 16-bit HDR video model.
+    license: Freemium
+    entry_type: software
+    best_for: Atmospheric video gen
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - HDR
+      - Atmospheric
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: HunyuanVideo 1.5
+    url: https://github.com/Tencent-Hunyuan/HunyuanVideo
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source 8.3B params, runs on 14GB VRAM.
+    license: Open Source
+    entry_type: software
+    best_for: Self-hosted video gen
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Open Source
+      - 14GB VRAM
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Wan 2.2 (Alibaba)
+    url: https://huggingface.co/ali-vilab/Wan
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Cinematic MoE diffusion, 8GB+ VRAM. Open source.
+    license: Open Source
+    entry_type: software
+    best_for: Cinematic open-source video gen
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Open Source
+      - MoE Diffusion
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: LTX-2.5 (Lightricks)
+    url: https://github.com/Lightricks/LTX-2
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Fast open video model. LTX-2 Fast ranks top-3 in the arena.
+    license: Free
+    entry_type: software
+    best_for: Fast open-source video gen
+    tags:
+      tech:
+        - ai-generative
+        - real-time
+        - opensource-alt
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Open Source
+      - Fast
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    pricing: Free weights (LTX-2.x Community License; paid above $10M revenue)
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Vidu
+    url: https://www.vidu.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: 16s clips, strong human motion (Shengshu).
+    license: Freemium
+    entry_type: software
+    best_for: Long human-motion clips
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - 16s
+      - Human Motion
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: PixVerse
+    url: https://pixverse.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Style-specific modes (anime, 3D, realistic), character consistency.
+    license: Freemium
+    entry_type: software
+    best_for: Style-specific video gen
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Style Modes
+      - Consistency
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Haiper
+    url: https://haiper.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Ex-DeepMind team, animation and video-to-video modes.
+    license: Freemium
+    entry_type: software
+    best_for: Video-to-video
+    tags:
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Ex-DeepMind
+      - V2V
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Genmo Mochi 1
+    url: https://www.genmo.ai/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Open-source video gen model.
+    license: Open Source
+    entry_type: software
+    best_for: Open-source video gen
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      platform:
+        - web
+    readme_tags:
+      - Open Source
+      - Genmo
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Cog Video X
+    url: https://github.com/zai-org/CogVideo
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Tsinghua/Zhipu open-source, multiple sizes.
+    license: Open Source
+    entry_type: software
+    best_for: Research open-source video gen
+    tags:
+      tech:
+        - ai-generative
+        - opensource-alt
+      platform:
+        - win
+        - linux
+    readme_tags:
+      - Open Source
+      - Tsinghua
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Seedance 2.5 (ByteDance)
+    url: https://seed.bytedance.com/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: High raw quality video gen with audio. Tops the Artificial Analysis ranking.
+    license: Paid
+    entry_type: software
+    best_for: Top raw quality
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Top Quality
+      - Native Audio
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Google Flow
+    url: https://flow.google.com/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Filmmaking app over Veo with scenebuilder and ingredients-to-video.
+    license: Paid
+    entry_type: software
+    best_for: Veo filmmaking app
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Filmmaking
+      - Scenebuilder
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: LTX Studio
+    url: https://ltx.io/studio
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Pre-production to video pipeline with storyboards, character consistency, and timeline.
+    license: Freemium
+    entry_type: software
+    best_for: Script to video pipeline
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Pre-production
+      - Storyboards
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Frameo
+    url: https://frameo.ai/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Script to cinematic video with scenes, characters, audio, and timeline assembly.
+    license: Freemium
+    entry_type: software
+    best_for: Structured film pipeline
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Script to Video
+      - Timeline
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Drawstory
+    url: https://www.drawstory.ai/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Cinematography and story sequencing with strong character continuity.
+    license: Freemium
+    entry_type: software
+    best_for: Character continuity
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Cinematography
+      - Continuity
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Mootion
+    url: https://www.mootion.com/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Idea to a 2-minute cinematic video in one tool.
+    license: Freemium
+    entry_type: software
+    best_for: Fast all-in-one film
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - All-in-one
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: HeyGen
+    url: https://www.heygen.com/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: AI avatar marketing videos with a talking-head focus.
+    license: Freemium
+    entry_type: software
+    best_for: Avatar videos
+    tags:
+      output:
+        - broadcast
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Avatars
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: InVideo AI
+    url: https://invideo.io/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: Prompt to video for marketing and social content.
+    license: Freemium
+    entry_type: software
+    best_for: Marketing and social video
+    tags:
+      output:
+        - broadcast
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Marketing
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: Morphic
+    url: https://morphic.com/
+    added_at: '2026-06-14T22:09:48.000Z'
+    description: AI film studio for story-driven video.
+    license: Paid
+    entry_type: software
+    best_for: Story-driven film
+    tags:
+      output:
+        - film-vfx
+      tech:
+        - ai-generative
+      platform:
+        - web
+    readme_tags:
+      - Film Studio
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+  - name: SeedVR2 (ByteDance)
+    url: https://github.com/ByteDance-Seed/SeedVR
+    description: Open model that upscales and restores video and images in one diffusion step.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - win
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    added_at: '2026-10-05T08:51:07.028Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Upscaling
+    best_for: Video restoration and upscaling
+  - name: Video2X
+    url: https://github.com/k4yt3x/video2x
+    description: Video upscaler and frame interpolator using Real-ESRGAN, Real-CUGAN and RIFE.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - win
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    added_at: '2026-10-05T08:51:07.030Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Upscaling
+    best_for: Video upscaling and interpolation
+  - name: Marey (Moonvalley)
+    url: https://www.moonvalley.com/
+    description: Video generation model trained on licensed footage, with camera, pose and motion-transfer controls.
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - web
+        - cloud
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    added_at: '2026-10-05T08:51:07.032Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Licensed Data
+    best_for: Rights-safe video generation
+  - name: MAGI-1 (Sand AI)
+    url: https://github.com/SandAI-org/MAGI-1
+    description: Open autoregressive video model that generates and extends clips chunk by chunk.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    added_at: '2026-10-05T08:51:07.034Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - Video Model
+    best_for: Long video generation
+  - name: Stable Virtual Camera
+    url: https://github.com/Stability-AI/stable-virtual-camera
+    description: Stability AI model that renders new camera views and camera-path videos from input images.
+    license: Free NC
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    added_at: '2026-10-05T08:51:07.036Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Non-Commercial
+      - Stability AI
+    best_for: Novel view synthesis
+  - name: Beeble
+    url: https://beeble.ai/
+    description: AI relighting for footage that extracts normal, albedo and depth passes. Web app plus local Beeble Studio.
+    pricing: Cloud from $16/mo, Studio from $42/mo
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - compositing
+        - lighting
+        - roto
+      output:
+        - film-vfx
+      platform:
+        - web
+        - win
+        - linux
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    added_at: '2026-10-05T08:51:07.038Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - Relighting
+    best_for: Footage relighting
+  - name: Simulon
+    url: https://simulon.com/
+    description: iPhone app that tracks camera and lighting to composite 3D assets into live-action footage.
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - match-move
+        - compositing
+        - lighting
+      output:
+        - film-vfx
+      platform:
+        - ios
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    added_at: '2026-10-05T08:51:07.039Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Freemium
+      - iPhone
+    best_for: Mobile CG compositing
+  - name: Cuebric
+    url: https://cuebric.com/
+    description: AI tool that turns images into layered 2.5D environments for LED-wall virtual production.
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    added_at: '2026-10-05T08:51:07.041Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Paid
+      - LED Wall
+    best_for: 2.5D virtual production plates
+  - name: RefVid
+    url: https://refvid.com/
+    added_at: '2026-10-29T05:30:42.000Z'
+    description: Turns 1 to 10 reference photos of a character or product into video clips that keep the subject consistent across shots, running Kling, Seedance, Wan and other models.
+    license: Freemium
+    entry_type: software
+    pricing: Free first clip, pay-as-you-go credits or monthly plans
+    tags:
+      workflow:
+        - previs
+      output:
+        - film-vfx
+        - product-viz
+      platform:
+        - web
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    readme_tags:
+      - Reference Images
+      - Continuity
+    best_for: Consistent characters and products
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing_last_verified: '2026-10-31'
+  - name: VidGen Studio
+    url: https://vidgen.studio/
+    added_at: '2026-11-05T08:30:03.000Z'
+    description: Web app that blocks out every scene of a story as a 3D storyboard you can change in plain words, then films each approved scene with Veo 3.1, Kling or Seedance.
+    license: Freemium
+    entry_type: software
+    pricing: Free 3D storyboard, prepaid credits for AI video (model price plus 20%)
+    tags:
+      workflow:
+        - storyboard
+        - previs
+      output:
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - ai-generative
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+    readme_tags:
+      - 3D Storyboard
+      - Previs
+    best_for: Directing a multi-scene AI film before rendering
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    pricing_last_verified: '2026-11-05'
+  - name: MiniMax H3
+    url: https://huggingface.co/MiniMaxAI/MiniMax-H3
+    description: Open-weights omni-modal model that generates 4 to 15 s video with 32 kHz stereo audio from text, image, video and audio references; 768p native, 2K via refiner pass.
+    pricing: Free weights (MiniMax H3 Community License; excludes EU, UK, US, Korea)
+    license: Free
+    entry_type: software
+    tags:
+      workflow:
+        - previs
+        - concept
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - linux
+        - cloud
+      skill:
+        - advanced
+      tech:
+        - ai-generative
+        - gpu
+    readme_tags:
+      - Text-to-Video
+      - Open Weights
+    dual_listed_in:
+      - ai-ml-for-cg/video-generation
+      - ai-ml-for-cg/open-source-models-hf
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.384Z'
+  - name: Orkas VideoStudio
+    url: https://github.com/Orkas-AI/Orkas-VideoStudio
+    description: MIT-licensed CLI and MCP toolkit that lets a coding agent write a video timeline from a plain-language brief and render the file.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - editing
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+    added_at: '2026-11-10T11:10:44.152Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Mago Studio
+    url: https://github.com/MagoStudio/MagoStudio
+    description: Local-first desktop edition of the Mago AI video editor. Renders run on your own GPU through ComfyUI or in Mago Cloud.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - editing
+      tech:
+        - ai-generative
+        - gpu
+    added_at: '2026-11-10T11:10:44.272Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

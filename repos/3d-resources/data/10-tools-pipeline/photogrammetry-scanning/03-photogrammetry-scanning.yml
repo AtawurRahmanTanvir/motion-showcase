@@ -1,0 +1,775 @@
+entries:
+  - name: openMVG
+    url: https://openmvg.readthedocs.io/en/latest/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A library for computer-vision scientists targeted for the Multiple View Geometry community.
+    entry_type: community
+    license: Open Source
+    readme_tags:
+      - Computer Vision
+      - Library
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - photogrammetry
+  - name: Paul Debevec
+    url: https://www.pauldebevec.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Site of the IBL and HDR-from-bracketed papers, Light Probe Image Gallery, Light Stage research history.
+    entry_type: reference
+    best_for: Foundational HDRI and light-stage research
+    readme_tags:
+      - Foundational
+      - HDR/IBL
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+  - name: Light Probe Image Gallery
+    url: https://www.pauldebevec.com/Probes/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Original mirror-ball HDR probes (Grace Cathedral, Uffizi, etc.). Still used in IBL teaching.
+    entry_type: asset-source
+    license: Free
+    best_for: Reference HDR probes
+    tags:
+      output:
+        - generalist
+      tech:
+        - cc0
+    readme_tags:
+      - Mirror-Ball HDRIs
+      - Reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: USC ICT Graphics Lab
+    url: https://vgl.ict.usc.edu/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Home of Light Stage research and digital-human capture papers.
+    entry_type: reference
+    best_for: Light Stage research
+    readme_tags:
+      - Light Stage
+      - Academic
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+  - name: HDR Shop
+    url: https://www.hdrshop.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Debevec's HDR assembly and panoramic transform tool. Historical software, still downloadable.
+    license: Free
+    entry_type: software
+    best_for: Classic HDR assembly
+    tags:
+      output:
+        - generalist
+      workflow:
+        - lighting
+      platform:
+        - win
+    readme_tags:
+      - Historical
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+  - name: PTGui Pro
+    url: https://ptgui.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Industry-standard panorama stitcher. Full HDR/bracketed support, mask painting, viewpoint correction.
+    pricing: ~€169 PTGui, ~€339 Pro
+    license: Paid
+    entry_type: software
+    best_for: Pro panorama stitching for HDRI
+    tags:
+      output:
+        - generalist
+      workflow:
+        - lighting
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Industry Standard
+      - HDR Stitcher
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Hugin
+    url: https://hugin.sourceforge.io/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Free OSS panorama stitcher built on Panorama Tools.
+    license: Open Source
+    entry_type: software
+    best_for: Free panorama stitching
+    tags:
+      output:
+        - generalist
+      workflow:
+        - lighting
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Open Source
+      - Free Stitcher
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: HDR Light Studio
+    url: https://www.lightmap.co.uk/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Interactive HDRI editing and relighting tool for 3D. Bridges to Maya, 3ds Max, Houdini, Cinema 4D, Modo, Blender.
+    license: Paid
+    entry_type: software
+    best_for: HDRI relighting in 3D
+    tags:
+      workflow:
+        - lighting
+        - look-dev
+      output:
+        - film-vfx
+        - product-viz
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - HDRI Editor
+      - DCC Bridges
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    dual_listed_in:
+      - software-reference/misc-3d-utilities-software
+  - name: 'Book: High Dynamic Range Imaging (Reinhard et al.)'
+    url: https://shop.elsevier.com/books/high-dynamic-range-imaging/reinhard/978-0-12-374914-7
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Reinhard, Heidrich, Debevec, Pattanaik, Ward, Myszkowski. The reference text on HDR imaging.
+    license: Paid
+    entry_type: book
+    best_for: HDR theory canon
+    readme_tags:
+      - Canon Book
+      - HDR Theory
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+  - name: 'Book: The HDRI Handbook 2.0'
+    url: https://rockynook.com/shop/ebook/the-hdri-handbook-2-0/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Christian Bloch. Practical HDRI for VFX and photography.
+    license: Paid
+    entry_type: book
+    best_for: Practical HDRI workflow
+    readme_tags:
+      - Practical
+      - HDRI
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - generalist
+  - name: Leica Cyclone
+    url: https://leica-geosystems.com/products/laser-scanners/software
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Point cloud registration and processing for Leica scanners.
+    license: Paid
+    entry_type: software
+    best_for: Leica scan pipeline
+    tags:
+      output:
+        - archviz
+        - scientific-viz
+      platform:
+        - win
+    readme_tags:
+      - Leica
+      - Point Cloud
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: FARO SCENE
+    url: https://www.faro.com/en/Products/Software/SCENE-Software
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Capture and process FARO Focus scan data.
+    license: Paid
+    entry_type: software
+    best_for: FARO Focus pipeline
+    tags:
+      output:
+        - archviz
+        - scientific-viz
+      platform:
+        - win
+    readme_tags:
+      - FARO
+      - Point Cloud
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+  - name: Trimble RealWorks
+    url: https://geospatial.trimble.com/products/software/trimble-realworks
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Survey-grade point cloud registration and modeling.
+    license: Paid
+    entry_type: software
+    best_for: Survey-grade scan processing
+    tags:
+      output:
+        - archviz
+        - scientific-viz
+      platform:
+        - win
+    readme_tags:
+      - Trimble
+      - Survey
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Autodesk ReCap Pro
+    url: https://www.autodesk.com/products/recap
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Reality capture toolkit for point clouds and photogrammetry.
+    license: Paid
+    entry_type: software
+    best_for: Autodesk reality capture pipeline
+    tags:
+      output:
+        - archviz
+        - film-vfx
+      platform:
+        - win
+      tech:
+        - photogrammetry
+    readme_tags:
+      - Autodesk
+      - Reality Capture
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Geomagic Wrap
+    url: https://www.oqton.com/geomagic-wrap/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Convert point clouds to polygon meshes (Oqton, formerly 3D Systems).
+    license: Paid
+    entry_type: software
+    best_for: Point cloud to mesh
+    tags:
+      workflow:
+        - retopo
+      output:
+        - scientific-viz
+      platform:
+        - win
+    readme_tags:
+      - Scan to Mesh
+      - Geomagic
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Product page removed; redirects to an unrelated Oqton news post.
+    deprecated: true
+  - name: Artec Studio
+    url: https://www.artec3d.com/3d-software/artec-studio
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Capture and alignment software for Artec handheld scanners.
+    license: Paid
+    entry_type: software
+    best_for: Artec handheld scan workflow
+    tags:
+      output:
+        - generalist
+      tech:
+        - photogrammetry
+      platform:
+        - win
+    readme_tags:
+      - Handheld Scanners
+      - Artec
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Pix4D
+    url: https://www.pix4d.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Survey and mapping photogrammetry suite.
+    license: Paid
+    entry_type: software
+    best_for: Drone photogrammetry
+    tags:
+      tech:
+        - photogrammetry
+      output:
+        - archviz
+        - scientific-viz
+      platform:
+        - win
+        - mac
+        - cloud
+    readme_tags:
+      - Drone
+      - Mapping
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: OpenDroneMap / WebODM
+    url: https://www.opendronemap.org/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Open source drone photogrammetry stack.
+    license: Open Source
+    entry_type: software
+    best_for: Open drone photogrammetry
+    tags:
+      output:
+        - generalist
+      tech:
+        - photogrammetry
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Open Source
+      - Drone
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CyArk
+    url: https://www.cyark.org/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Heritage site laser scanning archive. Free models for cultural sites worldwide.
+    license: Free
+    entry_type: asset-source
+    best_for: Heritage scan archive
+    tags:
+      output:
+        - scientific-viz
+        - archviz
+    readme_tags:
+      - Heritage Scans
+      - Open Access
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Open Heritage 3D
+    url: https://openheritage3d.org/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Open scan datasets for heritage sites.
+    license: Free
+    entry_type: asset-source
+    best_for: Heritage datasets
+    readme_tags:
+      - Heritage
+      - Datasets
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - scientific-viz
+  - name: Stanford Digital Michelangelo
+    url: https://accademia.stanford.edu/mich/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Foundational large-statue laser scanning project (Marc Levoy).
+    license: Free
+    entry_type: reference
+    best_for: Foundational laser scanning paper
+    readme_tags:
+      - Stanford
+      - Foundational
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - scientific-viz
+  - name: Volucap
+    url: https://volucap.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Babelsberg volumetric video studio.
+    license: Paid
+    entry_type: service
+    best_for: Volumetric performance capture (EU)
+    tags:
+      workflow:
+        - mocap
+      output:
+        - film-vfx
+        - xr
+    readme_tags:
+      - Volumetric Studio
+      - Berlin
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: 4DViews
+    url: https://www.4dviews.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Volumetric capture stages and HOLOSYS rigs.
+    license: Paid
+    entry_type: service
+    best_for: Volumetric capture systems + service
+    tags:
+      workflow:
+        - mocap
+      output:
+        - film-vfx
+        - xr
+    readme_tags:
+      - Volumetric Rigs
+      - HOLOSYS
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Metastage
+    url: https://metastage.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: LA volumetric capture studio using Microsoft tech.
+    license: Paid
+    entry_type: service
+    best_for: Volumetric performance capture (US)
+    tags:
+      workflow:
+        - mocap
+      output:
+        - film-vfx
+        - xr
+    readme_tags:
+      - Volumetric Studio
+      - LA
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    deprecated: true
+  - name: Depthkit
+    url: https://www.depthkit.tv/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Depth-sensor volumetric capture toolkit.
+    license: Paid
+    entry_type: software
+    best_for: Depth-sensor volumetric capture
+    tags:
+      workflow:
+        - mocap
+      output:
+        - xr
+        - film-vfx
+      platform:
+        - win
+    readme_tags:
+      - Depth Sensor
+      - Volumetric
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Ten24
+    url: https://ten24.info/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Full-body photogrammetry rig services for games and film.
+    license: Paid
+    entry_type: service
+    best_for: Full-body scan service
+    tags:
+      tech:
+        - photogrammetry
+      output:
+        - games
+        - film-vfx
+    readme_tags:
+      - Full-Body Scan
+      - Service
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Eisko
+    url: https://www.eisko.com/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Digital human scanning and asset service.
+    license: Paid
+    entry_type: service
+    best_for: Digital human scan + asset
+    tags:
+      output:
+        - film-vfx
+        - games
+    readme_tags:
+      - Digital Humans
+      - Service
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: Infinite-Realities (Triple-I)
+    url: https://ir-ltd.net/
+    added_at: '2026-05-22T16:39:01.000Z'
+    description: Photogrammetry and light-stage rentals for film and games.
+    license: Paid
+    entry_type: service
+    best_for: Scan + light stage rental
+    tags:
+      output:
+        - film-vfx
+        - games
+    readme_tags:
+      - Scan Service
+      - Light Stage
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+  - name: MipMap
+    url: https://na.mipmap3d.com/
+    added_at: '2026-08-18T20:31:58.000Z'
+    description: Drone mapping photogrammetry for mining, construction, and surveying. Outputs textured mesh, point cloud, and Gaussian splats.
+    pricing: From $29.90/mo, perpetual option
+    license: Paid
+    entry_type: software
+    best_for: Drone survey to 3D model
+    tags:
+      output:
+        - archviz
+        - scientific-viz
+      platform:
+        - win
+        - mac
+      tech:
+        - photogrammetry
+        - gaussian-splatting
+    readme_tags:
+      - Drone Mapping
+      - Survey
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: COLMAP browser workspace
+    url: https://offlinetools.io/colmap-landing/
+    description: Unofficial WebGPU port of COLMAP that runs feature matching, sparse and dense mapping and a 3DGS step locally in the browser.
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - match-move
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - photogrammetry
+        - webgpu
+        - gaussian-splatting
+    readme_tags:
+      - SfM
+      - COLMAP
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.587Z'
+  - name: Shining 3D EinScan
+    url: https://www.einscan.com/
+    description: Handheld and desktop structured-light and laser 3D scanners (Rigil, Libre, H2, SP V2) with EXScan capture and EXModel reverse-engineering software.
+    pricing: Quote on request
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - modeling
+        - reference
+      output:
+        - product-viz
+        - games
+        - film-vfx
+      skill:
+        - intermediate
+      tech:
+        - photogrammetry
+    readme_tags:
+      - 3D Scanner
+      - Structured Light
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.767Z'
+  - name: Einstar
+    url: https://www.einstar.com/
+    description: Entry-level 3D scanners from Shining 3D (Einstar 2, Vega, Rockit, EZ GO mobile); EXStar Hub 2.0 adds 3D Gaussian Splatting output.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - modeling
+        - reference
+      output:
+        - product-viz
+        - games
+        - generalist
+      skill:
+        - beginner
+      tech:
+        - photogrammetry
+        - gaussian-splatting
+    readme_tags:
+      - 3D Scanner
+      - Budget
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.768Z'
+  - name: XGRIDS Lixel
+    url: https://www.xgrids.com/
+    description: Handheld LiDAR spatial scanners (Lixel L3, L2 Pro, K2, K1) and PortalCam that output point clouds, meshes and Gaussian splats in one pass; LCC plugin for Unreal.
+    pricing: Quote on request
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - reference
+        - modeling
+      output:
+        - archviz
+        - film-vfx
+        - games
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+        - unreal-plugin
+    readme_tags:
+      - LiDAR
+      - Gaussian Splats
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.769Z'
+  - name: OpenScan
+    url: https://www.openscan.eu/
+    description: Open-source DIY photogrammetry scanner kits (Mini, Classic) using Pi cameras or DSLRs, with a free OpenScan Cloud processing pipeline.
+    pricing: Kits from €232
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - modeling
+        - reference
+      output:
+        - product-viz
+        - generalist
+      skill:
+        - intermediate
+      tech:
+        - photogrammetry
+    readme_tags:
+      - Open Source
+      - DIY
+    url_status: redirect
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.770Z'
+  - name: Creality 3D Scanners
+    url: https://store.creality.com/collections/scanners
+    description: Consumer and prosumer handheld scanners, from CR-Scan Ferret Pro and Otter to Raptor and the blue-laser Sermoon P1S and X1.
+    pricing: ~$359 to $5,999
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - modeling
+        - reference
+      output:
+        - product-viz
+        - generalist
+      skill:
+        - beginner
+      tech:
+        - photogrammetry
+    readme_tags:
+      - 3D Scanner
+      - Budget
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.792Z'
+  - name: Clear Angle Studios
+    url: https://www.clearanglestudios.co.uk/
+    description: 'VFX scanning service: 204-camera body rigs, photometric head and FACS scans, 4D capture, LiDAR sets and props; now owns DI4D tracking tech as TopoTrack.'
+    license: Paid
+    entry_type: service
+    tags:
+      workflow:
+        - reference
+        - modeling
+        - face-capture
+      output:
+        - film-vfx
+        - games
+      skill:
+        - advanced
+      tech:
+        - photogrammetry
+    readme_tags:
+      - Scanning Service
+      - LiDAR
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.793Z'
+  - name: ColmapView
+    url: https://colmapview.github.io/
+    description: 'Browser viewer for COLMAP reconstructions: drag and drop to inspect point clouds, camera frustums and image matches, align and scale scenes, export PLY.'
+    pricing: Free (AGPL-3.0)
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - match-move
+        - reference
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - photogrammetry
+        - gaussian-splatting
+    readme_tags:
+      - COLMAP
+      - Browser
+    dual_listed_in:
+      - tools-pipeline-utilities/gaussian-splatting-nerf
+    year: 2025
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.812Z'
+  - name: TOPODRONE Pocket 3D
+    url: https://topodrone.com/product/lidar/slamlidar/pocket-3d/
+    description: Handheld 700 g SLAM lidar scanner that outputs colored point clouds, panoramas and 3DGS models when paired with a 360 camera.
+    pricing: $1,999
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - reference
+        - modeling
+      output:
+        - archviz
+        - film-vfx
+      skill:
+        - beginner
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - Lidar Scanner
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.823Z'
+  - name: XGRIDS Lixel L3
+    url: https://www.xgrids.com/intl/lixell3
+    description: Handheld lidar scanner rated at 5 mm relative accuracy that captures point clouds, 3DGS and meshes for survey, digital twin and film work.
+    license: Paid
+    entry_type: hardware
+    tags:
+      workflow:
+        - reference
+        - modeling
+      output:
+        - archviz
+        - film-vfx
+      skill:
+        - intermediate
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - Lidar Scanner
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.824Z'

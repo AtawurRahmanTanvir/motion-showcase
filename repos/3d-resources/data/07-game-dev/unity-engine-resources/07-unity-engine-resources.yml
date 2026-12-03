@@ -1,0 +1,1214 @@
+entries:
+  - name: Unity Frosted Glass
+    url: https://github.com/andydbc/unity-frosted-glass
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Frosted glass material made in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - material-authoring
+    readme_tags:
+      - shader
+      - glass
+    stale: true
+    last_pushed: '2024-06-10'
+  - name: JourneySand
+    url: https://github.com/AtwoodDeng/JourneySand
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity project reproducing the sand rendering style of Journey.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - material-authoring
+        - rendering
+    readme_tags:
+      - rendering
+      - sand
+    stale: true
+    last_pushed: '2018-02-22'
+  - name: NVIDIA Hair Works Integration
+    url: https://github.com/unity3d-jp/NVIDIAHairWorksIntegration
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: NVIDIA HairWorks hair simulation integration for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - simulation
+    readme_tags:
+      - hair
+      - nvidia
+    archived: true
+    stale: true
+    last_pushed: '2016-05-24'
+  - name: Marschner Hair Unity
+    url: https://github.com/maajor/Marschner-Hair-Unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Marschner hair shading model implemented in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - material-authoring
+    readme_tags:
+      - hair
+      - shader
+    stale: true
+    last_pushed: '2020-05-06'
+  - name: CarPaint
+    url: https://github.com/Roland09/CarPaint
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Car paint material for the Unity Standard Assets car.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - material-authoring
+    readme_tags:
+      - shader
+      - automotive
+    stale: true
+    last_pushed: '2018-11-25'
+  - name: Dual Quaternion Skinning for Unity
+    url: https://github.com/ConstantineRudenko/DQ-skinning-for-Unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Dual quaternion skinning implementation for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - skinning
+    readme_tags:
+      - skinning
+      - rigging
+    stale: true
+    last_pushed: '2023-12-18'
+  - name: Pixel Render Unity3D
+    url: https://github.com/kode80/pixelrenderunity3d
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Real-time rendering of 3D scenes as 2D pixel art in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - pixel-art
+      - rendering
+    stale: true
+    last_pushed: '2016-06-12'
+  - name: QuadWarp
+    url: https://github.com/fuqunaga/QuadWarp
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Quad-warp projection sample for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - projection-mapping
+    readme_tags:
+      - projection
+      - warp
+    stale: true
+    last_pushed: '2017-07-31'
+  - name: Unity 5 Effects
+    url: https://github.com/i-saint/Unity5Effects
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Collection of effects for Unity 5.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - effects
+      - postprocess
+    stale: true
+    last_pushed: '2020-10-08'
+  - name: Static Blured Screen
+    url: https://github.com/mob-sakai/StaticBluredScreen
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Static (non-realtime) screen blur for Unity, handy as a dialog background.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - blur
+      - ui
+    stale: true
+    last_pushed: '2019-01-03'
+    archived: true
+  - name: KinoObscurance
+    url: https://github.com/keijiro/KinoObscurance
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Screen-space ambient obscurance image effect for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - ssao
+      - postprocess
+    stale: true
+    last_pushed: '2017-10-30'
+  - name: UnityEffects
+    url: https://github.com/kode80/UnityEffects
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Collection of free effects for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - effects
+      - postprocess
+    stale: true
+    last_pushed: '2016-05-20'
+  - name: KinoBloom
+    url: https://github.com/keijiro/KinoBloom
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Bloom post-processing effect for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - bloom
+      - postprocess
+    stale: true
+    last_pushed: '2017-04-16'
+  - name: Perfect Spheres
+    url: https://github.com/gilescoope/perfect-spheres
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: System for rendering spheres cheaply and accurately in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - rendering
+      - spheres
+    stale: true
+    last_pushed: '2018-07-06'
+  - name: A Crack In The Slab
+    url: https://github.com/Broxxar/ACrackInTheSlab
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Recreation of a Dishonored 2 effect in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - fx
+    readme_tags:
+      - effects
+      - dishonored
+    stale: true
+    last_pushed: '2017-07-17'
+  - name: SonarFx
+    url: https://github.com/keijiro/SonarFx
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Sonar scanning effect for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - fx
+    readme_tags:
+      - effects
+      - postprocess
+    stale: true
+    last_pushed: '2014-08-09'
+  - name: kode80SSR
+    url: https://github.com/kode80/kode80SSR
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open-source screen-space reflections for Unity 5.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - ssr
+      - reflections
+    stale: true
+    last_pushed: '2017-07-20'
+  - name: Volumetric Clouds
+    url: https://github.com/jaagupku/volumetric-clouds
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Volumetric clouds for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - clouds
+      - volumetric
+    stale: true
+    last_pushed: '2023-03-07'
+  - name: Edge Detect Post Processing Unity
+    url: https://github.com/jean-moreno/EdgeDetect-PostProcessingUnity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity legacy edge-detect image effect ported to Post Processing Stack v2.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - edge-detect
+      - postprocess
+    stale: true
+    last_pushed: '2019-10-27'
+  - name: Koch's Fractals
+    url: https://github.com/hww/koch_fractals
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Koch fractals demo for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - creative-coding
+    readme_tags:
+      - fractals
+      - demo
+    stale: true
+    last_pushed: '2019-02-25'
+  - name: SDF Gen Unity
+    url: https://github.com/mmerchante/sdf-gen-unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Signed distance function generator running inside Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - modeling
+    readme_tags:
+      - sdf
+      - generator
+    stale: true
+    last_pushed: '2018-05-20'
+  - name: Smrvfx
+    url: https://github.com/keijiro/Smrvfx
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Example passing skinned-mesh data into the Unity VFX Graph.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - fx
+    readme_tags:
+      - vfx-graph
+      - skinning
+    stale: true
+    last_pushed: '2022-10-12'
+  - name: Simple Light Probe Placer
+    url: https://github.com/AlexanderVorobyov/simple-light-probe-placer
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Simple tool for placing light probes in Unity scenes.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - lighting
+    readme_tags:
+      - lighting
+      - probes
+    archived: true
+    stale: true
+    last_pushed: '2019-01-08'
+  - name: Light Probes Placement
+    url: https://github.com/laurenth-unity/LightProbesPlacement
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity project showing automatic light probe placement via the LightProbesVolumes package.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - lighting
+    readme_tags:
+      - lighting
+      - probes
+    stale: true
+    last_pushed: '2019-01-03'
+  - name: Volumetric Lines Unity
+    url: https://github.com/johannesugb/VolumetricLinesUnity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Source for the Volumetric Lines Unity Asset Store asset.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - lines
+      - volumetric
+    stale: true
+    last_pushed: '2022-02-20'
+  - name: ProbePolisher
+    url: https://github.com/keijiro/ProbePolisher
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Light probe editor for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - lighting
+    readme_tags:
+      - lighting
+      - probes
+    stale: true
+    last_pushed: '2014-02-11'
+  - name: Unity Raytracer
+    url: https://github.com/SIZMW/unity-raytracer
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Ray tracing demo built in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+        - ray-tracing
+      workflow:
+        - rendering
+    readme_tags:
+      - raytracing
+      - demo
+    stale: true
+    last_pushed: '2017-09-18'
+  - name: Ray Marching
+    url: https://github.com/SebLague/Ray-Marching
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Ray marching of signed distance functions in Unity, by Sebastian Lague.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - rendering
+    readme_tags:
+      - raymarching
+      - sdf
+    stale: true
+    last_pushed: '2021-04-08'
+  - name: VoxelWorld
+    url: https://github.com/SidiaDevelopment/VoxelWorld
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Voxel world demo built in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - voxel
+      - world
+    archived: true
+    stale: true
+    last_pushed: '2022-04-21'
+  - name: Voxel Mesh Generator
+    url: https://github.com/chulini/VoxelMeshGenerator
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Generates voxel 3D meshes in Unity using greedy meshing.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - modeling
+    readme_tags:
+      - voxel
+      - mesh
+    stale: true
+    last_pushed: '2018-11-13'
+  - name: Warfest Voxel Unity
+    url: https://github.com/ArnaudValensi/warfest-voxel-unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Voxel game prototype made with Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - voxel
+      - game
+    stale: true
+    last_pushed: '2018-09-19'
+  - name: Unity Voxel Tools
+    url: https://github.com/meniku/UnityVoxelTools
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Collection of voxel utilities for Unity. Experimental.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - modeling
+    readme_tags:
+      - voxel
+      - tools
+    stale: true
+    last_pushed: '2018-04-27'
+  - name: Voxelmetric
+    url: https://github.com/richardbiely/Voxelmetric
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Efficient voxel framework for Unity.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+      workflow:
+        - modeling
+    readme_tags:
+      - voxel
+      - framework
+    stale: true
+    last_pushed: '2023-12-16'
+  - name: MiniMap
+    url: https://github.com/Area730/MiniMap
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Minimap and radar system for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - minimap
+    stale: true
+    last_pushed: '2016-04-18'
+  - name: uGUI LinkImageText
+    url: https://github.com/akof1314/uGUI_LinkImageText
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Adds inline links and images to Unity uGUI Text.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - text
+    stale: true
+    last_pushed: '2019-05-21'
+  - name: Typogenic
+    url: https://github.com/Chman/Typogenic
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Signed-distance-field text rendering for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - text
+      - sdf
+    archived: true
+    stale: true
+    last_pushed: '2017-07-11'
+  - name: Unity UI Polygon
+    url: https://github.com/CiaccoDavide/Unity-UI-Polygon
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Polygon renderer for the Unity UI system.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - polygon
+    stale: true
+    last_pushed: '2021-03-11'
+  - name: Enhanced Scroll View
+    url: https://github.com/tinyantstudio/EnhancedScrollView
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 3D scroll view for Unity (NGUI and uGUI support).
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - scroll
+    stale: true
+    last_pushed: '2021-11-23'
+  - name: InfinityScroll
+    url: https://github.com/ivomarel/InfinityScroll
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Makes Unity ScrollRects scroll infinitely.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - scroll
+    stale: true
+    last_pushed: '2023-03-11'
+  - name: Unity Dynamic Scroll View
+    url: https://github.com/aillieo/UnityDynamicScrollView
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Dynamic scroll view built on uGUI.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - scroll
+    stale: true
+    last_pushed: '2024-11-23'
+  - name: Unity Scrolly
+    url: https://github.com/alhaddado/unity-scrolly
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Touch/drag scroll list using Unity GUI (4.6+).
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - scroll
+    stale: true
+    last_pushed: '2015-02-20'
+  - name: Variable Infinite Scroll
+    url: https://github.com/ToshikiImagawa/Variable-infinite-scroll
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Variable-size infinite scroll for Unity UI.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - scroll
+    stale: true
+    last_pushed: '2024-03-11'
+  - name: Unity Simple File Browser
+    url: https://github.com/yasirkula/UnitySimpleFileBrowser
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: uGUI-based runtime file browser for Unity, draggable and resizable.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - file-browser
+  - name: Unity VariableTileLayout
+    url: https://github.com/kiepng/Unity-VariableTileLayout
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Pinterest-style variable tile layout for Unity UI.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - layout
+    stale: true
+    last_pushed: '2019-11-12'
+  - name: Unity Pause Menu
+    url: https://github.com/GreatArcStudios/unitypausemenu
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open-source pause menu for Unity, originally built for the game New Horizons.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - menu
+    stale: true
+    last_pushed: '2019-07-30'
+  - name: Beautiful Text Outline for Unity UI
+    url: https://github.com/n-yoda/unity-vertex-effects
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Text outline and vertex effects for Unity UI.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - text
+    stale: true
+    last_pushed: '2016-08-17'
+  - name: OpenGUI
+    url: https://github.com/mrzapp/opengui
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open-source GUI framework for Unity.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - framework
+    stale: true
+    last_pushed: '2020-11-30'
+  - name: Xamarin.Forms.Unity
+    url: https://github.com/aosoft/Xamarin.Forms.Unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Xamarin.Forms platform implementation for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - xamarin
+    stale: true
+    last_pushed: '2019-06-03'
+  - name: FlexibleUI Unity
+    url: https://github.com/rameshporeddy/FlexibleUI-Unity
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Multiple GUI theme system for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - themes
+    stale: true
+    last_pushed: '2020-02-15'
+  - name: Unity LoMenu
+    url: https://github.com/paulgswanson/Unity_LoMenu
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: UI menu package for Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - unity-plugin
+        - opensource-alt
+    readme_tags:
+      - ui
+      - menu
+    stale: true
+    last_pushed: '2019-01-29'

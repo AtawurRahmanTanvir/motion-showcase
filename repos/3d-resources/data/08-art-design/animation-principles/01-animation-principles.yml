@@ -1,0 +1,201 @@
+entries:
+  - name: The 12 Principles (Illustrated)
+    url: https://the12principles.tumblr.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: GIF breakdowns of each principle.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - 12 Principles
+      - GIF Breakdown
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Animator Island. 51 Exercises
+    url: https://www.animatorisland.com/51-great-animation-exercises-to-master/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Structured practice curriculum by difficulty.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Practice Curriculum
+      - 51 Exercises
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Endless Reference
+    url: https://www.endlessreference.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Video clips browsable by action type (walk, run, fight, etc.).
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Action Reference
+      - Browsable
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+  - name: Animation Resources
+    url: https://animationresources.org/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Archives of classic animation, frame-by-frame studies.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Classic Archive
+      - Frame Studies
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: New Frame Plus
+    url: https://www.youtube.com/@NewFramePlus
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Animation analysis in games (walk cycles, weight, timing).
+    license: Free
+    entry_type: channel
+    tags:
+      output:
+        - games
+      workflow:
+        - animation
+      platform:
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - Game Animation
+      - Analysis
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: iAnimate Free Resources
+    url: https://ianimate.net/free-resources
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Webinars from Disney/Pixar/DreamWorks animators.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Disney/Pixar
+      - Webinars
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    notes: Page now redirects to a 404.
+    deprecated: true
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+      skill:
+        - intermediate
+  - name: Hippydrome
+    url: https://www.hippydrome.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Richard Williams walk cycle and timing chart reference.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Richard Williams
+      - Timing Charts
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+      skill:
+        - beginner
+  - name: Animation Obsessive
+    url: https://animationobsessive.substack.com/
+    description: Newsletter on the best animation from around the world, part investigation and part treasure hunt into its history and craft.
+    entry_type: reference
+    tags:
+      workflow:
+        - animation
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+    readme_tags:
+      - Newsletter
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.513Z'
+  - name: 11 Second Club
+    url: https://www.11secondclub.com/
+    description: Free monthly character animation competition built around a shared audio clip; winners get an Animation Mentor critique.
+    pricing: Free
+    license: Free
+    entry_type: community
+    tags:
+      workflow:
+        - animation
+      output:
+        - film-vfx
+        - games
+      platform:
+        - web
+      skill:
+        - intermediate
+        - advanced
+    readme_tags:
+      - Monthly Challenge
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.525Z'
+  - name: Deja View (Andreas Deja)
+    url: https://andreasdeja.blogspot.com/
+    description: Disney animator Andreas Deja's blog sharing rough animation drawings, character layouts and studio history with notes on how scenes were built.
+    pricing: Free
+    license: Free
+    entry_type: reference
+    tags:
+      workflow:
+        - animation
+        - reference
+      output:
+        - film-vfx
+      platform:
+        - web
+      skill:
+        - intermediate
+        - advanced
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.532Z'
+  - name: The Animator's Survival Kit Animated
+    url: http://www.theanimatorssurvivalkit.com/
+    description: Richard Williams' animation masterclass as a 16-DVD set and iPad app, with over 400 animated examples.
+    license: Paid
+    entry_type: tutorial
+    tags:
+      workflow:
+        - animation
+      platform:
+        - ipad
+    added_at: '2026-11-10T11:10:44.397Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

@@ -1,0 +1,45 @@
+entries:
+  - name: Custom Smoke Solver
+    url: https://vimeo.com/278227586
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Custom smoke solver walkthrough.
+    entry_type: tutorial
+    readme_tags:
+      - Smoke
+      - Custom Solver
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - fx
+        - simulation
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Smart Crown Splash FLIP
+    url: https://vimeo.com/182010807
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Vimeo demo of a small-scale Houdini FLIP sim using a mean curvature flow surface tension method.
+    entry_type: tutorial
+    readme_tags:
+      - FLIP
+      - Splash
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - fx
+        - simulation
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini

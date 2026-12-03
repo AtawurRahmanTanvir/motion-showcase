@@ -1,0 +1,384 @@
+entries:
+  - name: Writing Your Own Polywire
+    url: https://vimeo.com/336017942
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Jake Rice on custom polywire.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Polywire
+      - Custom
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - modeling
+        - creative-coding
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Procedural Modeling with VEX
+    url: https://www.cgcircuit.com/course/procedural-modeling-with-vex
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Tighe Rzankowski procedural modeling course.
+    entry_type: tutorial
+    license: Paid
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - modeling
+        - creative-coding
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - procedural
+        - vex
+    readme_tags:
+      - Procedural
+      - VEX Course
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    deprecated: true
+  - name: Extracting Transform Matrices
+    url: https://vimeo.com/284712920
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: How to extract transform matrices.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Matrices
+      - Technique
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - creative-coding
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: For Loops Tutorial
+    url: https://lesterbanks.com/2019/04/how-to-animate-subdivisions-in-houdini/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: For loops and animated subdivisions.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - For Loops
+      - Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - modeling
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Art Directing Paint Splashes
+    url: https://www.youtube.com/watch?v=aSmNuuprvi8
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Houdini video tutorial by What I Found on art-directing paint splash simulations.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Paint Splash
+      - Art Direction
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - fx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+    notes: Original blog post is gone; repointed to the author's YouTube video of the same tutorial (2026-11-05).
+  - name: Building Growth Animation
+    url: https://mapzilla.co.uk/tutorials/animating-in-houdini-building-growth
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Building growth animation technique.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Growth
+      - Animation
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - animation
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Node Studies
+    url: https://docs.google.com/presentation/d/1ggss5H_XdWtIZ825iRuUjk7svvzdoPWM-cP1yv4kCCc/edit
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Google Slides deck that studies individual Houdini nodes and how they work.
+    entry_type: reference
+    license: Free
+    readme_tags:
+      - Node Study
+      - Deck
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Point Cloud to Mesh (Microsoft)
+    url: https://learn.microsoft.com/en-us/dynamics365/mixed-reality/guides/3d-content-guidelines/houdini-point-cloud
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Point cloud to mesh guide.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Point Cloud
+      - Mesh
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - modeling
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - photogrammetry
+        - houdini
+  - name: Cloner Object
+    url: https://www.sidefx.com/tutorials/part-1-cloner-object/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: SideFX tutorial on rebuilding the Cinema 4D MoGraph Cloner object in Houdini.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - MoGraph
+      - Cloner
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - houdini
+  - name: Muscles Masterclass
+    url: https://www.sidefx.com/tutorials/muscles-masterclass-advanced-special-topics/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Advanced muscles masterclass.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Muscles
+      - Advanced
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - rigging
+        - simulation
+      platform:
+        - web
+      skill:
+        - advanced
+      tech:
+        - houdini
+  - name: AI For Artists
+    url: https://github.com/kiryha/Houdini/wiki/AI-For-Artists
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: AI techniques applied to Houdini.
+    entry_type: reference
+    license: Free
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+        - opensource-alt
+      platform:
+        - web
+    readme_tags:
+      - AI
+      - Artist-Oriented
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Houdini for Astronomy
+    url: https://ytini.com/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Astronomy and scientific viz in Houdini.
+    entry_type: reference
+    license: Free
+    tags:
+      output:
+        - scientific-viz
+      skill:
+        - intermediate
+      platform:
+        - web
+    readme_tags:
+      - Astronomy
+      - Sci-Viz
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: MysteryPancake Houdini Fun
+    url: https://github.com/MysteryPancake/Houdini-Fun
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Fun experimental Houdini repo.
+    entry_type: reference
+    license: Open Source
+    readme_tags:
+      - Experiments
+      - Community
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - opensource-alt
+        - houdini
+      platform:
+        - web
+  - name: Procegen by Konstantin Magnus
+    url: https://procegen.konstantinmagnus.de/
+    added_at: '2026-05-19T15:30:10.000Z'
+    description: Konstantin Magnus tutorials on procedural modeling, texturing, and tool building in Houdini.
+    entry_type: tutorial
+    license: Free
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - modeling
+        - creative-coding
+      skill:
+        - intermediate
+      tech:
+        - procedural
+        - vex
+      platform:
+        - web
+    readme_tags:
+      - Procedural
+      - VEX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: USD Basics with Solaris
+    url: https://www.sidefx.com/tutorials/usd-basics-with-solaris/
+    added_at: '2026-04-16T19:59:30.000Z'
+    description: Official tutorial on USD basics in Solaris.
+    entry_type: tutorial
+    license: Free
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - look-dev
+      skill:
+        - beginner
+      tech:
+        - usd
+      platform:
+        - web
+    readme_tags:
+      - USD
+      - Solaris
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Houdini Quick Tips
+    url: https://houdiniquicktips.weebly.com/
+    added_at: '2026-06-17T07:16:34.000Z'
+    description: Short Houdini tips and quick technique walkthroughs.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Quick Tips
+    tags:
+      platform:
+        - web
+      tech:
+        - houdini
+    url_last_verified: '2026-12-02'
+    url_status: broken
+    deprecated: true
+  - name: 'SideFX Snacks V2: Mojito Magic'
+    url: https://www.youtube.com/playlist?list=PLXNFA1EysfYnrIjLbkUj4x6iPv3qm6jLQ
+    description: 15-video SideFX course by Tim van Helsdingen on making a fake commercial in Houdini from idea to finish.
+    entry_type: tutorial
+    tags:
+      workflow:
+        - fx
+        - simulation
+        - look-dev
+        - rendering
+      output:
+        - motion-graphics
+        - product-viz
+    added_at: '2026-11-10T11:10:44.241Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Complete A-Z Terrain Handbook
+    url: https://www.youtube.com/playlist?list=PLXNFA1EysfYmi-MJs3VOsozBr9LI299R1
+    description: 13-video SideFX series on creating terrains in Houdini, starting from the foundation layer.
+    entry_type: tutorial
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+        - film-vfx
+      tech:
+        - procedural
+    added_at: '2026-11-10T11:10:44.242Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Houdini Tutorials (Vimeo channel)
+    url: https://vimeo.com/channels/houdinitutorials
+    description: Curated Vimeo collection of Houdini tutorials from many authors.
+    entry_type: tutorial
+    added_at: '2026-11-10T11:10:44.258Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

@@ -1,0 +1,686 @@
+entries:
+  - name: Superpowers
+    url: https://sparklinlabs.itch.io/superpowers
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: HTML5 Collaborative 2D/3D Game Maker.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - games
+      - opensource-alt
+  - name: Coquette
+    url: http://coquette.maryrosecook.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A micro framework for JavaScript games. Handles collision detection, the game update loop, canvas rendering, and keyboard and mouse input.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - games
+      platform:
+        - web
+  - name: Stage.js
+    url: https://piqnt.com/stage.js/docs
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Lightweight and fast 2D HTML5 rendering and layout engine for cross-platform game development.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - games
+      platform:
+        - web
+  - name: Gorgon
+    url: https://www.tape-worm.net/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A 2D rendering API for.NET, written in C#.
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - win
+  - name: gameplay
+    url: http://gameplay3d.io/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A free, open-source, cross-platform, 2D + 3D game framework written in C++. It is aimed towards indie game developers who are creating desktop and mobile games.
+    license: Open Source
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    tags:
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: PixiJS
+    url: https://www.pixijs.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Newcomer HTML5 game renderer - first released in early 2013. A main appeal of the engine is its use of WebGL for faster performance. If WebGL isn't supported, the engine falls back to standard.
+    license: Open Source
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      tech:
+        - real-time
+        - opensource-alt
+      platform:
+        - web
+  - name: axys
+    url: https://github.com/axmolengine/axmol
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A fork of Cocos2d-x-4.0, it has Full Support OpenAL for all platforms, single texture multi GPU texture handler and C++ 17.
+    license: Open Source
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      tech:
+        - opensource-alt
+      platform:
+        - win
+        - mac
+        - linux
+  - name: UPBGE (site)
+    url: https://upbge.org/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Open-source 3D game engine forked from old Blender Game Engine, deployed with Blender itself. [![][repo]](https://github.com/UPBGE/upbge)
+    entry_type: software
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - blender
+        - blender-addon
+      platform:
+        - win
+        - mac
+        - linux
+  - name: OpenXRay
+    url: https://github.com/OpenXRay/xray-16
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Community-modified X-Ray engine used in S.T.A.L.K.E.R. game series.
+    entry_type: software
+    license: Open Source
+    readme_tags:
+      - Game Engine
+      - Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      tech:
+        - opensource-alt
+      output:
+        - games
+      platform:
+        - win
+        - linux
+  - name: Py Game CE
+    url: https://pyga.me/docs/index.html
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Pygame - Community Edition is a FOSS Python library for multimedia applications (like games). Built on top of the excellent SDL library.
+    entry_type: software
+    license: Open Source
+    readme_tags:
+      - Python
+      - Game Library
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      platform:
+        - web
+      output:
+        - games
+  - name: Wonderland Engine
+    url: https://wonderlandengine.com/
+    added_at: '2026-05-22T16:48:26.000Z'
+    description: WebXR-focused engine with visual editor. Targets VR, AR, and standard browser 3D. Free for indies.
+    license: Freemium
+    entry_type: software
+    best_for: WebXR apps, browser VR/AR
+    tags:
+      output:
+        - games
+        - xr
+      platform:
+        - web
+      tech:
+        - real-time
+        - xr
+        - gpu
+    readme_tags:
+      - WebXR
+      - Editor
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: CopperLicht
+    url: https://www.ambiera.com/copperlicht/index.html
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: JavaScript library and WebGL 3D engine for games and 3D applications.
+    entry_type: software
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      platform:
+        - web
+  - name: Wicked Engine
+    url: https://wickedengine.net/
+    description: Open-source C++ 3D engine with real-time path tracing, Lua scripting and VRM support.
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - rendering
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - ios
+      tech:
+        - real-time
+        - path-tracing
+    added_at: '2026-10-05T08:51:07.108Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - C++
+    best_for: Path-traced real-time projects
+  - name: s&box
+    url: https://sbox.game/
+    description: Facepunch engine on Source 2 with C# scripting, successor to Garry's Mod, with Steam export.
+    license: Mixed
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - linux
+      tech:
+        - real-time
+    added_at: '2026-10-05T08:51:07.110Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Source 2
+      - C#
+    best_for: Multiplayer sandbox games
+  - name: Phaser
+    url: https://phaser.io/
+    description: Open-source HTML5 2D game framework in JavaScript and TypeScript.
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    added_at: '2026-10-05T08:51:07.111Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    readme_tags:
+      - Open Source
+      - JavaScript
+    best_for: Browser 2D games
+  - name: React Three Fiber
+    url: https://r3f.docs.pmnd.rs/
+    description: React renderer for Three.js that builds 3D scenes from reusable, state-driven components.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+        - xr
+      platform:
+        - web
+      tech:
+        - real-time
+    readme_tags:
+      - Three.js
+      - React
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-02T18:36:11.550Z'
+  - name: Carbon (Fenris Creations)
+    url: https://fenris.com/carbon
+    description: Modular game engine framework behind EVE Online; open-sourced pieces include the C++ core, Python scheduler, IO, resources and a Wwise audio clustering plugin.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - real-time
+    readme_tags:
+      - EVE Online
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.676Z'
+  - name: Esoterica Engine
+    url: https://github.com/BobbyAnguelov/Esoterica
+    description: C++ prototype engine framework for Windows with a bindless DX12 renderer, animation graph and ragdoll editors, and Box3D physics; a base for custom engines.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - win
+      skill:
+        - advanced
+      tech:
+        - real-time
+        - physics
+    readme_tags:
+      - C++
+      - DX12
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.677Z'
+  - name: BRUTAL
+    url: https://github.com/ahwootech/BRUTAL
+    description: Low-level C# (.NET 10) game framework from RocketWerkz with Vulkan, Jolt, Box2D and FMOD bindings; no editor or renderer, the base of RimWorld's new engine.
+    pricing: Free (MIT-based, attribution required)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - linux
+      skill:
+        - advanced
+      tech:
+        - real-time
+    readme_tags:
+      - C#
+      - Vulkan
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.678Z'
+  - name: Flutter Scene
+    url: https://fscene.dev/
+    description: Real-time 3D engine for Flutter built on Flutter GPU, with PBR, physics, particles, Gaussian splats and a desktop editor exposing an MCP server.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+        - ios
+        - android
+      skill:
+        - intermediate
+      tech:
+        - real-time
+        - pbr
+        - gaussian-splatting
+        - mcp
+    readme_tags:
+      - Flutter
+      - Dart
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.680Z'
+  - name: Prowl
+    url: https://github.com/ProwlEngine/Prowl
+    description: C# 3D engine on .NET 10 with a Unity-style editor, node shader graph, Vulkan renderer and Jitter physics; in 1.0 preview.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+      tech:
+        - real-time
+        - pbr
+        - node-based
+    readme_tags:
+      - C#
+      - Unity-like Editor
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.681Z'
+  - name: VOID
+    url: https://github.com/Shmellyorc/Void
+    description: Modular 2D game framework for .NET with an XNA-style API, SDL3 platform layer, OpenGL renderer, pathfinding and LDtk level import.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - intermediate
+    readme_tags:
+      - C#
+      - 2D
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.682Z'
+  - name: CNA
+    url: https://github.com/openeggbert/cna
+    description: C++23 reimplementation of the XNA 4.0 API on SDL3 with SDL_GPU, OpenGL, WebGPU and DX9 backends; work in progress that runs most XNA samples.
+    pricing: Free (Ms-PL)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+        - android
+        - ios
+      skill:
+        - advanced
+      tech:
+        - webgpu
+    readme_tags:
+      - C++
+      - XNA
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.683Z'
+  - name: Sedulous Engine
+    url: https://github.com/SedulousWorks/SedulousEngine
+    description: 3D engine and editor written in the Beef language with Vulkan/D3D12 rendering, Jolt physics, WebGPU web export and an MCP host for AI agents.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - linux
+        - web
+      skill:
+        - advanced
+      tech:
+        - real-time
+        - pbr
+        - webgpu
+        - mcp
+    readme_tags:
+      - Beef
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.684Z'
+  - name: Doriax Engine
+    url: https://www.doriax.org/
+    description: ECS-based 2D/3D engine with a visual editor, Lua and C++ scripting, and exports to desktop, mobile and HTML5; formerly Supernova Engine.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - android
+        - ios
+        - web
+      skill:
+        - intermediate
+      tech:
+        - real-time
+        - pbr
+    readme_tags:
+      - Lua
+      - ECS
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.685Z'
+  - name: Pyxel
+    url: https://github.com/kitao/pyxel
+    description: Retro game engine for Python with built-in image, tilemap and sound editors, PICO-8-style constraints and WebAssembly builds.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - beginner
+    readme_tags:
+      - Python
+      - Pixel Art
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.691Z'
+  - name: Parin
+    url: https://github.com/Kapendev/parin
+    description: 2D game engine for the D language with pixel-perfect physics, a dialogue system, tile maps and web export; sits between raylib and Godot in scope.
+    pricing: Free (MIT)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      skill:
+        - intermediate
+    readme_tags:
+      - D Language
+      - 2D
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.692Z'
+  - name: 'Poseidon Engine (Arma: Cold War Assault source)'
+    url: https://github.com/BohemiaInteractive/CWR
+    description: 'Open-sourced code of Bohemia''s Poseidon engine and Arma: Cold War Assault, modernized to C++20 with 64-bit Windows and Linux builds.'
+    pricing: Free (GPL-3.0+)
+    license: Open Source
+    entry_type: software
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - linux
+      skill:
+        - advanced
+    readme_tags:
+      - Engine Source
+      - C++
+    year: 2026
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.695Z'
+  - name: VCS Game Maker
+    url: https://haroldo-ok.itch.io/vcs-game-maker
+    description: 'Browser-based no-code Atari 2600 game maker: Blockly blocks compile to batari Basic ROMs that run in a built-in emulator.'
+    pricing: Free
+    license: Free
+    entry_type: tool
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - beginner
+    readme_tags:
+      - Atari 2600
+      - No-Code
+    url_status: ok
+    url_last_verified: '2026-12-02'
+    added_at: '2026-11-08T19:03:24.696Z'
+  - name: Excalibur.js
+    url: https://excaliburjs.com/
+    description: 2D game engine for the web written in TypeScript, BSD 2-Clause licensed.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - real-time
+    added_at: '2026-11-10T11:10:44.331Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: KorGE
+    url: https://korge.org/
+    description: Multiplatform game engine for Kotlin.
+    entry_type: software
+    tags:
+      output:
+        - games
+      tech:
+        - real-time
+    added_at: '2026-11-10T11:10:44.335Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Nu Game Engine
+    url: https://github.com/bryanedds/Nu
+    description: Functional game engine written in F#. Free for noncommercial use, commercial license $99 per year.
+    license: Free NC
+    entry_type: software
+    pricing: Free noncommercial, $99/yr commercial
+    tags:
+      output:
+        - games
+      skill:
+        - advanced
+      tech:
+        - real-time
+    added_at: '2026-11-10T11:10:44.337Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: camera-controls
+    url: https://github.com/yomotsu/camera-controls
+    description: Camera controller for three.js, similar to OrbitControls but with smooth transitions between viewpoints.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - creative-coding
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - real-time
+    added_at: '2026-11-10T11:10:44.582Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Threlte
+    url: https://threlte.xyz/
+    description: 3D framework for Svelte that exposes Three.js as declarative, reactive components.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - real-time
+    added_at: '2026-11-10T11:10:44.584Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
+  - name: Zephyr3D
+    url: https://zephyr3d.org/
+    description: TypeScript rendering engine for the browser with one API over WebGL, WebGL2 and WebGPU, a scene graph and a web-based editor.
+    license: Open Source
+    entry_type: software
+    pricing: Free
+    tags:
+      workflow:
+        - rendering
+        - creative-coding
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - intermediate
+      tech:
+        - real-time
+        - gpu
+        - raster
+    added_at: '2026-11-10T11:10:44.593Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

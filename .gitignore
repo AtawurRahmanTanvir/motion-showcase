@@ -3,3 +3,17 @@ out/
 *.log
 .DS_Store
 **/.yarn/cache/
+
+# Installed tools (re-downloadable; see README) — not stored in git
+tools/blender/
+
+# Files over GitHub's 100 MB limit — stored in this repo as .part-* split files
+# next to the original path; see mapping/large-files.md
+assets/models/polyhaven/pine_tree_01/pine_tree_01.bin
+assets/models/polyhaven/fir_tree_01/fir_tree_01.bin
+assets/models/polyhaven/pine_sapling_medium/pine_sapling_medium.bin
+assets/models/polyhaven/jacaranda_tree/jacaranda_tree.bin
+assets/models/nasa/international-space-station-iss-e-internal/International Space Station (ISS) (E) (internal).zip
+assets/models/nasa/dragonfly/Dragonfly (3MF).zip
+assets/models/nasa/international-space-station-iss-d-igoal/International Space Station (ISS) (D) (IGOAL).zip
+assets/models/nasa/james-webb-space-telescope-a/James Webb Space Telescope (A).zip
