@@ -5,7 +5,7 @@ Built 2026-12-02 on owner's order: research + download until fully equipped for 
 ## Mapping (mapping/) — start here to find anything
 - **MAPPING-GUIDE.md** — plain-language guide (Bangla): which CSV holds what, how to search, worked examples
 - **library-map.csv** — master index: 52 rows, one per category/collection
-- **models.csv** — 15,279 model files, one row each
+- **models.csv** — 15,262 model files, one row each
 - **logos-icons.csv** — 21,570 rows (logos per file; Iconify per set)
 - **audio.csv** — 1,823 tracks/SFX with durations
 - **repos.csv** — all 55 repos: purpose, usable parts, licence, source
@@ -22,7 +22,7 @@ Built 2026-12-02 on owner's order: research + download until fully equipped for 
 - 3d-sources-catalogue.md — account-gated 3D sources (Sketchfab, BlenderKit, CGTrader, TurboSquid) + reference-only warnings
 - collection-logos.md / collection-music.md / collection-photos.md / collection-web-templates.md — batch-2 collection reports
 - dedupe-log-assets.csv / dedupe-log-logos.csv / dedupe-notes-assets.csv — what was removed as duplicate, and why
-- conversion-report.md / conversion-log.csv — GLB conversion: 8,808 converted, 128 kept in original format
+- conversion-report.md / conversion-log.csv — GLB conversion: 8,808 converted; the 128 failures were later dealt with — 111 DAE rescued to GLB via trimesh, 17 mesh-less FBX removed (owner's order) — see dae-rescue-results.csv / garbage-removal-log.csv
 - trim-report.md / trim-log.csv — repo slimming record (11.1 GB → 6.6 GB)
 
 ## Repos (repos/ — 55, slimmed: usable parts kept, framework bulk trimmed)
@@ -36,7 +36,7 @@ Lists/catalogues (no content files): 3d-resources, awesome-cc0, open-source-3D-a
 Music/photo sources: open-lofi, images-of-celebs, Celebrity-Face-Recognition-Dataset
 
 ## Assets (assets/)
-- models/ — **15,279 model files in 12 collections (13 GB): 14,325 GLB (all strict-valid) + 760 glTF + 111 DAE + 17 FBX (conversion failures, originals kept) + 66 NASA ZIPs.** Poly Haven 521, NASA 329, Kenney kits + 34 extra packs, base-meshes 900, Polygonal Mind 991, retro3d, glTF samples, BMW car. Mostly CC0/public domain; glTF samples mixed per model, retro3d unverified, BMW CC BY
+- models/ — **15,262 model files in 12 collections (13 GB): 14,436 GLB + 760 glTF + 66 NASA ZIPs. No DAE/FBX remain — the 111 Blender-failed DAEs were rescued to GLB with trimesh and the 17 mesh-less FBX files were removed (owner's order; research/garbage-removal-log.csv).** Poly Haven 521, NASA 329, Kenney kits + 34 extra packs, base-meshes 900, Polygonal Mind 991, retro3d, glTF samples, BMW car. Mostly CC0/public domain; glTF samples mixed per model, retro3d unverified, BMW CC BY
 - logos/ — 18,110 files (860 MB): thesvg 11,698 (8,081 brands), simple-icons 3,477, gilbarbara-logos 2,098, flag-icons 542, iconify 295 JSON = **289 sets / 590,165 icons**
 - icons/ — lucide 2,177 SVG, heroicons 1,288 SVG
 - music/ — **1,070 tracks, ~32.5 hours, all CC0** (cc0-music 904, open-lofi 166), 2.8 GB

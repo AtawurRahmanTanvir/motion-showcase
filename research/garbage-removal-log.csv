@@ -1,0 +1,129 @@
+path,type,size_bytes,outcome
+assets/models/kenney-extra/racing-kit/Models/DAE format/billboard.dae,DAE,27151,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/billboardDouble_exclusive.dae,DAE,27574,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/billboardLow.dae,DAE,27117,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/billboardLower.dae,DAE,22540,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/fenceCurved.dae,DAE,53673,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/fenceStraight.dae,DAE,12293,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/flagCheckers.dae,DAE,36868,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/flagCheckersSmall.dae,DAE,26222,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/flagTankco.dae,DAE,36804,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/pitsGarage.dae,DAE,23599,converted-then-removed
+assets/models/kenney-extra/racing-kit/Models/DAE format/pitsGarageClosed.dae,DAE,31638,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/balconyLadder_bottom.dae,DAE,9624,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/balconyLadder_top.dae,DAE,8707,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/balcony_typeA.dae,DAE,8105,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailAwning_small.dae,DAE,9199,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailAwning_wide.dae,DAE,9204,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailBarrierStrong_damaged.dae,DAE,11285,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailBarrierStrong_typeA.dae,DAE,9615,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailBarrierStrong_typeB.dae,DAE,11518,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailBarrier_typeA.dae,DAE,11129,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailBarrier_typeB.dae,DAE,10725,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailBeam.dae,DAE,14326,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailBricks_typeA.dae,DAE,18654,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailBricks_typeB.dae,DAE,19981,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailCables_typeA.dae,DAE,6016,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailCables_typeB.dae,DAE,6016,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailDumpster_closed.dae,DAE,11220,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailDumpster_open.dae,DAE,13456,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailLight_double.dae,DAE,19345,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailLight_single.dae,DAE,14870,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/detailLight_traffic.dae,DAE,24018,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/door_typeA.dae,DAE,11180,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/door_typeB.dae,DAE,11180,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/grass.dae,DAE,5668,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadAsphalt_center.dae,DAE,5699,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadAsphalt_corner.dae,DAE,15543,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadAsphalt_cornerInner.dae,DAE,10984,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadAsphalt_cornerOuter.dae,DAE,10721,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadAsphalt_damaged.dae,DAE,10777,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadAsphalt_pavement.dae,DAE,5770,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadAsphalt_side.dae,DAE,9413,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadAsphalt_straight.dae,DAE,11207,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_center.dae,DAE,5669,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_corner.dae,DAE,15459,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_cornerInner.dae,DAE,10900,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_cornerOuter.dae,DAE,10637,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_damaged.dae,DAE,10693,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_pavement.dae,DAE,5713,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_side.dae,DAE,9329,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_straight.dae,DAE,11123,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roadDirt_tile.dae,DAE,7455,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roofMetal_poles.dae,DAE,15675,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roofMetal_typeA.dae,DAE,13234,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/roofMetal_typeB.dae,DAE,15113,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/scaffolding_poles.dae,DAE,13745,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/scaffolding_structure.dae,DAE,24182,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/treePine_large.dae,DAE,7493,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/treePine_small.dae,DAE,7493,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/tree_large.dae,DAE,7489,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/tree_shrub.dae,DAE,9715,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/tree_small.dae,DAE,7489,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/truck_flat.dae,DAE,16802,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/truck_green.dae,DAE,12165,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/truck_grey.dae,DAE,12110,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA.dae,DAE,9368,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_corner.dae,DAE,10476,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_cornerPainted.dae,DAE,10443,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_detail.dae,DAE,10725,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_detailPainted.dae,DAE,10686,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_door.dae,DAE,16362,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_flat.dae,DAE,5718,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_flatGarage.dae,DAE,11292,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_flatPainted.dae,DAE,5673,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_flatWindow.dae,DAE,12489,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_garage.dae,DAE,13508,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_low.dae,DAE,9328,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_lowPainted.dae,DAE,10740,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_open.dae,DAE,16008,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_painted.dae,DAE,9332,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_roof.dae,DAE,12536,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_roofDetailed.dae,DAE,14934,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_roofSlant.dae,DAE,10728,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_roofSlantDetailed.dae,DAE,12018,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallA_window.dae,DAE,16226,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB.dae,DAE,9384,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_door.dae,DAE,16588,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_flat.dae,DAE,5722,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_flatGarage.dae,DAE,9435,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_flatWindow.dae,DAE,12524,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_garage.dae,DAE,13565,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_open.dae,DAE,16008,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_roof.dae,DAE,12599,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_roofDetailed.dae,DAE,14994,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_roofSlant.dae,DAE,10791,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_roofSlantDetailed.dae,DAE,12082,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallB_window.dae,DAE,16246,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallBroken_typeA.dae,DAE,13785,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallBroken_typeB.dae,DAE,15452,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallC_flat.dae,DAE,5999,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallC_flatLow.dae,DAE,6002,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallFence.dae,DAE,14476,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallSteps_typeA.dae,DAE,13784,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wallSteps_typeB.dae,DAE,14897,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wall_typeA.dae,DAE,9373,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/wall_typeB.dae,DAE,11583,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/windowSmall_typeA.dae,DAE,11205,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/windowSmall_typeB.dae,DAE,11205,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/windowWide_typeA.dae,DAE,12064,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/windowWide_typeB.dae,DAE,12064,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/windowWide_typeC.dae,DAE,11204,converted-then-removed
+assets/models/retro3d-assets/Buildings/Building kit/Models/DAE format/windowWide_typeD.dae,DAE,11204,converted-then-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/attack.fbx,FBX,631116,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/crouch.fbx,FBX,552876,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/death.fbx,FBX,597164,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/idle.fbx,FBX,608188,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/jump.fbx,FBX,562796,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/kick.fbx,FBX,605852,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/punch.fbx,FBX,605852,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/run.fbx,FBX,572732,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/shoot.fbx,FBX,610508,empty-fbx-removed
+assets/models/kenney-extra/animated-characters-protagonists/Animations/FBX format/walk.fbx,FBX,614444,empty-fbx-removed
+assets/models/retro3d-assets/Characters/PoliceOfficerSet/Police_Officer_FBX/Animation/GermanPoliceOfficer_anim_Aim.fbx,FBX,490140,empty-fbx-removed
+assets/models/retro3d-assets/Characters/PoliceOfficerSet/Police_Officer_FBX/Animation/GermanPoliceOfficer_anim_Idle.fbx,FBX,270156,empty-fbx-removed
+assets/models/retro3d-assets/Characters/PoliceOfficerSet/Police_Officer_FBX/Animation/GermanPoliceOfficer_anim_Shooting.fbx,FBX,494492,empty-fbx-removed
+assets/models/retro3d-assets/Characters/PoliceOfficerSet/Police_Officer_FBX/Animation/GermanPoliceOfficer_anim_T_Pose.fbx,FBX,251116,empty-fbx-removed
+assets/models/retro3d-assets/Characters/PoliceOfficerSet/Police_Officer_FBX/Animation/GermanPoliceOfficer_anim_holstered.fbx,FBX,490156,empty-fbx-removed
+assets/models/retro3d-assets/Characters/PoliceOfficerSet/Police_Officer_FBX/Animation/GermanPoliceOfficer_anim_run.fbx,FBX,367900,empty-fbx-removed
+assets/models/retro3d-assets/Characters/PoliceOfficerSet/Police_Officer_FBX/Animation/GermanPoliceOfficer_anim_walk.fbx,FBX,380060,empty-fbx-removed
