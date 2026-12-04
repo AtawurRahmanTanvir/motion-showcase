@@ -1,0 +1,856 @@
+{
+  "$schema": "https://agentskills.io/schemas/manifest.json",
+  "$description": "Motion Design Agent manifest for skill, token, and preset discovery",
+  "version": "3.3.0",
+  "name": "motion-design",
+  "lastUpdated": "2026-01-24",
+
+  "standards": {
+    "tokenFormat": "W3C DTCG 2025.10",
+    "motionBaseline": "Material Design 3",
+    "exportFormat": "Lottie Spec v1.0",
+    "accessibility": "WCAG 2.1"
+  },
+
+  "skills": {
+    "$description": "All available skills with their paths and categories",
+
+    "core": {
+      "motion-design": {
+        "path": "SKILL.md",
+        "type": "orchestrator",
+        "description": "Root skill that coordinates all motion design capabilities"
+      },
+      "orchestrator": {
+        "path": "skills/orchestrator/SKILL.md",
+        "type": "orchestrator",
+        "description": "Autonomous decision engine for generating complete animations from high-level descriptions"
+      }
+    },
+
+    "principles": {
+      "motion-principles": {
+        "path": "skills/motion-principles/SKILL.md",
+        "description": "Motion philosophy from major design systems"
+      },
+      "anticipation": {
+        "path": "skills/anticipation/SKILL.md",
+        "description": "Disney principle - preparation before action"
+      },
+      "squash-stretch": {
+        "path": "skills/squash-stretch/SKILL.md",
+        "description": "Disney principle - weight and flexibility"
+      },
+      "follow-through": {
+        "path": "skills/follow-through/SKILL.md",
+        "description": "Disney principle - continued motion after main action"
+      },
+      "secondary-action": {
+        "path": "skills/secondary-action/SKILL.md",
+        "description": "Disney principle - supporting animations"
+      },
+      "exaggeration": {
+        "path": "skills/exaggeration/SKILL.md",
+        "description": "Disney principle - amplified motion for emphasis"
+      },
+      "arc-motion": {
+        "path": "skills/arc-motion/SKILL.md",
+        "description": "Disney principle - natural curved paths"
+      }
+    },
+
+    "tokens": {
+      "easing": {
+        "path": "skills/easing/SKILL.md",
+        "description": "Easing curve selection and implementation"
+      },
+      "duration": {
+        "path": "skills/duration/SKILL.md",
+        "description": "Duration and timing selection"
+      }
+    },
+
+    "transforms": {
+      "$description": "Core transform primitives (v2.0)",
+      "position": {
+        "path": "skills/position/SKILL.md",
+        "description": "Translation and movement animations including paths, orbits, and drift"
+      },
+      "scale": {
+        "path": "skills/scale/SKILL.md",
+        "description": "Scale transform animations including squash-stretch and pulse effects"
+      },
+      "rotation": {
+        "path": "skills/rotation/SKILL.md",
+        "description": "Rotation animations including 2D spins, 3D flips, and wobble"
+      },
+      "skew": {
+        "path": "skills/skew/SKILL.md",
+        "description": "Skew transform animations including slant, italic, and wobble effects"
+      }
+    },
+
+    "visibility": {
+      "$description": "Visibility and reveal patterns (v2.0)",
+      "opacity": {
+        "path": "skills/opacity/SKILL.md",
+        "description": "Opacity animations including fade variations, flash, and flicker"
+      },
+      "reveals": {
+        "path": "skills/reveals/SKILL.md",
+        "description": "Reveal animations including wipes, masks, and draw-on effects"
+      },
+      "blur": {
+        "path": "skills/blur/SKILL.md",
+        "description": "Blur animations including motion blur, focus pull, and depth blur"
+      }
+    },
+
+    "orchestration": {
+      "$description": "Animation coordination and timing (v2.0)",
+      "sequencing": {
+        "path": "skills/sequencing/SKILL.md",
+        "description": "Stagger, cascade, and orchestration patterns for coordinated animations"
+      },
+      "looping": {
+        "path": "skills/looping/SKILL.md",
+        "description": "Loop patterns including seamless cycles, ping-pong, and oscillation"
+      },
+      "procedural": {
+        "path": "skills/procedural/SKILL.md",
+        "description": "Procedural motion including noise, wiggle, and generative patterns"
+      }
+    },
+
+    "patterns": {
+      "transitions": {
+        "path": "skills/transitions/SKILL.md",
+        "description": "Page and view transition patterns"
+      },
+      "container-transform": {
+        "path": "skills/container-transform/SKILL.md",
+        "description": "Google M3 signature container transform pattern"
+      },
+      "entrance-patterns": {
+        "path": "skills/entrance-patterns/SKILL.md",
+        "description": "Element entrance animations"
+      },
+      "exit-patterns": {
+        "path": "skills/exit-patterns/SKILL.md",
+        "description": "Element exit animations"
+      },
+      "scroll-animations": {
+        "path": "skills/scroll-animations/SKILL.md",
+        "description": "Scroll-triggered animations"
+      }
+    },
+
+    "emotion": {
+      "emotion-mapping": {
+        "path": "skills/emotion-mapping/SKILL.md",
+        "description": "Map emotional intent to animation parameters"
+      },
+      "emotion-selection": {
+        "path": "skills/emotion-selection/SKILL.md",
+        "description": "Guide for selecting emotion tokens"
+      }
+    },
+
+    "implementation": {
+      "lottie": {
+        "path": "skills/lottie/SKILL.md",
+        "description": "Lottie and dotLottie specification"
+      },
+      "remotion": {
+        "path": "skills/remotion/SKILL.md",
+        "description": "Remotion video rendering"
+      },
+      "tools": {
+        "path": "skills/tools/SKILL.md",
+        "description": "Tool selection guide"
+      },
+      "code-generation": {
+        "path": "skills/code-generation/SKILL.md",
+        "description": "Animation code generation patterns"
+      },
+      "export": {
+        "path": "skills/export/SKILL.md",
+        "description": "Animation export formats, resolution, framerate, and optimization settings"
+      }
+    },
+
+    "components": {
+      "component-animations": {
+        "path": "skills/component-animations/SKILL.md",
+        "description": "UI component animation patterns"
+      },
+      "loading-states": {
+        "path": "skills/loading-states/SKILL.md",
+        "description": "Loading and skeleton animations"
+      },
+      "gesture-motion": {
+        "path": "skills/gesture-motion/SKILL.md",
+        "description": "Touch and gesture-based motion"
+      },
+      "animation-recipes": {
+        "path": "skills/animation-recipes/SKILL.md",
+        "description": "Pre-built animation recipes"
+      }
+    },
+
+    "effects": {
+      "$description": "Visual effects (v2.0, expanded v2.1)",
+      "particles": {
+        "path": "skills/particles/SKILL.md",
+        "description": "Particle systems including confetti, snow, sparks, fire, and ambient effects"
+      },
+      "distortion": {
+        "path": "skills/distortion/SKILL.md",
+        "description": "Distortion effects including glitch, wave, ripple, VHS, and chromatic aberration"
+      },
+      "glow-shadow": {
+        "path": "skills/glow-shadow/SKILL.md",
+        "description": "Glow and shadow effects including neon, light sweep, elevation, and reflections"
+      },
+      "reflection": {
+        "path": "skills/reflection/SKILL.md",
+        "description": "Reflection effects including floor, water, glass, and mirror reflections"
+      },
+      "texture": {
+        "path": "skills/texture/SKILL.md",
+        "description": "Animated textures including film grain, noise, patterns, and surface effects"
+      }
+    },
+
+    "space-camera": {
+      "$description": "Spatial and camera effects (v2.0)",
+      "camera": {
+        "path": "skills/camera/SKILL.md",
+        "description": "Camera movements including pan, tilt, dolly, zoom, shake, orbit, and parallax"
+      },
+      "depth": {
+        "path": "skills/depth/SKILL.md",
+        "description": "Depth and 3D space animations including z-axis, perspective, and parallax layers"
+      }
+    },
+
+    "shape-path": {
+      "$description": "Shape and path animations (v2.0)",
+      "morphing": {
+        "path": "skills/morphing/SKILL.md",
+        "description": "Shape morphing and path interpolation for icons, blobs, and shape transitions"
+      },
+      "stroke": {
+        "path": "skills/stroke/SKILL.md",
+        "description": "Stroke animations including draw-on, dash patterns, and handwritten effects"
+      },
+      "masks": {
+        "path": "skills/masks/SKILL.md",
+        "description": "Mask animations including reveals, wipes, iris transitions, and gradient masks"
+      }
+    },
+
+    "specialized": {
+      "$description": "Specialized animation patterns (v2.0, expanded v2.1)",
+      "typography": {
+        "path": "skills/typography/SKILL.md",
+        "description": "Kinetic typography including character reveals, typewriter, scramble, and wave effects"
+      },
+      "ui-micro": {
+        "path": "skills/ui-micro/SKILL.md",
+        "description": "Micro-interactions for buttons, toggles, form feedback, and UI polish"
+      },
+      "scrollytelling": {
+        "path": "skills/scrollytelling/SKILL.md",
+        "description": "Scroll-driven storytelling with parallax, snap sections, and narrative reveals"
+      },
+      "attention": {
+        "path": "skills/attention/SKILL.md",
+        "description": "Attention-directing animations including pulses, badges, spotlights, and guides"
+      },
+      "stylization": {
+        "path": "skills/stylization/SKILL.md",
+        "description": "Artistic motion styles including vintage, minimalist, brutalist, and organic"
+      },
+      "audio-reactive": {
+        "path": "skills/audio-reactive/SKILL.md",
+        "description": "Audio-driven animations including beat sync, frequency visualization, and sound-reactive motion"
+      },
+      "character": {
+        "path": "skills/character/SKILL.md",
+        "description": "Character animation including walk cycles, blink, lip sync, and expressions"
+      }
+    },
+
+    "production": {
+      "$description": "Production and cinematic patterns (v2.0)",
+      "compositing": {
+        "path": "skills/compositing/SKILL.md",
+        "description": "Layer compositing, blend modes, glass morphism, and multi-layer effects"
+      },
+      "cinematic": {
+        "path": "skills/cinematic/SKILL.md",
+        "description": "Film-style effects including letterbox, fades, title cards, and Ken Burns"
+      }
+    },
+
+    "color": {
+      "$description": "Color animation skills (v2.1)",
+      "color": {
+        "path": "skills/color/SKILL.md",
+        "description": "Color animations including hue shifts, saturation, brightness, and contrast"
+      }
+    },
+
+    "physics": {
+      "$description": "Physics-based animation skills (v2.1)",
+      "physics": {
+        "path": "skills/physics/SKILL.md",
+        "description": "Physics-based animations including gravity, friction, bounce, and spring dynamics"
+      }
+    },
+
+    "control": {
+      "$description": "Playback and control skills (v2.1)",
+      "playback-control": {
+        "path": "skills/playback-control/SKILL.md",
+        "description": "Animation playback control including speed, direction, scrubbing, and iteration"
+      }
+    },
+
+    "advanced": {
+      "3d-transforms": {
+        "path": "skills/3d-transforms/SKILL.md",
+        "description": "3D transformation techniques"
+      },
+      "motion-blur": {
+        "path": "skills/motion-blur/SKILL.md",
+        "description": "Motion blur effects"
+      },
+      "frame-timing": {
+        "path": "skills/frame-timing/SKILL.md",
+        "description": "Frame-by-frame timing"
+      }
+    },
+
+    "quality": {
+      "accessibility": {
+        "path": "skills/accessibility/SKILL.md",
+        "description": "WCAG compliance and reduced motion"
+      },
+      "motion-audit": {
+        "path": "skills/motion-audit/SKILL.md",
+        "description": "Animation quality auditing"
+      },
+      "testing-patterns": {
+        "path": "skills/testing-patterns/SKILL.md",
+        "description": "Animation testing strategies"
+      },
+      "platform-adaptation": {
+        "path": "skills/platform-adaptation/SKILL.md",
+        "description": "Cross-platform motion adaptation"
+      }
+    },
+
+    "narrative": {
+      "$description": "Narrative and intentional motion layer (v3.0.0)",
+      "narrative-arc": {
+        "path": "skills/narrative-arc/SKILL.md",
+        "description": "Story structure for motion sequences using Freytag's pyramid"
+      },
+      "intent": {
+        "path": "skills/intent/SKILL.md",
+        "description": "Semantic motion purpose selection (clarify, guide, confirm, warn, celebrate, reveal)"
+      },
+      "emotional-journey": {
+        "path": "skills/emotional-journey/SKILL.md",
+        "description": "Journey-coherent emotional evolution through state machines"
+      },
+      "consequence": {
+        "path": "skills/consequence/SKILL.md",
+        "description": "Cause-effect animation chain patterns (direct, ripple, cascade, echo)"
+      },
+      "dramaturgy": {
+        "path": "skills/dramaturgy/SKILL.md",
+        "description": "Motion scene and act composition with pacing profiles"
+      },
+      "attention-choreography": {
+        "path": "skills/attention-choreography/SKILL.md",
+        "description": "Reading order and gaze path animation choreography"
+      },
+      "microstate": {
+        "path": "skills/microstate/SKILL.md",
+        "description": "Deep component state machine orchestration"
+      }
+    },
+
+    "platform": {
+      "$description": "Platform-specific animation skills (v3.3.0)",
+      "ios-native": {
+        "path": "skills/ios-native/SKILL.md",
+        "description": "iOS native animation with SwiftUI, UIKit, and Core Animation"
+      },
+      "android-native": {
+        "path": "skills/android-native/SKILL.md",
+        "description": "Android native animation with Jetpack Compose, ObjectAnimator, and Material transitions"
+      },
+      "react-native": {
+        "path": "skills/react-native/SKILL.md",
+        "description": "React Native animation with Animated API and Reanimated 3"
+      },
+      "css-advanced": {
+        "path": "skills/css-advanced/SKILL.md",
+        "description": "Modern CSS animation with View Transitions API, scroll-driven animations, and CSS 4 features"
+      }
+    },
+
+    "production-workflow": {
+      "$description": "Production and design-to-code workflow skills (v3.3.0)",
+      "storyboarding": {
+        "path": "skills/storyboarding/SKILL.md",
+        "description": "Animation storyboarding and documentation workflow"
+      },
+      "motion-specs": {
+        "path": "skills/motion-specs/SKILL.md",
+        "description": "Motion specification format for design handoff"
+      },
+      "figma-integration": {
+        "path": "skills/figma-integration/SKILL.md",
+        "description": "Figma to code animation workflow and design token mapping"
+      },
+      "brand-animation": {
+        "path": "skills/brand-animation/SKILL.md",
+        "description": "Logo reveals, brand identity animation, and signature motion"
+      }
+    },
+
+    "ui-patterns": {
+      "$description": "UI animation patterns (v3.3.0)",
+      "notifications": {
+        "path": "skills/notifications/SKILL.md",
+        "description": "Toast, snackbar, and notification animation patterns"
+      },
+      "onboarding": {
+        "path": "skills/onboarding/SKILL.md",
+        "description": "Onboarding flow animation patterns"
+      },
+      "empty-states": {
+        "path": "skills/empty-states/SKILL.md",
+        "description": "Empty state and zero-data animation patterns"
+      }
+    },
+
+    "specialized-extended": {
+      "$description": "Extended specialized skills (v3.3.0)",
+      "data-visualization": {
+        "path": "skills/data-visualization/SKILL.md",
+        "description": "Data visualization and chart animation patterns"
+      },
+      "svg-animation": {
+        "path": "skills/svg-animation/SKILL.md",
+        "description": "SVG-specific animation techniques including SMIL, CSS, and JavaScript"
+      }
+    }
+  },
+
+  "tokens": {
+    "$description": "Token files in W3C DTCG format",
+
+    "complete": {
+      "motion.tokens.json": {
+        "path": "tokens/motion.tokens.json",
+        "description": "Complete token set with all motion values"
+      }
+    },
+
+    "subsets": {
+      "easing.tokens.json": {
+        "path": "tokens/easing.tokens.json",
+        "description": "Easing curves and spring configs"
+      },
+      "duration.tokens.json": {
+        "path": "tokens/duration.tokens.json",
+        "description": "Duration scale"
+      },
+      "spring.tokens.json": {
+        "path": "tokens/spring.tokens.json",
+        "description": "Spring physics configurations"
+      }
+    },
+
+    "transforms": {
+      "$description": "Transform primitive tokens (v2.0, expanded v2.1)",
+      "position.tokens.json": {
+        "path": "tokens/position.tokens.json",
+        "description": "Position, translation, and path motion tokens"
+      },
+      "scale.tokens.json": {
+        "path": "tokens/scale.tokens.json",
+        "description": "Scale transform and squash-stretch tokens"
+      },
+      "rotation.tokens.json": {
+        "path": "tokens/rotation.tokens.json",
+        "description": "Rotation, spin, wobble, and flip tokens"
+      },
+      "skew.tokens.json": {
+        "path": "tokens/skew.tokens.json",
+        "description": "Skew transform, slant, and italic simulation tokens"
+      },
+      "transform-origin.tokens.json": {
+        "path": "tokens/transform-origin.tokens.json",
+        "description": "Transform origin positions for rotation and scale pivots"
+      }
+    },
+
+    "visibility": {
+      "$description": "Visibility and reveal tokens (v2.0)",
+      "opacity.tokens.json": {
+        "path": "tokens/opacity.tokens.json",
+        "description": "Opacity levels, fade, flash, and pulse tokens"
+      },
+      "reveal.tokens.json": {
+        "path": "tokens/reveal.tokens.json",
+        "description": "Wipe directions, edge softness, and reveal pattern tokens"
+      },
+      "blur.tokens.json": {
+        "path": "tokens/blur.tokens.json",
+        "description": "Blur radius, motion blur, and focus tokens"
+      }
+    },
+
+    "orchestration": {
+      "$description": "Orchestration and timing tokens (v2.0)",
+      "sequencing.tokens.json": {
+        "path": "tokens/sequencing.tokens.json",
+        "description": "Stagger delays, overlap ratios, and cascade patterns"
+      },
+      "looping.tokens.json": {
+        "path": "tokens/looping.tokens.json",
+        "description": "Loop durations, oscillation, and cycle tokens"
+      },
+      "procedural.tokens.json": {
+        "path": "tokens/procedural.tokens.json",
+        "description": "Noise parameters, wiggle, and generative motion tokens"
+      }
+    },
+
+    "disney": {
+      "anticipation.tokens.json": {
+        "path": "tokens/anticipation.tokens.json",
+        "description": "Anticipation principle tokens"
+      },
+      "squash-stretch.tokens.json": {
+        "path": "tokens/squash-stretch.tokens.json",
+        "description": "Squash-stretch deformation tokens"
+      },
+      "follow-through.tokens.json": {
+        "path": "tokens/follow-through.tokens.json",
+        "description": "Follow-through and overlapping action"
+      },
+      "exaggeration.tokens.json": {
+        "path": "tokens/exaggeration.tokens.json",
+        "description": "Exaggeration multipliers"
+      }
+    },
+
+    "semantic": {
+      "emotion.tokens.json": {
+        "path": "tokens/emotion.tokens.json",
+        "description": "Emotion-to-parameter mapping"
+      },
+      "components.tokens.json": {
+        "path": "tokens/components.tokens.json",
+        "description": "UI component animation presets"
+      },
+      "recipes.tokens.json": {
+        "path": "tokens/recipes.tokens.json",
+        "description": "Complete animation recipes"
+      }
+    },
+
+    "effects": {
+      "$description": "Visual effect tokens (v2.0)",
+      "particles.tokens.json": {
+        "path": "tokens/particles.tokens.json",
+        "description": "Particle emission, lifespan, velocity, and physics tokens"
+      },
+      "distortion.tokens.json": {
+        "path": "tokens/distortion.tokens.json",
+        "description": "Glitch, wave, ripple, and distortion effect tokens"
+      },
+      "glow-shadow.tokens.json": {
+        "path": "tokens/glow-shadow.tokens.json",
+        "description": "Glow intensity, shadow elevation, and reflection tokens"
+      },
+      "motion-blur.tokens.json": {
+        "path": "tokens/motion-blur.tokens.json",
+        "description": "Motion blur configurations"
+      },
+      "motion-path.tokens.json": {
+        "path": "tokens/motion-path.tokens.json",
+        "description": "Motion path definitions"
+      },
+      "depth.tokens.json": {
+        "path": "tokens/depth.tokens.json",
+        "description": "Depth and 3D transform tokens"
+      }
+    },
+
+    "space-camera": {
+      "$description": "Camera and spatial tokens (v2.0)",
+      "camera.tokens.json": {
+        "path": "tokens/camera.tokens.json",
+        "description": "Camera movement, shake, zoom, and parallax tokens"
+      }
+    },
+
+    "shape-path": {
+      "$description": "Shape and path tokens (v2.0)",
+      "morphing.tokens.json": {
+        "path": "tokens/morphing.tokens.json",
+        "description": "Shape morphing, blob, and path interpolation tokens"
+      },
+      "stroke.tokens.json": {
+        "path": "tokens/stroke.tokens.json",
+        "description": "Stroke draw, dash patterns, and line animation tokens"
+      },
+      "masks.tokens.json": {
+        "path": "tokens/masks.tokens.json",
+        "description": "Mask reveal, wipe, iris, and gradient mask tokens"
+      }
+    },
+
+    "specialized": {
+      "$description": "Specialized animation tokens (v2.0)",
+      "typography.tokens.json": {
+        "path": "tokens/typography.tokens.json",
+        "description": "Typography animation, stagger, typewriter, and text effect tokens"
+      }
+    },
+
+    "production": {
+      "$description": "Production and cinematic tokens (v2.0)",
+      "compositing.tokens.json": {
+        "path": "tokens/compositing.tokens.json",
+        "description": "Layer compositing, blend modes, glass morphism, and multi-layer effect tokens"
+      },
+      "cinematic.tokens.json": {
+        "path": "tokens/cinematic.tokens.json",
+        "description": "Cinematic effects including letterbox, fades, title cards, and Ken Burns tokens"
+      }
+    },
+
+    "color-physics": {
+      "$description": "Color and physics tokens (v2.1)",
+      "color.tokens.json": {
+        "path": "tokens/color.tokens.json",
+        "description": "Color animation tokens for hue, saturation, brightness, and contrast"
+      },
+      "physics.tokens.json": {
+        "path": "tokens/physics.tokens.json",
+        "description": "Physics simulation tokens for gravity, friction, bounce, and springs"
+      }
+    },
+
+    "control": {
+      "$description": "Playback control tokens (v2.1)",
+      "playback.tokens.json": {
+        "path": "tokens/playback.tokens.json",
+        "description": "Playback control tokens for speed, direction, scrubbing, and iteration"
+      }
+    },
+
+    "extended-effects": {
+      "$description": "Extended effect tokens (v2.1)",
+      "reflection.tokens.json": {
+        "path": "tokens/reflection.tokens.json",
+        "description": "Reflection effect tokens for floor, water, glass, and mirror"
+      },
+      "texture.tokens.json": {
+        "path": "tokens/texture.tokens.json",
+        "description": "Texture animation tokens for grain, noise, and patterns"
+      },
+      "stylization.tokens.json": {
+        "path": "tokens/stylization.tokens.json",
+        "description": "Artistic motion style tokens for vintage, minimalist, brutalist, organic"
+      }
+    },
+
+    "specialized-v21": {
+      "$description": "Specialized tokens (v2.1)",
+      "audio.tokens.json": {
+        "path": "tokens/audio.tokens.json",
+        "description": "Audio-reactive tokens for frequency, beat detection, and visualization"
+      },
+      "character.tokens.json": {
+        "path": "tokens/character.tokens.json",
+        "description": "Character animation tokens for walk cycles, blink, expressions"
+      },
+      "export.tokens.json": {
+        "path": "tokens/export.tokens.json",
+        "description": "Export configuration tokens for formats, resolution, and quality"
+      }
+    },
+
+    "m3-premium": {
+      "$description": "Google M3 premium motion tokens (v2.3.0)",
+      "state-layer.tokens.json": {
+        "path": "tokens/state-layer.tokens.json",
+        "description": "M3 state layer opacity values for hover, focus, press, drag interactions"
+      },
+      "gesture.tokens.json": {
+        "path": "tokens/gesture.tokens.json",
+        "description": "Gesture interaction thresholds for touch and pointer events"
+      },
+      "focus-indicator.tokens.json": {
+        "path": "tokens/focus-indicator.tokens.json",
+        "description": "Accessibility focus ring and glow specifications"
+      },
+      "motion-levels.tokens.json": {
+        "path": "tokens/motion-levels.tokens.json",
+        "description": "Platform motion levels L1-L4 for adaptive animation intensity"
+      },
+      "cross-fade.tokens.json": {
+        "path": "tokens/cross-fade.tokens.json",
+        "description": "Container transform cross-fade timing for nested transitions"
+      },
+      "entrance-intensity.tokens.json": {
+        "path": "tokens/entrance-intensity.tokens.json",
+        "description": "M3 entrance intensity hierarchy (emphasized, standard, subtle)"
+      },
+      "scrim.tokens.json": {
+        "path": "tokens/scrim.tokens.json",
+        "description": "Scrim overlay tokens for depth cues and focus isolation"
+      }
+    },
+
+    "narrative": {
+      "$description": "Narrative and intentional motion tokens (v3.0.0)",
+      "narrative-arc.tokens.json": {
+        "path": "tokens/narrative-arc.tokens.json",
+        "description": "Freytag's pyramid for UI - arc phases, presets, beat types, tension curves"
+      },
+      "intent.tokens.json": {
+        "path": "tokens/intent.tokens.json",
+        "description": "Semantic motion purposes: clarify, guide, confirm, warn, celebrate, reveal"
+      },
+      "emotional-journey.tokens.json": {
+        "path": "tokens/emotional-journey.tokens.json",
+        "description": "Emotional state machine: curious, engaged, accomplished, frustrated, delighted"
+      },
+      "consequence.tokens.json": {
+        "path": "tokens/consequence.tokens.json",
+        "description": "Cause-effect chains: direct, ripple, cascade, echo, branch, convergent"
+      },
+      "dramaturgy.tokens.json": {
+        "path": "tokens/dramaturgy.tokens.json",
+        "description": "Scene/act composition, pacing profiles (measured, staccato, legato), rhythm patterns"
+      },
+      "attention-path.tokens.json": {
+        "path": "tokens/attention-path.tokens.json",
+        "description": "Reading patterns (F, Z, center-out, Gutenberg), focus anchors, gaze paths"
+      },
+      "microstate.tokens.json": {
+        "path": "tokens/microstate.tokens.json",
+        "description": "Component state machines (idle, hover, active, loading, success, error)"
+      }
+    },
+
+    "platform": {
+      "$description": "Platform-specific motion tokens (v3.3.0)",
+      "ios-motion.tokens.json": {
+        "path": "tokens/ios-motion.tokens.json",
+        "description": "iOS motion tokens for SwiftUI springs, UIKit timing, and Core Animation"
+      },
+      "android-motion.tokens.json": {
+        "path": "tokens/android-motion.tokens.json",
+        "description": "Android motion tokens for M3 easing, Compose springs, and legacy interpolators"
+      },
+      "react-native-motion.tokens.json": {
+        "path": "tokens/react-native-motion.tokens.json",
+        "description": "React Native tokens for Animated API, Reanimated 3, and gesture interactions"
+      }
+    },
+
+    "specialized-extended": {
+      "$description": "Extended specialized tokens (v3.3.0)",
+      "data-visualization.tokens.json": {
+        "path": "tokens/data-visualization.tokens.json",
+        "description": "Chart animation tokens for entrances, transitions, hover states, and real-time updates"
+      }
+    }
+  },
+
+  "presets": {
+    "$description": "Implementation-ready code presets",
+
+    "remotion-m3.ts": {
+      "path": "presets/remotion-m3.ts",
+      "description": "Remotion presets with M3 tokens",
+      "imports": [
+        "tokens/duration.tokens.json",
+        "tokens/easing.tokens.json",
+        "tokens/sequencing.tokens.json",
+        "tokens/cross-fade.tokens.json",
+        "tokens/entrance-intensity.tokens.json",
+        "tokens/motion-levels.tokens.json"
+      ]
+    },
+    "gsap-presets.js": {
+      "path": "presets/gsap-presets.js",
+      "description": "GSAP animation presets",
+      "imports": [
+        "tokens/duration.tokens.json",
+        "tokens/easing.tokens.json",
+        "tokens/sequencing.tokens.json",
+        "tokens/state-layer.tokens.json",
+        "tokens/entrance-intensity.tokens.json",
+        "tokens/motion-levels.tokens.json"
+      ]
+    },
+    "framer-motion-presets.ts": {
+      "path": "presets/framer-motion-presets.ts",
+      "description": "Framer Motion variants and transitions",
+      "imports": ["tokens/motion.tokens.json"]
+    }
+  },
+
+  "templates": {
+    "$description": "Starter templates for common patterns",
+
+    "lottie": {
+      "fade-in.json": "templates/lottie/fade-in.json",
+      "slide-up.json": "templates/lottie/slide-up.json",
+      "loading-spinner.json": "templates/lottie/loading-spinner.json",
+      "success-checkmark.json": "templates/lottie/success-checkmark.json"
+    },
+    "remotion": {
+      "TitleCard.tsx": "templates/remotion/TitleCard.tsx",
+      "LowerThird.tsx": "templates/remotion/LowerThird.tsx",
+      "FadeThrough.tsx": "templates/remotion/FadeThrough.tsx",
+      "SharedAxis.tsx": "templates/remotion/SharedAxis.tsx",
+      "StaggeredList.tsx": "templates/remotion/StaggeredList.tsx"
+    },
+    "css": {
+      "spring-approximation.css": "templates/css/spring-approximation.css",
+      "stagger-pattern.css": "templates/css/stagger-pattern.css",
+      "reduced-motion.css": "templates/css/reduced-motion.css"
+    }
+  },
+
+  "references": {
+    "$description": "Reference documentation",
+    "industry-standards.md": "references/industry-standards.md",
+    "design-system-comparison.md": "references/design-system-comparison.md",
+    "tool-selection.md": "references/tool-selection.md",
+    "skill-relationships.md": "references/skill-relationships.md"
+  },
+
+  "crossReferences": {
+    "$description": "Design system equivalents",
+    "m3": "Material Design 3 (baseline)",
+    "fluent": "Microsoft Fluent 2",
+    "carbon": "IBM Carbon",
+    "apple": "Apple Human Interface Guidelines"
+  }
+}

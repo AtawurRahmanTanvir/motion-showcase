@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/timing.js"></script>
+    <script src="lib/world.js"></script>
+    <script src="lib/stick.js"></script>
+    <style>
+      :root { --paper: #f3e9d2; --ink: #1d1d1f; --gr: #2e6fd1; --pe: #c0392b; --gold: #f2c230; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #d9cdb0; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Inter", sans-serif; color: var(--ink); }
+      #world { position: absolute; left: 0; top: 0; width: 2400px; height: 4400px; }
+      .scene { position: absolute; width: 1080px; height: 1920px; background: var(--paper); border-radius: 36px; overflow: hidden; box-shadow: 0 20px 60px rgba(60,40,10,.25); }
+      svg.s { position: absolute; left: 0; top: 0; overflow: visible; }
+      .t { position: absolute; left: 0; right: 0; text-align: center; font-weight: 900; letter-spacing: -0.03em; line-height: 0.95; }
+      .badge { position: absolute; padding: 14px 30px; border-radius: 16px; background: var(--ink); color: var(--paper); font-weight: 900; font-size: 64px; }
+      #cap { position: absolute; left: 60px; right: 60px; top: 1250px; text-align: center; font-size: 78px; font-weight: 900; color: #fff;
+             -webkit-text-stroke: 14px #111; paint-order: stroke fill; line-height: 1.1; }
+      #cap .w { display: inline-block; opacity: 0; } #cap .w.on { opacity: 1; } #cap .w.now { color: var(--gold); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="20.9" data-width="1080" data-height="1920">
+      <div id="worldHost" class="clip" data-start="0" data-duration="20.9" data-layout-allow-overflow data-layout-allow-overlap>
+        <div id="world">
+          <div class="scene" id="hook" data-x="0" data-y="0" data-w="1080" data-h="1920" style="left:0;top:0">
+            <div class="t" id="n300" style="top:150px;font-size:300px;color:var(--gr)">300</div>
+            <div class="t" id="vsTxt" style="top:470px;font-size:80px">vs</div>
+            <div class="t" id="nBig" style="top:570px;font-size:180px;color:var(--pe)">A LOT</div>
+            <div class="badge" id="sortOf" style="left:330px;top:820px;opacity:0;background:var(--pe);transform:rotate(-6deg)">SORT OF</div>
+            <svg class="s" width="1080" height="1920"><line x1="0" y1="1180" x2="1080" y2="1180" stroke="#1d1d1f" stroke-width="7" /><g id="g-sp"></g><g id="g-pe"></g></svg>
+          </div>
+          <div class="scene" id="truth" data-x="1320" data-y="0" data-w="1080" data-h="1920" style="left:1320px;top:0">
+            <div class="t" id="n7000" style="top:150px;font-size:230px;color:var(--gr)">0</div>
+            <div class="t" style="top:390px;font-size:70px">GREEKS AT THERMOPYLAE</div>
+            <div class="badge" id="only300" style="left:250px;top:520px;opacity:0;background:var(--gr)">300 SPARTANS</div>
+            <svg class="s" width="1080" height="1920"><line x1="0" y1="1180" x2="1080" y2="1180" stroke="#1d1d1f" stroke-width="7" /><g id="g-greeks"></g></svg>
+          </div>
+          <div class="scene" id="pass" data-x="0" data-y="2240" data-w="1080" data-h="1920" style="left:0;top:2240px;background:#8fbcd9">
+            <svg class="s" width="1080" height="1920">
+              <path d="M0 0 L1080 0 L1080 1920 L700 1920 L640 1300 L560 1100 L620 700 L560 0 Z" fill="#b39b74" stroke="#1d1d1f" stroke-width="6" />
+              <path d="M560 0 L620 700 L560 1100 L640 1300 L700 1920 L520 1920 L470 1300 L430 1100 L480 700 L420 0 Z" fill="#e6d5a8" stroke="#1d1d1f" stroke-width="4" />
+              <text x="800" y="300" text-anchor="middle" style="font:900 52px Inter">MOUNTAINS</text>
+              <text x="200" y="900" text-anchor="middle" style="font:900 52px Inter">SEA</text>
+              <path id="perArrow" d="M520 1850 L520 1300" fill="none" stroke="#c0392b" stroke-width="40" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+              <g id="perHead" opacity="0"><path d="M-30 -60 L60 0 L-30 60 Z" fill="#c0392b" /></g>
+              <rect id="wall" x="440" y="1080" width="190" height="40" fill="#2e6fd1" stroke="#1d1d1f" stroke-width="4" opacity="0" />
+              <path id="backPath" d="M760 1800 C 980 1400, 980 900, 640 820" fill="none" stroke="#1d1d1f" stroke-width="16" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" pathLength="1" />
+              <g id="backHead" opacity="0"><path d="M-24 -44 L44 0 L-24 44 Z" fill="#1d1d1f" /></g>
+            </svg>
+            <div class="badge" id="days3" style="left:90px;top:200px;opacity:0">3 DAYS</div>
+          </div>
+        </div>
+      </div>
+      <div id="capHost" class="clip" data-start="0" data-duration="20.9"><div id="cap"></div></div>
+      <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="20.9" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="20.9" data-volume="0.15" data-fade-out="1.5"></audio>
+      <audio id="s1" class="clip" src="assets/impact.wav" data-start="0.42" data-duration="2.2" data-volume="0.6"></audio>
+      <audio id="s2" class="clip" src="assets/pop.wav" data-start="3.4" data-duration="0.18" data-volume="0.8"></audio>
+      <audio id="s3" class="clip" src="assets/whoosh_a.wav" data-start="4.1" data-duration="0.9" data-volume="0.5"></audio>
+      <audio id="s4" class="clip" src="assets/whoosh_b.wav" data-start="9.7" data-duration="1.1" data-volume="0.5"></audio>
+      <audio id="s5" class="clip" src="assets/impact.wav" data-start="18.5" data-duration="2.2" data-volume="0.7"></audio>
+    </div>
+    <script>
+      var C = HFW.cue;
+      Stick.army("#g-sp", { n: 6, cols: 6, dx: 60, dy: 18, color: "#2e6fd1", hat: "helmet", hatColor: "#c0392b", item: "shield", itemColor: "#d4ac0d", seed: 3, scale: 1.3 })
+        .keys([{ t: 0, pose: "fight", x: 80, y: 1180, face: "angry" }, { t: C("hook", "Sort"), pose: "shrug", face: "shock" }]);
+      Stick.army("#g-pe", { n: 24, cols: 8, dx: 52, dy: 22, color: "#c0392b", hat: "turban", seed: 5, scale: 1.0, item: "spear" })
+        .keys([{ t: 0, pose: "march", x: 560, y: 1180, face: "angry", flip: true }]);
+      Stick.army("#g-greeks", { n: 30, cols: 10, dx: 92, dy: 24, color: "#2e6fd1", hat: "helmet", hatColor: "#555", seed: 8, scale: 1.0, item: "spear" })
+        .keys([{ t: 0, pose: "stand", x: 80, y: 1180, face: "happy" }, { t: C("truth", "Spartans"), pose: "cheer" }]);
+      HFW.onFrame(Stick.drawAll);
+      HFW.count("#n7000", C("truth", "seven"), 1.0, 7000);
+      HFW.arrow("#perArrow", C("pass", "numbers"), 1.0, "#perHead");
+      HFW.arrow("#backPath", C("end", "path"), 1.4, "#backHead");
+      var PASS = { x: 220, y: 2240 + 700, w: 640, h: 1138 };
+      HFW.camera([
+        { t: 0, at: "hook", push: 0.05 },
+        { t: C("truth", 0) - 0.4, at: "hook" },
+        { t: C("truth", 0) + 0.6, at: "truth", via: "out", push: 0.04 },
+        { t: C("pass", 0) - 0.3, at: "truth" },
+        { t: C("pass", 0) + 0.9, at: "pass", via: "out", push: 0.02 },
+        { t: C("pass", "numbers") - 0.2, at: "pass" },
+        { t: C("pass", "numbers") + 0.8, at: PASS, via: "direct", push: 0.03 },
+        { t: C("end", "path") - 0.3, at: PASS },
+        { t: C("end", "path") + 0.6, at: "pass", via: "direct", push: 0.03 },
+        { t: 20.9, at: "pass" },
+      ]);
+      HFW.captions("#cap");
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+      function pop(s, t) { tl.fromTo(s, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.4)" }, t); }
+      tl.fromTo("#n300", { scale: 1.6 }, { scale: 1, duration: 0.45, ease: "expo.out" }, C("hook", 0));
+      pop("#nBig", C("hook", "giant")); pop("#sortOf", C("hook", "Sort"));
+      pop("#only300", C("truth", "three"));
+      tl.fromTo("#wall", { opacity: 0 }, { opacity: 1, duration: 0.3 }, C("pass", "narrow"));
+      pop("#days3", C("pass", "three"));
+      tl.to("#wall", { opacity: 0.2, duration: 0.5 }, C("end", "end"));
+      window.__timelines["main"] = tl;
+      HFW.start();
+    </script>
+  </body>
+</html>

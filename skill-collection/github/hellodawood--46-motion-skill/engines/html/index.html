@@ -1,0 +1,44 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>film</title>
+<!-- Template stage. Make a film folder, copy this file in, then edit: stage size, FPS, LAST_FRAME, fonts, BRAND, shot list.
+     core.js is served from the engine folder if the film folder has no copy (render.mjs serves both).
+     Fonts: a Google Fonts link needs the network during the render. For offline renders, put your licensed font files
+     in assets/fonts/ and use @font-face. Never ship font files in a public repo unless their licence allows it. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#fff}
+body{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#131315}
+#stage{position:absolute;inset:0;overflow:hidden;background:#fff}
+.a{position:absolute}
+.tn{font-variant-numeric:tabular-nums}
+</style>
+<script>
+window.FPS = 30;          // the reference's fps for a remake (e.g. 30000/1001), 30 or 60 for an original
+window.LAST_FRAME = 119;  // last frame index (frames 0..LAST_FRAME)
+window.STAGE_W = 1920; window.STAGE_H = 1080;
+window.BRAND = { page: '#FAFAF8', ink: '#131315', dim: '#6E6E73', line: 'rgba(0,0,0,0.08)', accent: '#D3602C',
+                 font: "'Inter',system-ui,sans-serif", mono: "ui-monospace,'SF Mono',Menlo,monospace" };
+window.EXTRA_IMGS = [];   // every image any shot uses, so it is decoded before the first frame
+window.FONTS = ['400 40px Inter', '500 40px Inter', '600 40px Inter', '700 40px Inter'];
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<!-- <script src="data/tracks.js"></script>  remakes: measured reference tracks as window.TR -->
+<!-- <script src="data/audio.js"></script>   per-frame loudness as window.RMS / window.BANDS (audio_data.py) -->
+<!-- <script src="data/words.js"></script>   word times as window.WORDS (tools/transcribe.py) -->
+<script src="core.js"></script>
+<script>window.MISSING = F => `<div class="a" style="inset:0;display:flex;align-items:center;justify-content:center;font:600 60px Inter;color:#ccc">f${F} not built</div>`;</script>
+<script src="shots/demo.js"></script>
+<script>
+(async () => {
+  // Fonts and images load BEFORE anything is measured, or text widths come from a fallback font and words collide.
+  for (const f of window.FONTS) await document.fonts.load(f);
+  await document.fonts.ready;
+  await Promise.all(EXTRA_IMGS.map(s => new Promise(r => { const i = new Image(); i.onload = () => i.decode().then(r, r); i.onerror = r; i.src = s; })));
+  window.ready = true;
+})();
+</script>
+</body></html>

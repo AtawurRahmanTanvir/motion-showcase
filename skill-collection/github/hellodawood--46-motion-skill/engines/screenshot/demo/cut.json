@@ -1,0 +1,26 @@
+{
+  "url": "demo/dashboard.html",
+  "viewport": [1440, 900],
+  "scale": 2,
+  "pieces": [
+    { "name": "top", "select": ".top" },
+    { "name": "side", "select": "#side" },
+    { "name": "label", "select": "#label" },
+    { "name": "total", "select": "#total", "number": true },
+    { "name": "delta", "select": "#delta" },
+    { "name": "chart", "select": "#chart", "chart": "#line" },
+    { "name": "tabs", "select": "#tabs" },
+    { "name": "accounts", "select": "#accounts" },
+    { "name": "accTitle", "select": "#accTitle", "parent": "accounts" },
+    { "name": "acc1", "select": "#acc1", "parent": "accounts" },
+    { "name": "acc2", "select": "#acc2", "parent": "accounts" },
+    { "name": "acc3", "select": "#acc3", "parent": "accounts" },
+    { "name": "acc4", "select": "#acc4", "parent": "accounts" },
+    { "name": "activity", "select": "#activity" },
+    { "name": "actTitle", "select": "#actTitle", "parent": "activity" },
+    { "name": "actNew", "select": "#actNew", "parent": "activity" },
+    { "name": "act2", "select": "#act2", "parent": "activity" },
+    { "name": "act3", "select": "#act3", "parent": "activity" },
+    { "name": "act4", "select": "#act4", "parent": "activity" }
+  ]
+}

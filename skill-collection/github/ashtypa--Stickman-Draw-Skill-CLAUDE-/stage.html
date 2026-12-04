@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}#gl{position:absolute;left:0;top:0;visibility:hidden}</style>
+<script type="importmap">{"imports":{"three":"/engine/node_modules/three/build/three.module.js","three/addons/":"/engine/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<canvas id="gl"></canvas><canvas id="out"></canvas>
+<script type="module">
+  import { createStage } from '/engine/lib/stage.js';
+  const params = new URLSearchParams(location.search);
+  const mod = await import(params.get('scene'));
+  window.__meta = { width: 1080, height: 1920, fps: 30, duration: 10, ...(mod.meta || {}) };
+  window.__init = async (m) => {
+    window.__meta = m;
+    const canvas = document.getElementById('gl'); canvas.width = m.width; canvas.height = m.height;
+    const out = document.getElementById('out'); out.width = m.width; out.height = m.height;
+    const st = createStage(m, { canvas, out });
+    await mod.setup(st.ctx);
+    for (const f of ['900 40px Anton', '900 40px Montserrat', '900 40px Impact']) { try { await document.fonts.load(f); } catch {} }
+    window.__grab = (type = 'image/jpeg', q = 0.92) => out.toDataURL(type, q).split(',')[1];
+    window.__frame = (t) => { st.frame(t, mod); return true; };
+    window.__audio = () => st.audio;
+    return true;
+  };
+  window.__ready = true;
+</script></body></html>

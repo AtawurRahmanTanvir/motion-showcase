@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# build_clip.sh — assembles this clip into output/clip.mp4
+#
+# This stub builds the single placeholder cue. Evolve it as your script.md
+# grows: one block per cue (sub-clips → crossfade → captions → narration),
+# then a final crossfade chain across cues. Optional music_bed is wired up
+# at the bottom and activates only if script.md declares ## Build → music:.
+#
+# Worked multi-cue example + music-line parsing rules:
+#   .claude/skills/video-production-kit/references/build-conventions.md
+
+KIT="__KIT_PATH__"
+A="assets"
+T="tmp/cues"
+S="stage/cues"
+N="$A/narration"
+OUT="output"
+
+mkdir -p "$T" "$S" "$OUT"
+
+# Regenerate the source-credit ledger from sources.md (its ```tsv block — the
+# single human-authored home for credit text). assets/credits.tsv is DERIVED:
+# rebuilt every run so it can't go stale, git-ignored so it's never hand-edited.
+# For a chapter-level SOURCES.md, point this at ../assets/SOURCES.md instead.
+"$KIT/scripts/credits_sync.sh" sources.md "$A/credits.tsv"
+
+# ---------------------------------------------------------------------------
+# Cue 1 — placeholder (one sub-clip with narration)
+# ---------------------------------------------------------------------------
+"$KIT/scripts/ken_burns.sh" \
+  "$A/images/placeholder.jpg" "$T/cue01_visual.mp4" 5 zoom-in 1920x1080 30 crop
+
+"$KIT/scripts/caption_overlay.sh" \
+  "$T/cue01_visual.mp4" "Example clip" "$T/cue01_captioned.mp4" lower-third
+
+# Source credit — every internet-sourced still gets one. The text is looked up
+# by the image's basename in assets/credits.tsv; if an on-screen still has no
+# entry there, THIS BUILD FAILS. Keep credit text in credits.tsv, not script.md.
+# (Public-domain, self-made, or generated frames still need a line — say so.)
+"$KIT/scripts/source_credit.sh" \
+  "$T/cue01_captioned.mp4" "$A/images/placeholder.jpg" "$T/cue01_credited.mp4"
+
+"$KIT/scripts/audio_attach.sh" \
+  "$T/cue01_credited.mp4" "$N/placeholder_narration.mp3" "$S/cue01.mp4"
+
+# ---------------------------------------------------------------------------
+# Chain cues into the clip output
+# (with only one cue, this is a copy; with multiple cues, use crossfade.sh)
+# ---------------------------------------------------------------------------
+cp "$S/cue01.mp4" "$OUT/clip.mp4"
+
+# ---------------------------------------------------------------------------
+# Optional: layer clip music if script.md declares ## Build → music
+# ---------------------------------------------------------------------------
+CLIP_MUSIC=$(grep -E '^- music:' script.md 2>/dev/null | head -1 | sed -E 's/^- music:[[:space:]]*`?([^`]+)`?$/\1/' || true)
+if [ -n "${CLIP_MUSIC:-}" ] && [ -f "$CLIP_MUSIC" ]; then
+  "$KIT/scripts/music_bed.sh" "$OUT/clip.mp4" "$CLIP_MUSIC" "$OUT/clip_music.mp4"
+  mv "$OUT/clip_music.mp4" "$OUT/clip.mp4"
+  echo "Layered clip music: $CLIP_MUSIC" >&2
+fi
+
+echo "Built: $OUT/clip.mp4"

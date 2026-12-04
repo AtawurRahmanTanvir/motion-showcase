@@ -1,0 +1,4 @@
+Full git clone of Lanqiao-Luca/ai-video-marker did not complete after multiple attempts (very large repo / slow connection).
+Skill files harvested via GitHub API on the mega-collection run.
+Files harvested: 12 of 12 candidate skill paths (branch: main).
+Source: https://github.com/Lanqiao-Luca/ai-video-marker

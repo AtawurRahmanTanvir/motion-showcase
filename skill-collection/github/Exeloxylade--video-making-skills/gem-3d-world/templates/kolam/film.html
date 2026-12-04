@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<!-- GEM 3D world Short, lele style (measured by REVA on Davin Azhar's lele Short, reva\davin-lele): fish-farm world,
+     soft light + shadows (no outline), one slow camera that never cuts, title bubble + pill, glass cards that grow row by row,
+     cutaway pond, night, stickers, tags on leader lines, captions with boxed numbers. Own script and numbers (nila).
+     Overlays and camera keys live in story.json (word cues); build_film.py turns them into assets/story.js + sounds. -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="assets/timing.js"></script>
+<script src="assets/story.js"></script>
+<script src="lib/world3d.js"></script>
+<script src="lib/farm3d.js"></script>
+<script src="lib/cards.js"></script>
+<style>
+  @font-face { font-family: "Inter"; src: url("lib/fonts/Inter-600.woff2") format("woff2"); font-weight: 400 650; }
+  @font-face { font-family: "Inter"; src: url("lib/fonts/Inter-800.woff2") format("woff2"); font-weight: 651 850; }
+  @font-face { font-family: "Inter"; src: url("lib/fonts/Inter-900.woff2") format("woff2"); font-weight: 851 1000; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #a8c8af; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Inter", "Segoe UI", sans-serif; }
+  #stage { position: absolute; inset: 0; z-index: 0; }
+  #stage canvas { width: 1080px; height: 1920px; display: block; }
+  #uiHost { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+  #ui, #cards { position: absolute; inset: 0; }
+  #lines { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+  .tag { position: absolute; left: 0; top: 0; padding: 10px 16px 9px; border-radius: 12px; background: #fff; border: 3.5px solid #15181c; color: #f2622a;
+    white-space: nowrap; opacity: 0; font-size: 25px; font-weight: 850; letter-spacing: 0.01em; text-transform: uppercase; line-height: 1.1;
+    transform-origin: 50% 100%; box-shadow: 0 6px 0 rgba(20, 24, 28, 0.18); }
+  .tag.green { color: #22945a; } .tag.red { color: #e0402a; } .tag.blue { color: #1d4f91; }
+  #cap { position: absolute; left: 250px; right: 250px; top: 1232px; text-align: center; }
+  .cl { display: none; font-size: 66px; font-weight: 800; line-height: 84px; letter-spacing: -0.01em; color: #fff;
+    -webkit-text-stroke: 8px #15181c; paint-order: stroke fill; text-shadow: 0 5px 0 rgba(0, 0, 0, 0.18); }
+  .cl .w { display: inline-block; margin: 0 9px; }
+  .cl .w.nb, .cl .w.kb { -webkit-text-stroke: 0; text-shadow: none; border-radius: 12px; padding: 0 12px; }
+  .cl .w.nb { background: #fc6428; }
+  .cl .w.kb { background: rgba(252, 100, 40, 0.8); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1920">
+  <div id="stage" class="clip" data-start="0" data-duration="__DUR__" data-track-kind="graphics" data-layout-allow-overflow></div>
+  <div id="uiHost" class="clip" data-start="0" data-duration="__DUR__" data-layout-allow-overflow>
+    <div id="ui">
+      <svg id="lines" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+      <div id="tags"></div>
+      <div id="cards"></div>
+      <div id="cap"></div>
+    </div>
+  </div>
+  <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="__DUR__" data-volume="1.0"></audio>
+  <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="__DUR__" data-volume="0.11" data-fade-out="2.0"></audio>
+  <!--SFX-->
+</div>
+<script>
+(function () {
+"use strict";
+const W = 1080, H = 1920, R = W3.ramp, clamp = W3.clamp, V = W3.V, mat = W3.mat, bmat = W3.bmat, P3 = F3.PAL;
+const TM = window.__TIMING, ST = window.__STORY, DUR = ST.dur, cue = W3.cues(TM), C = (c, o) => cue(c, o);
+const lerp = (a, b, k) => a + (b - a) * k, frac = (x) => x - Math.floor(x);
+
+/* ================= renderer: soft light + sun shadows, no ink outline (lele look) ================= */
+const X = W3.boot({ host: document.getElementById("stage"), W, H, ssaa: 2, outline: false, shadows: true, sky: P3.sky,
+  sunDir: [-60, 120, 75], hemi: [0xffffff, 0xb3ad94, 0.8], sunK: 0.5 });
+const scene = X.scene, camera = X.camera;
+
+/* ================= ground, pad, road ================= */
+const flatRect = (x0, x1, z0, z1, col, y, name) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, z1 - z0), mat(col));
+  m.rotation.x = -Math.PI / 2; m.position.set((x0 + x1) / 2, y, (z0 + z1) / 2); m.name = name || "ground"; scene.add(m); return m; };
+flatRect(-800, 800, -900, 700, P3.grass, 0, "ground");
+flatRect(-31, 31, -24, 7.5, P3.dirt, 0.02, "pad");
+flatRect(-4, 4, 7.5, 12.4, 0xcdc3a8, 0.025, "apron");
+flatRect(54, 72, 9.0, 12.4, 0xcdc3a8, 0.025, "apron");
+flatRect(39.5, 53, 20.2, 31, 0xcdbf9f, 0.025, "plaza");                     // sand under the market stall only (a big pale plaza read as empty frames)
+for (const [x0, x1, z0, z1, c] of [[8, 24, 21, 27, 0x86b05f], [55, 76, 20.5, 25, 0x86b05f], [-30, -6, 21, 30, 0x8bb463], [78, 104, 21, 26, 0x8bb463]]) flatRect(x0, x1, z0, z1, c, 0.012, "ground");
+F3.road(scene, { z: 16 });
+
+/* ================= the farm: 28 tarp ponds, rails, fence, gate ================= */
+const HERO = V(0, 0, -2), heroWater = F3.waterMat(), bgWater = F3.waterMat();
+const hero = F3.pond({ cut: true, water: heroWater, name: "pond" }); hero.group.position.copy(HERO); scene.add(hero.group);
+const WY = hero.wy, ponds = [];
+for (const x of [-18, -12, -6, 0, 6, 12, 18]) for (const z of [-2, -8, -14, -20]) {
+  if (x === 0 && z === -2) continue;
+  const p = F3.pond({ water: bgWater }); p.group.position.set(x, 0, z); scene.add(p.group); ponds.push(p);
+}
+for (const z of [-5, -11, -17]) F3.rail(scene, -21, 21, z);
+F3.fence(scene, [[-31, 7.5], [-31, -24], [31, -24], [31, 7.5], [-31, 7.5]], { open: [[152.5, 159.5]] });
+const gate = F3.sign(["KOLAM NILA", "TERPAL BULAT"], { w: 3.4, h: 1.5, bg: "#2f8f4e", fg: "#ffffff", border: "#ffffff", y: 1.9, name: "sign" }); gate.position.set(-6.6, 0, 8.4); scene.add(gate);
+const sk = F3.sacks(); sk.position.set(-3.6, 0.02, 0.4); sk.rotation.y = 0.5; scene.add(sk);
+const pondLamp = F3.lamp(); pondLamp.position.set(-3.4, 0.02, 1.6); pondLamp.rotation.y = Math.PI * 0.8; scene.add(pondLamp);
+const lampLight = new THREE.PointLight(0xffc874, 0, 18, 1.6); lampLight.position.set(-2.6, 4.9, 0.6); scene.add(lampLight);
+
+/* ================= around: houses, palms, trees, mountains, town ================= */
+const HC = [0xe1c1b4, 0xf2e2b8, 0xcfe0e8, 0xf4efe6, 0xe8c9a8, 0xd9e8c8];
+[-26, -13, 0, 13, 26].forEach((x, i) => { const h = F3.house({ wall: HC[i % HC.length], porch: i % 2 === 0 }); h.position.set(x, 0, -32); scene.add(h); });
+[[-40, -8, -Math.PI / 2], [-40, 4, -Math.PI / 2], [42, -12, Math.PI / 2], [-14, 46, Math.PI], [2, 48, Math.PI], [86, 34, Math.PI], [100, 30, Math.PI]].forEach(([x, z, ry], i) => {
+  const h = F3.house({ wall: HC[(i + 2) % HC.length], porch: false }); h.position.set(x, 0, z); h.rotation.y = ry; scene.add(h); });
+const rp = W3.rng(5), PALMS = [[-33, -27], [-20, -29], [-7, -28.5], [7, -29], [20, -28], [33, -27], [-35, -12], [-35, 2], [35, -6], [35, 4],
+  [-12, 10.5], [-24, 10.8], [-10, 24], [-24, 25], [36, 39], [60, 39], [74, 38], [48, 4], [78, 3], [40, -30], [-46, -30], [-50, 12]];   // none over the camera's road moves
+PALMS.forEach(([x, z], i) => { const p = F3.palm({ h: 5.6 + rp() * 2.4, lean: 0.12 + rp() * 0.2, dir: rp() * 6.28, seed: 10 + i }); p.position.set(x, 0, z); scene.add(p); });
+// no trees on the farm, along the road, or in the town (the camera flies low there)
+const trees = [], rt = W3.rng(8), clear = (x, z) => (x > -40 && x < 112 && z > -27 && z < 37) || (z > 11.5 && z < 20.5);
+for (let i = 0; i < 520; i++) { const x = -160 + rt() * 320, z = -150 + rt() * 230; if (clear(x, z) || (z > -38 && z < -26 && x > -32 && x < 32)) continue;
+  trees.push({ x, z, s: 1.1 + rt() * 1.1, col: new THREE.Color([0x659d59, 0x5a9150, 0x76ad62, 0x4f8a4a, 0x6aa65a][Math.floor(rt() * 5)]), r: rt() * 6.28 }); }
+const CAN = new THREE.IcosahedronGeometry(1, 0); CAN.scale(1.35, 1.15, 1.35);
+W3.scatter(scene, CAN, trees, { name: "trees", mat: new THREE.MeshLambertMaterial({ color: 0xffffff }), color: (it) => it.col,
+  place: (it, P, Q, S) => { P.set(it.x, 2.1 * it.s + 1.0, it.z); Q.setFromAxisAngle(V(0, 1, 0), it.r); S.setScalar(it.s); } });
+const TRK = new THREE.CylinderGeometry(0.16, 0.24, 1, 6); TRK.translate(0, 0.5, 0);
+W3.scatter(scene, TRK, trees, { name: "trees", mat: mat(0x8a6a4a), place: (it, P, Q, S) => { P.set(it.x, 0, it.z); S.set(it.s, 2.2 * it.s, it.s); } });
+const bushes = [], rb = W3.rng(13);
+for (let i = 0; i < 160; i++) { const a = rb() * 6.28, x = rb() < 0.5 ? (rb() < 0.5 ? -33 : 33) + (rb() - 0.5) * 2 : -30 + rb() * 60, z = x > -33 && x < 33 && Math.abs(x) < 31 ? (rb() < 0.5 ? 9.2 : -25.8) : -24 + rb() * 31;
+  if (Math.abs(x) < 14 && z > 6) continue; bushes.push({ x, z, s: 0.5 + rb() * 0.6, r: a, col: new THREE.Color([0x5a9150, 0x6aa65a, 0x4f8a4a][Math.floor(rb() * 3)]) }); }
+for (let i = 0; i < 70; i++) {                                                // bushes along the north verge and between the shops
+  const x = -40 + rb() * 150, z = 21.2 + rb() * 3.2;
+  if ((x > 21 && x < 35) || (x > 38 && x < 54) || (x > 59 && x < 92)) continue;   // keep the pond, the market and the shops clear
+  bushes.push({ x, z, s: 0.45 + rb() * 0.55, r: rb() * 6.28, col: new THREE.Color([0x5a9150, 0x6aa65a, 0x4f8a4a][Math.floor(rb() * 3)]) });
+}
+W3.scatter(scene, new THREE.IcosahedronGeometry(1, 0), bushes, { name: "bushes", mat: new THREE.MeshLambertMaterial({ color: 0xffffff }), color: (b) => b.col,
+  place: (b, P, Q, S) => { P.set(b.x, 0.45 * b.s, b.z); Q.setFromAxisAngle(V(0, 1, 0), b.r); S.set(b.s * 1.3, b.s * 0.9, b.s * 1.3); } });
+F3.mountains(scene, [[-300, -330, 95, 70], [-170, -370, 120, 100, 0xa7bdae], [-40, -350, 105, 82], [80, -380, 130, 110, 0xa7bdae], [210, -340, 110, 88], [330, -360, 120, 95, 0xa7bdae], [-420, -300, 110, 80]]);
+for (let x = -60; x <= 108; x += 24) { if (x > 50 && x < 72) continue; const l = F3.lamp(); l.position.set(x, 0, 12.9); scene.add(l); }   // none in the dish shot's path
+
+// north of the road: kolam pancing, the fish market stall, shop houses
+const fp = F3.fishing(); fp.group.position.set(28, 0, 29.5); scene.add(fp.group);
+const st = F3.stall(); st.group.position.set(46, 0, 27); st.group.rotation.y = Math.PI; scene.add(st.group);
+const mSign = F3.sign(["PASAR IKAN"], { w: 3.2, h: 1.0, bg: "#2f6fd6", fg: "#ffffff", border: "#ffffff", y: 2.4, name: "sign" }); mSign.position.set(51.5, 0, 22.6); scene.add(mSign);
+[["SEMBAKO", 0xf2d16b, "#c8323e"], ["TOKO BENIH", 0xcfe0e8, "#2f8f4e"], ["APOTEK", 0xf4efe6, "#2f6fd6"], ["TOKO IKAN", 0xe8c9a8, "#c8323e"], ["BENGKEL", 0xd9e8c8, "#3a3f46"]].forEach(([s, c, b], i) => {
+  const r = F3.ruko({ lines: [s], color: c, signBg: b }); r.position.set(62 + i * 5.6, 0, 29); r.rotation.y = Math.PI; scene.add(r); });
+const seller = W3.person({ shirt: 0x2f9e5e }); seller.position.set(46, 0, 28.6); seller.rotation.y = Math.PI / 2; scene.add(seller);
+const buyers = [0xc8323e, 0x7b4fb3, 0xd98a1a].map((c, i) => { const p = W3.person({ shirt: c, pants: i % 2 ? 0x34404c : 0x5b4a3a }); p.position.set(43.2 + i * 2.2, 0, 24.7); p.rotation.y = -Math.PI / 2; scene.add(p); return p; });
+const walkers = [0x2f6fd6, 0xe86fa0].map((c) => { const p = W3.person({ shirt: c }); scene.add(p); return p; });
+
+// south-east: the nila bakar restaurant with a crowd, and the hero table for the dish close-up
+const RS = F3.restaurant({ lines: ["RM NILA BAKAR"] }); RS.group.position.set(61, 0, 1); scene.add(RS.group); RS.group.updateMatrixWorld(true);
+const HT = F3.table({ diners: 0 }); const heroAt = RS.group.localToWorld(RS.hero.clone()); HT.group.position.copy(heroAt); scene.add(HT.group);
+const DISH = F3.dish(); DISH.position.set(heroAt.x, heroAt.y + HT.top + 0.04, heroAt.z); scene.add(DISH);
+const heroDiners = [[-0.45, 0x2f6fd6], [0.45, 0xd98a1a]].map(([x, c]) => { const p = F3.seated({ shirt: c }); p.position.set(heroAt.x + x, heroAt.y - 0.42, heroAt.z - 1.05); p.rotation.y = -Math.PI / 2; scene.add(p); return p; });
+for (const x of [-0.45, 0.45]) W3.part(scene, W3.baseBox(0.42, 0.48, 0.42), bmat(0x7a5236), heroAt.x + x, heroAt.y, heroAt.z - 1.05);
+const diners = RS.diners.concat(heroDiners);
+
+/* ================= vehicles ================= */
+const pickup = F3.pickup(); scene.add(pickup);
+const PARK = V(2.6, 0, 10.2);
+const curve = (pts) => { const c = new THREE.CatmullRomCurve3(pts.map(([x, z]) => V(x, 0, z)), false, "centripetal"); c.arcLengthDivisions = 400; return c; };
+const toMarket = curve([[2.6, 10.2], [6, 13.2], [12, 14.3], [33, 14.3], [38.4, 16.0], [40.4, 19.4], [40.6, 22.6]]);
+const toResto = curve([[2.6, 10.2], [6, 13.2], [12, 14.3], [52, 14.3], [56.5, 13.4], [58.4, 11.2]]);
+const backHome = curve([[58.4, 11.2], [57.2, 14.6], [52, 17.7], [12, 17.7], [5.5, 15.6], [2.2, 12.6], [1.6, 9.6]]);   // west lane, back to the gate
+const ease = (s) => { s = clamp(s, 0, 1); return s * s * (3 - 2 * s); };
+const TRIPS = [
+  { path: toMarket, t0: C("a1:6.500") + 0.15, t1: C("a2:9.500") - 0.1, until: C("a3") + 0.3 },
+  { path: toMarket, t0: C("f1"), t1: C("f1:sekilo") - 0.1, until: C("g1") },
+  { path: toResto, t0: C("k1") - 0.2, t1: C("k3:sekilo") - 0.2, until: C("l1") + 0.4 },
+  { path: backHome, t0: C("l1") + 0.4, t1: C("l3:$"), until: DUR + 1 },              // drives home in the wide farm shot, stays there
+];
+function placePickup(t) {
+  for (const tr of TRIPS) if (t >= tr.t0 && t < tr.until) { F3.follow(pickup, tr.path, ease((t - tr.t0) / (tr.t1 - tr.t0))); return; }
+  pickup.position.copy(PARK); pickup.rotation.y = Math.PI / 2;
+}
+const CARS = [];
+[[0xc8323e, 1, 11, -120], [0xf3f3ef, 1, 12, -60], [0x2f6fd6, 1, 10, 170], [0x3a3f46, -1, 12, 150], [0xe8b62a, -1, 11, -40], [0xf3f3ef, -1, 13, -200], [0x8a9097, 1, 12, -230]].forEach(([c, dir, v, x0]) => {
+  const g = F3.car({ body: c }); scene.add(g); CARS.push({ g, dir, v, x0 }); });
+function placeCars(t) {
+  for (const c of CARS) { let x = c.x0 + c.dir * c.v * t; x = -260 + ((x + 260) % 520 + 520) % 520;
+    c.g.position.set(x, 0, c.dir > 0 ? 14.3 : 17.7); c.g.rotation.y = c.dir > 0 ? Math.PI / 2 : -Math.PI / 2; }
+}
+
+/* ================= people at the pond ================= */
+// far side of the hero pond (back-left): the camera looks across the water at him, he never blocks the pond
+const farmer = F3.farmer(); farmer.position.set(-1.95, 0, -3.75); farmer.rotation.y = Math.atan2(-1.75, 1.95); scene.add(farmer);
+const netFish = F3.fish({ size: 0.4 }); farmer.userData.net.add(netFish); netFish.position.set(2.95, -0.32, 0); netFish.rotation.z = Math.PI / 2;
+
+/* ================= fish ================= */
+const FM = { adult: F3.fishMat(0x6d7b77), fin: F3.fishMat(0x515d5a), female: F3.fishMat(0x9ea79f), fry: F3.fishMat(0x93a29a), dead: F3.fishMat(0xe6e6de),
+  bg: F3.fishMat(0x5f6d69), bgFin: F3.fishMat(0x48534f) };
+const rr = W3.rng(77), adults = [], females = [], fry = [], bgFish = [];
+for (let i = 0; i < 9; i++) { const f = F3.fish({ size: 0.5, body: FM.adult, fins: FM.fin }); scene.add(f);
+  adults.push({ f, ph: rr() * 6.28, r: 0.55 + rr() * 1.15, w: (0.32 + rr() * 0.3) * (i % 2 ? -1 : 1), d: rr() }); }
+const jumper = F3.fish({ size: 0.55, body: FM.adult, fins: FM.fin }); scene.add(jumper);
+for (let i = 0; i < 4; i++) { const f = F3.fish({ size: 0.34, body: FM.female, fins: FM.fin }); scene.add(f); females.push({ f, ph: rr() * 6.28, d: rr() }); }
+for (let i = 0; i < 26; i++) { const f = F3.fish({ size: 0.12, body: FM.fry, fins: FM.fry }); scene.add(f); fry.push({ f, ph: rr() * 6.28, d: rr(), r: rr() }); }
+ponds.forEach((p) => { for (let i = 0; i < 3; i++) { const f = F3.fish({ size: 0.45, body: FM.bg, fins: FM.bgFin }); scene.add(f);
+  bgFish.push({ f, x: p.group.position.x, z: p.group.position.z, ph: rr() * 6.28, r: 0.6 + rr(), w: 0.35 + rr() * 0.3 }); } });
+const bubbles = F3.puffs(scene, 60, { name: "bubbles" }), splash = F3.puffs(scene, 60, { name: "splash", color: 0xf4fbff }),
+  pellets = F3.puffs(scene, 30, { name: "pellets", color: 0x7a5232 }), smoke = F3.puffs(scene, 18, { name: "smoke", color: 0xbfc4c6, opacity: 0.55 });
+const RING = new THREE.RingGeometry(0.8, 1, 24); RING.rotateX(-Math.PI / 2);
+const ripples = new THREE.InstancedMesh(RING, new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.55, depthWrite: false }), 24);
+ripples.frustumCulled = false; ripples.count = 0; ripples.renderOrder = 4; ripples.name = "ripples"; scene.add(ripples);
+
+/* ================= ground mark: the orange area round the hero pond ================= */
+const SEL = 3.25, selFill = new THREE.Mesh(new THREE.CircleGeometry(SEL, 20), new THREE.MeshBasicMaterial({ color: 0xff7a3a, transparent: true, opacity: 0, depthWrite: false }));
+selFill.rotation.x = -Math.PI / 2; selFill.position.set(HERO.x, 0.05, HERO.z); selFill.renderOrder = 2; scene.add(selFill);
+const selGeo = new THREE.RingGeometry(SEL - 0.09, SEL + 0.09, 20, 1);
+const selLine = new THREE.Mesh(selGeo, new THREE.MeshBasicMaterial({ color: 0xff6a2a, transparent: true, opacity: 0.95, depthWrite: false }));
+selLine.rotation.x = -Math.PI / 2; selLine.position.set(HERO.x, 0.06, HERO.z); selLine.renderOrder = 3; scene.add(selLine);
+const SEL_N = selGeo.index.count;
+
+/* ================= shadows: everything casts and receives, except see-through things and the far ground ================= */
+scene.traverse((o) => { if (!o.isMesh) return; const tr = o.material && o.material.transparent; o.castShadow = !tr && o.name !== "ground" && o.name !== "mountains"; o.receiveShadow = true; });
+
+/* ================= anchors for the tags ================= */
+const at = (x, y, z) => V(x, y, z);
+const ANCHOR = {
+  jump: () => jumper.visible ? jumper.position.clone() : at(0.6, WY, -2.4), pickup: () => V(pickup.position.x, 2.7, pickup.position.z), dish: V(DISH.position.x, DISH.position.y + 0.25, DISH.position.z),
+  hero: at(2.2, 1.15, -2.0), sacks: at(-3.6, 1.1, 0.4), farmer: () => V(farmer.position.x, 2.3, farmer.position.z), aerator: at(2.8, 0.55, -2.7), wall: at(1.5, 0.7, -0.4),
+  market: at(46, 3.3, 27), restaurant: at(61, 5.4, 8.6), female: () => females[0].f.position.clone(), fry: () => fry[0].f.position.clone(), male: () => adults[0].f.position.clone(),
+  water: at(0.6, WY, -2.6), gasp: () => adults[1].f.position.clone(), pancing: at(28, 0.5, 29.5), farm: at(0, 1.2, -11),
+};
+
+/* ================= camera, overlays ================= */
+// while the pickup drives, the camera turns to keep it in the frame (the keys alone looked at empty road)
+const FOLLOW = TRIPS.slice(0, 3).map((tr) => [tr.t0 + 0.2, tr.t1 - 0.25]), PK = V(0, 0, 0);
+const camAt = W3.camPath(camera, ST.cam, { aim(t, L) {
+  let w = 0; for (const [a, b] of FOLLOW) w = Math.max(w, R(t, a, a + 0.6) * (1 - R(t, b - 0.6, b)));
+  if (w > 0) { placePickup(t); PK.set(pickup.position.x, 1.2, pickup.position.z); L.lerp(PK, w * 0.85); }
+} });
+scene.updateMatrixWorld(true);
+const ui = GC.create(document.getElementById("cards")); ui.load(ST);
+const TG = W3.Tags(camera, document.getElementById("lines"), document.getElementById("tags"), W, H);
+ST.tags.forEach((g) => TG.add({ cls: g.cls || "", t: g.t, s: g.s, at: ANCHOR[g.at] || V(g.at[0], g.at[1], g.at[2]), on: g.on, off: g.off, lift: g.lift, dx: g.dx, pin: "#f26a2e", minY: 470 }));
+const CAP = W3.Captions(document.getElementById("cap"), TM.segments, { boxNumbers: true, maxWords: 4, karaoke: false, keys: ST.keys });
+
+/* ================= world states, all from film time ================= */
+const T_ = {
+  jump: C("a1:nila") + 0.1, deadA: C("d4:mati"), deadB: C("d4:massal") + 0.5, deadEnd: C("e1"), aerOff: C("d4:Sekali"), scoopA: C("d1"), scoopB: C("d3:$"),
+  cutA: C("h1") - 0.35, cutB: C("h1") + 0.55, cutC: C("i1"), cutD: C("i1") + 0.9, femOff: C("h4:jantan"), fryOn: C("h3:penuh"), green: C("i1:hijau"), thick: C("i3:pekat"),
+  nightA: C("j1") - 0.2, nightB: C("j1") + 1.0, dawnA: C("k1") - 0.6, dawnB: C("k1") + 0.6, gaspA: C("j4:naik"), aerOn: C("j5:Aerator"), healthy: C("l1"),
+  selA: C("c1:Kolam"), selB: C("f1"),
+};
+const COLS = { water: new THREE.Color(P3.water), dark: new THREE.Color(0x2a4743), green: new THREE.Color(0x5f9e4a), thick: new THREE.Color(0x3d6a2a), healthy: new THREE.Color(0x3f8a6e) };
+const TMP = new THREE.Color();
+function heroWaterColor(t) {
+  const c = TMP.copy(COLS.water);
+  c.lerp(COLS.dark, R(t, T_.deadA, T_.deadA + 1.2) * (1 - R(t, T_.deadEnd - 0.4, T_.deadEnd + 0.4)));
+  c.lerp(COLS.green, R(t, T_.green - 0.2, T_.green + 1.0) * (1 - R(t, C("k1") - 0.4, C("k1") + 0.6)));
+  c.lerp(COLS.thick, R(t, T_.thick - 0.1, T_.thick + 0.9) * (1 - R(t, C("k1") - 0.4, C("k1") + 0.6)));
+  c.lerp(COLS.healthy, R(t, T_.healthy, T_.healthy + 1.2));
+  return c;
+}
+const P1 = V(0, 0, 0);
+function placeFish(t) {
+  const cutK = R(t, T_.cutA, T_.cutB) * (1 - R(t, T_.cutC, T_.cutD)), inCut = cutK > 0.001;
+  const dead = t >= T_.deadA && t < T_.deadEnd ? R(t, T_.deadA, T_.deadB) : 0, te = t < T_.deadA || t >= T_.deadEnd ? t : T_.deadA + (t - T_.deadA) * 0.12;
+  const gasp = R(t, T_.gaspA - 0.2, T_.gaspA + 0.9) * (1 - R(t, T_.aerOn + 0.3, T_.aerOn + 1.4));
+  FM.adult.color.copy(W3.lerpColor(0x6d7b77, 0x5f8794, cutK)); FM.female.color.copy(W3.lerpColor(0x9ea79f, 0x8fb0b8, cutK));
+  adults.forEach((a, i) => {
+    const f = a.f;
+    F3.swim(f, dead > 0 ? te : t, { cx: HERO.x, cz: HERO.z, rx: a.r, rz: a.r, y: WY - 0.1 - a.d * 0.12, w: a.w, ph: a.ph });
+    if (inCut) {                                        // back half, sideways, at many depths: the cutaway view
+      P1.copy(f.position); const ry = f.rotation.y;
+      F3.swim(f, t, { cx: HERO.x + (a.d - 0.5) * 0.5, cz: HERO.z - 0.85 - a.d * 0.45, rx: 1.3, rz: 0.4, y: 0.24 + 0.52 * ((i * 0.377) % 1), w: a.w * 0.75, ph: a.ph, bob: 0.05 });
+      f.position.lerpVectors(P1, f.position, ease(clamp(cutK * 1.6, 0, 1))); if (cutK < 0.5) f.rotation.y = ry;
+    }
+    if (dead > 0) { f.position.y = lerp(f.position.y, WY + 0.04, dead); f.rotation.x = Math.PI * dead; f.userData.tail.rotation.y = 0; }
+    if (gasp > 0 && !inCut) { f.position.y = lerp(f.position.y, WY - 0.02, gasp); f.rotation.z = 0.95 * gasp; }
+    f.userData.body.material = dead > 0.55 ? FM.dead : FM.adult;
+  });
+  // the jump at the very start
+  const js = (t - T_.jump) / 0.95; jumper.visible = js > 0 && js < 1;
+  if (jumper.visible) { const x = lerp(0.7, -0.5, js), z = lerp(-2.6, -1.7, js), y = WY - 0.1 + 1.45 * 4 * js * (1 - js);
+    jumper.position.set(x, y, z); jumper.rotation.set(0, Math.atan2(-(-1.7 + 2.6), -1.2), Math.atan2(1.45 * 4 * (1 - 2 * js), 1.2) * 0.85); jumper.userData.tail.rotation.y = Math.sin(t * 22) * 0.6; }
+  // females and fry: only in the cutaway, gone when "jantan semua"
+  const showF = R(t, T_.cutA + 0.6, T_.cutB + 0.4) * (1 - R(t, T_.femOff, T_.femOff + 0.6));
+  females.forEach((q, i) => { q.f.visible = showF > 0.01 && inCut; if (!q.f.visible) return;
+    F3.swim(q.f, t, { cx: HERO.x - 0.2 + i * 0.15, cz: HERO.z - 1.1 - q.d * 0.4, rx: 1.0, rz: 0.35, y: 0.3 + 0.35 * q.d, w: 0.55 * (i % 2 ? -1 : 1), ph: q.ph, beat: 12 });
+    q.f.scale.setScalar(0.34 * showF); });
+  const showFry = R(t, T_.fryOn - 0.3, T_.fryOn + 0.4) * (1 - R(t, T_.femOff + 0.2, T_.femOff + 0.8));
+  const fcx = HERO.x + 0.45 * Math.sin(t * 0.8), fcz = HERO.z - 1.05;
+  fry.forEach((q, i) => { q.f.visible = showFry > 0.01 && inCut; if (!q.f.visible) return;
+    F3.swim(q.f, t, { cx: fcx + (q.r - 0.5) * 0.5, cz: fcz + (q.d - 0.5) * 0.3, rx: 0.18 + 0.25 * q.r, rz: 0.12, y: 0.55 + 0.25 * q.d, w: 2.6 * (i % 2 ? -1 : 1), ph: q.ph, beat: 20, bob: 0.03 });
+    q.f.scale.setScalar(0.12 * showFry); });
+  // background ponds: three fish each near the top
+  for (const b of bgFish) F3.swim(b.f, t, { cx: b.x, cz: b.z, rx: b.r, rz: b.r, y: WY - 0.1, w: b.w, ph: b.ph });
+  return { cutK, dead, gasp };
+}
+function placeFx(t, S) {
+  const aerOn = !(t >= T_.aerOff && t < T_.deadEnd) && !(t >= T_.nightA + 0.6 && t < T_.aerOn), list = [];
+  const sx = HERO.x + hero.stone.x, sz = HERO.z + hero.stone.z;
+  if (aerOn) for (let i = 0; i < 48; i++) {
+    const ph = frac(t * 1.15 + i * 0.137), up = i < 30;
+    if (up && S.cutK > 0.05) list.push([sx + 0.1 * Math.sin(i * 1.7 + t * 3) * (0.4 + ph), 0.12 + ph * (WY - 0.14), sz + 0.08 * Math.cos(i * 2.3), 0.03 + 0.025 * ph]);
+    else if (!up) list.push([sx + 0.35 * Math.sin(i * 2.9) * ph, WY + 0.02, sz + 0.35 * Math.cos(i * 1.3) * ph, 0.06 * (1 - ph) + 0.02]);
+  }
+  bubbles.set(list);
+  // splashes: the jump (out and back in), the net, fish jumping in healthy ponds
+  const sp = [];
+  const burst = (x, z, t0, n, k) => { const s = (t - t0) / 0.55; if (s <= 0 || s >= 1) return;
+    for (let i = 0; i < n; i++) { const a = i / n * 6.28 + k, v = 0.6 + (i % 3) * 0.25; sp.push([x + Math.cos(a) * v * s, WY + 0.05 + 1.6 * v * s - 2.6 * s * s, z + Math.sin(a) * v * s, 0.06 * (1 - s) + 0.02]); } };
+  burst(0.7, -2.6, T_.jump, 12, 0.3); burst(-0.5, -1.7, T_.jump + 0.95, 12, 1.1);
+  if (t > T_.scoopA && t < T_.scoopB) { const k = Math.floor((t - T_.scoopA) / 2.4); for (let j = Math.max(0, k - 1); j <= k; j++) burst(0.15, -1.55, T_.scoopA + j * 2.4 + 0.55, 8, j); }
+  if (t > T_.healthy) for (let j = 0; j < 8; j++) { const t0 = T_.healthy + j * 0.73 + 0.2, p = ponds[(j * 7) % ponds.length].group.position; if (t0 < DUR) burst(p.x + 0.4, p.z - 0.3, t0, 7, j); }
+  splash.set(sp);
+  // feed pellets sinking in the cutaway (rebutan pakan)
+  const pl = [];
+  if (S.cutK > 0.5 && t > T_.fryOn - 0.2 && t < T_.femOff + 0.5) for (let i = 0; i < 24; i++) { const ph = frac(t * 0.5 + i * 0.173); pl.push([HERO.x - 0.9 + 1.8 * frac(i * 0.618), WY - 0.05 - ph * 0.55, HERO.z - 0.9 - 0.4 * frac(i * 0.37), 0.025]); }
+  pellets.set(pl);
+  // grill smoke
+  const sm = [], so = RS.group.localToWorld(RS.smoke.clone());
+  for (let i = 0; i < 18; i++) { const ph = frac(t * 0.32 + i / 18); sm.push([so.x + 0.3 * Math.sin(i * 1.3 + t * 0.6) + ph * 0.6, so.y + ph * 3.4, so.z + 0.25 * Math.cos(i * 2.1), (0.2 + ph * 0.6) * (1 - ph * ph * ph)]); }
+  smoke.set(sm);
+  // ripples where fish gasp at the surface
+  let n = 0; const M = new THREE.Matrix4();
+  if (S.gasp > 0.4) for (let i = 0; i < 9 && n < 24; i++) { const p = adults[i].f.position, ph = frac(t * 1.1 + i * 0.37), s = 0.07 + 0.22 * ph;
+    M.compose(V(p.x, WY + 0.03, p.z), new THREE.Quaternion(), V(s, 1, s)); ripples.setMatrixAt(n++, M); }
+  ripples.count = n; ripples.instanceMatrix.needsUpdate = true;
+}
+function placePeople(t) {
+  diners.forEach((p, i) => { const a = p.userData.arms; a[0].rotation.z = 0.9 + 0.3 * Math.sin(t * 3.1 + i); a[1].rotation.z = 0.9 + 0.3 * Math.sin(t * 2.7 + i * 1.7); });
+  buyers.forEach((p, i) => { p.rotation.y = -Math.PI / 2 + 0.15 * Math.sin(t * 0.6 + i); });
+  seller.userData.arms[0].rotation.z = 0.5 + 0.4 * Math.sin(t * 2.2);
+  walkers.forEach((p, i) => { const L = 34, ph = frac(t / 30 + i * 0.5), s = ph < 0.5 ? ph * 2 : 2 - ph * 2, dir = ph < 0.5 ? 1 : -1;
+    p.position.set(30 + L * s, 0, 20.4 + i * 0.9); p.rotation.y = dir > 0 ? 0 : Math.PI; W3.pose(p, t * 7 + i, 1); });
+  // the farmer scoops fish with the net in "Untungnya segini?", else he holds it up
+  const net = farmer.userData.net, sc = t > T_.scoopA && t < T_.scoopB;
+  if (sc) { const ph = frac((t - T_.scoopA) / 2.4); net.rotation.z = -0.48 + 0.62 * (0.5 - 0.5 * Math.cos(ph * 6.283)); netFish.visible = ph > 0.3 && ph < 0.95; }
+  else { net.rotation.z = 2.25; netFish.visible = false; }                       // resting: pole over the shoulder, away from the pond
+  farmer.visible = !(t > T_.cutA && t < T_.cutD);
+  // dollhouse: the restaurant roof lifts off while the camera looks down at the crowd
+  const open = R(t, C("f2") - 0.9, C("f2") - 0.2) * (1 - R(t, C("g1") - 0.6, C("g1"))) + R(t, C("m4") - 1.0, C("m4") - 0.3);
+  RS.roof.position.y = 14 * open; RS.roof.visible = open < 0.98;
+}
+
+/* ================= one frame = a pure function of film time ================= */
+const SKYC = new THREE.Color();
+function renderAt(t) {
+  camAt(t);
+  const cy = camera.position.y; scene.fog.near = 55 + cy * 0.8; scene.fog.far = scene.fog.near + 360 + cy * 1.5;
+  const tgt = camera.userData.target; X.shadowAt(tgt, clamp(camera.position.distanceTo(tgt) * 0.8, 10, 95));
+  placePickup(t); placeCars(t); placePeople(t);
+  const S = placeFish(t); placeFx(t, S);
+  hero.setCut(S.cutK);
+  heroWater.color.copy(heroWaterColor(t)); heroWater.opacity = 0.84 + 0.12 * R(t, T_.thick, T_.thick + 0.9) * (1 - R(t, C("k1") - 0.4, C("k1") + 0.6));
+  bgWater.color.copy(TMP.copy(COLS.water).lerp(COLS.healthy, R(t, T_.healthy, T_.healthy + 1.2)));
+  const sel = R(t, T_.selA, T_.selA + 0.6) * (1 - R(t, T_.selB - 0.4, T_.selB));
+  selGeo.setDrawRange(0, Math.floor(R(t, T_.selA - 0.05, T_.selA + 0.7) * SEL_N / 6) * 6); selLine.material.opacity = 0.95 * sel; selFill.material.opacity = 0.26 * sel;
+  // night: sky, light, windows, lamps
+  const night = R(t, T_.nightA, T_.nightB) * (1 - R(t, T_.dawnA, T_.dawnB));
+  SKYC.copy(W3.lerpColor(P3.sky, 0x22324f, night)); scene.background.copy(SKYC); scene.fog.color.copy(SKYC);
+  X.hemi.intensity = 0.8 - 0.5 * night; X.hemi.color.copy(W3.lerpColor(0xffffff, 0x9db4e0, night)); X.sun.intensity = 0.5 - 0.36 * night;
+  X.sun.color.copy(W3.lerpColor(0xffffff, 0xb8c8ff, night)); lampLight.intensity = 2.2 * night;
+  W3.setNight(night); F3.setNight(night);
+  X.render();
+  ui.update(t); TG.update(t); CAP.update(t);
+}
+window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
+renderAt(0);
+W3.check(renderAt, DUR);                                     // only runs under gem check (?gemcheck)
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true }); tl.to({}, { duration: DUR }, 0); window.__timelines["main"] = tl;
+if (cue.misses.length) console.warn("cue misses: " + cue.misses.join(", "));
+})();
+</script>
+</body>
+</html>

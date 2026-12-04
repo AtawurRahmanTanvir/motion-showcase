@@ -1,0 +1,21 @@
+{
+  "name": "cinematic-brand-film",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-assets": "node scripts/prepare-assets.mjs",
+    "score": "node scripts/synth-score.mjs assets",
+    "setup": "npm run prepare-assets && npm run score",
+    "dev": "hyperframes preview",
+    "lint": "hyperframes lint",
+    "check": "hyperframes check",
+    "snapshot": "hyperframes snapshot",
+    "render": "hyperframes render --fps 60 --quality high --output brand-film.mp4"
+  },
+  "dependencies": {
+    "gsap": "3.14.2",
+    "hyperframes": "0.8.147",
+    "three": "0.181.2"
+  }
+}

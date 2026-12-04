@@ -1,0 +1,10 @@
+{"composition_plan": {
+  "positive_global_styles": ["minimal modern tech product launch", "warm soft synth pulse", "gentle plucks", "clean premium", "120 bpm", "instrumental"],
+  "negative_global_styles": ["vocals", "cheesy", "EDM drops", "harsh", "silence gaps", "lo-fi hiss"],
+  "sections": [
+    {"section_name": "Intro pulse", "positive_local_styles": ["soft continuous synth pulse from the first second", "airy pads", "light hi-hat ticks", "steady, never silent"], "negative_local_styles": ["silence", "fade-in from nothing"], "duration_ms": 6970, "lines": []},
+    {"section_name": "Build into break", "positive_local_styles": ["rising energy", "filter opening", "snare roll building for 2.4 seconds", "then a sudden near-silence breath for the last 0.6 seconds, one held soft pad"], "negative_local_styles": ["drop", "kick in the last 0.6 seconds"], "duration_ms": 3000, "lines": []},
+    {"section_name": "Drop", "positive_local_styles": ["confident warm groove", "deep soft kick on the first beat", "full chords", "satisfying"], "negative_local_styles": ["harsh", "distorted"], "duration_ms": 3030, "lines": []},
+    {"section_name": "Outro", "positive_local_styles": ["groove gently thinning out", "soft ending"], "negative_local_styles": ["abrupt stop"], "duration_ms": 3000, "lines": []}
+  ]
+}}

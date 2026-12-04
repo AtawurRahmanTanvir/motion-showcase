@@ -1,0 +1,20 @@
+# Build outputs and intermediates
+tmp/
+**/tmp/
+output/
+**/output/
+
+# Stage holds per-cue approved mp4s; preserved between sessions, not committed (large media)
+stage/
+**/stage/
+
+# Derived source-credit ledgers — regenerated from sources.md (```tsv block) by
+# credits_sync.sh in build preflight. Author credits in sources.md, not here.
+**/assets/credits.tsv
+
+# OS noise
+.DS_Store
+*.swp
+
+# Local-only settings
+.claude/settings.local.json

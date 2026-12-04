@@ -1,0 +1,6 @@
+Item: LexroAI — ai-trends-motion-graphics-skill (Claude Code skill, Remotion)
+Type: GitHub repo clone
+Source URL: https://github.com/LexroAI/ai-trends-motion-graphics-skill
+Found via: browser search: Claude skill Remotion motion graphics skill file YouTube (result 0)
+Downloaded: 2026-12-03 (git clone --depth 1; download only, no scripts executed)
+Use: Premium motion graphics for faceless AI-tutorial YouTube videos; 5 named motion styles (ai-trends, matt-loui, zinny-studio, pinterest, higgsfield) sharing one brand kit — styles reverse-engineered from real creators.

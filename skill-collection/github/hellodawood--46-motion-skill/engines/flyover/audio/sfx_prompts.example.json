@@ -1,0 +1,10 @@
+[
+  {"kind": "lift", "duration": 1.2, "text": "one soft airy lift, small objects floating up off a table, warm, gentle, no clicks, nothing sharp"},
+  {"kind": "swoosh", "duration": 1.0, "text": "one wide soft swoosh passing close by, warm low-mid air, smooth, no hiss"},
+  {"kind": "settle", "duration": 0.8, "text": "one warm soft tap of a card settling on felt, muted, low-mid"},
+  {"kind": "rise", "duration": 1.6, "text": "quiet rising air layer, soft and dark, no noise hiss"},
+  {"kind": "overhead", "duration": 1.0, "text": "a soft premium camera shutter click, warm and muted"},
+  {"kind": "dive", "duration": 0.8, "text": "a short dark whoosh diving down, smooth, low-mid weight"},
+  {"kind": "land", "duration": 3.5, "text": "a deep soft cinematic impact with a long warm tail, no distortion"},
+  {"kind": "title", "duration": 1.5, "text": "one soft glassy chime, warm, gentle, single note"}
+]

@@ -1,0 +1,3 @@
+Source: https://github.com/alfaris/full-production-studio (folder skills/remotion-motion-graphics/)
+Found via: skillsdirectory.com listing "Remotion Motion Graphics (Grade A)", 2026-12-03
+Note: appears to vendor the same remotion-motion-graphics skill (has UPSTREAM.md). No scripts run.

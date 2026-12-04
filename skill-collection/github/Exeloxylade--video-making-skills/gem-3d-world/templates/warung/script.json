@@ -1,0 +1,24 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+15%",
+  "lead": 0.4,
+  "gap": 0.25,
+  "tail": 1.8,
+  "caption_words": 4,
+  "trim": true,
+  "segments": [
+    { "id": "hook", "text": "Warung kecil di tengah hutan ini, kelihatannya sepi.", "gap_after": 0.22 },
+    { "id": "trucks", "text": "Tapi tiap hari, ratusan truk lewat di depannya.", "gap_after": 0.25 },
+    { "id": "strat", "text": "Coba kita hitung.", "gap_after": 0.22 },
+    { "id": "modal", "text": "Modalnya cuma 20 juta.", "gap_after": 0.18 },
+    { "id": "land", "text": "Tanahnya punya sendiri, jadi sewanya nol.", "gap_after": 0.3 },
+    { "id": "stop", "text": "Sopir yang lapar pasti berhenti di sini.", "gap_after": 0.22 },
+    { "id": "inside", "text": "Masuk, pesan nasi, lalu ditawari kopi dan gorengan.", "gap_after": 0.3 },
+    { "id": "far", "text": "Warung berikutnya 30 kilometer lagi, tidak ada perang harga.", "gap_after": 0.3 },
+    { "id": "bep", "text": "Untung 5 ribu per porsi, 60 porsi sehari.", "gap_after": 0.22 },
+    { "id": "month", "text": "Sebulan 9 juta, modal balik kurang dari 3 bulan.", "gap_after": 0.3 },
+    { "id": "night", "text": "Malamnya tetap ramai, truk jalan 24 jam.", "gap_after": 0.35 },
+    { "id": "twist", "text": "Tapi ingat, ini masih hitungan di atas kertas.", "gap_after": 0.25 },
+    { "id": "end", "text": "Cek dulu lalu lintasnya, sebelum buka warungmu.", "gap_after": 0.2 }
+  ]
+}

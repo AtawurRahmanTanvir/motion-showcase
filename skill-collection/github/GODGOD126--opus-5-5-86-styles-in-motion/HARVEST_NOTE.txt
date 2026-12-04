@@ -1,0 +1,4 @@
+Full git clone of GODGOD126/opus-5-5-86-styles-in-motion did not complete after multiple attempts (very large repo / slow connection).
+Skill files harvested via GitHub API on the mega-collection run.
+Files harvested: 1 of 1 candidate skill paths (branch: main).
+Source: https://github.com/GODGOD126/opus-5-5-86-styles-in-motion

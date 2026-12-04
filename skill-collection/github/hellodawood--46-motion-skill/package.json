@@ -1,0 +1,12 @@
+{
+  "name": "46-motion-skill-engines",
+  "private": true,
+  "description": "Code-rendered motion: seek(F) HTML films, a WebGL2 landing-page fly-over, screenshot-to-motion templates, and the QA gates.",
+  "license": "MIT",
+  "scripts": {
+    "setup": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "1.59.1"
+  }
+}

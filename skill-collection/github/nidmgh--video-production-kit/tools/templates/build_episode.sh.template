@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# build_episode.sh — chains this episode's chapter*.mp4 files into output/episode.mp4
+# Chapter music carries the audio bed; no music_bed step at episode level by default.
+
+KIT="__KIT_PATH__"
+OUT="output"
+
+mkdir -p "$OUT"
+
+CHAPTERS=()
+for chap_dir in chapter*/; do
+  [ -d "$chap_dir" ] || continue
+  chap_mp4="${chap_dir}output/chapter.mp4"
+  if [ -f "$chap_mp4" ]; then
+    CHAPTERS+=("$chap_mp4")
+  else
+    echo "Warning: $chap_mp4 not found; run build_chapter.sh in $chap_dir first" >&2
+  fi
+done
+
+if [ ${#CHAPTERS[@]} -eq 0 ]; then
+  echo "Error: no chapter mp4s found in this episode" >&2
+  exit 1
+fi
+
+# Chain chapters (or copy if there's only one). Slightly longer XFADE for deliberate chapter break feel.
+if [ ${#CHAPTERS[@]} -eq 1 ]; then
+  cp "${CHAPTERS[0]}" "$OUT/episode.mp4"
+else
+  XFADE_DUR=1.5 "$KIT/scripts/crossfade.sh" "${CHAPTERS[@]}" "$OUT/episode.mp4"
+fi
+
+echo "Built: $OUT/episode.mp4"

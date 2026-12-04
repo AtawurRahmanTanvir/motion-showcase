@@ -1,0 +1,46 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+node_modules/
+coverage/
+.tmp/
+.DS_Store
+Thumbs.db
+
+# Generated project data and potentially private media.
+input/
+inputs/
+work/
+output/
+outputs/
+renders/
+avatar-video.config.json
+public/private-avatar-source/
+public/private-voice-source/
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.mov
+
+# Local Kanvis Studio state may contain absolute paths and bridge URLs.
+.visualhyper/
+.codex/
+.claude/
+.obsidian/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.p12
+*.pfx
+*.kdbx
+*.keystore
+*cookies*.json
+*session*.json
+*credentials*.json
+
+# Local render output (large media, not for git)
+_hologram_render/

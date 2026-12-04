@@ -1,0 +1,258 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>landing fly-over</title>
+<!-- 3D fly-over of a captured landing page. WebGL2, 1440x1152, 60 fps, every frame a pure function of time:
+     window.seekFrame(F, N, span) draws N subframes across `span` of a frame (motion blur) with per-pixel depth of field,
+     then the DOM title (the end card) is set for the same t. No timers, no CSS transitions; video frames chosen by t.
+     Reads: flyover.config.json, cap/layers.json, cap/page_K.png slices, cap/L/<piece>.png, cap/vid/<piece>/, cap/seq/<piece>/.
+     Copy this file into your film folder to tune it for one page; render.mjs serves the film folder's copy first. -->
+<style>
+html,body{margin:0;background:#f9fbfb;overflow:hidden}
+#stage{position:relative;width:1440px;height:1152px;overflow:hidden}
+#c{position:absolute;left:0;top:0;width:1440px;height:1152px}
+#title{position:absolute;left:0;top:0;width:1440px;height:1152px;pointer-events:none}
+.badge{position:absolute;left:50%;top:44px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:7px 18px 7px 8px;box-shadow:0 1px 2px rgba(26,33,51,.08),0 4px 14px rgba(26,33,51,.06);font:500 21px/1 Geist,system-ui,sans-serif;color:#111;letter-spacing:-.01em;opacity:0}
+.badge img{width:26px;height:26px;display:block}
+.line{position:absolute;left:0;width:1440px;text-align:center;white-space:nowrap}
+.l1{top:88px;color:#111;letter-spacing:-.035em}
+.l2{top:166px;color:#8b8b92;letter-spacing:-.01em}
+.w{display:inline-block;opacity:0;will-change:transform,filter}
+</style></head><body>
+<div id="stage"><canvas id="c" width="1440" height="1152"></canvas>
+<div id="title"><div class="badge" id="badge"><img id="bmark" alt=""><span id="bname"></span></div><div class="line l1" id="l1"></div><div class="line l2" id="l2"></div></div></div>
+<script src="cam.js"></script>
+<script src="lifts.js"></script>
+<script>
+const W = 1440, H = 1152, PAD = 28;
+let CFG, META, CAM, LF, NPAGE, HERO_H;
+const cv = document.getElementById('c');
+const gl = cv.getContext('webgl2', { antialias: false, premultipliedAlpha: true, preserveDrawingBuffer: true, alpha: false });
+gl.getExtension('EXT_color_buffer_float'); gl.getExtension('OES_texture_float_linear');
+const AN = gl.getExtension('EXT_texture_filter_anisotropic');
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+// ---------------------------------------------------------------- shaders
+function sh(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; }
+function prog(vs, fs) { const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p)); p.u = {}; const n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); for (let i = 0; i < n; i++) { const a = gl.getActiveUniform(p, i); p.u[a.name] = gl.getUniformLocation(p, a.name); } return p; }
+let PQ, PF, PD, PO;
+function buildPrograms(floorA, floorB) {
+  const f3 = c => hex(c).map(v => (v / 255).toFixed(5)).join(',');
+  // Everything is composited in LINEAR light (lin()), then converted back to sRGB once at the end with +-0.5/255
+  // dither (no banding on the soft floor gradient). Depth of field: blur radius (circle of confusion, px)
+  // = 75 (focus - d) / d in front of the focus, 6 (d - focus) / d behind it, capped at 120: razor thin in front of the
+  // subject, almost none behind it, so whatever is near the lens melts.
+  const COMMON = `
+uniform vec2 uRes; uniform float uFocus;
+vec3 lin(vec3 c){return pow(c,vec3(2.2));}
+vec3 floorCol(vec2 fc){vec2 q=(fc/uRes-.5)*vec2(1.25,1.0);float k=smoothstep(.15,.95,length(q));return mix(lin(vec3(${f3(floorA)})),lin(vec3(${f3(floorB)})),k);}
+float coc(float d){return d<uFocus? min(120.,75.*(uFocus-d)/d) : -min(120.,6.*(d-uFocus)/d);}
+`;
+  const VS_QUAD = `#version 300 es
+in vec3 aP; in vec2 aUV; uniform vec3 uC,uR,uU,uFw; uniform float uF; uniform vec2 uRes;
+out vec2 vUV; out vec3 vW; out float vD;
+void main(){vec3 d=aP-uC;float x=dot(d,uR),y=dot(d,uU),z=dot(d,uFw);vUV=aUV;vW=aP;vD=z;
+gl_Position=vec4(uF*x/(uRes.x*.5),uF*y/(uRes.y*.5),z-20.,z);}`;
+  // modes: 0 texture, 1 blurred-alpha shadow of a texture, 2 solid colour, 3 rounded-rect page shadow
+  const FS_QUAD = `#version 300 es
+precision highp float;` + COMMON + `
+in vec2 vUV; in vec3 vW; in float vD; uniform sampler2D uT; uniform int uMode;
+uniform vec4 uMask; uniform float uRad; uniform float uFade; uniform float uFadeY; uniform float uBlurUV; uniform float uLod; uniform vec4 uCol; uniform float uAlpha; uniform vec4 uShRect;
+layout(location=0) out vec4 o0; layout(location=1) out vec4 o1;
+float rr(vec2 p,vec4 r,float rad){vec2 c=(r.xy+r.zw)*.5,h=(r.zw-r.xy)*.5-rad;vec2 q=abs(p-c)-h;return length(max(q,0.))+min(max(q.x,q.y),0.)-rad;}
+void main(){vec4 c;
+ if(uMode==0){c=texture(uT,vUV);c.rgb=lin(c.rgb/max(c.a,1e-4))*c.a;}
+ else if(uMode==1){float a=0.;const int N=12;for(int i=0;i<N;i++){float an=float(i)*2.39996;float r=sqrt((float(i)+.5)/float(N));vec2 q=vUV+vec2(cos(an),sin(an))*r*uBlurUV;float ins=step(0.,q.x)*step(q.x,1.)*step(0.,q.y)*step(q.y,1.);a+=ins*textureLod(uT,clamp(q,0.,1.),uLod).a;}a/=float(N);c=vec4(lin(vec3(26.,33.,51.)/255.)*.26*a,.26*a);}
+ else if(uMode==2){c=vec4(lin(uCol.rgb)*uCol.a,uCol.a);}
+ else {float s=rr(vW.xy-vec2(0.,26.),uShRect,uRad);float a=.16*(1.-smoothstep(-40.,170.,s));float s2=rr(vW.xy-vec2(0.,6.),uShRect,uRad);a+=.08*(1.-smoothstep(-6.,30.,s2));c=vec4(lin(vec3(26.,33.,51.)/255.)*a,a);}
+ if(uMode!=3 && uMask.z>0.){float s=rr(vW.xy,uMask,uRad);float aa=max(fwidth(s),.5);c*=1.-smoothstep(-aa,aa,s);}
+ vec3 fl=floorCol(gl_FragCoord.xy);
+ float fb=uFade*step(uFadeY,vW.y); c.rgb=mix(c.rgb,fl*c.a,fb);
+ float fog=.45*smoothstep(1.7*uFocus,5.*uFocus,vD); c.rgb=mix(c.rgb,fl*c.a,fog);
+ c*=uAlpha;
+ o0=c; o1=vec4(coc(vD)*c.a,0.,0.,c.a);}`;
+  const VS_FS = `#version 300 es
+out vec2 vUV;void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));vUV=p;gl_Position=vec4(p*2.-1.,0,1);}`;
+  const FS_FLOOR = `#version 300 es
+precision highp float;` + COMMON + `
+layout(location=0) out vec4 o0; layout(location=1) out vec4 o1;
+void main(){o0=vec4(floorCol(gl_FragCoord.xy),1.);o1=vec4(0.,0.,0.,1.);}`;
+  // depth of field gather: 40 samples on a golden-angle spiral, each from the mipmap level that suits its radius; a
+  // near-field max (the 'near' loop) lets a blurred foreground spill over a sharp background, as a real lens does
+  const FS_DOF = `#version 300 es
+precision highp float;` + COMMON + `
+in vec2 vUV; uniform sampler2D uS,uC; uniform float uW,uNo; out vec4 o;
+void main(){vec2 px=1./uRes; float rc=texture(uC,vUV).r;
+ float near=0.;for(int j=0;j<9;j++){vec2 o=vec2(float(j%3-1),float(j/3-1))*56.*px;near=max(near,textureLod(uC,vUV+o,5.).r);}
+ float R=max(abs(rc),min(120.,near*2.6));
+ vec4 sc=textureLod(uS,vUV,0.);
+ if(R<.6||uNo>0.){o=vec4(sc.rgb*uW,uW);return;}
+ float lod=log2(max(1.,R*.30));
+ vec3 acc=sc.rgb;float wsum=1.;const int N=40;
+ for(int i=0;i<N;i++){float r=sqrt((float(i)+.5)/float(N))*R;float an=float(i)*2.39996323;vec2 off=vec2(cos(an),sin(an))*r;
+  vec2 uv=vUV+off*px; float tc=textureLod(uC,uv,0.).r;
+  float w=smoothstep(r-6.,r+2.,abs(tc)); if(tc<rc) w=max(w,smoothstep(r-2.,r+.5,abs(rc)));
+  acc+=textureLod(uS,uv,lod).rgb*w; wsum+=w;}
+ o=vec4(acc/wsum*uW,uW);}`;
+  const FS_OUT = `#version 300 es
+precision highp float; in vec2 vUV; uniform sampler2D uA; out vec4 o;
+float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+void main(){vec3 c=texture(uA,vUV).rgb;c=pow(max(c,0.),vec3(1./2.2));c+=(h(gl_FragCoord.xy)-.5)/255.;o=vec4(c,1.);}`;
+  PQ = prog(VS_QUAD, FS_QUAD); PF = prog(VS_FS, FS_FLOOR); PD = prog(VS_FS, FS_DOF); PO = prog(VS_FS, FS_OUT);
+}
+// ---------------------------------------------------------------- targets
+function tex(w, h, ifmt, mip) { const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); const L = mip ? Math.floor(Math.log2(Math.max(w, h))) + 1 : 1; gl.texStorage2D(gl.TEXTURE_2D, L, ifmt, w, h);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mip ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE); return t; }
+const tS = tex(W, H, gl.RGBA16F, true), tC = tex(W, H, gl.RGBA16F, true), tA = tex(W, H, gl.RGBA16F, false);
+const fbS = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fbS); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tS, 0); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT1, gl.TEXTURE_2D, tC, 0); gl.drawBuffers([gl.COLOR_ATTACHMENT0, gl.COLOR_ATTACHMENT1]);
+const fbA = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fbA); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tA, 0);
+let vao, vb;
+// ---------------------------------------------------------------- textures (mipmaps + 16x anisotropic: without them,
+// small text on the page tilted 56 degrees away from the lens shimmers from frame to frame)
+async function bmp(url, pm = true) { const r = await fetch(url); if (!r.ok) throw new Error('missing ' + url); return createImageBitmap(await r.blob(), { premultiplyAlpha: pm ? 'premultiply' : 'none', colorSpaceConversion: 'none' }); }
+function upload(im, t) { if (!t) { t = tex(im.width, im.height, gl.RGBA8, true); if (AN) gl.texParameterf(gl.TEXTURE_2D, AN.TEXTURE_MAX_ANISOTROPY_EXT, 16); } else gl.bindTexture(gl.TEXTURE_2D, t);
+  gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, gl.RGBA, gl.UNSIGNED_BYTE, im); gl.generateMipmap(gl.TEXTURE_2D); t.w = im.width; t.h = im.height; return t; }
+let PAGE = [], LT = {}, TILES = [], MARK = null, SEQ = {}, VID = {};
+// the brand's OFFICIAL mark: an SVG/PNG you put in the film folder (cfg.mark.svg / .png), or captured from the page
+// (cfg.mark.fromPage -> cap/mark.png). Never redraw a logo by hand.
+async function loadMark() {
+  const m = CFG.mark || {}, src = m.svg || m.png || META.mark;
+  if (!src) return null;
+  const im = new Image(); im.src = src; await im.decode(); return im;
+}
+function tileCanvas(d) {
+  const M = 40, s = 512, c = document.createElement('canvas'); c.width = c.height = s + 2 * M; const x = c.getContext('2d'); x.translate(M, M);
+  x.beginPath(); x.roundRect(0, 0, s, s, 118); x.fillStyle = d.bg; x.fill();
+  const g = x.createLinearGradient(0, 0, 0, s); g.addColorStop(0, `rgba(255,255,255,${d.sheen || 0})`); g.addColorStop(1, `rgba(0,0,0,${(d.sheen || 0) * .6})`); x.fillStyle = g; x.fill();
+  if (MARK) {
+    const mk = document.createElement('canvas'), ar = (MARK.naturalWidth || 1) / (MARK.naturalHeight || 1), mh = s * .5, mw = mh * ar;
+    mk.width = Math.round(mw * 2); mk.height = Math.round(mh * 2); const y = mk.getContext('2d'); y.drawImage(MARK, 0, 0, mk.width, mk.height);
+    if (d.tint !== false && d.fg) { y.globalCompositeOperation = 'source-in'; y.fillStyle = d.fg; y.fillRect(0, 0, mk.width, mk.height); }
+    x.imageSmoothingQuality = 'high'; x.drawImage(mk, (s - mw) / 2, (s - mh) / 2, mw, mh);
+  }
+  return c;
+}
+async function load() {
+  CFG = await (await fetch('flyover.config.json')).json();
+  META = await (await fetch('cap/layers.json')).json();
+  HERO_H = META.HERO_H; NPAGE = Math.ceil(META.H / 2048);
+  CAM = makeFlyCam({ PH: META.H, Y0: (CFG.camera || {}).y0 ?? 420, YFOOT: (CFG.camera || {}).yfoot ?? META.YFOOT, LANDW: (CFG.camera || {}).landW ?? META.LANDW, endFocus: (CFG.camera || {}).endFocus });
+  LF = makeLifts(META, CFG, CAM);
+  window.CAM = CAM; window.LF = LF;
+  const fl = CFG.floor || ['#F9FBFB', '#F2F3F6']; buildPrograms(fl[0], fl[1]); document.body.style.background = fl[0];
+  vao = gl.createVertexArray(); gl.bindVertexArray(vao); vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, vb); gl.bufferData(gl.ARRAY_BUFFER, 4 * 5 * 4, gl.DYNAMIC_DRAW);
+  gl.enableVertexAttribArray(gl.getAttribLocation(PQ, 'aP')); gl.vertexAttribPointer(gl.getAttribLocation(PQ, 'aP'), 3, gl.FLOAT, false, 20, 0);
+  gl.enableVertexAttribArray(gl.getAttribLocation(PQ, 'aUV')); gl.vertexAttribPointer(gl.getAttribLocation(PQ, 'aUV'), 2, gl.FLOAT, false, 20, 12);
+  for (let k = 0; k < NPAGE; k++) PAGE.push(upload(await bmp(`cap/page_${k}.png`)));
+  for (const n of Object.keys(META.L)) LT[n] = upload(await bmp(`cap/L/${n}.png`));
+  for (const s of META.seq || []) SEQ[s.piece] = { n: s.n, dir: `cap/seq/${s.piece}`, ext: 'png', idx: -1, t: null };
+  for (const v of META.vid || []) VID[v.name] = { ...v, idx: -1, t: null };
+  MARK = await loadMark();
+  for (const d of (CFG.tiles || [])) TILES.push(upload(await createImageBitmap(tileCanvas(d), { premultiplyAlpha: 'premultiply' })));
+  if (CFG.title && CFG.title.fontsCss) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = CFG.title.fontsCss; document.head.appendChild(l); await new Promise(r => { l.onload = l.onerror = r; }); }
+  const T = CFG.title || {};
+  document.getElementById('l1').style.font = T.font1 || '500 74px system-ui'; document.getElementById('l2').style.font = T.font2 || 'italic 400 82px Georgia,serif';
+  for (const f of [T.font1, T.font2].filter(Boolean)) await document.fonts.load(f);
+  await document.fonts.ready;
+  document.getElementById('bname').textContent = CFG.brand || '';
+  if (MARK) document.getElementById('bmark').src = MARK.src; else document.getElementById('bmark').remove();
+  buildTitle(); window.ready = true;
+}
+// ---------------------------------------------------------------- title DOM: badge at 10.02, line 1 at 10.12 (one word every
+// 0.06 s), line 2 (the italic tail, grey) at 10.36 (0.05 s), each word rising 16 px out of a 12 px blur in 0.34 s
+function buildTitle() {
+  const T = CFG.title || {}, acc = new Set(T.accentWords || []);
+  for (const [id, s] of [['l1', T.line1 || ''], ['l2', T.line2 || '']]) document.getElementById(id).innerHTML =
+    s.split(' ').map(w => `<span class="w"${acc.has(w) ? ` style="color:${T.accent || '#D3602C'}"` : ''}>${w}</span>`).join('<span style="display:inline-block;width:.26em"></span>');
+}
+function title(t) {
+  const ss = CAM.ss, b = document.getElementById('badge'), ba = ss(10.02, 10.32, t);
+  b.style.opacity = ba; b.style.transform = `translateX(-50%) translateY(${(1 - ba) * 8}px)`;
+  const go = (id, t0, dt) => [...document.getElementById(id).querySelectorAll('.w')].forEach((w, i) => {
+    const u = Math.min(1, Math.max(0, (t - t0 - i * dt) / .34)), e = 1 - Math.pow(1 - u, 3);
+    w.style.opacity = Math.min(1, u * 1.6); w.style.transform = `translateY(${(1 - e) * 16}px)`; w.style.filter = `blur(${(1 - e) * 12}px)`; });
+  go('l1', 10.12, .06); go('l2', 10.36, .05);
+}
+// ---------------------------------------------------------------- geometry
+let CAMS;
+function setCam(c) { const B = CAM.basis(c); CAMS = { ...B, c }; }
+const buf = new Float32Array(20);
+function quad(P, uv, o) {
+  for (let i = 0; i < 4; i++) { buf.set(P[i], i * 5); buf[i * 5 + 3] = uv[i][0]; buf[i * 5 + 4] = uv[i][1]; }
+  gl.bufferSubData(gl.ARRAY_BUFFER, 0, buf); const u = PQ.u;
+  gl.uniform1i(u.uMode, o.mode || 0); gl.uniform4fv(u.uMask, o.mask || [0, 0, 0, 0]); gl.uniform1f(u.uRad, o.rad || 0); gl.uniform1f(u.uFade, o.fade || 0); gl.uniform1f(u.uFadeY, o.fadeY ?? 1e9);
+  gl.uniform1f(u.uBlurUV, o.blurUV || 0); gl.uniform1f(u.uLod, o.lod || 0); gl.uniform4fv(u.uCol, o.col || [1, 1, 1, 1]); gl.uniform1f(u.uAlpha, o.alpha ?? 1); gl.uniform4fv(u.uShRect, o.sh || [0, 0, 0, 0]);
+  if (o.tex) { gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, o.tex); }
+  gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+}
+const UV = [[0, 0], [1, 0], [0, 1], [1, 1]];
+// a lifted piece pivots on its horizontal centre line; its top edge tips up toward the lens
+function corners(cx, cy, z, hw, hh, th) { const c = Math.cos(th), s = Math.sin(th); return [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([a, b]) => [cx + a * hw, cy + b * hh * c, z - b * hh * s]); }
+const texOf = n => (SEQ[n] && SEQ[n].t) || (VID[n] && VID[n].mode === 'piece' && VID[n].t) || LT[n];
+// ---------------------------------------------------------------- one subframe
+function drawScene(t) {
+  const c = CAM.cam(t); setCam(c);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, fbS); gl.viewport(0, 0, W, H); gl.disable(gl.BLEND);
+  gl.useProgram(PF); gl.uniform2f(PF.u.uRes, W, H); gl.uniform1f(PF.u.uFocus, c.F); gl.drawArrays(gl.TRIANGLES, 0, 3);
+  gl.useProgram(PQ); gl.bindVertexArray(vao); gl.bindBuffer(gl.ARRAY_BUFFER, vb);
+  const u = PQ.u; gl.uniform3fv(u.uC, CAMS.C); gl.uniform3fv(u.uR, CAMS.R); gl.uniform3fv(u.uU, CAMS.U); gl.uniform3fv(u.uFw, CAMS.Fw); gl.uniform1f(u.uF, CAM.F); gl.uniform2f(u.uRes, W, H); gl.uniform1f(u.uFocus, c.F);
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  const ss = CAM.ss, lerp = CAM.lerp, PH = META.H;
+  // the dive: everything below the hero fades into the floor, the page mask shrinks to the hero, corners 24 -> 38 px on screen
+  const fb = ss(9.47, 9.78, t), cut = ss(9.74, 9.9, t);
+  const maskB = lerp(PH, HERO_H, cut), rad = lerp(24, 38 * 1440 / CAM.LANDW, ss(9.6, 9.97, t)), mask = [0, 0, 1440, maskB];
+  const m = 300; quad([[-m, -m, 0], [1440 + m, -m, 0], [-m, maskB + m, 0], [1440 + m, maskB + m, 0]], UV, { mode: 3, sh: mask, rad });
+  for (let k = 0; k < NPAGE; k++) { const y0 = k * 2048, y1 = Math.min(PH, y0 + 2048); if (y0 > maskB) continue; const tx = PAGE[k], v1 = (y1 - y0) / (tx.h / 2);
+    quad([[0, y0, 0], [1440, y0, 0], [0, y1, 0], [1440, y1, 0]], [[0, 0], [1, 0], [0, v1], [1, v1]], { tex: tx, mask, rad, fade: fb, fadeY: HERO_H }); }
+  // videos that play on the page itself (not inside a lifted piece)
+  for (const v of Object.values(VID)) if (v.mode === 'page' && v.t) { const r = v.rect;
+    quad([[r.x, r.y, .01], [r.x + r.w, r.y, .01], [r.x, r.y + r.h, .01], [r.x + r.w, r.y + r.h, .01]], UV, { tex: v.t, mask, rad, fade: r.y + r.h / 2 > HERO_H ? fb : 0, fadeY: -1e9 }); }
+  const items = [];
+  for (const n in LT) {
+    const r = META.L[n], a = LF.lift(n, t), yc = r.y + r.h / 2;
+    if (a.hide || (yc > HERO_H && cut >= .999)) continue;
+    items.push({ z: a.z, draw: () => {
+      const hw = r.w / 2 + PAD, hh = r.h / 2 + PAD, cx = r.x + r.w / 2 + (a.dx || 0), th = a.th * Math.PI / 180, T = texOf(n);
+      const fo = { fade: yc > HERO_H ? fb : 0, fadeY: -1e9 };
+      // shadow: the same picture in flat #1a2133, offset (0.10 z, 4 + 0.36 z), blurred 7 + 0.5 z, 26 % opacity
+      const bl = 7 + .5 * a.z, ox = .1 * a.z, oy = 4 + .36 * a.z, sc = Math.cos(th);
+      const sw = hw + bl * 1.2, shh = hh * sc + bl * 1.2, uvx = sw / hw, uvy = shh / (hh * sc);
+      if (!window.NOSH) quad([[cx + ox - sw, yc + oy - shh, .02], [cx + ox + sw, yc + oy - shh, .02], [cx + ox - sw, yc + oy + shh, .02], [cx + ox + sw, yc + oy + shh, .02]],
+        [[.5 - .5 * uvx, .5 - .5 * uvy], [.5 + .5 * uvx, .5 - .5 * uvy], [.5 - .5 * uvx, .5 + .5 * uvy], [.5 + .5 * uvx, .5 + .5 * uvy]],
+        { mode: 1, tex: T, blurUV: bl / (2 * hw), lod: Math.max(0, Math.log2(bl * 2 * 2 / 3.5)), ...fo, alpha: 1 - fo.fade });
+      if (a.edge > .5) { const cs = Math.cos(th), sn = Math.sin(th), rr = Math.min(r.rad || 14, 24), by = yc + (r.h / 2) * cs, bz = a.z - (r.h / 2) * sn, nY = sn * a.edge, nZ = cs * a.edge;
+        quad([[r.x + rr, by, bz], [r.x + r.w - rr, by, bz], [r.x + rr, by - nY, bz - nZ], [r.x + r.w - rr, by - nY, bz - nZ]], UV, { mode: 2, col: [.93, .935, .945, 1], ...fo }); }
+      quad(corners(cx, yc, a.z, hw, hh, th), UV, { tex: T, ...fo });
+    } });
+  }
+  for (let i = 0; i < TILES.length && i < 4; i++) { const q = LF.tilePose(i, t); if (!q) continue; items.push({ z: q.p[2], draw: () => tileDraw(TILES[i], q) }); }
+  items.sort((a, b) => a.z - b.z); for (const it of items) it.draw();      // lowest first, no depth buffer
+  gl.disable(gl.BLEND); gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  gl.bindTexture(gl.TEXTURE_2D, tS); gl.generateMipmap(gl.TEXTURE_2D); gl.bindTexture(gl.TEXTURE_2D, tC); gl.generateMipmap(gl.TEXTURE_2D);
+  return c;
+}
+function tileDraw(T, q) {
+  const [x, y, z] = q.p, h = q.s / 2 * 592 / 512, th = q.th * Math.PI / 180, ss = CAM.ss;
+  if (z < 900) { const bl = 7 + .5 * z, ox = .1 * z, oy = 4 + .36 * z, sw = h + bl * 1.2, u = sw / h;
+    quad([[x + ox - sw, y + oy - sw, .02], [x + ox + sw, y + oy - sw, .02], [x + ox - sw, y + oy + sw, .02], [x + ox + sw, y + oy + sw, .02]], [[.5 - .5 * u, .5 - .5 * u], [.5 + .5 * u, .5 - .5 * u], [.5 - .5 * u, .5 + .5 * u], [.5 + .5 * u, .5 + .5 * u]],
+      { mode: 1, tex: T, blurUV: bl / (2 * h), lod: Math.max(0, Math.log2(bl * 512 / q.s / 3.5)), alpha: 1 - ss(250, 700, z) }); }
+  quad(corners(x, y, z, h, h, th), UV, { tex: T, alpha: q.alpha ?? 1 });
+}
+// video / sequence frames are chosen by t (30 per second, looping), uploaded only when the index changes
+async function setMedia(t) {
+  for (const [n, s] of Object.entries(SEQ)) { const i = Math.floor(t * 30) % s.n; if (i !== s.idx) { s.t = upload(await bmp(`${s.dir}/f${String(i).padStart(4, '0')}.${s.ext}`), s.t); s.idx = i; } }
+  for (const v of Object.values(VID)) { const i = Math.floor(t * 30) % v.n; if (i !== v.idx) { v.t = upload(await bmp(`cap/vid/${v.name}/f${String(i).padStart(4, '0')}.${v.ext}`), v.t); v.idx = i; } }
+}
+window.seekFrame = async function (f, N = 16, span = .7) {
+  const t = f / 60; await setMedia(t);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, fbA); gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+  for (let s = 0; s < N; s++) {
+    const ts = Math.max(0, (f + (N > 1 ? (s / (N - 1) - .5) * span : 0)) / 60), c = drawScene(ts);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, fbA); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.useProgram(PD);
+    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tS); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, tC);
+    gl.uniform1i(PD.u.uS, 0); gl.uniform1i(PD.u.uC, 1); gl.uniform2f(PD.u.uRes, W, H); gl.uniform1f(PD.u.uFocus, c.F); gl.uniform1f(PD.u.uW, 1 / N); gl.uniform1f(PD.u.uNo, window.NODOF ? 1 : 0);
+    gl.drawArrays(gl.TRIANGLES, 0, 3); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, null); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, null);
+  }
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.disable(gl.BLEND); gl.useProgram(PO); gl.bindTexture(gl.TEXTURE_2D, tA); gl.uniform1i(PO.u.uA, 0); gl.drawArrays(gl.TRIANGLES, 0, 3);
+  title(t); await new Promise(r => requestAnimationFrame(() => r())); gl.finish(); return true;
+};
+load().catch(e => { console.log('LOAD ERR ' + e.stack); window.loadError = String(e); });
+</script></body></html>

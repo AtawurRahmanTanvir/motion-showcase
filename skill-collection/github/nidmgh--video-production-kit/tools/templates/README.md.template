@@ -1,0 +1,79 @@
+# __TITLE__
+
+A storytelling video built with the [video-production-kit](https://github.com/nidmgh/video-production-kit) Claude Code skill.
+
+**Scope:** __SCOPE_DESCRIPTION__
+
+---
+
+## Next steps
+
+Work through this checklist top-to-bottom. Each step lands you in a known-good state before authoring real content.
+
+### 1. Smoke-test the kit end-to-end
+
+The project ships with a runnable placeholder at `__EXAMPLE_PATH__/`. Build it to confirm `ffmpeg`, the kit recipes, and the symlink under `.claude/skills/` are all wired up:
+
+```sh
+cd __EXAMPLE_PATH__
+bash build_clip.sh
+open output/clip.mp4   # macOS preview
+```
+
+You should see a short clip with the placeholder image, a silent narration track, and a lower-third caption. If this fails, fix the kit setup before authoring anything.
+
+### 2. Build the wrapping levels (if your scope uses them)
+
+After the example clip renders, walk *up* the hierarchy and confirm each wrapping build script works:
+
+- If your project has a chapter layer: `cd` into the chapter folder and `bash build_chapter.sh` → `open output/chapter.mp4`.
+- If your project has an episode layer: `cd` into the episode folder and `bash build_episode.sh` → `open output/episode.mp4`.
+
+Each level chains the level below it; if a clip is broken, the chapter build will silently inherit the breakage.
+
+### 3. Author the outline
+
+Top-down authoring (workflow.md §5):
+
+- [ ] Edit `outline.md` (this directory) — the project-level arc.
+- [ ] For each chapter (if any), edit `<chapter>/outline.md` — that chapter's beats, music declaration, clip list.
+- [ ] For each episode (if any), edit `<episode>/outline.md` — that episode's chapter list.
+
+### 4. Replace the example folder with real content
+
+- [ ] Rename `__EXAMPLE_PATH__` to a real slug (e.g. `clip01-cold-open`, `chapter01-pearl-harbor`).
+- [ ] Duplicate the renamed folder once per real clip/chapter/episode you plan to build.
+- [ ] For each clip, write `script.md` using the cue-format vocabulary (see kit reference below).
+
+### 5. Source assets
+
+- [ ] Drop stills into `<clip-or-chapter>/assets/images/`.
+- [ ] Drop narration mp3s into `<clip>/assets/narration/`.
+- [ ] Drop music into `<chapter-or-clip>/assets/music/` and declare it in the matching `outline.md` or `script.md` `## Build` block.
+
+Assets are level-local; duplicate across siblings rather than sharing.
+
+### 6. Build bottom-up with the per-level review gate
+
+For each level, render → review → approve before chaining into the next level up:
+
+- [ ] Each cue reviewed in `<clip>/stage/cues/cueNN.mp4` before chaining into the clip.
+- [ ] Each clip's `output/clip.mp4` reviewed before chaining into the chapter.
+- [ ] Each chapter's `output/chapter.mp4` reviewed before chaining into the episode.
+- [ ] Each episode's `output/episode.mp4` reviewed before publishing.
+
+A pacing issue at the cue level compounds at every level above — catch it early.
+
+---
+
+## Kit references
+
+The kit is symlinked at `.claude/skills/video-production-kit/`. Authoritative docs:
+
+- `.claude/skills/video-production-kit/references/workflow.md` — the full pipeline (read this first).
+- `.claude/skills/video-production-kit/references/cue-format.md` — `script.md` grammar.
+- `.claude/skills/video-production-kit/SKILL.md` — the recipe catalog (ken_burns, caption_overlay, crossfade, music_bed, etc.).
+
+## Project conventions
+
+See `CLAUDE.md` for naming rules, asset duplication policy, and the per-level review gate detail.

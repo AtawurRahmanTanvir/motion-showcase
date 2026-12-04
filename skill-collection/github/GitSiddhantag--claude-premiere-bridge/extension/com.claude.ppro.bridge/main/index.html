@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Claude Bridge</title>
+  <style>
+    html, body {
+      margin: 0; padding: 0;
+      background: #1e1e1e; color: #d4d4d4;
+      font-family: -apple-system, "Segoe UI", Tahoma, sans-serif; font-size: 12px;
+    }
+    .wrap { padding: 14px; }
+    h1 { font-size: 14px; margin: 0 0 2px; color: #fff; font-weight: 600; }
+    .sub { color: #888; margin: 0 0 14px; font-size: 11px; }
+    .row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #333; }
+    .label { color: #9a9a9a; }
+    .val { color: #fff; font-family: Menlo, Consolas, monospace; }
+    #state.ok { color: #4ec9b0; font-weight: 600; }
+    #state.bad { color: #f48771; font-weight: 600; }
+    .card { background: #252526; border: 1px solid #333; border-radius: 6px; padding: 10px; margin-top: 12px; }
+    .card h2 { font-size: 11px; color: #888; margin: 0 0 6px; text-transform: uppercase; letter-spacing: .5px; }
+    #last { font-family: Menlo, Consolas, monospace; color: #ce9178; word-break: break-all; font-size: 11px; }
+    #result { font-family: Menlo, Consolas, monospace; color: #b5cea8; word-break: break-all; font-size: 11px; margin-top: 6px; max-height: 90px; overflow: auto; }
+    .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#4ec9b0; margin-right:6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1><span class="dot"></span>Claude Bridge</h1>
+    <p class="sub">Local control link for Premiere Pro</p>
+
+    <div class="row"><span class="label">Status</span><span id="state" class="bad">starting…</span></div>
+    <div class="row"><span class="label">Listening on</span><span id="port" class="val">—</span></div>
+    <div class="row"><span class="label">Commands run</span><span id="count" class="val">0</span></div>
+
+    <div class="card">
+      <h2>Last command</h2>
+      <div id="last">—</div>
+      <div id="result">—</div>
+    </div>
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>

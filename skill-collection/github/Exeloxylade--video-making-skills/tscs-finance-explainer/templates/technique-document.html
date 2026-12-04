@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="lib/tscs.js"></script>
+<style>
+  @font-face{font-family:"Pop";src:url("lib/fonts/Poppins-Regular.ttf");font-weight:400;}
+  @font-face{font-family:"Pop";src:url("lib/fonts/Poppins-SemiBold.ttf");font-weight:600;}
+  @font-face{font-family:"Pop";src:url("lib/fonts/Poppins-Bold.ttf");font-weight:700;}
+  @font-face{font-family:"Pop";src:url("lib/fonts/Poppins-ExtraBold.ttf");font-weight:800;}
+  :root{
+    --bg: #f3f1ec;
+    --paper: #e9e8e6;
+    --ink: #1c1c1c;
+    --sub: #5e5b57;
+    --red: #8d1b2d;
+    --redText: #a8203a;
+    --frame: #c8323e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);}
+  #root{position:relative;width:1920px;height:1080px;background:var(--bg);font-family:"Pop",sans-serif;color:var(--ink);overflow:hidden;}
+  .full{position:absolute;left:0;top:0;width:1920px;height:1080px;}
+
+  /* Header & Branding */
+  .ttl{position:absolute;left:90px;top:62px;z-index:10;max-width:1100px;opacity:0;}
+  .ttl .k{font-size:22px;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:var(--redText);}
+  .ttl .h{font-size:52px;font-weight:800;line-height:1.1;margin-top:6px;letter-spacing:-0.01em;}
+  .ttl .h .r{color:var(--redText);}
+  .ttl .s{font-size:22px;color:var(--sub);margin-top:10px;}
+  #brand{position:absolute;right:90px;top:44px;z-index:10;text-align:right;}
+  #brand .b1{font-family:Georgia,serif;font-size:36px;color:var(--red);letter-spacing:0.04em;}
+  #brand .b2{font-size:18px;color:#3a3835;margin-top:2px;}
+
+  /* Document Viewport (Camera Zoom Window) */
+  #docview{
+    position:absolute;
+    left:120px;
+    top:250px;
+    width:960px;
+    height:640px;
+    border:4px solid var(--red);
+    background:#ffffff;
+    box-shadow:0 24px 70px rgba(0,0,0,0.32);
+    overflow:hidden;
+    opacity:0;
+    z-index:5;
+  }
+  #docwrap{
+    position:absolute;
+    left:0;
+    top:0;
+    width:3840px;
+    transform-origin:0 0;
+  }
+  #docwrap img{
+    width:3840px;
+    display:block;
+  }
+  #dochl{
+    position:absolute;
+    background:rgba(141,27,45,0.32);
+    border-bottom:6px solid var(--red);
+    transform-origin:left center;
+    transform:scaleX(0);
+    pointer-events:none;
+  }
+
+  /* Side Summary Card */
+  .doc-card{
+    position:absolute;
+    left:1140px;
+    top:310px;
+    width:660px;
+    background:#fbfaf6;
+    border:3px solid var(--red);
+    box-shadow:0 18px 50px rgba(0,0,0,0.18);
+    padding:34px 40px;
+    opacity:0;
+    z-index:6;
+  }
+  .doc-card .tag{
+    font-size:16px;
+    font-weight:800;
+    letter-spacing:0.14em;
+    color:var(--redText);
+    text-transform:uppercase;
+  }
+  .doc-card .quote{
+    font-size:32px;
+    font-weight:700;
+    line-height:1.35;
+    margin-top:16px;
+    color:var(--ink);
+  }
+  .hl-text{
+    background:linear-gradient(90deg, rgba(168,32,58,0.25) 0 var(--p, 0%), transparent var(--p, 0%));
+    padding:0 4px;
+  }
+  .doc-card .meta{
+    margin-top:24px;
+    font-size:18px;
+    color:var(--sub);
+    display:flex;
+    justify-content:space-between;
+    border-top:1px solid #e3ded4;
+    padding-top:14px;
+  }
+
+  /* Chip */
+  .chip{
+    position:absolute;
+    left:1140px;
+    top:250px;
+    background:var(--red);
+    color:#fff;
+    font-size:18px;
+    font-weight:800;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    padding:8px 18px;
+    border-radius:4px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.25);
+    opacity:0;
+    z-index:6;
+  }
+
+  #src{position:absolute;left:90px;bottom:34px;font-size:18px;color:var(--sub);z-index:10;}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.0" data-width="1920" data-height="1080">
+  <svg id="bg" class="full clip" data-start="0" data-duration="14.0" viewBox="0 0 1920 1080"></svg>
+  
+  <div id="ui" class="full clip" data-start="0" data-duration="14.0" data-layout-allow-overflow>
+    <div class="ttl" id="ttl">
+      <div class="k">Official Document Review</div>
+      <div class="h">The <span class="r">proposal</span> in black and white.</div>
+      <div class="s">MSCI consultation paper on market accessibility and index weighting.</div>
+    </div>
+
+    <!-- Document Zoom Window -->
+    <div id="docview">
+      <div id="docwrap">
+        <img id="docimg" src="assets/msci_doc.png" alt="Document">
+        <div id="dochl"></div>
+      </div>
+    </div>
+
+    <!-- Red Flag Chip -->
+    <div class="chip" id="chip">Section 3.2 Accessibility</div>
+
+    <!-- Summary Card with Highlight Sync -->
+    <div class="doc-card" id="dcard">
+      <div class="tag">Primary Clause</div>
+      <div class="quote">
+        "MSCI is weighing whether Indonesia keeps its place in the <span class="hl-text" id="hlquote">Emerging Markets Index</span>."
+      </div>
+      <div class="meta">
+        <span>MSCI Global Investable Market Indexes</span>
+        <span>Jan 2026</span>
+      </div>
+    </div>
+
+    <div id="brand">
+      <div class="b1">YOUR CHANNEL</div>
+      <div class="b2">Financial Intelligence</div>
+    </div>
+    <div id="src">Source: MSCI Consultation Document (Jan 2026)</div>
+  </div>
+
+  <audio id="swish" class="clip" src="assets/swish_a.wav" data-start="0.4" data-duration="0.3" data-volume="0.22"></audio>
+  <audio id="tick" class="clip" src="assets/tick.wav" data-start="3.8" data-duration="0.06" data-volume="0.30"></audio>
+</div>
+
+<script>
+const el = (id) => document.getElementById(id);
+const R = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+const win = (t, a, b, f = 0.4) => R(t, a, a + f) * (1 - R(t, b - f, b));
+
+TSCS.init();
+TSCS.contour(el("bg"), 1920, 1080, 14);
+
+// Target box coordinates inside the 3840px wide document image
+const targetBox = { x: 2480, y: 1839, w: 269, h: 32 };
+const viewW = 960, viewH = 640;
+
+// Setup doc highlight position
+const dochl = el("dochl");
+dochl.style.left = targetBox.x + "px";
+dochl.style.top = targetBox.y + "px";
+dochl.style.width = targetBox.w + "px";
+dochl.style.height = targetBox.h + "px";
+
+function renderAt(t) {
+  // 1. Header fade in
+  const hVis = R(t, 0.2, 0.6);
+  el("ttl").style.opacity = hVis.toFixed(3);
+
+  // 2. Document View Entry (0.4s -> 13.5s)
+  const dVis = win(t, 0.4, 13.5, 0.5);
+  el("docview").style.opacity = dVis.toFixed(3);
+
+  // 3. Document Camera Zoom: Overview (s0) diving into Target Clause (s1)
+  const z = R(t, 1.2, 3.2); // Smooth 2s camera push
+  const s0 = viewW / 3840;   // Fit whole document width initially
+  const s1 = (viewW * 0.68) / targetBox.w; // Zoom until clause fills ~68% of window
+  const s = s0 + (s1 - s0) * z;
+  const tx = (viewW / 2 - (targetBox.x + targetBox.w / 2) * s) * z;
+  const ty = (viewH / 2 - (targetBox.y + targetBox.h / 2) * s) * z;
+  el("docwrap").style.transform = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${s.toFixed(4)})`;
+
+  // 4. Document Red Line Sweep (3.6s -> 4.4s)
+  const sweep = R(t, 3.6, 4.4);
+  dochl.style.transform = `scaleX(${sweep.toFixed(3)})`;
+
+  // 5. Chip and Side Card reveal
+  const cVis = R(t, 1.8, 2.3);
+  el("chip").style.opacity = cVis.toFixed(3);
+
+  const cardVis = R(t, 2.2, 2.7);
+  el("dcard").style.opacity = cardVis.toFixed(3);
+  el("dcard").style.transform = `translateY(${((1 - cardVis) * 20).toFixed(1)}px)`;
+
+  // 6. Highlight text sweep on the summary card synchronized with doc sweep
+  const textSweep = R(t, 3.6, 4.4);
+  el("hlquote").style.setProperty("--p", (textSweep * 100).toFixed(1) + "%");
+}
+
+window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
+renderAt(0);
+
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to({}, { duration: 14.0 }, 0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

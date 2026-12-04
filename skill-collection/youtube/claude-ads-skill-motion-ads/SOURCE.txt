@@ -1,0 +1,6 @@
+Item: Samin Yasar (Samin12) — claude-ads-skill / motion-ads
+Type: GitHub repo clone
+Source URL: https://github.com/Samin12/claude-ads-skill
+Found via: YouTube tutorial 'Claude Motion Graphics in Three Levels' + free Gumroad pack (skill component)
+Downloaded: 2026-12-03 (git clone --depth 1; download only, no scripts executed)
+Use: The skill inside Samin Yasar's free Claude Motion Graphics Pack: assets -> storyboard approval -> build -> sound-on-picture-beats; product ads and motion graphics in code.

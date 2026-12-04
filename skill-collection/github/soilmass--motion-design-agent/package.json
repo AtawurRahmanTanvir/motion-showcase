@@ -1,0 +1,41 @@
+{
+  "name": "motion-design-agent",
+  "version": "3.3.0",
+  "description": "Agent skill system for motion design using W3C Design Tokens, Material Design 3, and Lottie specifications",
+  "keywords": [
+    "motion",
+    "animation",
+    "design-tokens",
+    "m3",
+    "material-design",
+    "lottie",
+    "agent-skills",
+    "agentskills",
+    "wcag",
+    "accessibility",
+    "gsap",
+    "framer-motion",
+    "remotion"
+  ],
+  "license": "MIT",
+  "author": "soilmass",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/soilmass/motion-design-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/soilmass/motion-design-agent/issues"
+  },
+  "homepage": "https://github.com/soilmass/motion-design-agent#readme",
+  "main": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "CLAUDE.md",
+    "manifest.json",
+    "tokens/",
+    "skills/",
+    "presets/",
+    "templates/",
+    "references/"
+  ]
+}

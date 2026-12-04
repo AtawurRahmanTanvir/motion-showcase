@@ -1,0 +1,103 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Northwind: your week, written for you</title>
+<!-- Invented demo landing page for testing the fly-over engine. Everything here is made up (brand, people, numbers).
+     It has the things real pages have that break captures: a sticky header, a cookie banner, a playing product video,
+     a card with its own JavaScript animation, sections to hide (pricing, FAQ) and a footer. -->
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#131315;background:#fbfaf8;-webkit-font-smoothing:antialiased}
+.wrap{width:1240px;margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,248,.92);border-bottom:1px solid #eceae6}
+header .wrap{display:flex;align-items:center;height:72px;gap:40px}
+.logo{display:flex;align-items:center;gap:10px;font:650 21px/1 system-ui;letter-spacing:-.02em}
+.logo img{width:28px;height:28px}
+nav{display:flex;gap:28px;color:#6e6e73;font-size:15px;flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 26px;border-radius:24px;background:#d3602c;color:#fff;font:600 16px system-ui;text-decoration:none}
+.btn.small{height:38px;padding:0 18px;font-size:14px;border-radius:19px}
+.hero{padding:96px 0 80px;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:17px;background:#fff;border:1px solid #ebe8e3;font-size:14px;color:#6e6e73}
+.pill b{color:#d3602c;font-weight:600}
+h1{font:680 76px/1.02 system-ui;letter-spacing:-.045em;margin:26px auto 22px;width:900px}
+.sub{font-size:21px;line-height:1.5;color:#6e6e73;width:640px;margin:0 auto 34px}
+.chips{display:flex;gap:12px;justify-content:center;margin-top:22px}
+.chip{height:36px;padding:0 16px;border-radius:18px;background:#fff;border:1px solid #ebe8e3;display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#3a3a3d}
+.chip i{width:8px;height:8px;border-radius:4px;background:#d3602c}
+.mock{width:1100px;margin:64px auto 0;background:#fff;border:1px solid #ebe8e3;border-radius:28px;padding:22px;box-shadow:0 40px 90px -40px rgba(30,25,20,.25)}
+.mock video{display:block;width:100%;border-radius:16px}
+section{padding:110px 0}
+h2{font:660 52px/1.08 system-ui;letter-spacing:-.04em;text-align:center;margin-bottom:18px}
+.lead{font-size:19px;color:#6e6e73;text-align:center;width:620px;margin:0 auto 56px;line-height:1.5}
+.icons{display:flex;justify-content:center;gap:26px}
+.ic{width:96px;height:96px;border-radius:24px;background:#fff;border:1px solid #ebe8e3;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -18px rgba(0,0,0,.2)}
+.ic span{width:34px;height:34px;border-radius:9px;background:#f3e3d9}
+.ic.hot span{background:#d3602c}
+.split{display:flex;gap:40px;align-items:center}
+.digest{width:620px;height:430px;border-radius:26px;background:linear-gradient(150deg,#2a2622,#4a3a30);color:#fff;padding:44px;position:relative;overflow:hidden}
+.digest h3{font:620 30px/1.2 system-ui;letter-spacing:-.02em;width:420px}
+.digest .n{position:absolute;left:44px;bottom:40px;font:700 88px/1 system-ui;letter-spacing:-.04em;color:#f2b79a;font-variant-numeric:tabular-nums}
+.digest .lbl{position:absolute;left:46px;bottom:136px;font-size:15px;color:#cfc4bb}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.tag{height:32px;padding:0 14px;border-radius:16px;background:#f3e3d9;color:#8a3c18;font-size:14px;display:inline-flex;align-items:center}
+.copy h3{font:640 40px/1.12 system-ui;letter-spacing:-.03em;margin-bottom:16px}
+.copy p{font-size:18px;line-height:1.55;color:#6e6e73}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:1100px;margin:0 auto}
+.card{background:#fff;border:1px solid #ebe8e3;border-radius:24px;height:300px;padding:34px}
+.card h4{font:620 24px/1.2 system-ui;letter-spacing:-.02em;margin-bottom:12px}
+.card p{color:#6e6e73;line-height:1.5}
+.card .bar{height:10px;border-radius:5px;background:#f3e3d9;margin-top:28px}
+.card .bar b{display:block;height:10px;border-radius:5px;background:#d3602c}
+.testis{display:flex;gap:28px;justify-content:center}
+.testi{width:520px;background:#fff;border:1px solid #ebe8e3;border-radius:24px;padding:38px}
+.testi q{display:block;font:520 23px/1.45 system-ui;letter-spacing:-.01em;quotes:none}
+.who{display:flex;align-items:center;gap:12px;margin-top:26px;color:#6e6e73;font-size:15px}
+.who i{width:40px;height:40px;border-radius:20px;background:linear-gradient(135deg,#e9c9b6,#c98a6a)}
+.price{display:flex;gap:24px;justify-content:center}.price div{width:340px;height:360px;border-radius:24px;background:#fff;border:1px solid #ebe8e3}
+.faq div{width:900px;height:70px;margin:0 auto 12px;border-radius:16px;background:#fff;border:1px solid #ebe8e3}
+.cta{width:1160px;margin:0 auto;border-radius:32px;background:#131315;color:#fff;text-align:center;padding:90px 0}
+.cta h2{color:#fff}
+footer{padding:70px 0 90px;color:#8b8b90;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between}
+.cookie{position:fixed;left:24px;bottom:24px;width:420px;background:#fff;border:1px solid #e3e0db;border-radius:16px;padding:18px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.3);font-size:14px;color:#3a3a3d;z-index:30}
+</style></head>
+<body>
+<header><div class="wrap"><div class="logo"><img src="mark.svg" alt="">Northwind</div>
+<nav><span>Product</span><span>Digests</span><span>Pricing</span><span>Docs</span></nav><a class="btn small" href="#">Start free</a></div></header>
+<div class="hero"><div class="wrap">
+  <div class="pill"><b>New</b> Weekly digests for every team</div>
+  <h1>Your week, written for you.</h1>
+  <p class="sub">Northwind reads your dashboards and sends one clear note every Monday. No meeting needed.</p>
+  <a class="btn" id="cta" href="#">Start free</a>
+  <div class="chips"><span class="chip" id="chipA"><i></i>No card needed</span><span class="chip" id="chipB"><i></i>Two minute setup</span></div>
+  <div class="mock" id="mock"><video id="vhero" src="clip.webm" muted loop autoplay playsinline></video></div>
+</div></div>
+<section id="how"><div class="wrap">
+  <h2>Everything in one note.</h2><p class="lead">It pulls the numbers, sorts what changed, writes the summary and sends it where your team already reads.</p>
+  <div class="icons"><div class="ic" id="icPull"><span></span></div><div class="ic" id="icSort"><span></span></div><div class="ic hot" id="icWrite"><span></span></div><div class="ic" id="icShare"><span></span></div><div class="ic" id="icSend"><span></span></div></div>
+</div></section>
+<section><div class="wrap split">
+  <div class="digest" id="digest"><h3>Monday digest for the growth team</h3><div class="lbl">Accounts to call this week</div><div class="n" id="count">0</div></div>
+  <div class="copy"><h3>The three things that changed.</h3><p>Northwind compares this week with the last four and writes only what moved. Your team reads it in a minute.</p>
+  <div class="tags"><span class="tag" id="tagA">Revenue</span><span class="tag" id="tagB">Churn</span><span class="tag">Pipeline</span></div></div>
+</div></section>
+<section><div class="wrap"><h2>Built for every team.</h2><p class="lead">Sales, support and finance each get the note they need.</p>
+  <div class="grid"><div class="card" id="e1"><h4>Sales</h4><p>Deals that moved and deals that stalled.</p><div class="bar"><b style="width:72%"></b></div></div>
+  <div class="card" id="e2"><h4>Support</h4><p>Ticket volume, slowest replies, the themes.</p><div class="bar"><b style="width:48%"></b></div></div>
+  <div class="card" id="e3"><h4>Finance</h4><p>Spend against plan, line by line.</p><div class="bar"><b style="width:86%"></b></div></div>
+  <div class="card" id="e4"><h4>Product</h4><p>What people used, and what they stopped using.</p><div class="bar"><b style="width:61%"></b></div></div></div>
+</div></section>
+<section><div class="wrap"><h2>Teams read it first thing.</h2><p class="lead">A few words from people who use it every week.</p>
+  <div class="testis"><div class="testi" id="testi"><q>We cancelled our Monday status meeting in the second week. The note says it better.</q><div class="who"><i></i>Marlow Reeve, Operations lead</div></div>
+  <div class="testi" id="testi2"><q>I read it on my phone before standup. It is the one email I open on purpose.</q><div class="who"><i></i>Priya Nair, Head of support</div></div></div>
+</div></section>
+<section><div class="wrap"><h2>Pricing</h2><p class="lead">Simple plans.</p><div class="price"><div></div><div></div><div></div></div></div></section>
+<section><div class="wrap"><h2>Frequently asked</h2><p class="lead">Short answers.</p><div class="faq"><div></div><div></div><div></div></div></div></section>
+<section><div class="cta" id="ctacard"><h2>Get your first note on Monday.</h2><p class="lead" style="color:#b9b9be;margin-bottom:34px">Connect a dashboard in two minutes.</p><a class="btn" href="#">Start free</a></div></section>
+<footer><div class="wrap"><span>Northwind (an invented demo brand)</span><span>Product · Digests · Docs · Privacy</span></div></footer>
+<div class="cookie" id="cookie">We use cookies to run this page. <b>Accept</b> · Settings</div>
+<script>
+// a card with its own animation (counts up on a loop): the capture records it frame by frame on a paused clock
+const el = document.getElementById('count');
+function tick(now) { const t = (now / 1000) % 5, v = Math.round(48 * Math.min(1, t / 1.6)); el.textContent = v; requestAnimationFrame(tick); }
+requestAnimationFrame(tick);
+</script>
+</body></html>

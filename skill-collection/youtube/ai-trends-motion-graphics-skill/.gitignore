@@ -1,0 +1,6 @@
+*.skill
+node_modules/
+out/
+*.mp4
+*.log
+__pycache__/

@@ -1,0 +1,2 @@
+Source: https://github.com/alfaris/full-production-studio (folder skills/motion-design/)
+Found via: same repo, 2026-12-03. SKILL.md only. No scripts run.

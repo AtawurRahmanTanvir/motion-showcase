@@ -1,0 +1,29 @@
+# Generated artifacts — regenerable from the recipes.
+tmp/
+output/
+
+# Test assets — bring your own. Excluded because the media used during
+# development is third-party (historical photos, copyrighted music,
+# narration excerpts) and shouldn't ship with the kit.
+assets_sample/
+
+# macOS metadata.
+.DS_Store
+
+# Editor swap / cache files.
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Claude Code per-project settings — local-only, not for the kit.
+.claude/
+
+# Python.
+__pycache__/
+*.pyc
+*.pyo
+
+# Author working notes — private, not part of the kit.
+authorNotes/

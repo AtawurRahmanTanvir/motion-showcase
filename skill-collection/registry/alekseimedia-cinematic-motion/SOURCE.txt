@@ -1,0 +1,5 @@
+Skill: cinematic-motion ("glass skill") by Aleksei (alekseimedia)
+Source: https://blog.alekseimedia.com/assets/kits/glass-skill/SKILL.md (from the blog post "The skill file behind my code-only 3D motion film", https://blog.alekseimedia.com/en/skill)
+Downloaded directly on 2026-12-03. SHA-256 verified byte-for-byte against the hash published in the blog post: fc62803f4b23fbf5546139e90ef89862bb3860a9c2b7a3fbc8fc525a9af7bf22 — MATCH.
+The kit also includes package.json / package-lock.json (dependency manifests, not downloaded — skill text only).
+Method: Remotion + React + three.js; 3D camera, glass UI, kinetic typography; the method behind a 42.85s, 60fps, code-only 3D motion film.

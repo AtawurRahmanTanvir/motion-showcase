@@ -1,0 +1,6 @@
+Item: tugrulz — kurzgesagt-style (Kurzgesagt creative-direction skill)
+Type: GitHub repo clone
+Source URL: https://github.com/tugrulz/kurzgesagt-style
+Found via: awesomeskills.dev Kurzgesagt skill page (full text also read there)
+Downloaded: 2026-12-03 (git clone --depth 1; download only, no scripts executed)
+Use: 10 style rules + workflow + QA checklists for Kurzgesagt-style flat-vector science explainers.

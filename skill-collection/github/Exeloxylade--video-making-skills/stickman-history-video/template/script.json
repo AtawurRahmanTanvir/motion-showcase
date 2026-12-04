@@ -1,0 +1,41 @@
+{
+    "voice":  "en-US-AndrewMultilingualNeural",
+    "rate":  "+15%",
+    "gap":  0.3,
+    "lead":  0.4,
+    "tail":  2.2,
+    "segments":  [
+                     {
+                         "id":  "hook",
+                         "text":  "In 1453, a city that had stood for over a thousand years was about to fall. And it came down to a giant cannon, a chain, and seventy ships on a hill."
+                     },
+                     {
+                         "id":  "city",
+                         "text":  "This is Constantinople, capital of the Byzantine Empire. Its secret weapon? Walls. Three layers of them. For a thousand years, nobody got through."
+                     },
+                     {
+                         "id":  "mehmed",
+                         "text":  "Then came Mehmed the Second. Twenty one years old, Ottoman sultan, and very, very determined."
+                     },
+                     {
+                         "id":  "armies",
+                         "text":  "He brought around eighty thousand men. The city had about seven thousand. Not great odds."
+                     },
+                     {
+                         "id":  "cannon",
+                         "text":  "He also brought a cannon. A huge one, built by an engineer named Orban. It fired stone balls weighing over half a ton."
+                     },
+                     {
+                         "id":  "chain",
+                         "text":  "But the harbor was blocked by a giant chain. So Mehmed did something crazy. He dragged around seventy ships over a hill, on greased logs."
+                     },
+                     {
+                         "id":  "fall",
+                         "text":  "After fifty three days of siege, on the twenty ninth of May, the walls were breached. The last Roman emperor died fighting."
+                     },
+                     {
+                         "id":  "end",
+                         "text":  "Constantinople became Istanbul. And many historians say this was the day the Middle Ages ended."
+                     }
+                 ]
+}

@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <!-- Pinned. 0.149 is the last Three.js with a classic (non-module) build. -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/timing.js"></script>
+    <script src="lib/explain3d.js"></script>
+    <style>
+      :root {
+        --ground: #060810;
+        --ink: #f4f6ff;
+        --c-fan: #4de1ff;
+        --c-comp: #7cff9b;
+        --c-burn: #ff8a3d;
+        --c-turb: #ffd23f;
+        --c-exh: #ff5d7a;
+        --font: "Inter", "Segoe UI", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1920px; height: 1080px; font-family: var(--font); }
+      #stage { position: absolute; inset: 0; z-index: 0; }
+      #stage canvas { width: 1920px; height: 1080px; display: block; }
+      #vignette {
+        position: absolute; inset: 0; z-index: 1; pointer-events: none;
+        background: radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,0.6) 100%);
+      }
+      #leaders { position: absolute; inset: 0; z-index: 3; width: 1920px; height: 1080px; pointer-events: none; overflow: visible; }
+      #labels { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
+      .exlabel {
+        display: inline-block; padding: 8px 16px; background: rgba(8,12,22,0.82);
+        color: var(--ink); font-size: 30px; font-weight: 700; letter-spacing: 0.01em;
+        border-radius: 6px; white-space: nowrap; backdrop-filter: blur(2px);
+        box-shadow: 0 6px 24px rgba(0,0,0,0.5);
+      }
+      /* title card bottom-left */
+      #titleCard { position: absolute; left: 110px; top: 90px; z-index: 5; }
+      #kicker { color: var(--c-fan); font-size: 30px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; opacity: 0; }
+      #title { display: block; color: var(--ink); font-size: 96px; font-weight: 800; letter-spacing: -0.03em; line-height: 0.98; margin-top: 10px; opacity: 0; }
+      #title .key { color: var(--c-burn); }
+      /* captions bottom center */
+      #capHost { position: absolute; left: 0; right: 0; bottom: 70px; height: 140px; z-index: 6; }
+      #cap { position: absolute; left: 0; right: 0; bottom: 0; text-align: center; padding: 0 160px; }
+      #cap .capline { font-size: 52px; font-weight: 900; color: #fff; letter-spacing: -0.01em;
+             -webkit-text-stroke: 9px #0a0d16; paint-order: stroke fill; line-height: 1.05; }
+      #cap .w { display: inline-block; opacity: 0.55; transition: none; margin: 0 3px; }
+      #cap .w.on { opacity: 1; }
+      #cap .w.now { color: var(--c-turb); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="45.74"
+         data-width="1920" data-height="1080">
+
+      <div id="stage" class="clip" data-start="0" data-duration="45.74" data-track-kind="graphics" data-layout-allow-overflow></div>
+      <div id="vignette" class="clip" data-start="0" data-duration="45.74"></div>
+
+      <!-- label overlay: svg leaders + chip container live as plain (non-clip) children of a clip host -->
+      <div id="labelHost" class="clip" data-start="0" data-duration="45.74" data-layout-allow-overflow>
+        <svg id="leaders" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>
+        <div id="labels"></div>
+      </div>
+
+      <div id="titleCard" class="clip" data-start="0" data-duration="45.74" data-track-kind="graphics">
+        <div id="kicker">How it works</div>
+        <span id="title">The <span class="key">jet engine</span></span>
+      </div>
+
+      <!-- captions: dynamic innerHTML in a NON-clip child of a clip host -->
+      <div id="capHost" class="clip" data-start="0" data-duration="45.74" data-layout-allow-overflow><div id="cap"></div></div>
+
+      <!-- Sound. Voice is the clock; everything else keyed to it. -->
+      <audio id="voice"  class="clip" src="assets/voice.wav"    data-start="0"     data-duration="45.74" data-volume="1.0"></audio>
+      <audio id="music"  class="clip" src="assets/music.wav"    data-start="0"     data-duration="45.74" data-volume="0.15" data-fade-out="1.6"></audio>
+      <audio id="wIntake" class="clip" src="assets/whoosh_a.wav" data-start="7.7"  data-duration="0.9" data-volume="0.55"></audio>
+      <audio id="wComp"   class="clip" src="assets/whoosh_b.wav" data-start="14.1" data-duration="1.1" data-volume="0.5"></audio>
+      <audio id="rise"    class="clip" src="assets/riser.wav"    data-start="24.9" data-duration="2.0" data-volume="0.55"></audio>
+      <audio id="boom"    class="clip" src="assets/impact.wav"   data-start="26.9" data-duration="2.2" data-volume="0.85"></audio>
+      <audio id="wTurb"   class="clip" src="assets/whoosh_a.wav" data-start="30.6" data-duration="0.9" data-volume="0.5"></audio>
+      <audio id="wExh"    class="clip" src="assets/whoosh_b.wav" data-start="37.4" data-duration="1.1" data-volume="0.6"></audio>
+    </div>
+
+    <script>
+      // ============ voice cue helper ============
+      const T = (window.__TIMING && window.__TIMING.segments) || [];
+      function seg(id) { return T.find(s => s.id === id); }
+      function cue(id, word) {
+        const s = seg(id); if (!s) return 0;
+        if (word == null) return s.start;
+        if (typeof word === "number") return s.words[word] ? s.words[word].start : s.start;
+        const w = s.words.find(x => x.w.toLowerCase().replace(/[^a-z]/g, "") === String(word).toLowerCase());
+        return w ? w.start : s.start;
+      }
+
+      // ============ scene (built once) ============
+      const W = 1920, H = 1080;
+      const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+      renderer.setPixelRatio(1);
+      renderer.setSize(W, H);
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.15;
+      document.getElementById("stage").appendChild(renderer.domElement);
+
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x060810);
+      scene.fog = new THREE.FogExp2(0x060810, 0.012);
+      const camera = new THREE.PerspectiveCamera(48, W / H, 0.1, 400);
+
+      // studio lighting: warm key, cool rim, dim fill
+      const key = new THREE.DirectionalLight(0xfff0dd, 2.2); key.position.set(8, 12, 10); scene.add(key);
+      const rim = new THREE.DirectionalLight(0x6fd0ff, 2.4); rim.position.set(-10, 4, -8); scene.add(rim);
+      const fill = new THREE.DirectionalLight(0xbcd0ff, 0.8); fill.position.set(2, -6, 6); scene.add(fill);
+      scene.add(new THREE.HemisphereLight(0x33405c, 0x05060a, 0.9));
+
+      // color palette per subsystem
+      const COL = { fan: 0x4de1ff, comp: 0x7cff9b, burn: 0xff8a3d, turb: 0xffd23f, exh: 0xff5d7a };
+      const STR = { fan: "#4de1ff", comp: "#7cff9b", burn: "#ff8a3d", turb: "#ffd23f", exh: "#ff5d7a" };
+
+      const metal = (c, r, m) => new THREE.MeshStandardMaterial({ color: c, roughness: r == null ? 0.5 : r, metalness: m == null ? 0.8 : m });
+
+      // The engine runs along +X. Stage centers:
+      const X = { intake: -11, fan: -9.4, comp: -5.0, burn: -0.4, turb: 3.8, nozzle: 8.2 };
+      const engine = new THREE.Group();
+      scene.add(engine);
+
+      // ---- outer casing (nacelle) : two half-shells we fade to x-ray ----
+      const caseMats = [];
+      function shell(x0, x1, r0, r1, color) {
+        const len = x1 - x0;
+        const geo = new THREE.CylinderGeometry(r1, r0, len, 64, 1, true);
+        geo.rotateZ(Math.PI / 2);         // align along X
+        const mat = new THREE.MeshStandardMaterial({ color: color, roughness: 0.35, metalness: 0.85,
+          side: THREE.DoubleSide, transparent: true, opacity: 1 });
+        caseMats.push(mat);
+        const m = new THREE.Mesh(geo, mat);
+        m.position.x = (x0 + x1) / 2;
+        engine.add(m);
+        return m;
+      }
+      // cowl lip (intake), main body, nozzle taper
+      shell(-12.0, -10.4, 3.1, 3.5, 0x2a3242);   // intake cowl lip (flares out at front)
+      shell(-10.4, 5.6, 3.4, 2.9, 0x323a4c);     // main casing
+      const nozzleCase = shell(5.6, 9.4, 2.9, 1.6, 0x3a2430); // converging nozzle (exhaust tint)
+      nozzleCase.material.color.setHex(0x3a2a30);
+
+      // inner engine core tube (the spinning spool runs through here)
+      const core = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.85, 0.85, 17, 48).rotateZ(Math.PI / 2),
+        metal(0x4a5568, 0.5, 0.7));
+      core.position.x = -1.5; engine.add(core);
+      // nose cone (spinner)
+      const nose = new THREE.Mesh(new THREE.ConeGeometry(1.4, 2.2, 48).rotateZ(-Math.PI / 2), metal(0xcfd8ea, 0.3, 0.9));
+      nose.position.x = X.fan - 2.1; engine.add(nose);
+
+      // ---- INTAKE FAN : big instanced blades on a hub ----
+      function bladeDisc(x, radius, count, w, len, color, twist, tilt) {
+        const grp = new THREE.Group(); grp.position.x = x;
+        const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 0.95, w * 1.4, 32).rotateZ(Math.PI / 2), metal(0x8892a6, 0.4, 0.9));
+        grp.add(hub);
+        const bgeo = new THREE.BoxGeometry(w, len, 0.12);
+        const bmat = metal(color, 0.45, 0.85);
+        const inst = new THREE.InstancedMesh(bgeo, bmat, count);
+        const dummy = new THREE.Object3D();
+        for (let i = 0; i < count; i++) {
+          const a = (i / count) * Math.PI * 2;
+          dummy.position.set(0, Math.cos(a) * (0.95 + len / 2), Math.sin(a) * (0.95 + len / 2));
+          dummy.rotation.set(a, 0, (tilt || 0));
+          dummy.updateMatrix();
+          inst.setMatrixAt(i, dummy.matrix);
+        }
+        inst.userData.radius = 0.95 + len / 2;
+        grp.add(inst);
+        grp.userData.inst = inst; grp.userData.count = count; grp.userData.len = len; grp.userData.w = w; grp.userData.color = color; grp.userData.tilt = tilt || 0;
+        engine.add(grp);
+        return grp;
+      }
+      const fan = bladeDisc(X.fan, 3.1, 22, 0.5, 2.1, COL.fan, 0.0, 0.5);
+
+      // ---- COMPRESSOR : several rows of smaller instanced blades, shrinking radius ----
+      const compRows = [];
+      for (let i = 0; i < 6; i++) {
+        const x = X.comp - 1.8 + i * 0.72;
+        const len = 1.5 - i * 0.14;
+        const row = bladeDisc(x, 0, 30, 0.28, len, COL.comp, 0, 0.35 + i * 0.02);
+        row.userData.dir = i % 2 ? -1 : 1;
+        compRows.push(row);
+      }
+
+      // ---- COMBUSTION : a ring of fuel nozzles + a flame volume (emissive cones) ----
+      // flames use MeshBasicMaterial + additive blending so they glow a true fiery
+      // orange regardless of scene lighting / tone mapping (emissive got washed grey).
+      const flames = [];
+      const flameGrp = new THREE.Group(); flameGrp.position.x = X.burn; engine.add(flameGrp);
+      for (let i = 0; i < 14; i++) {
+        const a = (i / 14) * Math.PI * 2;
+        const f = new THREE.Mesh(
+          new THREE.ConeGeometry(0.3, 2.2, 16).rotateZ(-Math.PI / 2),
+          new THREE.MeshBasicMaterial({ color: 0xff7418, transparent: true, opacity: 0.0,
+            blending: THREE.AdditiveBlending, depthWrite: false }));
+        f.position.set(0.5, Math.cos(a) * 1.35, Math.sin(a) * 1.35);
+        flameGrp.add(f); flames.push(f);
+      }
+      // a central core flame (brighter, whiter core)
+      const coreFlame = new THREE.Mesh(
+        new THREE.ConeGeometry(0.85, 3.2, 24).rotateZ(-Math.PI / 2),
+        new THREE.MeshBasicMaterial({ color: 0xffb74a, transparent: true, opacity: 0,
+          blending: THREE.AdditiveBlending, depthWrite: false }));
+      coreFlame.position.set(0.7, 0, 0); flameGrp.add(coreFlame);
+      // point light inside combustor for the glow
+      const fireLight = new THREE.PointLight(0xff8a3d, 0, 18); fireLight.position.set(X.burn + 0.6, 0, 0); scene.add(fireLight);
+
+      // ---- TURBINE : rows of blades the gas spins (yellow) ----
+      const turbRows = [];
+      for (let i = 0; i < 4; i++) {
+        const x = X.turb - 0.9 + i * 0.7;
+        const row = bladeDisc(x, 0, 34, 0.3, 1.25 + i * 0.1, COL.turb, 0, -0.4);
+        turbRows.push(row);
+      }
+
+      // ---- EXHAUST : a translucent cone of hot gas shooting out the nozzle ----
+      const exhaust = new THREE.Mesh(
+        new THREE.ConeGeometry(1.6, 9, 32, 1, true).rotateZ(Math.PI / 2),
+        new THREE.MeshBasicMaterial({ color: 0xff6a46, transparent: true, opacity: 0.0,
+          side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
+      exhaust.position.x = X.nozzle + 4.6; engine.add(exhaust);
+      // a hotter inner core of the jet
+      const exhaustCore = new THREE.Mesh(
+        new THREE.ConeGeometry(0.7, 7, 24, 1, true).rotateZ(Math.PI / 2),
+        new THREE.MeshBasicMaterial({ color: 0xffd089, transparent: true, opacity: 0.0,
+          side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
+      exhaustCore.position.x = X.nozzle + 3.8; engine.add(exhaustCore);
+
+      // ---- incoming air stream (particles pulled into intake) ----
+      const rng = EX.seeded(7);
+      const AN = 900, apos = new Float32Array(AN * 3), aspd = new Float32Array(AN);
+      for (let i = 0; i < AN; i++) {
+        const r = 0.3 + rng() * 3.0, a = rng() * Math.PI * 2;
+        apos[i * 3] = -14 - rng() * 10;
+        apos[i * 3 + 1] = Math.cos(a) * r;
+        apos[i * 3 + 2] = Math.sin(a) * r;
+        aspd[i] = 6 + rng() * 8;
+      }
+      const airGeo = new THREE.BufferGeometry();
+      airGeo.setAttribute("position", new THREE.BufferAttribute(apos, 3));
+      const air = new THREE.Points(airGeo, new THREE.PointsMaterial({ color: 0x9fe8ff, size: 0.07, transparent: true, opacity: 0.0, depthWrite: false }));
+      scene.add(air);
+      const airBaseX = apos.slice(); // keep starting x per particle
+
+      // ---- ground dust for depth ----
+      const DN = 600, dpos = new Float32Array(DN * 3);
+      for (let i = 0; i < DN; i++) { dpos[i*3]=(rng()-0.5)*80; dpos[i*3+1]=(rng()-0.5)*30; dpos[i*3+2]=(rng()-0.5)*60; }
+      const dg = new THREE.BufferGeometry(); dg.setAttribute("position", new THREE.BufferAttribute(dpos, 3));
+      const dust = new THREE.Points(dg, new THREE.PointsMaterial({ color: 0x4a5a78, size: 0.05, transparent: true, opacity: 0.35, depthWrite: false }));
+      scene.add(dust);
+
+      // ============ camera path (continuous single take) ============
+      // start wide 3/4 hero shot -> push to intake -> dolly along axis through each
+      // stage -> pull back wide for the payoff. All one move, no cuts.
+      const cam = { x: 2, y: 5.5, z: 24, lx: -1, ly: 0, lz: 0, fov: 48 };
+      const camTl = EX.camera(cam, [
+        // hook: slow orbit-in on the whole engine
+        { t: 0.0,  dur: 7.5, ease: "power1.inOut", to: { x: -6, y: 3.2, z: 17, lx: -6, ly: 0, lz: 0, fov: 46 } },
+        // intake: push onto the fan face, slightly off-axis so blades read
+        { t: cue("intake"),     dur: 6.0, ease: "power2.inOut", to: { x: X.fan - 7.5, y: 1.6, z: 6.5, lx: X.fan, ly: 0, lz: 0, fov: 42 } },
+        // compressor: dolly down the axis, inside the casing (which goes x-ray)
+        { t: cue("compressor"), dur: 8.0, ease: "power1.inOut", to: { x: X.comp - 4.5, y: 1.0, z: 5.2, lx: X.comp + 0.5, ly: 0, lz: 0, fov: 46 } },
+        // combustion: ease toward the burner, slight rise to see the flame ring
+        { t: cue("combustion"), dur: 7.4, ease: "power2.inOut", to: { x: X.burn - 4.2, y: 1.4, z: 5.6, lx: X.burn + 0.5, ly: 0, lz: 0, fov: 50 } },
+        // turbine: continue down-axis to the turbine discs
+        { t: cue("turbine"),    dur: 6.4, ease: "power1.inOut", to: { x: X.turb - 3.8, y: 1.2, z: 5.6, lx: X.turb + 0.5, ly: 0, lz: 0, fov: 48 } },
+        // exhaust/payoff: pull back and out to a hero 3/4 with the jet blasting out the back
+        { t: cue("exhaust"),    dur: 8.0, ease: "expo.out",     to: { x: 10, y: 3.2, z: 15, lx: 3, ly: 0, lz: 0, fov: 52 } },
+      ]);
+
+      // ============ labels (projected from 3D each frame) ============
+      const L = EX.Labels(camera, { W, H, leaders: document.getElementById("leaders"), labels: document.getElementById("labels") });
+      const va = (x, y, z) => new THREE.Vector3(x, y, z);
+      L.add({ text: "1 · Intake fan",   color: STR.fan,  anchor: va(X.fan, 1.9, 1.6),  dx: -320, dy: 150, cueOn: cue("intake", "fan") - 0.1, cueOff: cue("compressor") - 0.2 });
+      L.add({ text: "2 · Compressor",   color: STR.comp, anchor: va(X.comp, 1.9, 0), dx: 150, dy: -170, cueOn: cue("compressor", "compressor") - 0.1, cueOff: cue("combustion") - 0.2 });
+      L.add({ text: "3 · Combustion",   color: STR.burn, anchor: va(X.burn, 1.8, 0), dx: 150, dy: -180, cueOn: cue("combustion", "combustion") - 0.1, cueOff: cue("turbine") - 0.2 });
+      L.add({ text: "4 · Turbine",      color: STR.turb, anchor: va(X.turb, 1.8, 0), dx: -300, dy: -170, cueOn: cue("turbine", "turbine") - 0.1, cueOff: cue("exhaust") - 0.2 });
+      L.add({ text: "5 · Exhaust",      color: STR.exh,  anchor: va(X.nozzle + 1.5, 1.6, 0), dx: -300, dy: -150, cueOn: cue("exhaust", "nozzle") - 0.1, cueOff: 45.0 });
+
+      // ============ per-frame render (pure function of t) ============
+      function spinInstanced(grp, ang) {
+        grp.rotation.x = ang;
+      }
+      function renderAt(t) {
+        camTl.seek(t, false);
+        EX.applyCam(camera, cam);
+
+        // spin everything that spins, as a function of t
+        const base = t * 2.4;
+        spinInstanced(fan, base * 1.0);
+        nose.rotation.x = base * 1.0;
+        compRows.forEach((r, i) => spinInstanced(r, base * (1.6 + i * 0.05) * r.userData.dir));
+        turbRows.forEach((r, i) => spinInstanced(r, -base * (1.4 + i * 0.05)));
+
+        // x-ray the casing as we move inside (compressor onward)
+        EX.xray(caseMats, t, cue("compressor") - 1.0, 2.2, 0.12);
+
+        // intake air stream: fade in on intake, flow +X, recycle
+        const airOn = EX.ramp(t, cue("intake") - 0.2, cue("intake") + 0.8) * (1 - EX.ramp(t, cue("turbine"), cue("exhaust")));
+        air.material.opacity = 0.55 * airOn;
+        {
+          const p = airGeo.attributes.position.array;
+          for (let i = 0; i < AN; i++) {
+            let x = airBaseX[i * 3] + ((t * aspd[i]) % 26);
+            if (x > X.comp) x = -14 - ((X.comp - x) % 12); // wrap before entering core
+            p[i * 3] = x;
+          }
+          airGeo.attributes.position.needsUpdate = true;
+        }
+
+        // combustion flames: ignite on "ignites", flicker, glow light
+        const burn = EX.ramp(t, cue("combustion", "ignites") - 0.1, cue("combustion", "ignites") + 0.9)
+                   * (1 - EX.ramp(t, cue("exhaust") + 1.5, 45.0));
+        flames.forEach((f, i) => {
+          const fl = EX.flicker(t, 22 + i, i + 1);
+          f.material.opacity = (0.55 + 0.4 * fl) * burn;
+          f.scale.x = 0.8 + 0.6 * fl;
+        });
+        coreFlame.material.opacity = (0.6 + 0.35 * EX.flicker(t, 18, 9)) * burn;
+        coreFlame.scale.x = 0.9 + 0.4 * EX.flicker(t, 14, 2);
+        fireLight.intensity = (7 + 5 * EX.flicker(t, 16, 3)) * burn;
+        fireLight.color.setHex(0xff8a3d);
+
+        // exhaust jet: on from turbine, roaring at payoff
+        const exh = EX.ramp(t, cue("turbine", "spins") - 0.1, cue("turbine") + 1.2);
+        // roar: jet grows longer and brighter through the payoff
+        const roar = 1 + 1.1 * EX.ramp(t, cue("exhaust", "rockets") - 0.2, cue("exhaust", "back"));
+        const ef = EX.flicker(t, 20, 5);
+        exhaust.material.opacity = (0.5 + 0.25 * ef) * exh;
+        exhaustCore.material.opacity = (0.6 + 0.3 * EX.flicker(t, 26, 8)) * exh;
+        const puls = 1 + 0.1 * Math.sin(t * 14);
+        exhaust.scale.set(roar, puls, puls);
+        exhaustCore.scale.set(roar, puls, puls);
+
+        // labels follow their 3D anchors
+        L.update(t);
+
+        dust.rotation.y = t * 0.01;
+        renderer.render(scene, camera);
+      }
+
+      window.addEventListener("hf-seek", (e) => { renderAt(e.detail.time); renderCaptions(e.detail.time); });
+      renderAt(0);
+
+      // ============ captions (word-synced karaoke) ============
+      // Pre-build ALL caption lines statically at load (one .capline div per line,
+      // each holding word spans). Per frame we only TOGGLE classes - we never rewrite
+      // innerHTML (HyperFrames can wipe per-frame innerHTML on a clip subtree).
+      const cap = document.getElementById("cap");
+      const CAPLINES = [];
+      (function buildCaptions() {
+        for (const s of T) {
+          for (const ln of s.lines) {
+            const div = document.createElement("div");
+            div.className = "capline";
+            div.style.display = "none";
+            const spans = ln.words.map(w => {
+              const sp = document.createElement("span");
+              sp.className = "w";
+              sp.textContent = w.w;
+              div.appendChild(sp);
+              div.appendChild(document.createTextNode(" "));
+              return sp;
+            });
+            cap.appendChild(div);
+            CAPLINES.push({ start: ln.start, end: ln.end, words: ln.words, div, spans });
+          }
+        }
+      })();
+      function renderCaptions(t) {
+        let active = null;
+        for (const ln of CAPLINES) {
+          if (t >= ln.start - 0.15 && t <= ln.end + 0.55) active = ln;
+        }
+        for (const ln of CAPLINES) ln.div.style.display = (ln === active) ? "block" : "none";
+        if (!active) return;
+        active.words.forEach((w, i) => {
+          const sp = active.spans[i]; if (!sp) return;
+          sp.classList.toggle("on", t >= w.start - 0.05);
+          sp.classList.toggle("now", t >= w.start - 0.03 && t <= w.end + 0.05);
+        });
+      }
+
+      // ============ DOM motion timeline (registered LAST) ============
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#kicker", { y: -16, opacity: 0 }, { y: 0, opacity: 0.95, duration: 0.5, ease: "power3.out" }, 0.5);
+      tl.fromTo("#title",  { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, 0.9);
+      // fade the title out once we dive in, so the inside shots are clean
+      tl.to("#titleCard", { opacity: 0, duration: 0.6, ease: "power2.in" }, cue("intake") + 0.4);
+      // pad the timeline to full length so the registered timeline spans the film
+      tl.to({}, { duration: 45.74 }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

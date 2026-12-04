@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/timing.js"></script>
+    <script src="lib/world.js"></script>
+    <script src="lib/stick.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #f4ecd8; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "Inter", sans-serif; }
+      #world { position: absolute; left: 0; top: 0; width: 8000px; height: 4000px; }
+      .scene { position: absolute; }
+      .paper { position: absolute; inset: 0; background: #f4ecd8; }
+      svg.s { position: absolute; left: 0; top: 0; overflow: visible; }
+      .big { position: absolute; font-weight: 900; color: #1d1d1f; letter-spacing: -0.02em; }
+      .lbl { font: 700 22px Inter, sans-serif; fill: #1d1d1f; text-anchor: middle; }
+      #cap { position: absolute; left: 0; right: 0; bottom: 86px; text-align: center; z-index: 5;
+             font-size: 58px; font-weight: 900; color: #fff; letter-spacing: -0.01em;
+             -webkit-text-stroke: 10px #111; paint-order: stroke fill; }
+      #cap .w { display: inline-block; opacity: 0.0; }
+      #cap .w.on { opacity: 1; }
+      #cap .w.now { color: #ffd23f; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="13.4" data-width="1920" data-height="1080">
+      <div id="worldHost" class="clip" data-start="0" data-duration="13.4" data-layout-allow-overflow>
+        <div id="world">
+          <!-- scene 1: Bob + pose sheet -->
+          <div class="scene" id="hook" data-x="0" data-y="0" data-w="1920" data-h="1080" style="left:0;top:0;width:1920px;height:1080px">
+            <div class="big" id="bobTitle" style="left:120px;top:110px;font-size:150px">BOB</div>
+            <svg class="s" width="1920" height="1080"><g id="g-bob"></g><g id="g-sheet"></g>
+              <line x1="0" y1="820" x2="1920" y2="820" stroke="#1d1d1f" stroke-width="5" />
+            </svg>
+          </div>
+          <!-- scene 2: the army -->
+          <div class="scene" id="army" data-x="2600" data-y="900" data-w="1920" data-h="1080" style="left:2600px;top:900px;width:1920px;height:1080px">
+            <div class="big" id="armyTitle" style="left:120px;top:90px;font-size:110px">THE ARMY</div>
+            <svg class="s" width="1920" height="1080">
+              <line x1="-400" y1="830" x2="2400" y2="830" stroke="#1d1d1f" stroke-width="5" />
+              <g id="g-army"></g><g id="g-lost"></g>
+              <path id="arrow" d="M300 960 C 800 900, 1300 900, 1750 940" fill="none" stroke="#c0392b" stroke-width="14" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div id="capHost" class="clip" data-start="0" data-duration="13.4"><div id="cap"></div></div>
+      <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="13.4" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="13.4" data-volume="0.16" data-fade-out="1.5"></audio>
+      <audio id="wh1" class="clip" src="assets/whoosh_a.wav" data-start="3.9" data-duration="0.9" data-volume="0.6"></audio>
+      <audio id="wh2" class="clip" src="assets/whoosh_b.wav" data-start="8.3" data-duration="1.1" data-volume="0.6"></audio>
+    </div>
+    <script>
+      var C = HFW.cue;
+      // ---- figures ----
+      var bob = Stick.make("#g-bob", { color: "#1d1d1f", hat: "crown", scale: 2.2 });
+      bob.keys([
+        { t: 0, pose: "stand", x: 960, y: 820, face: "happy" },
+        { t: C("hook", "stickman"), pose: "cheer", face: "happy" },
+        { t: C("hook", "feelings"), pose: "shrug", face: "shock" },
+      ]);
+      var poses = ["walk", "point", "think", "fight", "sad", "sit", "dead"];
+      poses.forEach(function (p, i) {
+        Stick.make("#g-sheet", { color: "#1d1d1f", scale: 0.8, item: i === 3 ? "sword" : "none" })
+          .keys([{ t: 0, pose: p, x: 1340 + i * 80, y: 820, face: ["happy", "smug", "happy", "angry", "sad", "happy", "dead"][i] }]);
+      });
+      var a0 = C("army", 0);
+      Stick.army("#g-army", { n: 12, cols: 6, dx: 92, dy: 34, color: "#b0302a", hat: "helmet", hatColor: "#555", item: "spear", seed: 4 })
+        .keys([{ t: 0, pose: "march", x: 380, y: 760, face: "angry" }, { t: a0, pose: "walk", x: 380, y: 760 }, { t: 12.6, pose: "walk", x: 900, y: 760, ease: "linear" }]);
+      var lost = Stick.make("#g-lost", { color: "#1d1d1f", scale: 1, hat: "helmet", hatColor: "#555" });
+      lost.keys([{ t: 0, pose: "stand", x: 300, y: 830, face: "happy", flip: true },
+                 { t: C("zoom", "idea"), pose: "shrug", face: "shock", flip: true }]);
+      HFW.onFrame(Stick.drawAll);
+
+      // ---- camera: hold -> zoom out/pan/in -> zoom into one soldier ----
+      HFW.camera([
+        { t: 0, at: "hook", push: 0.05 },
+        { t: C("army", 0) - 0.7, at: "hook" },
+        { t: C("army", 0) + 0.5, at: "army", via: "out", push: 0.04 },
+        { t: C("zoom", 0) - 0.3, at: "army" },
+        { t: C("zoom", "back"), at: { x: 2600 + 120, y: 900 + 560, w: 560, h: 315 }, via: "direct", push: 0.05 },
+        { t: 13.4, at: { x: 2600 + 120, y: 900 + 560, w: 560, h: 315 } },
+      ]);
+      HFW.captions("#cap");
+
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#bobTitle", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(2)" }, C("hook", "bob"));
+      tl.fromTo("#armyTitle", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2.4)" }, C("army", "army"));
+      tl.to("#arrow", { attr: { "stroke-dashoffset": 0 }, duration: 1.4, ease: "power2.inOut" }, C("army", "small"));
+      window.__timelines["main"] = tl;
+      HFW.start();
+    </script>
+  </body>
+</html>

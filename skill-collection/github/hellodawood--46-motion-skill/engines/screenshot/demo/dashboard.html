@@ -1,0 +1,59 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Northwind dashboard (demo)</title>
+<!-- Invented demo dashboard for the screenshot templates. Brand, names and numbers are made up.
+     The chart is a stepped running total (flat, a drop, then steps up), the shape the count-up template tells a story with. -->
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1440px;height:900px;overflow:hidden;background:#FBFAF8;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#131315;-webkit-font-smoothing:antialiased}
+.top{position:absolute;left:0;top:0;width:1440px;height:60px;border-bottom:1px solid #ECE9E4;display:flex;align-items:center;padding:0 22px;gap:14px;background:#FBFAF8}
+.logo{display:flex;align-items:center;gap:9px;font:650 18px system-ui;letter-spacing:-.02em;width:200px}
+.logo i{width:24px;height:24px;border-radius:7px;background:#D3602C}
+.search{width:380px;height:36px;border-radius:10px;background:#F1EFEA;margin-left:280px;display:flex;align-items:center;padding:0 14px;color:#9A9A9F;font-size:14px}
+.av{margin-left:auto;width:32px;height:32px;border-radius:16px;background:linear-gradient(135deg,#E9C9B6,#C98A6A)}
+.side{position:absolute;left:0;top:61px;width:232px;height:839px;border-right:1px solid #ECE9E4;padding:20px 12px}
+.nav{height:38px;border-radius:9px;display:flex;align-items:center;padding:0 12px;gap:12px;font-size:14.5px;color:#55555A;margin-bottom:4px}
+.nav b{width:16px;height:16px;border-radius:5px;background:#DCD8D1}
+.nav.on{background:#F1EFEA;color:#131315;font-weight:550}.nav.on b{background:#D3602C}
+.main{position:absolute;left:233px;top:61px;width:1207px;height:839px;padding:32px 44px}
+.lbl{font-size:14px;color:#6E6E73}
+.big{font:640 56px/1.1 system-ui;letter-spacing:-.035em;margin-top:8px;font-variant-numeric:tabular-nums;display:inline-block}
+.delta{font-size:14px;color:#3E8E5E;margin-top:6px}
+.chart{position:absolute;left:44px;top:170px;width:1119px;height:236px}
+.tabs{position:absolute;left:44px;top:418px;display:flex;gap:6px}
+.tab{height:30px;padding:0 12px;border-radius:15px;font-size:13px;color:#6E6E73;display:flex;align-items:center}
+.tab.on{background:#F6E5DB;color:#A9471D;font-weight:600}
+.card{position:absolute;background:#fff;border:1px solid #ECE9E4;border-radius:18px;padding:20px 22px}
+.card h3{font:600 16px system-ui;letter-spacing:-.01em;margin-bottom:12px}
+.row{display:flex;align-items:center;height:48px;border-top:1px solid #F2F0EC;font-size:14.5px}
+.row i{width:30px;height:30px;border-radius:9px;background:#F1EFEA;margin-right:12px}
+.row .amt{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
+.row .sub{color:#9A9A9F;font-size:13px;margin-left:8px}
+.row .plus{margin-left:auto;color:#3E8E5E;font-weight:600;font-variant-numeric:tabular-nums}
+</style></head><body>
+<div class="top"><div class="logo" id="logo"><i></i>Northwind</div><div class="search" id="search">Search reports</div><div class="av"></div></div>
+<div class="side" id="side">
+  <div class="nav on" id="navHome"><b></b>Overview</div><div class="nav"><b></b>Reports</div><div class="nav"><b></b>Digests</div>
+  <div class="nav"><b></b>Accounts</div><div class="nav"><b></b>Team</div><div class="nav"><b></b>Settings</div></div>
+<div class="main">
+  <div class="lbl" id="label">Revenue this month</div>
+  <div class="big" id="total">$48,210.75</div>
+  <div class="delta" id="delta">+12.4% vs last month</div>
+  <svg class="chart" id="chart" viewBox="0 0 1119 236">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D3602C" stop-opacity=".16"/><stop offset="1" stop-color="#D3602C" stop-opacity="0"/></linearGradient></defs>
+    <path id="fill" fill="url(#g)" d="M0 70 H210 V200 H330 V176 H420 V160 H470 V150 H560 V126 H640 V118 H700 V98 H790 V90 H880 V66 H950 V56 H1030 V30 H1119 V236 H0 Z"/>
+    <path id="line" fill="none" stroke="#D3602C" stroke-width="2.5" stroke-linejoin="round" d="M0 70 H210 V200 H330 V176 H420 V160 H470 V150 H560 V126 H640 V118 H700 V98 H790 V90 H880 V66 H950 V56 H1030 V30 H1119"/>
+    <circle cx="1119" cy="30" r="5" fill="#D3602C"/>
+  </svg>
+  <div class="tabs" id="tabs"><span class="tab">1D</span><span class="tab">1W</span><span class="tab on">1M</span><span class="tab">1Y</span><span class="tab">All</span></div>
+  <div class="card" id="accounts" style="left:44px;top:474px;width:600px;height:318px"><h3 id="accTitle">Top accounts</h3>
+    <div class="row" id="acc1"><i></i>Harbor &amp; Pine<span class="amt">$18,400.00</span></div>
+    <div class="row" id="acc2"><i></i>Juniper Labs<span class="amt">$12,950.25</span></div>
+    <div class="row" id="acc3"><i></i>Fieldstone<span class="amt">$9,120.50</span></div>
+    <div class="row" id="acc4"><i></i>Bluewater Co<span class="amt">$7,740.00</span></div></div>
+  <div class="card" id="activity" style="left:668px;top:474px;width:495px;height:318px"><h3 id="actTitle">Activity</h3>
+    <div class="row" id="actNew"><i style="background:#F6E5DB"></i>New subscription<span class="sub">Priya Nair</span><span class="plus">+$1,240.00</span></div>
+    <div class="row" id="act2"><i></i>Renewal<span class="sub">Marlow Reeve</span><span class="plus">+$860.00</span></div>
+    <div class="row" id="act3"><i></i>Upgrade<span class="sub">Bob Carter</span><span class="plus">+$420.00</span></div>
+    <div class="row" id="act4"><i></i>Renewal<span class="sub">Ada Brook</span><span class="plus">+$310.00</span></div></div>
+</div>
+</body></html>

@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# build_chapter.sh — chains this chapter's clip*.mp4 files into output/chapter.mp4
+# Layers chapter music if declared in outline.md's ## Build → music: line.
+#
+# Music-line parsing convention (kept identical to build_clip.sh) and
+# multi-clip evolution notes:
+#   .claude/skills/video-production-kit/references/build-conventions.md
+
+KIT="__KIT_PATH__"
+OUT="output"
+TMP="tmp"
+
+mkdir -p "$OUT" "$TMP"
+
+# Discover clip outputs in sort order
+CLIPS=()
+for clip_dir in clip*/; do
+  [ -d "$clip_dir" ] || continue
+  clip_mp4="${clip_dir}output/clip.mp4"
+  if [ -f "$clip_mp4" ]; then
+    CLIPS+=("$clip_mp4")
+  else
+    echo "Warning: $clip_mp4 not found; run build_clip.sh in $clip_dir first" >&2
+  fi
+done
+
+if [ ${#CLIPS[@]} -eq 0 ]; then
+  echo "Error: no clip mp4s found in this chapter" >&2
+  exit 1
+fi
+
+# Chain clips (or copy if there's only one)
+if [ ${#CLIPS[@]} -eq 1 ]; then
+  cp "${CLIPS[0]}" "$TMP/chapter_silent.mp4"
+else
+  "$KIT/scripts/crossfade.sh" "${CLIPS[@]}" "$TMP/chapter_silent.mp4"
+fi
+
+# Optional: layer chapter music if declared in outline.md
+CHAPTER_MUSIC=$(grep -E '^- music:' outline.md 2>/dev/null | head -1 | sed -E 's/^- music:[[:space:]]*`?([^`]+)`?$/\1/' || true)
+if [ -n "${CHAPTER_MUSIC:-}" ] && [ -f "$CHAPTER_MUSIC" ]; then
+  "$KIT/scripts/music_bed.sh" "$TMP/chapter_silent.mp4" "$CHAPTER_MUSIC" "$OUT/chapter.mp4"
+  echo "Layered chapter music: $CHAPTER_MUSIC" >&2
+else
+  cp "$TMP/chapter_silent.mp4" "$OUT/chapter.mp4"
+fi
+
+echo "Built: $OUT/chapter.mp4"

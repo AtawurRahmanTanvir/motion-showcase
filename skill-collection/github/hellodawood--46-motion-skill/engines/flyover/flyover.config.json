@@ -1,0 +1,52 @@
+{
+  "url": "demo/landing.html",
+  "brand": "Northwind",
+  "mark": { "svg": "demo/mark.svg" },
+  "title": {
+    "line1": "One clear note.",
+    "line2": "Every Monday.",
+    "accentWords": [],
+    "accent": "#D3602C",
+    "font1": "500 74px Geist",
+    "font2": "italic 400 82px 'Instrument Serif'",
+    "fontsCss": "https://fonts.googleapis.com/css2?family=Geist:wght@500&family=Instrument+Serif:ital@1&display=block"
+  },
+  "tiles": [
+    { "bg": "#D3602C", "fg": "#FFFFFF", "sheen": 0.10 },
+    { "bg": "#FFFFFF", "fg": "#D3602C", "sheen": 0.0 },
+    { "bg": "#161616", "fg": "#FFFFFF", "sheen": 0.06 },
+    { "bg": "#F3E3D9", "fg": "#D3602C", "sheen": 0.08 }
+  ],
+  "floor": ["#F9FBFB", "#F2F3F6"],
+  "kill": ["#cookie"],
+  "hideSections": ["Pricing", "Frequently asked"],
+  "pieces": [
+    { "name": "mock", "kind": "hero-card", "select": "#mock" },
+    { "name": "btn", "kind": "button", "select": "#cta" },
+    { "name": "chipA", "kind": "hero-chip", "select": "#chipA" },
+    { "name": "chipB", "kind": "hero-chip", "select": "#chipB" },
+    { "name": "icPull", "kind": "fly-left", "select": "#icPull" },
+    { "name": "icSort", "kind": "chip", "select": "#icSort" },
+    { "name": "icWrite", "kind": "chip", "select": "#icWrite" },
+    { "name": "icShare", "kind": "chip", "select": "#icShare" },
+    { "name": "icSend", "kind": "fly-right", "select": "#icSend" },
+    { "name": "digest", "kind": "card", "select": "#digest", "z1": 60, "th": 30 },
+    { "name": "tagA", "kind": "tag", "select": "#tagA" },
+    { "name": "tagB", "kind": "tag", "select": "#tagB" },
+    { "name": "e1", "kind": "grid", "select": "#e1" },
+    { "name": "e2", "kind": "grid", "select": "#e2" },
+    { "name": "e3", "kind": "grid", "select": "#e3" },
+    { "name": "e4", "kind": "grid", "select": "#e4" },
+    { "name": "testi", "kind": "testimonial", "select": "#testi" },
+    { "name": "testi2", "kind": "flat", "select": "#testi2" },
+    { "name": "ctacard", "kind": "flat", "select": "#ctacard" }
+  ],
+  "videos": [ { "piece": "mock", "select": "#vhero", "seconds": 4, "start": 0 } ],
+  "sequences": [ { "piece": "digest", "frames": 150 } ],
+  "camera": { "y0": 420 },
+  "audio": {
+    "music": "audio/music.mp3",
+    "drop": null,
+    "sfx": {}
+  }
+}

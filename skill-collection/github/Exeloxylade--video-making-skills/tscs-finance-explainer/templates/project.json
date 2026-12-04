@@ -1,0 +1,30 @@
+{
+  "name": "indo-crash",
+  "format": "finance",
+  "voice": {"engine": "gemini", "voice": "en-us-enzo", "lufs": -14},
+  "data": [
+    {"name": "banks_d", "source": "yahoo", "tickers": "^JKSE,BMRI.JK,BBCA.JK", "labels": "Index,Mandiri,BCA", "start": "2024-09-30", "end": "2026-10-31", "rebase": 100},
+    {"name": "bri_d", "source": "yahoo", "tickers": "BBRI.JK", "labels": "BRI", "start": "2024-09-30", "end": "2026-10-31", "rebase": 100},
+    {"name": "jci_ytd", "source": "yahoo", "tickers": "^JKSE", "labels": "JCI", "start": "2025-12-30", "end": "2026-10-31"},
+    {"name": "rupiah", "source": "yahoo", "tickers": "IDR=X", "labels": "Rupiah per dollar", "start": "2024-01-01", "end": "2026-10-31", "weekly": true}
+  ],
+  "photos": [
+    {"name": "wtc7", "q": ["7 World Trade Center", "MSCI New York office"], "cat": ["7_World_Trade_Center"], "pick": 23},
+    {"name": "wallst", "q": ["Wall Street New York Stock Exchange", "NYSE trading floor"], "pick": 18},
+    {"name": "scbdnight", "q": ["SCBD Jakarta skyscrapers"], "pick": 0},
+    {"name": "istana", "q": ["Istana Merdeka Jakarta", "Istana Negara Jakarta"], "cat": ["Istana_Merdeka"], "pick": 15},
+    {"name": "bri", "q": ["Bank Rakyat Indonesia headquarters"], "cat": ["Bank_Rakyat_Indonesia"], "pick": 1},
+    {"name": "bca", "q": ["BCA bank Jakarta building"], "cat": ["Bank_Central_Asia"], "pick": 33},
+    {"name": "mandiri", "q": ["Plaza Mandiri Jakarta"], "cat": ["Bank_Mandiri"], "pick": 29}
+  ],
+  "footage": [
+    {"name": "news_idxboard", "url": "https://www.youtube.com/watch?v=P5Aib0lUkc8", "section": "00:00:15-00:00:23", "start": 2, "dur": 6, "credit": "Source: Reuters"},
+    {"name": "news_lobby", "url": "https://www.youtube.com/watch?v=RLax9p3EZVs", "section": "00:00:20-00:00:28", "start": 5.5, "dur": 2.5, "credit": "Source: CNA"},
+    {"name": "news_table", "url": "https://www.youtube.com/watch?v=jPZ_bRC1Jxk", "section": "00:00:10-00:00:18", "start": 0, "dur": 2.5, "credit": "Source: Bloomberg Television"}
+  ],
+  "flags": ["us", "jp", "gb", "id", "in", "br", "vn", "ng"],
+  "map": {"shots": "map/shots.json", "name": "indo", "track_js": "indo-track-win.js", "global": "__INDO_TRACK"},
+  "sound": {"bpm": 92, "mood": "dark", "seed": 41},
+  "build": "build_film.py",
+  "render": {"out": "renders/indo-crash-v2.mp4"}
+}

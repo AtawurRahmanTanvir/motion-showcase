@@ -1,0 +1,42 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code when working on this video project.
+
+## What this project is
+
+A storytelling video built with the `video-production-kit` Claude Code skill (installed at `.claude/skills/video-production-kit/`).
+
+- **Title:** __TITLE__
+- **Scope:** __SCOPE_DESCRIPTION__
+
+## Authoring flow
+
+Per `references/workflow.md` in the kit:
+
+1. Write the series-level `outline.md` (this directory) — what the whole project is about.
+2. Draft level-specific `outline.md` files (one per episode and/or chapter, as the scope requires).
+3. Write `script.md` per clip using cue-format vocabulary (see `references/cue-format.md` in the kit).
+4. Source assets into the appropriate `assets/` folders (chapter-level for shared assets; clip-level for clip-only).
+5. Build bottom-up: clips first → chapters → episodes (if any).
+
+## Build commands
+
+| Level | Command |
+|---|---|
+| Clip | `cd <clip-folder> && bash build_clip.sh` |
+| Chapter | `cd <chapter-folder> && bash build_chapter.sh` |
+| Episode | `cd <episode-folder> && bash build_episode.sh` |
+
+## Project conventions
+
+- **Naming:** lowercase, hyphenated, numeric-prefixed (`episode01-<slug>/`, `chapter01-<slug>/`, `clip01-<slug>/`).
+- **No spaces in filenames.** Use `-` or `_` to connect words.
+- **Duplicate assets across siblings** rather than sharing via `_common/` — keeps each chapter self-contained.
+- **Renders stay with their source level.** Each level has its own `output/`; intermediates live in level-local `tmp/`.
+- **Per-level review gate:** approve each cue before chaining into the clip; each clip before chaining into the chapter; each chapter before chaining into the episode.
+
+## Kit references (read these for details)
+
+- `.claude/skills/video-production-kit/references/workflow.md` — full pipeline
+- `.claude/skills/video-production-kit/references/cue-format.md` — script.md vocabulary
+- `.claude/skills/video-production-kit/SKILL.md` — recipe catalog

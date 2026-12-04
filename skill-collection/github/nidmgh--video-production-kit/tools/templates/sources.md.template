@@ -1,0 +1,25 @@
+# Sources
+
+Asset provenance for this clip — where each still came from, and its license.
+
+## On-screen source credits (machine-read → credits.tsv)
+
+<!-- SINGLE SOURCE OF TRUTH for the credit text burned onto each still. Add a line
+     here when you source an asset (credit it in the same motion). The build
+     regenerates assets/credits.tsv from the fenced block below (credits_sync.sh)
+     every run — so credits.tsv can't go stale and must never be hand-edited.
+     Format: <image-basename><TAB><credit>.  CC BY-SA / CC BY MUST name the author
+     (· by <author> · CC BY-SA X.X). PD/self-made frames still need a line.
+     Credit STYLE depends on the source type (see references/cue-format.md):
+       · images/photos/maps/artifacts → "Source: <host/collection> · <license>"
+       · documents/books/journal articles/PDF passages → Chicago footnote,
+         with *asterisks* around italicised journal/book titles (rendered in
+         Times New Roman + italic; CJK credits render Songti, no italic):
+         Author, "Title," *Journal* vol, no. (Year): page.   (or book form)
+     Do NOT write a literal triple-backtick tsv fence anywhere in the prose
+     above/below — a second fence marker breaks the block extractor; refer to it
+     as the `tsv` block with single backticks. -->
+
+```tsv
+placeholder.jpg	Source: example placeholder · self-made
+```

@@ -1,0 +1,4 @@
+Skill: motion-graphics (single-file skill) by awesomeclaude.ai
+Source: https://awesomeclaude.ai/claude-motion-graphics-skill.md (linked from https://awesomeclaude.ai/claude-motion-graphics)
+Downloaded directly as SKILL.md on 2026-12-03. The site also runs a gallery of 487 Claude-made motion graphics videos (largely sourced from X/Twitter posts) and style guides at awesomeclaude.ai/claude-motion-graphics.
+Method: HTML/Canvas/SVG/Three.js frame-by-frame rendering to MP4 (not Remotion-specific). Companion render script referenced by the skill: awesomeclaude.ai/claude-video-render.mjs (not downloaded — it is a script, collection is download-only for skill text here).

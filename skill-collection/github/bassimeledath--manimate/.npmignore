@@ -1,0 +1,5 @@
+.git/
+.manimate/
+__pycache__/
+*.pyc
+.DS_Store

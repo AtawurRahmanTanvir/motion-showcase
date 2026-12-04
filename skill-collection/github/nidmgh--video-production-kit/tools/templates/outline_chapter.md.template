@@ -1,0 +1,20 @@
+# __CHAPTER_TITLE__
+
+<!-- Chapter-level overview: what does this chapter cover, what's the structural beat,
+     how does it advance the episode's arc? -->
+
+<TODO: write the chapter overview here>
+
+## Build
+
+<!-- Uncomment to layer chapter music; absent or commented = silent chapter.
+     The music file lives at assets/music/<file>.mp3 (duplicate across siblings; don't share). -->
+<!-- - music: `assets/music/chapter.mp3` -->
+
+## Outline
+
+<TODO: chapter beats / topics / pacing notes>
+
+## Clips
+
+1. clip01-example — <TODO: clip description>

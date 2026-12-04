@@ -1,0 +1,9 @@
+node_modules/
+assets/gsap.min.js
+assets/three.module.js
+assets/three.core.js
+assets/brand-config.js
+assets/brand-score.wav
+*.mp4
+.hyperframes/
+verification/

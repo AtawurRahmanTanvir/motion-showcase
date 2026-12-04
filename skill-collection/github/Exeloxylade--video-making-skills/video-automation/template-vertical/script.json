@@ -1,0 +1,25 @@
+{
+    "voice":  "en-US-AndrewMultilingualNeural",
+    "rate":  "+18%",
+    "gap":  0.25,
+    "lead":  0.3,
+    "tail":  1.5,
+    "segments":  [
+                     {
+                         "id":  "hook",
+                         "text":  "Three hundred Spartans held off a giant Persian army. Sort of."
+                     },
+                     {
+                         "id":  "truth",
+                         "text":  "Actually, there were about seven thousand Greeks at Thermopylae. The three hundred were just the Spartans."
+                     },
+                     {
+                         "id":  "pass",
+                         "text":  "They picked a pass so narrow that numbers stopped mattering. For three days, it worked."
+                     },
+                     {
+                         "id":  "end",
+                         "text":  "Then a local showed the Persians a path around the back. And that was the end."
+                     }
+                 ]
+}

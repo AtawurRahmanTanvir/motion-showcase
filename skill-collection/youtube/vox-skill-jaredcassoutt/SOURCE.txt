@@ -1,0 +1,6 @@
+Item: jaredcassoutt — vox-skill (Vox-style Remotion paper B-roll explainer skill, Grade A on Skills Directory)
+Type: Full SKILL.md text captured from the Skills Directory listing page
+Source URL: https://www.skillsdirectory.com/skills/jaredcassoutt-vox-skill (upstream repo: github.com/jaredcassoutt/vox-skill)
+Found via: browser search "vox style skill Claude Remotion SKILL.md"
+Downloaded: 2026-12-03. NOTE: direct git clone of the GitHub repo failed (auth/404 response from this VM), so the complete SKILL.md was captured verbatim from the Skills Directory page, which reproduces it in full. Companion files (references/visual-system.md, references/scene-patterns.md, references/vertical.md, scripts/*) are listed inside the SKILL.md but were not separately mirrored.
+Use: The most complete Vox-craft skill found — reversal-first scripting, VO-as-clock timing derivation, 3-layer scene model, red marker stroke signature, narration mastering chain, small-speaker music test, contact-sheet QC, poster-frame picker.

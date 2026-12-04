@@ -1,0 +1,6 @@
+Item: CK42BB — vox-explainer-skill (Vox pipeline skill)
+Type: GitHub repo clone
+Source URL: https://github.com/CK42BB/vox-explainer-skill
+Found via: browser search: vox style skill
+Downloaded: 2026-12-03 (git clone --depth 1; download only, no scripts executed)
+Use: Vox-style explainer pipeline: Claude script -> xAI TTS -> Seedream keyframes -> Omni Flash animation -> MiniMax music -> ffmpeg assembly (external paid APIs).

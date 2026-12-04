@@ -1,0 +1,3 @@
+Source: https://github.com/imdadishere/pro-motion-studio (folder skills/pro-motion-studio/)
+Found via: web search "claude skill file remotion motion graphics", 2026-12-03
+Downloaded: skill folder only (SKILL.md + references + templates + starter listing). Scripts inside NOT run.

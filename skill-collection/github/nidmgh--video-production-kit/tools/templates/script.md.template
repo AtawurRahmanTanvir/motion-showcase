@@ -1,0 +1,28 @@
+# Clip 01 — __CLIP_TITLE__
+
+<!-- Optional ## Build block — uncomment to add clip-level music.
+     Default is silent at clip level; chapter-level music typically carries the audio bed. -->
+<!--
+## Build
+- music: `assets/music/clip01.mp3`
+-->
+
+## Cue 1 — Placeholder (0:00–0:05)
+
+- **Visual:**
+  - 0:00–0:05 — placeholder still: `assets/images/placeholder.jpg` (slow zoom-in)
+    - **Caption** (lower-third, full duration): __CLIP_TITLE__
+- **Narration:**
+  <!-- The seeded placeholder mp3 is intentionally silent so the smoke
+       build produces a clean A/V file before you record real audio.
+       Audio format is your choice: .mp3, .m4a, .wav, .flac all work
+       (audio_attach.sh → ffmpeg). Keep the extension consistent across
+       the project. -->
+  - sound file: `assets/narration/placeholder_narration.mp3`
+  > <TODO: write the narration text spoken aloud in this cue>
+
+<!-- Add more cues by copying this section.
+     See .claude/skills/video-production-kit/references/cue-format.md for the full grammar:
+     - Caption / Subtitle / Footnote caption positions and timing
+     - Sub-clip nesting (multiple sub-clips per cue, chained by crossfade)
+     - Composition patterns (narration-driven cue length, silence gaps, mixed audio sources) -->

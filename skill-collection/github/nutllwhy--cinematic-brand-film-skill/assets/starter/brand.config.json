@@ -1,0 +1,17 @@
+{
+  "brand": "你的品牌",
+  "tagline": "让想法，自由成形",
+  "endQuestion": "下一步，想创造什么？",
+  "signature": "IDEAS INTO POSSIBILITY",
+  "accent": "#126aff",
+  "climax": "#0752dc",
+  "logo": null,
+  "sansFont": null,
+  "serifFont": null,
+  "shots": [
+    { "eyebrow": "01 / THE SPARK", "line1": "每一个", "line2": "想法" },
+    { "eyebrow": "02 / IN FLOW", "line1": "都值得", "line2": "自由成形" },
+    { "eyebrow": "03 / MAKE IT REAL", "line1": "从灵感", "line2": "到作品" },
+    { "eyebrow": "把时间留给", "line1": "", "line2": "创造" }
+  ]
+}

@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<!-- GEM 3D world Short. Technique measured by REVA on Davin Azhar's 3D business Shorts (reva\davin-kopdes\recipe.md):
+     one low-poly world, ONE camera that never cuts, pale header band, tags on leader lines, number row + pill,
+     dollhouse dive into the shop, people walking, glass card, 3D bars, night light, grey "on paper" twist.
+     Quality: drawn at 2x and shown at 1x (smooth edges), outlines from an ink pass (even width at any distance). -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="assets/timing.js"></script>
+<script src="lib/world3d.js"></script>
+<style>
+  @font-face { font-family: "Inter"; src: url("lib/fonts/Inter-800.woff2") format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: "JBMono"; src: url("lib/fonts/JetBrainsMono-700.woff2") format("woff2"); font-weight: 100 900; }
+  :root { --ink: #1f2730; --red: #d32f2f; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #e3ecf1; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Inter", "Segoe UI", sans-serif; }
+  #stage { position: absolute; inset: 0; z-index: 0; }
+  #stage canvas { width: 1080px; height: 1920px; display: block; }
+  #band { position: absolute; left: 0; top: 0; width: 1080px; height: 540px; z-index: 1; pointer-events: none; }
+  #bandIn { position: absolute; inset: 0; }
+  #uiHost { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+  #ui { position: absolute; inset: 0; }
+  #lines { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+  #hdr { position: absolute; left: 50px; top: 226px; width: 990px; height: 84px; overflow: hidden; }
+  .ttl { position: absolute; left: 0; top: 0; line-height: 84px; font-size: 58px; font-weight: 760; letter-spacing: -0.025em; color: var(--ink); white-space: nowrap; opacity: 0; }
+  .ttl b { font-weight: 760; }
+  .num { position: absolute; left: 50px; top: 400px; white-space: nowrap; opacity: 0; transform-origin: 0 60%; }
+  .num .v { font-size: 46px; font-weight: 850; letter-spacing: -0.02em; color: var(--ink); }
+  .num .u { font-size: 15px; font-weight: 760; letter-spacing: 0.07em; color: #6b7680; margin-left: 10px; text-transform: uppercase; }
+  #pill { position: absolute; right: 60px; top: 408px; height: 50px; line-height: 50px; padding: 0 22px; border-radius: 25px; background: #d98a1a; color: #fff;
+    font-family: "JBMono", monospace; font-size: 23px; font-weight: 700; letter-spacing: 0.14em; opacity: 0; transform-origin: 100% 50%; }
+  .tag { position: absolute; left: 0; top: 0; padding: 10px 15px 9px; border-radius: 7px; color: #fff; white-space: nowrap; opacity: 0;
+    font-size: 21px; font-weight: 850; letter-spacing: 0.015em; text-transform: uppercase; line-height: 1.05; transform-origin: 50% 100%; box-shadow: 0 8px 18px rgba(18, 32, 20, 0.25); }
+  .tag i { display: block; font-style: normal; font-size: 11.5px; font-weight: 760; letter-spacing: 0.06em; opacity: 0.88; margin-top: 4px; }
+  .tag.red { background: #c8323e; } .tag.green { background: #2f9e5e; } .tag.dark { background: #1f2a33; } .tag.amber { background: #d98a1a; } .tag.blue { background: #2f6fd6; }
+  /* glass card (lele Short): frosted white, orange header, rows added on the words */
+  #card { position: absolute; left: 56px; top: 500px; width: 560px; border-radius: 22px; overflow: hidden; opacity: 0; transform-origin: 0 0;
+    background: rgba(255, 255, 255, 0.74); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1.5px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 18px 40px rgba(20, 30, 20, 0.25); }
+  #card .ch { background: #f07a45; color: #fff; font-weight: 850; font-size: 23px; letter-spacing: 0.05em; padding: 14px 22px; text-transform: uppercase;
+    display: flex; justify-content: space-between; align-items: center; }
+  #card .ch span { font-family: "JBMono", monospace; font-size: 14px; letter-spacing: 0.14em; background: rgba(255, 255, 255, 0.3); border-radius: 14px; padding: 4px 12px; }
+  #card .row { display: flex; justify-content: space-between; align-items: baseline; padding: 13px 24px; border-bottom: 1px solid rgba(31, 39, 48, 0.12);
+    font-size: 27px; font-weight: 700; color: #3a444e; opacity: 0; }
+  #card .row b { font-weight: 850; color: #1f2730; font-size: 34px; }
+  #card .row.big b { color: #d8432a; font-size: 46px; }
+  /* captions: centre, 2 lines, heavy white with a black edge; spoken word yellow; numbers in an orange box (lele) */
+  #cap { position: absolute; left: 100px; right: 100px; top: 1188px; text-align: center; }
+  .cl { display: none; font-size: 64px; font-weight: 800; line-height: 82px; letter-spacing: -0.01em; color: #fff;
+    -webkit-text-stroke: 7px #12161a; paint-order: stroke fill; text-shadow: 0 4px 0 rgba(0, 0, 0, 0.2); }
+  .cl .w { display: inline-block; margin: 0 12px; }
+  .cl .w.now { color: #f7dc3a; }
+  .cl .w.nb { background: #f26a2e; color: #fff; -webkit-text-stroke: 0; text-shadow: none; border-radius: 10px; padding: 0 12px; box-shadow: 0 0 0 4px #12161a; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1920">
+  <div id="stage" class="clip" data-start="0" data-duration="__DUR__" data-track-kind="graphics" data-layout-allow-overflow></div>
+  <div id="band" class="clip" data-start="0" data-duration="__DUR__"><div id="bandIn"></div></div>
+  <div id="uiHost" class="clip" data-start="0" data-duration="__DUR__" data-layout-allow-overflow>
+    <div id="ui">
+      <svg id="lines" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+      <div id="hdr">
+        <div class="ttl">Warung <b>di jalan lintas</b></div>
+        <div class="ttl">1. Modal <b>kecil</b></div>
+        <div class="ttl">2. Pasar <b>terkunci</b></div>
+        <div class="ttl">3. Tanpa <b>saingan</b></div>
+        <div class="ttl">4. Hitung <b>balik modal</b></div>
+        <div class="ttl">5. Ramai <b>24 jam</b></div>
+        <div class="ttl">Tapi <b>ingat</b></div>
+      </div>
+      <div class="num" id="num1"><span class="v" id="v1">Rp0 JT</span><span class="u">Modal awal</span></div>
+      <div class="num" id="num2"><span class="v">Rp0</span><span class="u">Sewa tanah / bulan</span></div>
+      <div id="pill">CONTOH HITUNGAN</div>
+      <div id="card">
+        <div class="ch">Hitung balik modal<span>CONTOH</span></div>
+        <div class="row"><span>Untung / porsi</span><b>Rp5 rb</b></div>
+        <div class="row"><span>Porsi / hari</span><b>60</b></div>
+        <div class="row"><span>Untung / bulan</span><b>Rp9 jt</b></div>
+        <div class="row big"><span>Balik modal</span><b>&lt; 3 bulan</b></div>
+      </div>
+      <div id="tags"></div>
+      <div id="cap"></div>
+    </div>
+  </div>
+  <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="__DUR__" data-volume="1.0"></audio>
+  <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="__DUR__" data-volume="0.12" data-fade-out="1.8"></audio>
+  <!--SFX-->
+</div>
+<script>
+(function () {
+"use strict";
+const W = 1080, H = 1920, R = W3.ramp, back = W3.back, clamp = W3.clamp, V = W3.V, mat = W3.mat, bmat = W3.bmat;
+const TM = window.__TIMING, T = TM.segments, DUR = Math.round(TM.duration * 100) / 100;
+const seg = (id) => T.find((s) => s.id === id), S = (id) => seg(id).start;
+const norm = (x) => String(x).toLowerCase().replace(/[^a-z0-9]/g, "");
+const Wd = (id, word) => { const s = seg(id), k = norm(word), w = s.words.find((x) => norm(x.w) === k); return w ? w.start : s.start; };
+
+/* ================= renderer (2x supersampled) + ink pass ================= */
+const X = W3.boot({ host: document.getElementById("stage"), W, H, ssaa: 2, line: 2.3 });
+const scene = X.scene, camera = X.camera;
+
+/* ================= ground, road, river ================= */
+const GS = 1500, tc = document.createElement("canvas"); tc.width = tc.height = 2;
+const gx = tc.getContext("2d"); gx.fillStyle = "#447d3b"; gx.fillRect(0, 0, 2, 2); gx.fillStyle = "#4a843f"; gx.fillRect(0, 0, 1, 1); gx.fillRect(1, 1, 1, 1);
+const gtex = new THREE.CanvasTexture(tc); gtex.wrapS = gtex.wrapT = THREE.RepeatWrapping; gtex.magFilter = THREE.NearestFilter;
+gtex.minFilter = THREE.LinearMipmapLinearFilter; gtex.anisotropy = 16; gtex.repeat.set(GS / 14, GS / 14);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(GS, GS), new THREE.MeshLambertMaterial({ map: gtex }));
+ground.rotation.x = -Math.PI / 2; ground.position.set(0, 0, -80); scene.add(ground);
+const road = new THREE.CatmullRomCurve3([V(-6, 0, 320), V(-2, 0, 170), V(1.5, 0, 72), V(0, 0, 0), V(-4, 0, -70), V(4, 0, -150),
+  V(15, 0, -225), V(22, 0, -300), V(30, 0, -385), V(36, 0, -480)], false, "centripetal"); road.arcLengthDivisions = 800;
+const river = new THREE.CatmullRomCurve3([V(80, 0, 340), V(62, 0, 190), V(47, 0, 70), V(53, 0, -40), V(75, 0, -150), V(70, 0, -265),
+  V(90, 0, -385), V(98, 0, -490)], false, "centripetal"); river.arcLengthDivisions = 800;
+const RL = road.getLength(), DS = { side: THREE.DoubleSide };
+const strip = (curve, pieces, w, off, y, steps, color) => { const m = new THREE.Mesh(W3.ribbon(curve, pieces, w, off, y, steps), mat(color, DS)); scene.add(m); return m; };
+strip(road, [[0, 1]], 11, 0, 0.03, 500, 0xb59f78); strip(road, [[0, 1]], 7.4, 0, 0.06, 500, 0x5c6167);
+for (const o of [-3.35, 3.35]) strip(road, [[0, 1]], 0.16, o, 0.09, 500, 0xeeeeea);
+const dashes = []; for (let s = 2; s < RL - 4; s += 9) dashes.push([s / RL, (s + 4) / RL]);
+strip(road, dashes, 0.2, 0, 0.09, 1, 0xf2f2ec);
+strip(river, [[0, 1]], 17, 0, 0.03, 500, 0x7a6446); strip(river, [[0, 1]], 13, 0, 0.06, 500, 0x3f86ad); strip(river, [[0, 1]], 10, 0, 0.09, 500, 0x4f9fc9);
+
+/* ================= places ================= */
+const HOME = V(-16, 0, 0), FARP = road.getPointAt(W3.uAtZ(road, -300)), FAR = V(FARP.x + 15, 0, FARP.z), UW = W3.uAtZ(road, 0), FARU = W3.uAtZ(road, -300);
+function blob(cx, cz, r, n, jit, color, seed) {
+  const rr = W3.rng(seed), sh = new THREE.Shape();
+  for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2, q = r * (1 - jit + 2 * jit * rr()), x = Math.cos(a) * q, z = Math.sin(a) * q; if (i) sh.lineTo(x, z); else sh.moveTo(x, z); }
+  const m = new THREE.Mesh(new THREE.ShapeGeometry(sh), mat(color, DS)); m.rotation.x = -Math.PI / 2; m.position.set(cx, 0.02, cz); scene.add(m);
+}
+blob(HOME.x, HOME.z, 22, 18, 0.12, 0x7eaa51, 3); blob(FAR.x - 4, FAR.z, 17, 14, 0.14, 0x7eaa51, 4);
+
+/* ================= nature ================= */
+const roadPts = road.getSpacedPoints(500), riverPts = river.getSpacedPoints(500);
+W3.forest(scene, { x0: -230, x1: 250, z0: -520, z1: 330, keep: (x, z) => {
+  if (Math.hypot(x - HOME.x, z - HOME.z) < 25 || Math.hypot(x - FAR.x + 4, z - FAR.z) < 20) return false;
+  const dr = W3.distTo(roadPts, x, z);
+  if (dr < 9 || W3.distTo(riverPts, x, z) < 10.5) return false;
+  if ((z > 16 && z < 82 && dr < 15) || Math.hypot(x - 17, z - 32) < 15) return false;      // low camera paths stay clear
+  const k = clamp(((x - 26) * -10 + (z - 30) * -72) / (100 + 5184), 0, 1);               // queue shot -> bars shot (26,30)->(16,-42)
+  if (Math.hypot(x - (26 - 10 * k), z - (30 - 72 * k)) < 13) return false;
+  return true; } });
+const BUSH = new THREE.IcosahedronGeometry(1, 0); BUSH.scale(1.3, 0.85, 1.3); BUSH.computeVertexNormals();
+const bushes = [], rB = W3.rng(21), GR = W3.GREENS.map((h) => new THREE.Color(h));
+for (let i = 0; i < 80; i++) { const a = i / 80 * Math.PI * 2 + rB() * 0.05, r = 21.5 + rB() * 3, s = 0.6 + rB() * 0.6, col = GR[Math.floor(rB() * GR.length)];
+  const x = HOME.x + Math.cos(a) * r, z = HOME.z + Math.sin(a) * r; if (W3.distTo(roadPts, x, z) > 7.5) bushes.push({ x, z, s, col, r: a }); }
+for (let s = 4; s < RL - 4; s += 5.5) for (const side of [-1, 1]) {
+  const skip = rB() < 0.35, u = s / RL, p = road.getPointAt(u), tg = road.getTangentAt(u), off = side * (6.6 + rB() * 2.4);
+  const x = p.x - tg.z * off, z = p.z + tg.x * off, b = { x, z, s: 0.5 + rB() * 0.55, col: GR[Math.floor(rB() * GR.length)], r: rB() * 6.28 };
+  if (!skip && !(Math.abs(z) < 17 && x < 0) && Math.hypot(x - FAR.x, z - FAR.z) > 18 && W3.distTo(riverPts, x, z) > 9) bushes.push(b);
+}
+W3.scatter(scene, BUSH, bushes, { name: "bushes", mat: new THREE.MeshLambertMaterial({ color: 0xffffff }), color: (b) => b.col,
+  place: (b, P, Q, Sc) => { P.set(b.x, 0.5 * b.s, b.z); Q.setFromAxisAngle(V(0, 1, 0), b.r); Sc.set(b.s, b.s, b.s); } });
+const ROCK = new THREE.DodecahedronGeometry(1, 0); ROCK.scale(1.3, 0.7, 1.1); ROCK.computeVertexNormals();
+const rocks = [], rR = W3.rng(31);
+for (let i = 0; i < 90; i++) { const u = rR(), p = river.getPointAt(u), tg = river.getTangentAt(u), off = (rR() < 0.5 ? -1 : 1) * (6.2 + rR() * 2.4);
+  rocks.push({ x: p.x - tg.z * off, z: p.z + tg.x * off, s: 0.5 + rR() * 1.2, r: rR() * 6.28 }); }
+W3.scatter(scene, ROCK, rocks, { name: "rocks", mat: mat(0x9a978c), place: (k, P, Q, Sc) => { P.set(k.x, 0.25 * k.s, k.z); Q.setFromAxisAngle(V(0, 1, 0), k.r); Sc.set(k.s, k.s, k.s); } });
+
+/* ================= the warung (front faces +x, the road) + forecourt, sign, lamp ================= */
+const shop = W3.shop({ seed: 7 }); shop.group.position.set(-19, 0, 0); scene.add(shop.group);
+const farShop = W3.shop({ inside: false }); farShop.group.position.copy(FAR); farShop.group.rotation.y = Math.PI; farShop.group.scale.setScalar(0.85); scene.add(farShop.group);
+W3.part(scene, W3.box(7.8, 0.1, 19.5), mat(0xc3c8cc), -7.9, 0.08, 0);
+for (const z of [-8, -4, 0, 4, 8]) W3.part(scene, W3.box(3.6, 0.02, 0.14), mat(0xffffff), -8.6, 0.14, z);
+function signTex() {
+  const cv = document.createElement("canvas"); cv.width = 768; cv.height = 340; const c = cv.getContext("2d");
+  c.fillStyle = "#c8323e"; c.fillRect(0, 0, 768, 340); c.fillStyle = "#ffffff"; c.fillRect(18, 18, 732, 304); c.textAlign = "center"; c.textBaseline = "middle";
+  c.fillStyle = "#b3262f"; c.font = "900 112px Inter, 'Segoe UI', sans-serif"; c.fillText("WARUNG", 384, 132);
+  c.fillStyle = "#2b2f33"; c.font = "800 54px Inter, 'Segoe UI', sans-serif"; c.fillText("KOPI \u00b7 NASI \u00b7 MI", 384, 248);
+  const t = new THREE.CanvasTexture(cv); t.anisotropy = 8; return t;
+}
+const wallM = bmat(0xf4f1ea);
+W3.part(scene, W3.box(0.16, 1.6, 3.6), [new THREE.MeshBasicMaterial({ map: signTex() }), wallM, wallM, wallM, wallM, wallM], -4.3, 4.6, -12.8).name = "sign";
+for (const z of [-11.1, -14.5]) W3.part(scene, W3.baseBox(0.18, 5.4, 0.18), bmat(0xc8323e), -4.3, 0, z).name = "sign";
+W3.part(scene, W3.baseBox(0.16, 5.6, 0.16), mat(0x2a2d31), -11.4, 0, -10.2).name = "lamp";
+W3.part(scene, W3.box(1.0, 0.16, 0.34), mat(0x2a2d31), -10.9, 5.6, -10.2); W3.part(scene, W3.box(0.6, 0.1, 0.26), W3.LAMP.bulb, -10.7, 5.48, -10.2);
+
+/* ================= trucks: traffic (keep left) + one that pulls in and stops ================= */
+const CABS = [0xf3f3ef, 0x2f6fd6, 0xe8b62a, 0xc8323e, 0x2f9e5e, 0xf3f3ef, 0x3a3f46], BOXES = [0xe9e9e4, 0xd98a1a, 0x3e7fbf, 0xefefea, 0x9a978c, 0x2f9e5e, 0xe9e9e4];
+const sAtZ = (z) => W3.uAtZ(road, z) * RL, TRAFFIC = [];
+const addTruck = (cab, box, dir, v, z) => { const g = W3.truck(cab, box); scene.add(g); TRAFFIC.push({ g, dir, v, s0: sAtZ(z) }); };
+// start points: no truck between the camera and the warung in the low shots (gem check flags any that is)
+[30, -25, -75, -125, -185, -245, -305, 300].forEach((z, k) => addTruck(CABS[k % 7], BOXES[(k * 3) % 7], 1, 9, z));
+[24, -40, -100, -205, -430, -400, -460].forEach((z, k) => addTruck(CABS[(k + 3) % 7], BOXES[(k * 3 + 1) % 7], -1, 14, z));
+function laneAt(s, dir) { const u = clamp(s / RL, 0, 1), p = road.getPointAt(u), tg = road.getTangentAt(u), hx = tg.x * dir, hz = tg.z * dir;
+  return { x: p.x + hz * 1.85, z: p.z - hx * 1.85, ry: Math.atan2(hx, hz) }; }
+const laneA = (z) => { const q = laneAt(sAtZ(z), 1); return V(q.x, 0, q.z); };
+const parkPath = new THREE.CatmullRomCurve3([laneA(110), laneA(70), laneA(36), laneA(20), V(-3.8, 0, 12.5), V(-6.2, 0, 7.0), V(-7.6, 0, 2.2), V(-7.8, 0, -0.6)], false, "centripetal");
+const PL = parkPath.getLength(), T_STOP = Wd("stop", "berhenti") + 0.2, T_B = T_STOP - 2.6, PV = PL / (T_B + (T_STOP - T_B) / 2);
+const parker = W3.truck(0xc8323e, 0xf3f3ef); parker.name = "parked truck"; scene.add(parker);
+function parkerS(t) { if (t <= T_B) return PV * t; if (t >= T_STOP) return PL; const d = t - T_B; return PV * T_B + PV * d - PV / (2 * (T_STOP - T_B)) * d * d; }
+function placeTrucks(t) {
+  for (const tr of TRAFFIC) { const q = laneAt(tr.s0 + tr.dir * tr.v * t, tr.dir); tr.g.position.set(q.x, 0, q.z); tr.g.rotation.y = q.ry; }
+  const u = clamp(parkerS(t) / PL, 0, 1), p = parkPath.getPointAt(u), tg = parkPath.getTangentAt(u);
+  parker.position.set(p.x, 0, p.z); parker.rotation.y = Math.atan2(tg.x, tg.z);
+}
+
+/* ================= people: the driver walks in; a queue at lunch ================= */
+const floorY = (x) => (x < -15.1 ? 0.42 : x < -11.8 ? 0.36 : 0.1);
+function walker(c, path, t0, speed, faceEnd) {
+  const p = W3.person(c); scene.add(p); const L = path.getLength();
+  return { p, update(t, until) {
+    const d = (t - t0) * speed, u = clamp(d / L, 0, 1);
+    p.visible = t >= t0 && t < until && (faceEnd || u < 1);
+    if (!p.visible) return;
+    const q = path.getPointAt(u), tg = path.getTangentAt(u);
+    p.position.set(q.x, floorY(q.x), q.z); p.rotation.y = Math.atan2(-tg.z, tg.x);
+    W3.pose(p, Math.min(d, L) * 4.2, u < 1 ? 1 : 0);
+  } };
+}
+const driver = walker({ shirt: 0xe8b62a }, new THREE.CatmullRomCurve3([V(-6.6, 0, 2.4), V(-9.0, 0, 1.6), V(-12.2, 0, 0.6), V(-15.4, 0, 0.2), V(-18.9, 0, 0.1)], false, "centripetal"), T_STOP + 0.15, 5.2, true);
+const qPath = new THREE.CatmullRomCurve3([V(-2.8, 0, -9.2), V(-7.0, 0, -8.2), V(-10.6, 0, -6.4), V(-13.0, 0, -2.6), V(-15.6, 0, -0.3)], false, "centripetal");
+const SHIRTS = [0x2f6fd6, 0x2f9e5e, 0xc8323e, 0xf2f2ee, 0x7b4fb3, 0xd98a1a];
+const queue = SHIRTS.map((sh, i) => walker({ shirt: sh, pants: i % 2 ? 0x34404c : 0x5b4a3a }, qPath, S("bep") - 0.4 + i * 0.55, 3.2, false));
+
+/* ================= ground marks + bars ================= */
+const YEL = (o) => new THREE.MeshBasicMaterial({ color: 0xf5e04b, side: THREE.DoubleSide, transparent: true, depthWrite: false, opacity: o });
+const RING = { cx: -17.4, cz: 0, rx: 13.4, rz: 14.8, n: 60, w: 0.55 };
+const ringGeo = (function () { const pos = [], idx = [];
+  for (let i = 0; i < RING.n; i++) { const a0 = i / RING.n * Math.PI * 2, a1 = (i + 0.62) / RING.n * Math.PI * 2, k = pos.length / 3;
+    for (const a of [a0, a1]) for (const d of [-RING.w / 2, RING.w / 2]) pos.push(RING.cx + Math.cos(a) * (RING.rx + d), 0.22, RING.cz + Math.sin(a) * (RING.rz + d));
+    idx.push(k, k + 1, k + 2, k + 1, k + 3, k + 2); }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); return g; })();
+const ringMesh = new THREE.Mesh(ringGeo, YEL(1)); ringMesh.renderOrder = 3; scene.add(ringMesh);
+const rShape = new THREE.Shape(); rShape.absellipse(0, 0, RING.rx, RING.rz, 0, Math.PI * 2, false, 0);
+const ringFill = new THREE.Mesh(new THREE.ShapeGeometry(rShape, 40), YEL(0)); ringFill.rotation.x = -Math.PI / 2; ringFill.position.set(RING.cx, 0.2, RING.cz); ringFill.renderOrder = 2; scene.add(ringFill);
+const routePieces = []; for (let s = UW * RL + 6; s < FARU * RL - 10; s += 7) routePieces.push([s / RL, (s + 4) / RL]);
+const routeMesh = new THREE.Mesh(W3.ribbon(road, routePieces, 1.6, 0, 0.3, 1), YEL(1)); routeMesh.renderOrder = 3; scene.add(routeMesh);
+X.noInk.push(ringMesh, ringFill, routeMesh);
+const BARS = W3.bars(scene, { x: -11, z: -15.5, ry: -Math.PI / 2, values: [9, 18, 27], line: 20, k: 0.36, color: 0x2f9e5e });
+
+/* ================= CAMERA: one take, each key on a spoken word ================= */
+const KEYS = [
+  { t: 0, p: [-1.2, 5.6, 62], l: [-10, 3.0, 0], f: 44 },                                   // low along the road
+  { t: S("trucks") - 0.25, p: [-0.6, 6.4, 30], l: [-18, 3.2, 0], f: 44 },                  // the warung on the left
+  { t: Wd("trucks", "depannya") + 0.25, p: [30, 40, 58], l: [-11, 0, -6], f: 40 },         // crane up: the trucks
+  { t: Wd("modal", "juta") + 0.2, p: [22, 30, 38], l: [-14, 0.5, 0], f: 40 },              // swoop: the building
+  { t: Wd("land", "nol") + 0.3, p: [-14, 150, 48], l: [-17.5, 0, -20], f: 40 },            // top view: the land
+  { t: Wd("stop", "berhenti") + 0.3, p: [12, 8, 22], l: [-9, 2.2, -1], f: 42 },            // dive: the truck stops
+  { t: Wd("inside", "pesan"), p: [-9, 13, 11], l: [-20, 1.3, 0], f: 42 },                  // dollhouse: look inside
+  { t: Wd("inside", "gorengan") + 0.3, p: [-13.5, 7.5, 6.5], l: [-20.3, 1.6, 0.2], f: 40 },// push in to the counter
+  { t: Wd("far", "lagi") + 0.15, p: [38, 640, 46], l: [12, 0, -185], f: 44 },              // map: the next warung
+  { t: Wd("far", "harga"), p: [36, 625, 34], l: [11, 0, -178], f: 44 },                    // map holds
+  { t: Wd("bep", "60") + 0.2, p: [26, 12, 30], l: [-12, 2.0, 2], f: 42 },                  // lunch queue
+  { t: Wd("month", "3") + 0.3, p: [16, 26, -42], l: [-15, 3.0, -9], f: 42 },               // orbit: the bars
+  { pass: true, p: [20, 22, 4], l: [-14.5, 2.5, -3] },                                     // fly through, high over the parked truck
+  { t: Wd("night", "24") + 0.3, p: [6, 5, 40], l: [-12, 2.5, 0], f: 44 },                  // night, low on the road
+  { t: Wd("twist", "kertas") + 0.3, p: [40, 70, 70], l: [-12, 0, -5], f: 40 },             // pull up: on paper
+  { t: DUR, p: [50, 110, 80], l: [-8, 0, -30], f: 40 },                                    // rise to the end
+];
+const camAt = W3.camPath(camera, KEYS);
+
+/* ================= tags, captions, titles, numbers, card ================= */
+scene.updateMatrixWorld(true);                               // shop.at() / BARS.top() need world matrices before the first render
+const TG = W3.Tags(camera, document.getElementById("lines"), document.getElementById("tags"), W, H);
+const roadAt = (z, y) => { const p = road.getPointAt(W3.uAtZ(road, z)); return V(p.x, y, p.z); };
+const midRoute = road.getPointAt((UW + FARU) / 2);
+[
+  { cls: "red", t: "Warung", s: "Kelihatannya sepi", at: V(-19, 5.8, 0), on: Wd("hook", "sepi") - 0.05, off: S("trucks") + 0.6 },
+  { cls: "dark", t: "Ratusan truk", s: "Lewat tiap hari", at: roadAt(-30, 4.5), on: Wd("trucks", "ratusan"), off: S("strat") + 0.4 },
+  { cls: "red", t: "Modal Rp20 JT", s: "Bangunan + dapur", at: V(-19, 5.8, -2.5), on: Wd("modal", "20"), off: Wd("land", "jadi") },
+  { cls: "green", t: "Sewa tanah: Rp0", s: "Lahan sendiri", at: V(RING.cx + Math.cos(-0.5) * RING.rx, 0.3, Math.sin(-0.5) * RING.rz), on: Wd("land", "sewanya"), off: S("stop") + 0.3 },
+  { cls: "red", t: "Sopir lapar", s: "Pasti mampir", at: () => V(parker.position.x, 5.4, parker.position.z), on: Wd("stop", "pasti"), off: S("inside") + 0.4 },
+  { cls: "dark", t: "Pesanan utama", s: "Nasi + lauk", at: shop.at(shop.items.rice), on: Wd("inside", "nasi"), off: S("far"), lift: 150 },
+  { cls: "blue", t: "Cross-selling", s: "Kopi + gorengan", at: shop.at(shop.items.gorengan), on: Wd("inside", "ditawari"), off: S("far"), lift: 110, dx: 120 },
+  { cls: "dark", t: "30 km", s: "Warung terdekat", at: V(FAR.x, 8, FAR.z), on: Wd("far", "30"), off: S("bep") + 0.2, lift: 100 },
+  { cls: "blue", t: "Tanpa saingan", s: "Tidak ada perang harga", at: V(midRoute.x, 0.5, midRoute.z), on: Wd("far", "perang"), off: S("bep") + 0.2, lift: 90 },
+  { cls: "red", t: "Modal Rp20 JT", s: "Garis balik modal", at: BARS.lineAt(), on: Wd("month", "modal"), off: S("night"), lift: 90 },
+  { cls: "green", t: "Balik modal", s: "Kurang dari 3 bulan", at: BARS.top(2), on: Wd("month", "3"), off: S("night"), lift: 100 },
+  { cls: "amber", t: "Buka 24 jam", s: "Sopir malam juga lapar", at: V(-19, 5.8, 0), on: Wd("night", "24"), off: S("twist") + 0.3 },
+  { cls: "amber", t: "Cek lalu lintas", s: "Sebelum buka", at: roadAt(-10, 4), on: Wd("end", "lintasnya"), off: DUR + 1, lift: 110 },
+].forEach((c) => TG.add(c));
+const CAP = W3.Captions(document.getElementById("cap"), T, { boxNumbers: true, maxWords: 6 });
+const TT = Array.from(document.querySelectorAll(".ttl")), TB = ["hook", "strat", "stop", "far", "bep", "night", "twist"].map((id, i) => (i ? S(id) - 0.05 : -1));
+function titlesAt(t, night) {      // hard cut on the section's first word, like the reference (a roll put two titles on top of each other)
+  const ink = W3.lerpColor(0x1f2730, 0xf3f1ec, night).getStyle(), red = W3.lerpColor(0xd32f2f, 0xff7a6e, night).getStyle();
+  TT.forEach((el, i) => { const a = TB[i], b = i + 1 < TB.length ? TB[i + 1] : 1e9;
+    el.style.opacity = t >= a && t < b ? "1" : "0"; el.style.color = ink; el.firstElementChild.style.color = red; });
+}
+const pop = (el, t, a, b) => { const p = R(t, a, a + 0.2), o = R(t, b - 0.2, b); el.style.opacity = (p * (1 - o)).toFixed(3); el.style.transform = "scale(" + (0.8 + 0.2 * back((t - a) / 0.32)).toFixed(3) + ")"; };
+const num1 = document.getElementById("num1"), num2 = document.getElementById("num2"), pill = document.getElementById("pill"), v1 = document.getElementById("v1");
+const card = document.getElementById("card"), rows = Array.from(card.querySelectorAll(".row"));
+const ROWS_ON = [Wd("bep", "5"), Wd("bep", "60"), Wd("month", "9"), Wd("month", "3")];
+function overlaysAt(t) {
+  pop(num1, t, S("modal") - 0.05, Wd("land", "sewanya")); pop(num2, t, Wd("land", "sewanya"), S("stop") + 0.2); pop(pill, t, S("strat"), S("night"));
+  v1.textContent = "Rp" + Math.round(20 * R(t, Wd("modal", "cuma"), Wd("modal", "juta"))) + " JT";
+  pop(card, t, S("bep") - 0.15, S("night"));
+  rows.forEach((r, i) => { const k = R(t, ROWS_ON[i] - 0.05, ROWS_ON[i] + 0.25); r.style.opacity = k.toFixed(3); r.style.transform = "translateX(" + ((1 - back((t - ROWS_ON[i]) / 0.35)) * -26).toFixed(1) + "px)"; });
+}
+const bandIn = document.getElementById("bandIn");
+function bandAt(night) {
+  const c = W3.lerpColor(0xe3ecf1, 0x2b3d60, night), r = Math.round(c.r * 255), g = Math.round(c.g * 255), b = Math.round(c.b * 255), s = "rgba(" + r + "," + g + "," + b + ",";
+  bandIn.style.background = "linear-gradient(to bottom, " + s + "1) 0, " + s + "1) 392px, " + s + "0.82) 436px, " + s + "0) 540px)";
+}
+
+/* ================= one frame = a pure function of film time ================= */
+const SKY = new THREE.Color();
+function renderAt(t) {
+  camAt(t);
+  const y = camera.position.y; scene.fog.near = 70 + y; scene.fog.far = scene.fog.near + 420 + y * 1.7;
+  placeTrucks(t);
+  driver.update(t, S("far") - 0.2);
+  queue.forEach((q) => q.update(t, S("night") + 0.8));
+  // dollhouse: roof off and two walls down while we look inside; it closes once the camera is high (else the roof flies past the lens)
+  shop.setCut(R(t, S("inside") - 0.15, S("inside") + 0.55) * (1 - R(t, S("far") + 0.1, S("far") + 0.7)));
+  // ground marks
+  const ringOut = 1 - R(t, S("stop") + 0.2, S("stop") + 0.8);
+  ringGeo.setDrawRange(0, Math.floor(R(t, Wd("land", "Tanahnya") - 0.05, Wd("land", "sendiri") + 0.35) * RING.n) * 6); ringMesh.material.opacity = ringOut;
+  ringFill.material.opacity = 0.16 * R(t, Wd("land", "sendiri"), Wd("land", "sendiri") + 0.4) * ringOut;
+  routeMesh.geometry.setDrawRange(0, Math.floor(R(t, Wd("far", "berikutnya"), Wd("far", "kilometer") + 0.3) * routePieces.length) * 6);
+  routeMesh.material.opacity = 1 - R(t, S("bep") + 0.4, S("bep") + 1.0);
+  // bars grow with the month numbers (9, 18, 27 juta against the 20 juta line)
+  const b0 = Wd("month", "Sebulan") - 0.1;
+  BARS.update([R(t, b0, b0 + 0.6), R(t, b0 + 0.5, b0 + 1.1), R(t, Wd("month", "3") - 0.5, Wd("month", "3") + 0.2)]);
+  BARS.group.visible = t > b0 - 0.2 && t < S("night") + 0.4;
+  // night: sky, light, lamps, windows
+  const night = R(t, S("night") - 0.2, S("night") + 0.6) * (1 - R(t, S("twist") - 0.2, S("twist") + 0.5));
+  SKY.copy(W3.lerpColor(0xe3ecf1, 0x2b3d60, night)); scene.background.copy(SKY); scene.fog.color.copy(SKY);
+  X.hemi.intensity = 0.74 - 0.34 * night; X.hemi.color.copy(W3.lerpColor(0xffffff, 0xa9bde0, night)); X.sun.intensity = 0.42 - 0.3 * night;
+  W3.setNight(night); shop.glass.emissiveIntensity = 0.9 * night;
+  // "on paper": the world turns to grey paper, colour comes back on "Cek"
+  X.post.uniforms.grey.value = 0.9 * R(t, Wd("twist", "hitungan") - 0.2, Wd("twist", "hitungan") + 0.4) * (1 - R(t, S("end") - 0.05, S("end") + 0.6));
+  X.render();
+  TG.update(t); titlesAt(t, night); overlaysAt(t); bandAt(night); CAP.update(t);
+}
+window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
+renderAt(0);
+W3.check(renderAt, DUR);                                     // only runs under gem check (?gemcheck): nothing at the lens, nothing over the shot
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true }); tl.to({}, { duration: DUR }, 0); window.__timelines["main"] = tl;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+5%",
+  "lead": 0.5,
+  "gap": 0.35,
+  "tail": 1.6,
+  "caption_words": 5,
+  "segments": [
+    { "id": "hook", "text": "A jet engine burns two tons of air every second. But how does it turn fuel and air into thrust?", "gap_after": 0.5 },
+    { "id": "intake", "text": "It starts at the intake. A giant fan pulls in a huge wall of air and pushes it into the engine.", "gap_after": 0.45 },
+    { "id": "compressor", "text": "Next, the compressor. Row after row of spinning blades squeeze that air into a tiny, high pressure space.", "gap_after": 0.45 },
+    { "id": "combustion", "text": "In the combustion chamber, fuel sprays into the packed air and ignites, blasting outward as white hot gas.", "gap_after": 0.45 },
+    { "id": "turbine", "text": "The exploding gas spins the turbine, which drives the shaft that keeps the fan and compressor turning.", "gap_after": 0.45 },
+    { "id": "exhaust", "text": "Finally it rockets out the nozzle. Air in the front, thrust out the back. That is how a jet engine flies.", "gap_after": 0.3 }
+  ]
+}

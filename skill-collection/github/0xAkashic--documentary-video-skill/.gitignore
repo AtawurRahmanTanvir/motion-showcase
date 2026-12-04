@@ -1,0 +1,9 @@
+# working files from a film project
+work/
+out/
+public/music/
+*.mp4
+*.srt
+*.wav
+__pycache__/
+*.pyc

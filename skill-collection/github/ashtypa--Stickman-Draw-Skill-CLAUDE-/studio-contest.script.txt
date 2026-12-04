@@ -1,0 +1,6 @@
+# Painting contest — demo of tone codes. No code = neutral.
+[judge] Two painters. Thirty minutes. One blank canvas.
+::03:: [judge] The judge has seen *every* style of art.
+::02:: [afro] Watch this.
+::01:: [angry] That's not art, that's a crime scene for crayons.
+::06:: [afro] I call it... *Sunshine.*

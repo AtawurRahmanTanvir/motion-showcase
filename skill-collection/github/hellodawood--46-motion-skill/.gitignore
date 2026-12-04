@@ -1,0 +1,21 @@
+# dependencies installed by setup.md
+node_modules/
+package-lock.json
+.venv/
+__pycache__/
+*.pyc
+
+# secrets: keys live in your environment, never in the repo
+.env
+.env.*
+
+# machine and editor files
+.DS_Store
+.claude/
+:memory:*
+_staging/
+
+# render output, if you ever run a demo inside the skill folder by mistake
+frames/
+out/
+*.mp4
