@@ -1,0 +1,57 @@
+TITLE = "How Free Apps Make Money"
+
+SCRIPT = [
+    dict(speaker="buddy", shot="wide",
+         text="Fahad. Your apps on the Play Store are free. How do you make money?"),
+    dict(speaker="fahad", shot="face",
+         text="Three main ways. Ads, in-app purchases, and subscriptions.",
+         card=dict(
+             title="3 Revenue Models",
+             sub="Ads · Purchases · Subscriptions",
+             logos=["Googleadmob", "Googleplay"],
+         )),
+    dict(speaker="buddy", shot="buddy",
+         text="Start with ads. How does AdMob work?"),
+    dict(speaker="fahad", shot="face",
+         text="You connect AdMob to your app. Popular formats are banner, interstitial, and rewarded.",
+         card=dict(
+             title="Google AdMob",
+             sub="Banner · Interstitial · Rewarded",
+             logos=["Googleadmob", "Android"],
+         )),
+    dict(speaker="buddy", shot="buddy",
+         text="Do all ads earn the same?"),
+    dict(speaker="fahad", shot="face",
+         text="No. Rewarded ads often pay more per view. Users choose to watch them for a bonus.",
+         card=dict(
+             title="Rewarded Video Ads",
+             sub="Watch a short ad to unlock a bonus",
+             logos=["Googleadmob"],
+         )),
+    dict(speaker="buddy", shot="buddy",
+         text="And what if someone hates ads?"),
+    dict(speaker="fahad", shot="face",
+         text="Offer a Remove Ads purchase, or a Pro subscription, using Google Play Billing.",
+         card=dict(
+             title="Play Billing",
+             sub="Remove Ads · Pro Subscriptions",
+             logos=["Googleplay", "Android"],
+         )),
+    dict(speaker="buddy", shot="buddy",
+         text="Does Google take a cut?"),
+    dict(speaker="fahad", shot="face",
+         text="Yes. Fifteen percent on subscriptions, and on your first million dollars a year.",
+         card=dict(
+             title="15% Service Fee",
+             sub="Subscriptions & first $1M per year",
+             logos=["Googleplay"],
+         )),
+    dict(speaker="buddy", shot="buddy",
+         text="Okay... that's actually smart!"),
+    dict(speaker="fahad", shot="wide",
+         text="AdMob pays monthly after one hundred dollars. Next episode: getting downloads.",
+         card=dict(
+             title="Episode 5",
+             sub="App Marketing & Downloads",
+         )),
+]

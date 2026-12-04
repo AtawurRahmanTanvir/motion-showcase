@@ -1,0 +1,765 @@
+/**
+ * BRIGHT PAPERCRAFT KNOWLEDGE WORKSHOP
+ * ------------------------------------
+ * Native visual source for 1920x1080 Remotion scenes.
+ *
+ * The world is a high-key miniature paper workshop, photographed from the
+ * front with shallow, readable depth. Knowledge is expressed as physical
+ * paper mechanisms rather than web UI. Scene roots stay transparent so the
+ * host shadow-box in Main.tsx remains visible.
+ *
+ * Read cartoon-ui-style-guide-reference.md before planning a scene.
+ */
+
+:root {
+  /* Palette: warm paper 60%, vivid accents 30%, dark structure 10%. */
+  --paper-cream: #fff4d6;
+  --paper-oat: #e8cfa7;
+  --paper-light: #fff9e8;
+  --paper-blue: #2878c8;
+  --paper-blue-light: #8cc8ee;
+  --paper-orange: #f06434;
+  --paper-yellow: #f6c445;
+  --paper-green: #4e9b67;
+  --paper-charcoal: #263238;
+  --paper-ink-soft: #52616a;
+  --paper-corrugation: #b98552;
+  --paper-red-alert: #d94b3d;
+
+  /* Semi-transparent tints for grouping without generic white cards. */
+  --paper-blue-wash: rgba(40, 120, 200, 0.13);
+  --paper-orange-wash: rgba(240, 100, 52, 0.13);
+  --paper-yellow-wash: rgba(246, 196, 69, 0.18);
+  --paper-green-wash: rgba(78, 155, 103, 0.14);
+
+  /* One high-quality local texture, tinted and blended by each surface. */
+  --paper-fiber: url('./public/papercraft/paper-fiber.png');
+  --fiber-body-opacity: 0.22;
+  --fiber-object-opacity: 0.28;
+  --fiber-label-opacity: 0.12;
+
+  /* Lighting always comes from the upper left. */
+  --shadow-low: 0 5px 9px rgba(75, 48, 24, 0.18);
+  --shadow-mid: 0 12px 20px rgba(75, 48, 24, 0.22);
+  --shadow-high: 0 22px 34px rgba(75, 48, 24, 0.24);
+  --shadow-contact: 3px 5px 0 rgba(84, 55, 27, 0.18);
+  --shadow-inset: inset 3px 4px 8px rgba(75, 48, 24, 0.16);
+
+  /* Rounded geometry with slight handmade asymmetry. */
+  --cut-radius-sm: 10px 13px 11px 9px;
+  --cut-radius-md: 20px 25px 22px 18px;
+  --cut-radius-lg: 34px 42px 38px 30px;
+  --cut-line: 3px solid rgba(38, 50, 56, 0.88);
+  --cut-line-soft: 2px solid rgba(38, 50, 56, 0.48);
+
+  /* Typography is printed, then cut or mounted onto paper. */
+  --font-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-title: var(--font-sans);
+  --font-body: var(--font-sans);
+  --weight-title: 800;
+  --weight-label: 700;
+  --weight-body: 500;
+  --text-hero: 88px;
+  --text-display: 68px;
+  --text-title: 52px;
+  --text-heading: 38px;
+  --text-label: 28px;
+  --text-body: 26px;
+  --text-caption: 20px;
+
+  /* 1920x1080 design-canvas rhythm. */
+  --space-xs: 12px;
+  --space-sm: 20px;
+  --space-md: 32px;
+  --space-lg: 48px;
+  --space-xl: 72px;
+  --space-2xl: 104px;
+
+  /* Reserved for captions added after rendering. Foreground must stay above y=900. */
+  --caption-safe-bottom: 180px;
+  --foreground-safe-height: 900px;
+
+  /* Remotion code should animate with frames, not CSS time. */
+  --step-small: 2px;
+  --step-medium: 5px;
+  --settle-rotation: 0.8deg;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Scene contract                                                              */
+/* -------------------------------------------------------------------------- */
+
+.paper-scene,
+.scene-container,
+.transparent-stage,
+.frameless-stage {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: transparent;
+  color: var(--paper-charcoal);
+  font-family: var(--font-body);
+}
+
+.paper-stage {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: var(--foreground-safe-height);
+  padding: 72px 96px 0;
+  overflow: hidden;
+}
+
+/* A scene uses 3-5 planes. The main knowledge mechanism belongs in midground. */
+.plane-far,
+.plane-back,
+.plane-mid,
+.plane-front,
+.plane-near {
+  position: absolute;
+}
+
+.plane-far { z-index: 0; }
+.plane-back { z-index: 10; }
+.plane-mid { z-index: 20; }
+.plane-front { z-index: 30; }
+.plane-near { z-index: 40; }
+
+/* Plane semantics must win over primitives that need position: relative for texture. */
+.paper-stage .plane-far,
+.paper-stage .plane-back,
+.paper-stage .plane-mid,
+.paper-stage .plane-front,
+.paper-stage .plane-near {
+  position: absolute;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Paper material primitives                                                   */
+/* -------------------------------------------------------------------------- */
+
+.paper-layer {
+  position: relative;
+  isolation: isolate;
+  border: var(--cut-line);
+  border-radius: var(--cut-radius-md);
+  background-color: var(--paper-light);
+  box-shadow: var(--shadow-mid);
+}
+
+.paper-layer::before,
+.paper-label::before,
+.paper-disc::before,
+.paper-strip::before,
+.paper-icon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background-image: var(--paper-fiber);
+  background-size: 620px 620px;
+  mix-blend-mode: multiply;
+  opacity: var(--fiber-object-opacity);
+  pointer-events: none;
+}
+
+.paper-layer--cream { background-color: var(--paper-cream); }
+.paper-layer--oat { background-color: var(--paper-oat); }
+.paper-layer--blue { background-color: var(--paper-blue); color: #fffdf5; }
+.paper-layer--blue-light { background-color: var(--paper-blue-light); }
+.paper-layer--orange { background-color: var(--paper-orange); color: #fffdf5; }
+.paper-layer--yellow { background-color: var(--paper-yellow); }
+.paper-layer--green { background-color: var(--paper-green); color: #fffdf5; }
+.paper-layer--charcoal { background-color: var(--paper-charcoal); color: #fffdf5; }
+
+.paper-thick {
+  box-shadow:
+    0 7px 0 var(--paper-corrugation),
+    0 10px 0 rgba(38, 50, 56, 0.72),
+    var(--shadow-high);
+}
+
+.paper-thick--deep {
+  box-shadow:
+    0 12px 0 var(--paper-corrugation),
+    0 16px 0 rgba(38, 50, 56, 0.72),
+    var(--shadow-high);
+}
+
+.corrugated-edge {
+  height: 14px;
+  border: 2px solid rgba(81, 51, 24, 0.62);
+  background:
+    repeating-linear-gradient(
+      90deg,
+      var(--paper-corrugation) 0 8px,
+      #d9ad76 8px 14px,
+      #9a673b 14px 16px
+    );
+  box-shadow: var(--shadow-contact);
+}
+
+.cut-edge {
+  outline: 2px solid rgba(255, 255, 255, 0.46);
+  outline-offset: -5px;
+}
+
+.paper-stack {
+  position: relative;
+  box-shadow:
+    8px 10px 0 rgba(232, 207, 167, 0.96),
+    15px 19px 0 rgba(185, 133, 82, 0.58),
+    0 26px 24px rgba(75, 48, 24, 0.18);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Paper fasteners and construction details                                    */
+/* -------------------------------------------------------------------------- */
+
+.paper-pivot {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  border: 4px solid var(--paper-charcoal);
+  border-radius: 50%;
+  background: var(--paper-oat);
+  box-shadow: 0 5px 0 var(--paper-corrugation), var(--shadow-low);
+}
+
+.paper-pivot::after {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border-radius: 50%;
+  background: var(--paper-charcoal);
+}
+
+.paper-hinge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border: 3px solid var(--paper-charcoal);
+  border-radius: 8px;
+  background: var(--paper-oat);
+  box-shadow: var(--shadow-contact);
+}
+
+.paper-slot {
+  height: 18px;
+  min-width: 84px;
+  border: 3px solid var(--paper-charcoal);
+  border-radius: 12px;
+  background: rgba(38, 50, 56, 0.16);
+  box-shadow: var(--shadow-inset);
+}
+
+.paper-fastener {
+  width: 30px;
+  height: 22px;
+  border: 3px solid var(--paper-charcoal);
+  border-radius: 10px 12px 9px 11px;
+  background: var(--paper-yellow);
+  box-shadow: 0 4px 0 var(--paper-corrugation), var(--shadow-low);
+}
+
+.paper-tape {
+  position: absolute;
+  width: 104px;
+  height: 34px;
+  background: rgba(246, 196, 69, 0.72);
+  clip-path: polygon(4% 4%, 96% 0, 100% 88%, 6% 100%, 0 18%);
+  mix-blend-mode: multiply;
+}
+
+.paper-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 82px;
+  min-height: 46px;
+  padding: 8px 20px;
+  border: var(--cut-line);
+  border-radius: 24px 26px 10px 12px;
+  background: var(--paper-yellow);
+  box-shadow: var(--shadow-low);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-label);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Printed information carriers                                                */
+/* -------------------------------------------------------------------------- */
+
+.paper-label {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 10px 24px 12px;
+  border: 2px solid rgba(38, 50, 56, 0.78);
+  border-radius: var(--cut-radius-sm);
+  background: var(--paper-light);
+  box-shadow: var(--shadow-low);
+  font-size: var(--text-label);
+  font-weight: var(--weight-label);
+  line-height: 1.2;
+}
+
+.paper-label::before { opacity: var(--fiber-label-opacity); }
+.paper-label--blue { background: var(--paper-blue); color: #fffdf5; }
+.paper-label--orange { background: var(--paper-orange); color: #fffdf5; }
+.paper-label--yellow { background: var(--paper-yellow); }
+.paper-label--green { background: var(--paper-green); color: #fffdf5; }
+.paper-label--charcoal { background: var(--paper-charcoal); color: #fffdf5; }
+
+.paper-label--tab::after {
+  content: '';
+  position: absolute;
+  right: -18px;
+  top: 50%;
+  width: 28px;
+  height: 34px;
+  border: 2px solid var(--paper-charcoal);
+  border-left: 0;
+  border-radius: 0 12px 12px 0;
+  background: inherit;
+  transform: translateY(-50%);
+  z-index: -1;
+}
+
+.cutout-title,
+.cutout-word {
+  display: inline-block;
+  color: var(--paper-charcoal);
+  font-family: var(--font-title);
+  font-weight: var(--weight-title);
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  text-shadow: 0 4px 0 rgba(255, 255, 255, 0.62), 0 10px 10px rgba(75, 48, 24, 0.18);
+}
+
+.cutout-on-dark {
+  color: var(--paper-light);
+  text-shadow: 0 4px 0 rgba(38, 50, 56, 0.34), 0 9px 10px rgba(38, 50, 56, 0.22);
+}
+
+.cutout-title { font-size: var(--text-display); }
+.cutout-word { font-size: var(--text-heading); }
+.cutout-title--hero { font-size: var(--text-hero); }
+
+.print-body {
+  font-size: var(--text-body);
+  font-weight: var(--weight-body);
+  line-height: 1.48;
+  color: var(--paper-charcoal);
+}
+
+.print-caption {
+  font-size: var(--text-caption);
+  font-weight: 650;
+  line-height: 1.35;
+  color: var(--paper-ink-soft);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Paper-cut icons                                                             */
+/* -------------------------------------------------------------------------- */
+
+.paper-icon {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 94px;
+  height: 94px;
+  border: var(--cut-line);
+  border-radius: 29px 34px 30px 26px;
+  background: var(--paper-blue-light);
+  color: var(--paper-charcoal);
+  box-shadow: 0 7px 0 var(--paper-oat), var(--shadow-mid);
+}
+
+.paper-icon svg {
+  width: 52px;
+  height: 52px;
+  stroke-width: 3.5;
+}
+
+.paper-icon--round { border-radius: 50%; }
+.paper-icon--orange { background: var(--paper-orange); color: #fffdf5; }
+.paper-icon--yellow { background: var(--paper-yellow); }
+.paper-icon--green { background: var(--paper-green); color: #fffdf5; }
+.paper-icon--charcoal { background: var(--paper-charcoal); color: #fffdf5; }
+
+/* -------------------------------------------------------------------------- */
+/* Mechanism primitives                                                        */
+/* -------------------------------------------------------------------------- */
+
+.mechanism-board {
+  position: relative;
+  isolation: isolate;
+  padding: 46px;
+  border: 5px solid var(--paper-charcoal);
+  border-radius: var(--cut-radius-lg);
+  background: #f2ddb8;
+  box-shadow: 0 11px 0 var(--paper-corrugation), 0 15px 0 var(--paper-charcoal), var(--shadow-high);
+}
+
+.mechanism-board::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background-image: var(--paper-fiber);
+  background-size: 650px 650px;
+  mix-blend-mode: multiply;
+  opacity: 0.3;
+}
+
+.paper-strip {
+  position: relative;
+  isolation: isolate;
+  min-height: 54px;
+  border: 3px solid var(--paper-charcoal);
+  border-radius: 24px 18px 22px 19px;
+  background: var(--paper-orange);
+  box-shadow: var(--shadow-low);
+}
+
+.paper-rail {
+  position: relative;
+  height: 38px;
+  border: 4px solid var(--paper-charcoal);
+  border-radius: 18px;
+  background: #c99461;
+  box-shadow: var(--shadow-inset), var(--shadow-low);
+}
+
+.paper-rail::after {
+  content: '';
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  top: 50%;
+  height: 8px;
+  border-radius: 5px;
+  background: var(--paper-charcoal);
+  transform: translateY(-50%);
+  opacity: 0.72;
+}
+
+.paper-slider {
+  position: absolute;
+  top: 50%;
+  width: 78px;
+  height: 78px;
+  border: var(--cut-line);
+  border-radius: 25px 29px 24px 26px;
+  background: var(--paper-yellow);
+  box-shadow: 0 6px 0 var(--paper-corrugation), var(--shadow-mid);
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.paper-disc {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  border: 5px solid var(--paper-charcoal);
+  border-radius: 50%;
+  background: var(--paper-blue);
+  box-shadow: 0 10px 0 var(--paper-corrugation), var(--shadow-high);
+}
+
+.paper-disc > .paper-pivot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.paper-drawer {
+  position: relative;
+  border: 5px solid var(--paper-charcoal);
+  border-radius: var(--cut-radius-md);
+  background: var(--paper-oat);
+  box-shadow: var(--shadow-inset), var(--shadow-high);
+}
+
+.paper-drawer__front {
+  position: absolute;
+  inset: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--paper-charcoal);
+  border-radius: var(--cut-radius-sm);
+  background: var(--paper-light);
+  box-shadow: var(--shadow-mid);
+}
+
+.paper-drawer__pull {
+  width: 64px;
+  height: 18px;
+  border: 3px solid var(--paper-charcoal);
+  border-radius: 12px;
+  background: var(--paper-yellow);
+  box-shadow: var(--shadow-contact);
+}
+
+.paper-fold {
+  position: relative;
+  clip-path: polygon(0 0, calc(100% - 44px) 0, 100% 44px, 100% 100%, 0 100%);
+}
+
+.paper-fold::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(225deg, #d3b47e 0 49%, transparent 50%);
+  filter: drop-shadow(-3px 4px 3px rgba(75, 48, 24, 0.24));
+}
+
+.paper-gauge {
+  position: relative;
+  overflow: hidden;
+  width: 310px;
+  height: 166px;
+  border: 5px solid var(--paper-charcoal);
+  border-bottom-width: 12px;
+  border-radius: 180px 180px 25px 25px;
+  background: conic-gradient(from 270deg at 50% 100%, var(--paper-green) 0 25%, var(--paper-yellow) 25% 44%, var(--paper-orange) 44% 50%, transparent 50%);
+  box-shadow: 0 9px 0 var(--paper-corrugation), var(--shadow-high);
+}
+
+.paper-gauge__needle {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  width: 112px;
+  height: 10px;
+  border-radius: 8px;
+  background: var(--paper-charcoal);
+  transform-origin: 0 50%;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Flexible composition examples                                               */
+/* -------------------------------------------------------------------------- */
+
+.paper-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.paper-flow__step {
+  position: relative;
+  width: 238px;
+  min-height: 238px;
+  padding: 32px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.paper-flow__step-number {
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--paper-yellow);
+  border: 2px solid var(--paper-charcoal);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.paper-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 104px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 30px;
+}
+
+.paper-comparison__side {
+  min-height: 470px;
+  padding: 44px;
+}
+
+.paper-comparison__pivot {
+  align-self: center;
+  justify-self: center;
+}
+
+.paper-cycle {
+  position: relative;
+  width: 620px;
+  height: 620px;
+}
+
+.paper-cycle__node {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.paper-layer-model {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 15px;
+}
+
+.paper-layer-model__slice {
+  min-height: 86px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--cut-line);
+  border-radius: 32px 38px 28px 34px;
+  box-shadow: 0 7px 0 var(--paper-corrugation), var(--shadow-mid);
+  font-size: var(--text-label);
+  font-weight: var(--weight-label);
+}
+
+.paper-status-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  padding: 36px;
+}
+
+.paper-status-board__item {
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Emphasis                                                                    */
+/* -------------------------------------------------------------------------- */
+
+.paper-underline {
+  position: relative;
+  display: inline-block;
+  z-index: 0;
+}
+
+.paper-underline::after {
+  content: '';
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  bottom: 0.02em;
+  height: 0.22em;
+  z-index: -1;
+  border-radius: 45% 55% 40% 60%;
+  background: var(--paper-yellow);
+  transform: rotate(-1deg);
+}
+
+.paper-ring {
+  position: relative;
+}
+
+.paper-ring::after {
+  content: '';
+  position: absolute;
+  inset: -12px -18px;
+  border: 7px solid var(--paper-orange);
+  border-radius: 48% 52% 45% 55%;
+  transform: rotate(-2deg);
+  pointer-events: none;
+}
+
+.paper-stamp {
+  display: inline-grid;
+  place-items: center;
+  min-width: 126px;
+  min-height: 78px;
+  padding: 12px 24px;
+  border: 6px double var(--paper-orange);
+  border-radius: 48% 52% 46% 54%;
+  color: var(--paper-orange);
+  font-size: var(--text-label);
+  font-weight: 900;
+  transform: rotate(-4deg);
+}
+
+.paper-wash--blue { background: var(--paper-blue-wash); }
+.paper-wash--orange { background: var(--paper-orange-wash); }
+.paper-wash--yellow { background: var(--paper-yellow-wash); }
+.paper-wash--green { background: var(--paper-green-wash); }
+
+/* -------------------------------------------------------------------------- */
+/* Layout helpers                                                              */
+/* -------------------------------------------------------------------------- */
+
+.paper-row { display: flex; align-items: center; }
+.paper-column { display: flex; flex-direction: column; }
+.paper-center { display: grid; place-items: center; }
+.paper-gap-sm { gap: var(--space-sm); }
+.paper-gap-md { gap: var(--space-md); }
+.paper-gap-lg { gap: var(--space-lg); }
+.paper-gap-xl { gap: var(--space-xl); }
+
+.paper-title {
+  position: relative;
+  display: inline-block;
+  z-index: 36;
+  max-width: 1120px;
+}
+
+.paper-foreground-occluder {
+  position: absolute;
+  z-index: 44;
+  pointer-events: none;
+  filter: blur(1px);
+  box-shadow: var(--shadow-high);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Red lines                                                                   */
+/* -------------------------------------------------------------------------- */
+
+/*
+ * Do not build browser dashboards, floating glass cards, generic white cards,
+ * speech bubbles, chalkboards, comic frames, neon glows, moving grids, or full
+ * room illustrations, metallic dots, metal rivets, or a fixed top-left tag.
+ * Do not use emoji. Do not make paper texture the only sign
+ * of the medium. The viewer must see construction: thickness, fasteners, rails,
+ * folds, layered edges, contact shadows, or another physically plausible cue.
+ *
+ * Do not use CSS keyframe animation for rendered motion. Remotion components
+ * derive continuous object and camera motion from useCurrentFrame().
+ */

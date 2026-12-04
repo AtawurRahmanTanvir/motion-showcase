@@ -1,0 +1,145 @@
+{
+  "id": "comic-panels",
+  "name": "Pop comic panels",
+  "version": "1.0.0",
+  "description": "A printed comic page come alive: four-ink flat colour with Ben-Day dots and misregistration, thick outlines, balloons that pop, star-burst sound words, camera pushing panel to panel.",
+  "family": "comic",
+  "dim": "2d",
+  "tier": "pro",
+  "status": "ready",
+  "renderer": "hyperframes@0.8.96",
+  "aspect": [
+    "16:9",
+    "9:16"
+  ],
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "entry": "templates/index.html",
+  "licence": "LICENSES/",
+  "inspired_by": [
+    {
+      "repo": "genre: pop comic-book panels (no source repo)",
+      "licence": "n/a",
+      "what": "Genre conventions only: halftone dots, speech balloons, caption boxes, panel-to-panel pacing. All code, characters, palette and lettering are our own; font Bangers is SIL OFL."
+    }
+  ],
+  "example_video": "samples/comic-panels-example.mp4",
+  "read_first": [
+    "STYLE.md"
+  ],
+  "files": [
+    {
+      "path": "EXAMPLES.md",
+      "bytes": 757,
+      "sha256": "ef4c2398b66bcde78d477e76c2984082d34dc17e18b4380fc6d700fc28b517a1"
+    },
+    {
+      "path": "LESSONS.md",
+      "bytes": 325,
+      "sha256": "10e7ba95f192bdbf6a964919831c1ca577d2a25b965016084050f0e85811f6a4"
+    },
+    {
+      "path": "LICENSES/ASSETS.md",
+      "bytes": 797,
+      "sha256": "4858a2059e550de15b9e4acc66bc12cc30e7a02c268df914790c290084668e2f"
+    },
+    {
+      "path": "LICENSES/Bangers-OFL.txt",
+      "bytes": 4388,
+      "sha256": "c36ad22ae5daf9bb19fa6decb3d9ec51cb9dc5b89c04c630aebe34ef26fb962e"
+    },
+    {
+      "path": "STYLE.md",
+      "bytes": 5805,
+      "sha256": "733d2ffee67ed07624a18498e87d843d5ce9638b8b7eedc95f0299a6fc46e4c2"
+    },
+    {
+      "path": "characters/hero.js",
+      "bytes": 7318,
+      "sha256": "b2010804db4d9d58fe182b9dd27e62dba998e5f1804c26b347abc2e45bc3dbd9"
+    },
+    {
+      "path": "characters/robot.js",
+      "bytes": 5409,
+      "sha256": "d9253b62571b5eee14004a6ec3d559377bf5f5129712faf7a10f01878ef16937"
+    },
+    {
+      "path": "engine/comic.js",
+      "bytes": 17023,
+      "sha256": "e5de98e937b990549bcf6a521c596d7be7d320f593fff96513ce9e1eddb7e75e"
+    },
+    {
+      "path": "engine/runtime.js",
+      "bytes": 2818,
+      "sha256": "035b334e9810f5e3fba513fc9bc354279e19a808f009b43dd44c921e8fcb5be9"
+    },
+    {
+      "path": "engine/safe.js",
+      "bytes": 13769,
+      "sha256": "dec05b9f70ce387e6308bdfb6f6892d4b1cec1ff823dd6cec79f01f5b26b5a79"
+    },
+    {
+      "path": "film.js",
+      "bytes": 10595,
+      "sha256": "259bc9729a66499c59d553b2aea44a6de44da78e075c8a24a60d8b86d2fa825c"
+    },
+    {
+      "path": "fonts/Bangers-Regular.ttf",
+      "bytes": 93148,
+      "sha256": "4160a7311de9342674cce9160cde9fcbb30f48190397d86ff1b70b455af65824"
+    },
+    {
+      "path": "fonts/OFL.txt",
+      "bytes": 4388,
+      "sha256": "c36ad22ae5daf9bb19fa6decb3d9ec51cb9dc5b89c04c630aebe34ef26fb962e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1366,
+      "sha256": "f874d16d9e92fff3c9af15fba058924d77c5db4bddd28fc6b87edc7131b4284c"
+    },
+    {
+      "path": "sets/sets.js",
+      "bytes": 8533,
+      "sha256": "c3dbe4a7c40f9fd3f353a9065c57d11bc24277ca62af15e9bb746ea7c15edccd"
+    },
+    {
+      "path": "templates/film-v.js",
+      "bytes": 10595,
+      "sha256": "259bc9729a66499c59d553b2aea44a6de44da78e075c8a24a60d8b86d2fa825c"
+    },
+    {
+      "path": "templates/film.js",
+      "bytes": 12038,
+      "sha256": "c5d1969497541b03689d1ba68fffe6d7ca6cc2b5a44b0d2f7a8ae27c07da9d86"
+    },
+    {
+      "path": "templates/index.html",
+      "bytes": 1210,
+      "sha256": "8277338c5722e18e3a679dc05a95f4de128456e9cb5ca94a3b0ca342d9c756a4"
+    },
+    {
+      "path": "templates/vertical.html",
+      "bytes": 1366,
+      "sha256": "f874d16d9e92fff3c9af15fba058924d77c5db4bddd28fc6b87edc7131b4284c"
+    },
+    {
+      "path": "tools/layout-check.mjs",
+      "bytes": 9193,
+      "sha256": "cd69e026e262dcb39ba4b2d75718ac2fbff12b25da4ed95fea957e998dd3b84b"
+    },
+    {
+      "path": "tools/render.sh",
+      "bytes": 2961,
+      "sha256": "8d93b07ca38bcd0c6cc86d38c43ae5c77883d05b1b1dce6d64a861e76e782c55"
+    },
+    {
+      "path": "tools/vcheck.sh",
+      "bytes": 3432,
+      "sha256": "ffbcfbec593284c084713bf8d04e87cf281f9a1378e93b1f3d1b83598e40a3bb"
+    }
+  ]
+}

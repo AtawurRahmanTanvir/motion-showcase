@@ -1,0 +1,14 @@
+/* Map these neutral defaults to the site's real brand colors. No neon page styling is implied. */
+.kbl{--kbl-bg:#111213;--kbl-ink:#eff0f1;--kbl-line:#484e54;width:100%;color:var(--kbl-ink);background:var(--kbl-bg)}
+.kbl-stage{position:relative;width:100%;overflow:hidden}
+.kbl-video,.kbl-poster{display:block;width:100%;height:100%;object-fit:contain}
+.kbl-toggle{position:absolute;right:20px;bottom:14px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--kbl-bg);color:var(--kbl-ink);opacity:.8;cursor:pointer;transition:opacity .15s}
+.kbl:hover .kbl-toggle,.kbl-toggle:focus-visible{opacity:1}
+.kbl-toggle:focus-visible,.kbl-scroll:focus-visible{outline:2px solid var(--kbl-ink);outline-offset:5px}
+.kbl-divider{position:relative;border-top:1px solid var(--kbl-line)}
+.kbl-scroll{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);display:grid;place-items:center;width:44px;height:50px;border:1px solid var(--kbl-line);border-radius:25px;background:var(--kbl-bg);color:var(--kbl-ink);box-shadow:0 0 0 8px var(--kbl-bg)}
+.kbl-scroll svg{animation:kbl-cue 2.8s ease-in-out infinite}
+@keyframes kbl-cue{0%,45%,100%{transform:translateY(-2px)}70%{transform:translateY(3px)}}
+@media(hover:none){.kbl-toggle{opacity:1}}
+@media(max-width:620px){.kbl-toggle{right:8px;bottom:2px}}
+@media(prefers-reduced-motion:reduce){.kbl-scroll svg{animation:none}.kbl-toggle{transition:none}}

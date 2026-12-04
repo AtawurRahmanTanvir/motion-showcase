@@ -1,0 +1,160 @@
+{
+  "id": "doodle-film",
+  "name": "Doodle film",
+  "version": "1.1.0",
+  "description": "A scored mini story drawn in one pen and a pack of markers: wobbly line-boil strokes, loose marker fills that miss the outline, cream paper grain, a round-headed kid, a cat and a falling spark.",
+  "family": "hand-drawn",
+  "dim": "2d",
+  "tier": "pro",
+  "status": "ready",
+  "renderer": "hyperframes@0.8.96",
+  "aspect": [
+    "16:9",
+    "9:16"
+  ],
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "inspired_by": [
+    {
+      "repo": "github.com/alexgreensh/anidoodle",
+      "licence": "Apache-2.0",
+      "what": "genre ideas only (loose marker fills, boiling hand marks, paper grain, one hand per film); engine, cast, sets and score written from scratch in canvas-2D"
+    }
+  ],
+  "entry": "templates/index.html",
+  "licence": "LICENSES/",
+  "example_video": "samples/doodle-film-example.mp4",
+  "read_first": [
+    "STYLE.md"
+  ],
+  "files": [
+    {
+      "path": "EXAMPLES.md",
+      "bytes": 1072,
+      "sha256": "82375028658f2e47863dcc2e0ea315eaedc2eb531ed83ef1fc8c7c5db72ba7f2"
+    },
+    {
+      "path": "LESSONS.md",
+      "bytes": 5798,
+      "sha256": "f3c0a7d83321143a7814f10c9c4eabb8182bcbddc749f72f9a32dadb44f21020"
+    },
+    {
+      "path": "LICENSES/ASSETS.md",
+      "bytes": 988,
+      "sha256": "a79bc4b3b434e394d1218247e21488116bd0a39e19aea7dd856b2b949cd21983"
+    },
+    {
+      "path": "LICENSES/Apache-2.0-anidoodle.txt",
+      "bytes": 11390,
+      "sha256": "aa7ba36133bb07559b8f2f96eb4d7e2e95003432238973b31b6727517bd6c0a0"
+    },
+    {
+      "path": "LICENSES/NOTICE.md",
+      "bytes": 561,
+      "sha256": "a539003a5c27c14bbd8bf18c8ea3d04db30c423b6ab80e51630f54bec25ba7ac"
+    },
+    {
+      "path": "LICENSES/OFL-Caveat.txt",
+      "bytes": 4385,
+      "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b"
+    },
+    {
+      "path": "STYLE.md",
+      "bytes": 6012,
+      "sha256": "5e264d578b954c15814d5b5fbf63e523b2bc988ff7dac828c31f06eddef1cc5f"
+    },
+    {
+      "path": "audio/score.wav",
+      "bytes": 441078,
+      "sha256": "d714d28805f415a77725e6f297b3f35136ad371430382e0d1c8a06c01449f088"
+    },
+    {
+      "path": "characters/pip.js",
+      "bytes": 11099,
+      "sha256": "12429d070882552999575b9e1ffdcc6d3eddba55f4c739a4597d964628cbfba6"
+    },
+    {
+      "path": "engine/doodle.js",
+      "bytes": 13395,
+      "sha256": "93a6918eece467cc51e3632734f1cf7fb09627e41b65efb5c5feda2e7fb47597"
+    },
+    {
+      "path": "engine/look.js",
+      "bytes": 8857,
+      "sha256": "d01be41a7bfdc4c103fb8c7037b68858a59b1353b93edb1d956abbf2c377f79c"
+    },
+    {
+      "path": "engine/runtime.js",
+      "bytes": 4536,
+      "sha256": "a600a5bc2be6adbac31689b168f86c06f765ea85f8b66ddae0f19fee796198da"
+    },
+    {
+      "path": "engine/safe.js",
+      "bytes": 13769,
+      "sha256": "dec05b9f70ce387e6308bdfb6f6892d4b1cec1ff823dd6cec79f01f5b26b5a79"
+    },
+    {
+      "path": "fonts/Caveat.ttf",
+      "bytes": 403648,
+      "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+    },
+    {
+      "path": "sets/scenes.js",
+      "bytes": 16124,
+      "sha256": "ade309885b9f20f829e7d475b643fb258ec27f8e3606c21b4914d2279abb3d22"
+    },
+    {
+      "path": "sets/sets.js",
+      "bytes": 7601,
+      "sha256": "533957f6b153f5380cd63c571ce8e1b09f8b0a0c6b5fd564ec7d91e80de4d2ab"
+    },
+    {
+      "path": "templates/film-v.js",
+      "bytes": 9186,
+      "sha256": "ac0b767b22ffcf62a907bc4546171ae06c492286bb0a0b102b002ccacd68d564"
+    },
+    {
+      "path": "templates/film.js",
+      "bytes": 6065,
+      "sha256": "a17782d8276c4c512bf81472fdca20224d1779f11be70097679086733656a8cb"
+    },
+    {
+      "path": "templates/index.html",
+      "bytes": 1346,
+      "sha256": "3fa85c1f82e1011d9cae39b595dffb7a16aab1ba12f3c1da4ddc881e85e1f049"
+    },
+    {
+      "path": "templates/vertical.html",
+      "bytes": 1510,
+      "sha256": "10d4f627f1017b667adbeb779c375773f8e26a7bee702f436cbcb8a3cab06bf0"
+    },
+    {
+      "path": "tools/deadhold.sh",
+      "bytes": 693,
+      "sha256": "7732acc5b62407f0c338d89c93d471c37b63a1b495422a9a329a806e3e1258fc"
+    },
+    {
+      "path": "tools/layout-check.mjs",
+      "bytes": 9193,
+      "sha256": "cd69e026e262dcb39ba4b2d75718ac2fbff12b25da4ed95fea957e998dd3b84b"
+    },
+    {
+      "path": "tools/render.sh",
+      "bytes": 2961,
+      "sha256": "8d93b07ca38bcd0c6cc86d38c43ae5c77883d05b1b1dce6d64a861e76e782c55"
+    },
+    {
+      "path": "tools/score.sh",
+      "bytes": 2194,
+      "sha256": "4372f40f65a6fab1dfc03c52eeeefd6bd95716f1ead14329a35392ad401121cb"
+    },
+    {
+      "path": "tools/vcheck.sh",
+      "bytes": 3432,
+      "sha256": "ffbcfbec593284c084713bf8d04e87cf281f9a1378e93b1f3d1b83598e40a3bb"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Rendered media & temporary frame caches
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.webm
+frames/
+qa_frames/
+
+# OS & tool artifacts
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.env

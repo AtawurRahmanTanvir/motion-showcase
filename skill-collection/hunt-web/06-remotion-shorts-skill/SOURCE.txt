@@ -1,0 +1,3 @@
+Source: https://github.com/social-media-skills/remotion-shorts-skill
+Found via: blog mlh.forem.wtf article on Remotion skills for Claude Code, 2026-12-03
+Downloaded: skill folder only. No scripts run.

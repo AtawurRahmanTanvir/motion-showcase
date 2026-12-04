@@ -1,0 +1,5 @@
+Source repo: https://github.com/kajisho5/subtitle-skill
+Found via: kajisho5 ecosystem map
+Downloaded: 2026-12-03 — git clone --depth 1
+Verified: 2 SKILL.md file(s) present in this folder.
+Collected by: mega skill-collection, registry/marketplace/web track. Download only — nothing executed or installed.

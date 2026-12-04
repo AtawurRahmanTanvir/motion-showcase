@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "canvas": {
+    "width": 1920,
+    "height": 720,
+    "fps": 30
+  },
+  "font": {
+    "path": "@bundled/Archivo.ttf",
+    "weight": 760,
+    "width": 100
+  },
+  "loop": "match",
+  "brand": "RIFT",
+  "brief": {
+    "description": "Observability for finding broken application traces.",
+    "audience": "Software engineers",
+    "primary_action": "Explore product"
+  },
+  "direction": {
+    "concept": "A signal breaks apart, then lines up into a readable path.",
+    "motif": "Alignment and a short signal interruption.",
+    "variation": [
+      "Four-letter brand, but different word sequence and scene lengths.",
+      "Only two local channel splits; no full-frame inversion.",
+      "Side-aligned phrase replaces hexadecimal decoding.",
+      "Echo runs horizontally, then returns to a centred word."
+    ]
+  },
+  "palette": {
+    "background": "#15191c",
+    "ink": "#eef2f3",
+    "accent_a": "#a6ef73",
+    "accent_b": "#a68aff"
+  },
+  "scenes": [
+    {
+      "id": "brand",
+      "text": "RIFT",
+      "duration": 2.4,
+      "kind": "word",
+      "tracks": {
+        "scale": [
+          {
+            "at": 0,
+            "value": 1,
+            "ease": "linear"
+          },
+          {
+            "at": 1.25,
+            "value": 1,
+            "ease": "linear"
+          },
+          {
+            "at": 1.55,
+            "value": 1.8,
+            "ease": "snap"
+          },
+          {
+            "at": 2.4,
+            "value": 1.8,
+            "ease": "linear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "signal",
+      "text": "Find the signal",
+      "duration": 2.7,
+      "kind": "word",
+      "align": "left",
+      "size": 0.36,
+      "enter": "reveal-x",
+      "enter_duration": 0.3,
+      "tracks": {
+        "scale": [
+          {
+            "at": 0,
+            "value": 1.18,
+            "ease": "linear"
+          },
+          {
+            "at": 0.5,
+            "value": 1,
+            "ease": "snap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resolve",
+      "text": "Make it clear",
+      "duration": 2.5,
+      "kind": "word",
+      "background": "#e5edf0",
+      "ink": "#182027",
+      "size": 0.4,
+      "enter": "rise",
+      "enter_duration": 0.22,
+      "transition": "wipe-x",
+      "transition_duration": 0.18
+    },
+    {
+      "id": "routes",
+      "text": "RIFT",
+      "duration": 3.2,
+      "kind": "echo",
+      "size": 0.36,
+      "echo_axis": "x",
+      "echo_gap": 0.46,
+      "tracks": {
+        "x": [
+          {
+            "at": 0,
+            "value": 0.6,
+            "ease": "linear"
+          },
+          {
+            "at": 0.35,
+            "value": 0.5,
+            "ease": "snap"
+          }
+        ],
+        "scale": [
+          {
+            "at": 0,
+            "value": 1,
+            "ease": "linear"
+          },
+          {
+            "at": 2.5,
+            "value": 1,
+            "ease": "linear"
+          },
+          {
+            "at": 3.2,
+            "value": 1.4,
+            "ease": "smooth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "context",
+      "text": "From event\nto answer",
+      "duration": 2.7,
+      "kind": "stack",
+      "align": "left",
+      "size": 0.59,
+      "enter": "left",
+      "enter_duration": 0.25
+    },
+    {
+      "id": "return",
+      "text": "RIFT",
+      "duration": 2.5,
+      "kind": "word",
+      "enter": "rise",
+      "enter_duration": 0.35,
+      "tracks": {
+        "scale": [
+          {
+            "at": 0,
+            "value": 1.55,
+            "ease": "linear"
+          },
+          {
+            "at": 0.85,
+            "value": 1,
+            "ease": "smooth"
+          },
+          {
+            "at": 2.5,
+            "value": 1,
+            "ease": "linear"
+          }
+        ]
+      }
+    }
+  ],
+  "accents": [
+    {
+      "type": "split",
+      "at": 4.4,
+      "duration": 0.24,
+      "strength": 0.8
+    },
+    {
+      "type": "split",
+      "at": 10.3,
+      "duration": 0.2,
+      "strength": 0.7
+    }
+  ]
+}

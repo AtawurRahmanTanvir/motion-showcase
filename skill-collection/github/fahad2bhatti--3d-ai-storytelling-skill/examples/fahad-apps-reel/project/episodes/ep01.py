@@ -1,0 +1,32 @@
+TITLE = "What is an app?"
+
+# shot: "wide" | "face" | "buddy"    card: screen pe logo + details
+SCRIPT = [
+    dict(speaker="fahad", shot="wide",
+         text="Cloudy. I'm starting a new series. How apps are really made."),
+    dict(speaker="buddy", shot="buddy",
+         text="Apps? The things on your phone?"),
+    dict(speaker="fahad", shot="face",
+         text="Exactly. WhatsApp. Instagram. Games. Every single one started as code.",
+         card=dict(title="What is an app?", sub="Software that runs on your phone", logos=["Android", "Ios"])),
+    dict(speaker="buddy", shot="buddy",
+         text="And you write all that code yourself?"),
+    dict(speaker="fahad", shot="face",
+         text="With Flutter. One codebase. Android and iPhone.",
+         card=dict(title="Flutter", sub="One code. Android + iOS.", logos=["Flutter", "Dart"])),
+    dict(speaker="buddy", shot="buddy",
+         text="Where does all the data go? Photos? Messages?"),
+    dict(speaker="fahad", shot="face",
+         text="A database. Firebase. Supabase. SQLite.",
+         card=dict(title="Databases", sub="Where your app data lives", logos=["Firebase", "Supabase", "Sqlite"])),
+    dict(speaker="buddy", shot="buddy",
+         text="And how does the whole world get the app?"),
+    dict(speaker="fahad", shot="face",
+         text="The Play Store. Upload. Review. Live.",
+         card=dict(title="Publishing", sub="Build > Upload > Review > Live", logos=["Googleplay"])),
+    dict(speaker="buddy", shot="buddy",
+         text="Okay... that's actually cool."),
+    dict(speaker="fahad", shot="wide",
+         text="Stay with the series. Next episode: where app data lives.",
+         card=dict(title="Episode 2", sub="Databases", logos=[])),
+]

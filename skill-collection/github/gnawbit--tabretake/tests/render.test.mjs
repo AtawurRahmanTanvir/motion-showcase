@@ -1,0 +1,266 @@
+import assert from "node:assert/strict";
+import { execFile } from "node:child_process";
+import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { promisify } from "node:util";
+import sharp from "sharp";
+import { ffmpeg, probeVideoMeta } from "../scripts/lib/ffmpeg.mjs";
+
+const exec = promisify(execFile);
+const cli = fileURLToPath(new URL("../bin/tabretake.mjs", import.meta.url));
+
+test("rendering preserves brightness, caption timing and valid poster selection", { timeout: 120000 }, async (t) => {
+  const temp = await mkdtemp(path.join(os.tmpdir(), "tabretake-posters-"));
+  t.after(() => rm(temp, { recursive: true, force: true }));
+  const source = path.join(temp, "source.mp4");
+  await ffmpeg([
+    "-f", "lavfi", "-i", "color=c=red:s=320x180:r=30:d=0.3",
+    "-f", "lavfi", "-i", "color=c=blue:s=320x180:r=30:d=0.3",
+    "-filter_complex", "[0:v][1:v]concat=n=2:v=1:a=0[v]",
+    "-map", "[v]", "-c:v", "libx264", "-pix_fmt", "yuv420p", source,
+  ]);
+  const config = path.join(temp, "story.json");
+  const out = path.join(temp, "output");
+  const save = (value) => writeFile(config, JSON.stringify(value));
+  const run = (...args) => exec(process.execPath, [
+    cli, "render", "--config", config, "--out", out, "--no-gif", "--no-captions", ...args,
+  ], { windowsHide: true, timeout: 60000 });
+  const expectColor = async (file, width, height, channel) => {
+    const image = sharp(path.join(out, file));
+    const metadata = await image.metadata();
+    assert.equal(metadata.width, width);
+    assert.equal(metadata.height, height);
+    const pixel = await image.extract({ left: width / 2, top: height / 2, width: 1, height: 1 })
+      .removeAlpha().raw().toBuffer();
+    assert.ok(pixel[channel] > 230, `frame overlays must preserve the source brightness, got ${[...pixel]}`);
+    assert.ok(pixel[channel === 0 ? 2 : 0] < 30, `unexpected color: ${[...pixel]}`);
+  };
+
+  await t.test("short clips get a result poster in both layouts", async () => {
+    await save({ video: "source.mp4", marks: [] });
+    await run("--vertical");
+    await expectColor("poster.png", 1920, 1080, 2);
+    await expectColor("poster-9x16.png", 1080, 1920, 2);
+  });
+
+  await t.test("marks config can select the first frame", async () => {
+    await save({ video: "source.mp4", marks: [], posterAt: 0 });
+    await run();
+    await expectColor("poster.png", 1920, 1080, 0);
+  });
+
+  await t.test("imported audio is disclosed and exports are silent", async () => {
+    const voiced = path.join(temp, "with-tone.mp4");
+    await ffmpeg(["-i", source, "-f", "lavfi", "-i", "sine=frequency=440:duration=0.6",
+      "-c:v", "copy", "-c:a", "aac", "-shortest", voiced]);
+    await save({ video: "with-tone.mp4", marks: [] });
+    const { stdout, stderr } = await run("--json");
+    assert.equal(JSON.parse(stdout).ok, true);
+    assert.match(stderr, /contains audio.*MP4s are silent/);
+    assert.equal((await probeVideoMeta(path.join(out, "demo-16x9.mp4"))).hasAudio, false);
+  });
+
+  await t.test("CLI overrides a saved timeline and accepts its last frame", async () => {
+    await save({ video: "source.mp4", duration: 0.6, events: [], config: { posterAt: 0 } });
+    await run("--poster-at", "0.599");
+    await expectColor("poster.png", 1920, 1080, 2);
+  });
+
+  await t.test("a rapid next caption replaces the previous one in both layouts", async () => {
+    await save({ video: "source.mp4", marks: [
+      { t: 0, duration: 0, caption: "Wide words across the whole screen before the next caption", zoom: false },
+      { t: 0.2, duration: 0, caption: "B", zoom: false },
+    ] });
+    await exec(process.execPath, [cli, "render", "--config", config, "--out", out, "--no-gif", "--vertical"], {
+      windowsHide: true, timeout: 60000,
+    });
+    for (const [file, top, height] of [["poster.png", 910, 130], ["poster-9x16.png", 1420, 220]]) {
+      const { data, info } = await sharp(path.join(out, file)).extract({
+        left: 0, top, width: file === "poster.png" ? 1920 : 1080, height,
+      }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+      let centerInk = 0, outsideInk = 0;
+      for (let y = 0; y < height; y++) {
+        for (let x = 0; x < info.width; x++) {
+          const i = (y * info.width + x) * 3;
+          if (data[i] > 220 && data[i + 1] > 220 && data[i + 2] > 220) {
+            if (Math.abs(x - info.width / 2) < 100) centerInk++;
+            else outsideInk++;
+          }
+        }
+      }
+      assert.ok(centerInk > 20, "replacement caption must remain visible after its PNG input ends");
+      assert.equal(outsideInk, 0, "earlier wide caption must not linger underneath the next caption");
+    }
+  });
+
+  await t.test("invalid times preserve existing output", async () => {
+    const before = await readFile(path.join(out, "demo-16x9.mp4"));
+    for (const value of ["-1", "0.6", "NaN", "Infinity", ""]) {
+      await assert.rejects(run(`--poster-at=${value}`), /posterAt \/ --poster-at must be a number/);
+    }
+    for (const posterAt of [-1, "0", null, 0.6]) {
+      await save({ video: "source.mp4", marks: [], posterAt });
+      await assert.rejects(run(), /(?:\/posterAt|posterAt \/ --poster-at)/);
+    }
+    await save({ video: "source.mp4", marks: [] });
+    for (const value of ["-1", "NaN", "Infinity", ""]) {
+      await assert.rejects(run(`--zoom-duration=${value}`), /--zoom-duration must be a non-negative number/);
+    }
+    for (const value of ["0", "NaN", "Infinity", "11"]) {
+      await assert.rejects(run(`--zoom=${value}`), /--zoom must be a number/);
+    }
+    for (const value of ["", "0", "NaN", "Infinity", "11"]) {
+      await assert.rejects(run(`--vertical-zoom=${value}`), /--vertical-zoom must be a number/);
+    }
+    assert.deepEqual(await readFile(path.join(out, "demo-16x9.mp4")), before);
+  });
+});
+
+test("landscape retains source edges outside captions while portrait focuses independently", { timeout: 120000 }, async (t) => {
+  const temp = await mkdtemp(path.join(os.tmpdir(), "tabretake-framing-"));
+  t.after(() => rm(temp, { recursive: true, force: true }));
+  const source = path.join(temp, "source.mp4");
+  await ffmpeg(["-f", "lavfi", "-i", "color=c=white:s=640x400:r=30:d=0.6",
+    "-vf", "drawbox=x=0:y=0:w=iw:h=30:color=red:t=fill,drawbox=x=0:y=370:w=iw:h=30:color=blue:t=fill,drawbox=x=430:y=190:w=20:h=20:color=lime:t=fill",
+    "-c:v", "libx264", "-pix_fmt", "yuv420p", source]);
+  const config = path.join(temp, "story.json");
+  await writeFile(config, JSON.stringify({ video: source, vertical: { zoom: 1 },
+    marks: [{ t: 0, duration: 0, x: 440, y: 200, caption: "Result remains visible" }] }));
+  await exec(process.execPath, [cli, "render", "--config", config, "--out", temp,
+    "--vertical", "--zoom", "1", "--vertical-zoom", "2", "--zoom-duration", "0", "--no-gif"],
+  { windowsHide: true, timeout: 60000 });
+  const boxes = [];
+  for (const file of ["poster.png", "poster-9x16.png"]) {
+    const { data, info } = await sharp(path.join(temp, file)).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    let left = info.width, right = -1, red = 0, blue = 0, bottomBlue = -1;
+    for (let y = 100; y < (file === "poster.png" ? 1040 : 1400); y++) {
+      for (let x = 100; x < info.width - 100; x++) {
+        const i = (y * info.width + x) * info.channels;
+        const [r, g, b] = data.subarray(i, i + 3);
+        if (g > 200 && r < 50 && b < 50) { left = Math.min(left, x); right = Math.max(right, x); }
+        if (r > 200 && g < 50 && b < 50) red++;
+        if (b > 200 && r < 50 && g < 50) { blue++; bottomBlue = y; }
+      }
+    }
+    boxes.push(right - left + 1);
+    if (file === "poster.png") {
+      assert.ok(red > 50000 && blue > 50000, "landscape overview must retain both full edge bands");
+      assert.ok(bottomBlue < 910, "the source must end before the caption band");
+    }
+  }
+  assert.ok(boxes[0] > 30 && boxes[1] > boxes[0] * 1.5,
+    "portrait CLI zoom must override config without enlarging landscape");
+});
+
+test("portrait output retains narrow and wide source edges at overview zoom", { timeout: 120000 }, async (t) => {
+  const temp = await mkdtemp(path.join(os.tmpdir(), "tabretake-portrait-fit-"));
+  t.after(() => rm(temp, { recursive: true, force: true }));
+  for (const [name, size, boxes] of [
+    ["phone", "360x640", "drawbox=x=0:y=0:w=iw:h=64:color=red:t=fill,drawbox=x=0:y=ih-64:w=iw:h=64:color=blue:t=fill"],
+    ["wide", "640x180", "drawbox=x=0:y=0:w=64:h=ih:color=red:t=fill,drawbox=x=iw-64:y=0:w=64:h=ih:color=blue:t=fill"],
+  ]) {
+    await t.test(name, async () => {
+      const source = path.join(temp, `${name}.mp4`);
+      await ffmpeg([
+        "-f", "lavfi", "-i", `color=c=white:s=${size}:r=30:d=0.3`,
+        "-vf", boxes, "-c:v", "libx264", "-pix_fmt", "yuv420p", source,
+      ]);
+      const config = path.join(temp, `${name}.json`);
+      await writeFile(config, JSON.stringify({ video: source, marks: [
+        { t: 0, x: 0.8, y: 0.8, duration: 0 },
+      ] }));
+      const out = path.join(temp, name);
+      await exec(process.execPath, [
+        cli, "render", "--config", config, "--out", out, "--vertical",
+        "--zoom", "1", "--no-gif", "--no-captions",
+      ], { windowsHide: true, timeout: 60000 });
+      const { data, info } = await sharp(path.join(out, "poster-9x16.png"))
+        .removeAlpha().raw().toBuffer({ resolveWithObject: true });
+      assert.equal(info.width, 1080);
+      assert.equal(info.height, 1920);
+      const colors = { red: [], blue: [] };
+      for (let y = 400; y < 1400; y++) {
+        for (let x = 20; x < 1060; x++) {
+          const i = (y * info.width + x) * info.channels;
+          if (data[i] > 200 && data[i + 1] < 40 && data[i + 2] < 40) colors.red.push([x, y]);
+          if (data[i + 2] > 200 && data[i] < 40 && data[i + 1] < 40) colors.blue.push([x, y]);
+        }
+      }
+      for (const [color, points] of Object.entries(colors)) {
+        assert.ok(points.length > 10000, `${name} must retain its ${color} edge band`);
+      }
+      const axis = name === "phone" ? 1 : 0;
+      const mean = (points) => points.reduce((sum, point) => sum + point[axis], 0) / points.length;
+      assert.ok(mean(colors.blue) - mean(colors.red) > 700, `${name} must show both distant source edges`);
+    });
+  }
+});
+
+test("brand.frame supports phone bezel and none without breaking source framing", { timeout: 120000 }, async (t) => {
+  const temp = await mkdtemp(path.join(os.tmpdir(), "tabretake-frames-"));
+  t.after(() => rm(temp, { recursive: true, force: true }));
+  const source = path.join(temp, "mobile.mp4");
+  await ffmpeg([
+    "-f", "lavfi", "-i", "color=c=white:s=360x640:r=30:d=0.4",
+    "-c:v", "libx264", "-pix_fmt", "yuv420p", source,
+  ]);
+  for (const frame of ["phone", "none"]) {
+    const config = path.join(temp, `${frame}.json`);
+    const out = path.join(temp, frame);
+    await writeFile(config, JSON.stringify({
+      video: source,
+      brand: { preset: "slate", frame },
+      marks: [{ t: 0, zoom: false, duration: 0 }],
+    }));
+    await exec(process.execPath, [
+      cli, "render", "--config", config, "--out", out, "--vertical", "--no-gif", "--no-captions",
+    ], { windowsHide: true, timeout: 60000 });
+    const poster = sharp(path.join(out, "poster-9x16.png"));
+    const meta = await poster.metadata();
+    assert.equal(meta.width, 1080);
+    assert.equal(meta.height, 1920);
+    const center = await poster.extract({ left: 540, top: 900, width: 1, height: 1 }).removeAlpha().raw().toBuffer();
+    assert.ok(center[0] > 230 && center[1] > 230 && center[2] > 230, `${frame} must retain center content`);
+  }
+
+  const tall = path.join(temp, "tall.mp4");
+  await ffmpeg([
+    "-f", "lavfi", "-i", "color=c=white:s=360x720:r=30:d=0.4",
+    "-c:v", "libx264", "-pix_fmt", "yuv420p", tall,
+  ]);
+  const tallConfig = path.join(temp, "tall.json");
+  const tallOut = path.join(temp, "tall-out");
+  await writeFile(tallConfig, JSON.stringify({
+    video: tall,
+    brand: { preset: "midnight", frame: "phone" },
+    vertical: {
+      titleLines: ["Line One", "Line Two"],
+      titleY: 320,
+      subtitle: "Subtitle stays above bezel",
+    },
+    marks: [{ t: 0, zoom: false, duration: 0 }],
+  }));
+  const { stdout } = await exec(process.execPath, [
+    cli, "render", "--config", tallConfig, "--out", tallOut, "--vertical", "--no-gif", "--no-captions", "--json",
+  ], { windowsHide: true, timeout: 60000 });
+  const summary = JSON.parse(stdout);
+  assert.equal(summary.ok, true);
+  assert.deepEqual(
+    summary.artifacts.map((a) => path.basename(a.path)),
+    ["demo-16x9.mp4", "poster.png", "demo-9x16.mp4", "poster-9x16.png"],
+  );
+  const frameMeta = await sharp(path.join(tallOut, "assets", "frame-vertical.png")).metadata();
+  assert.equal(frameMeta.width, 1080);
+  assert.equal(frameMeta.height, 1920);
+  // Subtitle ends around y=506; phone bezel must remain transparent above y=506.
+  const topBand = await sharp(path.join(tallOut, "assets", "frame-vertical.png"))
+    .extract({ left: 500, top: 450, width: 80, height: 50 }).raw().toBuffer();
+  let opaqueInTitleBand = 0;
+  for (let i = 3; i < topBand.length; i += 4) {
+    if (topBand[i] > 20) opaqueInTitleBand += 1;
+  }
+  assert.equal(opaqueInTitleBand, 0, "phone bezel must not overlap vertical title/subtitle chrome");
+});

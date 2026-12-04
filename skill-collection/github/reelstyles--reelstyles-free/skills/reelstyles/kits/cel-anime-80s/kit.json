@@ -1,0 +1,137 @@
+{
+  "id": "cel-anime-80s",
+  "name": "Cel anime 80s",
+  "version": "1.1.0",
+  "description": "Late-80s hand-painted cel animation replayed from videotape: flat two-tone cels over airbrushed backgrounds, backlit neon, rain, bloom, CRT chroma bleed and tape subtitles. A courier on a neon bike, an eyes close-up and a chrome title.",
+  "family": "anime",
+  "dim": "2d",
+  "tier": "pro",
+  "status": "ready",
+  "renderer": "hyperframes@0.8.96",
+  "aspect": [
+    "16:9",
+    "9:16"
+  ],
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "entry": "templates/index.html",
+  "licence": "LICENSES/",
+  "inspired_by": [
+    {
+      "repo": "github.com/lemomo-ai/lemo-opuscar (styles/cel-anime-80s)",
+      "licence": "MIT",
+      "what": "art-direction grammar: cel layering, painted-plate/emissive contrast, tape pass, light-band sweeps; code written from scratch"
+    }
+  ],
+  "example_video": "samples/cel-anime-80s-example.mp4",
+  "read_first": [
+    "STYLE.md",
+    "RENDER.md",
+    "RUBRIC.md"
+  ],
+  "files": [
+    {
+      "path": "EXAMPLES.md",
+      "bytes": 958,
+      "sha256": "3d2472e2191d14d93d44fe753593e5c4d36e3c76a8a072365e5e7991e53db786"
+    },
+    {
+      "path": "LICENSES/ASSETS.md",
+      "bytes": 908,
+      "sha256": "2174287eed67f43d485d49aa0f1054c902b28ee9ad36b5b05712222a9855efce"
+    },
+    {
+      "path": "LICENSES/ArchivoBlack-OFL.txt",
+      "bytes": 4398,
+      "sha256": "4cafdbbd100af37a23805af09b7068e4daafb4516dc3d6d52436f4a9d7b4c0d3"
+    },
+    {
+      "path": "LICENSES/lemo-opuscar-MIT.txt",
+      "bytes": 1064,
+      "sha256": "14c9ff6f14bfb2391e74fedb01c256891d2a3bba1c2acf5789901bdf77e54e33"
+    },
+    {
+      "path": "RENDER.md",
+      "bytes": 4281,
+      "sha256": "0de6a8d9d088fc6f1cc1f8f9d38e01ea49283dcad957dbc3e937c49f676faf4f"
+    },
+    {
+      "path": "RUBRIC.md",
+      "bytes": 2454,
+      "sha256": "32e849b3dfe646859c8314ff50ac65e4f584ebf66053288a6d6f8411c2622a01"
+    },
+    {
+      "path": "STYLE.md",
+      "bytes": 12292,
+      "sha256": "250d362c33328bfa1622921d4d10d24da86e62101c98b5017f26f29e7425dbb7"
+    },
+    {
+      "path": "characters/courier.js",
+      "bytes": 14460,
+      "sha256": "ce23d446e96c3e4cac0ce9115c745ba3916c868172caa2bf77284fc043683c9d"
+    },
+    {
+      "path": "engine/cel.js",
+      "bytes": 5716,
+      "sha256": "9078d7424df231dce5311e16bfda857a9887cc214ddaf50996e38f99b820e729"
+    },
+    {
+      "path": "engine/post.js",
+      "bytes": 5783,
+      "sha256": "4ebdbd6d05010692791c85efe6ec72b658ac475af90d529900e31e53a18cfc8e"
+    },
+    {
+      "path": "engine/runtime.js",
+      "bytes": 4496,
+      "sha256": "714d150da10b85a323ee0b4f58a4157e11aee10740cea1743d5e13e38eb914fa"
+    },
+    {
+      "path": "fonts/ArchivoBlack-Regular.ttf",
+      "bytes": 90988,
+      "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180"
+    },
+    {
+      "path": "fonts/OFL.txt",
+      "bytes": 4398,
+      "sha256": "4cafdbbd100af37a23805af09b7068e4daafb4516dc3d6d52436f4a9d7b4c0d3"
+    },
+    {
+      "path": "samples/cel-anime-80s-example.mp4",
+      "bytes": 9021747,
+      "sha256": "045fd232bbf98ed6b50813d3af39e6b45cd530a2b9a886b8a07c6b778787834d"
+    },
+    {
+      "path": "sets/city.js",
+      "bytes": 9955,
+      "sha256": "d37a69cd292a076934003b3b6f73c5de5cc34ea0037c12dac37f623eeffe69c0"
+    },
+    {
+      "path": "templates/film-v.js",
+      "bytes": 19853,
+      "sha256": "db4e9d4d8e748f0bd4ed61bd14b2bbb6ca879350662537b7b955763524fac088"
+    },
+    {
+      "path": "templates/film.js",
+      "bytes": 3732,
+      "sha256": "b6e5998ef087f3b5af844d45130b9ea68b4188dabe67c90e983123f153391191"
+    },
+    {
+      "path": "templates/index.html",
+      "bytes": 1146,
+      "sha256": "009b30f460460d3ba23a5079a6572aba1b2be4d6d6a71d7e5cfda5a3ef68e362"
+    },
+    {
+      "path": "templates/vertical.html",
+      "bytes": 1348,
+      "sha256": "ee5c15568a34a75d138b477b002e803ff51a21b7744d795e148bfdf51d3ea5a7"
+    },
+    {
+      "path": "tools/render.sh",
+      "bytes": 2961,
+      "sha256": "8d93b07ca38bcd0c6cc86d38c43ae5c77883d05b1b1dce6d64a861e76e782c55"
+    }
+  ]
+}

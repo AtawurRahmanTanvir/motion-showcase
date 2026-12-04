@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "measured_at_utc": "2026-11-08T17:20:44.541770+00:00",
+  "scope": "Bundled renderer on three authored plans. No AI generation, no skill-vs-prompt comparison, no human preference evaluation.",
+  "environment": {
+    "python": "3.9.6",
+    "pillow": "11.3.0",
+    "fonttools": "4.59.1",
+    "os": "Darwin",
+    "os_version": "26.5.2",
+    "hardware": {
+      "architecture": "arm64",
+      "cpu": "Apple M4",
+      "memory_gib": 16.0
+    },
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "method": {
+    "width": 960,
+    "repeats_per_case": 3,
+    "timed_operation": "Fresh Python render.py process: font/plan checks, review artifacts and MP4 encoding. Media verification is excluded from timing.",
+    "order": "Sequential; rotate case order by one position each repetition.",
+    "cache": "No OS cache flush or dedicated machine isolation; normal background applications may affect timing."
+  },
+  "source_sha256": {
+    "scripts/render.py": "3922f84f29580fbd0a7c216150c0e54e3992b2b6ab0dc9bc65564cb34c3e4a80",
+    "scripts/validate_plan.py": "00aa6d7df3a068bae0028d227a4c2e6a9a94030d3aa32a07a292f37741e2b399",
+    "scripts/verify.py": "556a57aecae871f83ea6984528ef37b0b1cb5486b434b2e7cf6bfdf1a5a5cef7",
+    "assets/fonts/Archivo.ttf": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053"
+  },
+  "plan_sha256": {
+    "signal-tool": "60d46b52e20db9c04844d925b08026c26b88574fc0dcc999305dd815ceb8fa97",
+    "architecture-studio": "f23d55eca0ebfc7b01e58c913c8a12ced9e9192411e744e8ce3ad321075cb672",
+    "coastal-stay": "582e61590d5907e5a566a826c85a56e851f58788d8ae516c898fb436933507ff"
+  },
+  "runs": [
+    {
+      "case": "signal-tool",
+      "repeat": 1,
+      "wall_seconds": 3.0077,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 16.0,
+        "fps": 30.0,
+        "frames": 480,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.10100983796296296,
+          0.09855613425925926,
+          0.12130208333333334
+        ],
+        "bytes": 221256,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    },
+    {
+      "case": "architecture-studio",
+      "repeat": 1,
+      "wall_seconds": 2.7376,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 18.0,
+        "fps": 30.0,
+        "frames": 540,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.25555555555555554,
+          0.2128732638888889,
+          0.2848582175925926
+        ],
+        "bytes": 206000,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    },
+    {
+      "case": "coastal-stay",
+      "repeat": 1,
+      "wall_seconds": 1.1643,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 17.0,
+        "fps": 30.0,
+        "frames": 510,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.21564814814814814,
+          0.14277488425925927,
+          0.2584201388888889
+        ],
+        "bytes": 157958,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    },
+    {
+      "case": "architecture-studio",
+      "repeat": 2,
+      "wall_seconds": 2.8721,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 18.0,
+        "fps": 30.0,
+        "frames": 540,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.25555555555555554,
+          0.2128732638888889,
+          0.2848582175925926
+        ],
+        "bytes": 206000,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    },
+    {
+      "case": "coastal-stay",
+      "repeat": 2,
+      "wall_seconds": 1.0526,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 17.0,
+        "fps": 30.0,
+        "frames": 510,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.21564814814814814,
+          0.14277488425925927,
+          0.2584201388888889
+        ],
+        "bytes": 157958,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    },
+    {
+      "case": "signal-tool",
+      "repeat": 2,
+      "wall_seconds": 2.9617,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 16.0,
+        "fps": 30.0,
+        "frames": 480,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.10100983796296296,
+          0.09855613425925926,
+          0.12130208333333334
+        ],
+        "bytes": 221256,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    },
+    {
+      "case": "coastal-stay",
+      "repeat": 3,
+      "wall_seconds": 1.1721,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 17.0,
+        "fps": 30.0,
+        "frames": 510,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.21564814814814814,
+          0.14277488425925927,
+          0.2584201388888889
+        ],
+        "bytes": 157958,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    },
+    {
+      "case": "signal-tool",
+      "repeat": 3,
+      "wall_seconds": 3.0414,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 16.0,
+        "fps": 30.0,
+        "frames": 480,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.10100983796296296,
+          0.09855613425925926,
+          0.12130208333333334
+        ],
+        "bytes": 221256,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    },
+    {
+      "case": "architecture-studio",
+      "repeat": 3,
+      "wall_seconds": 2.6971,
+      "source_loop_identical": true,
+      "source_warnings": [],
+      "media": {
+        "valid": true,
+        "width": 960,
+        "height": 360,
+        "duration": 18.0,
+        "fps": 30.0,
+        "frames": 540,
+        "faststart": true,
+        "full_decode_ok": true,
+        "encoded_loop_mean_channel_difference": [
+          0.25555555555555554,
+          0.2128732638888889,
+          0.2848582175925926
+        ],
+        "bytes": 206000,
+        "errors": [],
+        "limits": "No perceptual pacing, browser autoplay, audio-policy or photosensitive-flash certification."
+      },
+      "verified": true
+    }
+  ],
+  "summary": [
+    {
+      "case": "signal-tool",
+      "runs": 3,
+      "median_wall_seconds": 3.0077,
+      "min_wall_seconds": 2.9617,
+      "max_wall_seconds": 3.0414,
+      "min_bytes": 221256,
+      "max_bytes": 221256,
+      "duration_seconds": 16.0,
+      "frames": 480,
+      "width": 960,
+      "height": 360,
+      "all_verified": true
+    },
+    {
+      "case": "architecture-studio",
+      "runs": 3,
+      "median_wall_seconds": 2.7376,
+      "min_wall_seconds": 2.6971,
+      "max_wall_seconds": 2.8721,
+      "min_bytes": 206000,
+      "max_bytes": 206000,
+      "duration_seconds": 18.0,
+      "frames": 540,
+      "width": 960,
+      "height": 360,
+      "all_verified": true
+    },
+    {
+      "case": "coastal-stay",
+      "runs": 3,
+      "median_wall_seconds": 1.1643,
+      "min_wall_seconds": 1.0526,
+      "max_wall_seconds": 1.1721,
+      "min_bytes": 157958,
+      "max_bytes": 157958,
+      "duration_seconds": 17.0,
+      "frames": 510,
+      "width": 960,
+      "height": 360,
+      "all_verified": true
+    }
+  ],
+  "all_verified": true
+}

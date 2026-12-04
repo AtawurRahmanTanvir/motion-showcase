@@ -1,0 +1,42 @@
+@import "tailwindcss";
+/* The block kit: type roles, the motion gate (.sq-js with its 3 s fallback), the contrast scenes and every block's
+   own CSS, all scoped to [data-blocks] (on <body>). */
+@import "../components/struq/kit/blocks.css";
+
+/* The theme names the blocks use that the kit leaves to the site. */
+@theme inline {
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-photo-ground: var(--photo-ground);
+  --font-display: var(--face-display), ui-serif, Georgia, serif;
+}
+
+/* One fluid root-rem knob: author in rem, breakpoints change layout, never size. */
+html {
+  font-size: clamp(1rem, 0.92rem + 0.2vw, 1.125rem);
+}
+
+/* STRUQ TOKENS: palette graphite-ivory, type serif-editorial. Written by canon.mjs, the block Struq's lab and struq_direction give. */
+[data-blocks] {
+  --surface-0: #F3F0E8;
+  --surface-1: #E8E1D5;
+  --surface-2: oklch(0.8674 0.0168 81.33);
+  --surface-3: oklch(0.8101 0.0154 81.33);
+  --ink: #272826;
+  --ink-muted: color-mix(in oklab, var(--ink) 66%, var(--surface-0));
+  --accent: #995029;
+  --accent-ink: #F3F0E8;
+  --accent-2: #2B4A56;
+  --line: color-mix(in oklab, var(--ink) 13%, transparent);
+  --on-photo: #F3F0E8;
+  --photo-ground: #272826;
+  --inverse: #272826;
+  --on-inverse: #F3F0E8;
+  --field: #995029;
+  --on-field: #F3F0E8;
+  color-scheme: light;
+  --display-weight: 300;
+  --face-display: "Fraunces";
+  --face-body: "Urbanist";
+  --face-accent: "Fraunces";
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "canvas": {
+    "width": 1920,
+    "height": 720,
+    "fps": 30
+  },
+  "font": {
+    "path": "@bundled/Archivo.ttf",
+    "weight": 760,
+    "width": 100
+  },
+  "loop": "match",
+  "brand": "TIDELINE",
+  "brief": {
+    "description": "A small coastal stay for surfing, slow breakfasts and the sea.",
+    "audience": "Independent travellers",
+    "primary_action": "Find a room"
+  },
+  "direction": {
+    "concept": "Words approach and retreat like a tide.",
+    "motif": "Lateral travel and an open horizon, with one warm color act.",
+    "variation": [
+      "Coastal blue and sunrise colors.",
+      "Longer brand set as a complete word.",
+      "Horizontal drift instead of technical scan breaks.",
+      "A warmer held field replaces inversion flashes."
+    ]
+  },
+  "palette": {
+    "background": "#102f39",
+    "ink": "#edf4ef",
+    "accent_a": "#ffc56c",
+    "accent_b": "#f1836b"
+  },
+  "scenes": [
+    {
+      "id": "shore",
+      "text": "TIDELINE",
+      "duration": 3,
+      "kind": "word",
+      "size": 0.46,
+      "tracks": {
+        "y": [
+          {
+            "at": 0,
+            "value": 0.5,
+            "ease": "linear"
+          },
+          {
+            "at": 1,
+            "value": 0.5,
+            "ease": "linear"
+          },
+          {
+            "at": 2.2,
+            "value": 0.57,
+            "ease": "smooth"
+          },
+          {
+            "at": 3,
+            "value": 0.57,
+            "ease": "linear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "text": "Stay by\nthe water",
+      "duration": 3.8,
+      "kind": "stack",
+      "align": "left",
+      "size": 0.62,
+      "enter": "left",
+      "enter_duration": 0.35,
+      "tracks": {
+        "x": [
+          {
+            "at": 0,
+            "value": 0.08,
+            "ease": "linear"
+          },
+          {
+            "at": 3.8,
+            "value": 0.12,
+            "ease": "smooth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "morning",
+      "text": "Mornings, unhurried",
+      "duration": 3.7,
+      "kind": "word",
+      "size": 0.35,
+      "background": "#ffc56c",
+      "ink": "#193c42",
+      "enter": "rise",
+      "enter_duration": 0.3,
+      "transition": "wipe-x",
+      "transition_duration": 0.22
+    },
+    {
+      "id": "tide",
+      "text": "TIDELINE",
+      "duration": 3.5,
+      "kind": "echo",
+      "size": 0.38,
+      "echo_axis": "y",
+      "echo_gap": 0.38,
+      "tracks": {
+        "echo_drift": [
+          {
+            "at": 0,
+            "value": 0.18,
+            "ease": "linear"
+          },
+          {
+            "at": 3.5,
+            "value": -0.12,
+            "ease": "smooth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "text": "TIDELINE",
+      "duration": 3,
+      "kind": "word",
+      "size": 0.46,
+      "tracks": {
+        "y": [
+          {
+            "at": 0,
+            "value": 0.62,
+            "ease": "linear"
+          },
+          {
+            "at": 1.1,
+            "value": 0.5,
+            "ease": "smooth"
+          },
+          {
+            "at": 3,
+            "value": 0.5,
+            "ease": "linear"
+          }
+        ]
+      }
+    }
+  ],
+  "accents": []
+}

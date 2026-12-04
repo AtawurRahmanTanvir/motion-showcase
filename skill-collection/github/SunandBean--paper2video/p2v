@@ -1,0 +1,293 @@
+#!/usr/bin/env bash
+# paper2video command line. One entry point for every step; works from any directory.
+#
+#   p2v setup                 install tools (Node packages, ffmpeg, headless Chromium, Python venv, voice model)
+#   p2v doctor                show folders and what is installed
+#   p2v fetch <arxiv link|id> download paper + license, create the job folder
+#   p2v check <job>           mechanical claims check (must end FAIL 0, WARN 0)
+#   p2v status <job>          which step the job is at, and the next command
+#   p2v verify <job>          verification by a fresh subagent: writes <job>/build/VERIFY_brief.md and says whom to hand it to
+#                             (exit 5); exit 0 once <job>/VERIFY.md is PASS for the files as they are now
+#   p2v review <job> [--again]  second review by another model, after verification: a subagent (exit 5 says how to spawn
+#                             it) or another command-line tool that p2v runs itself -> <job>/REVIEW.md
+#                             (exit 0 = OK or MINOR, 1 = BLOCKER to fix or answer, 3 = the tool gave no usable report)
+#   p2v models [reviewer=<agent[:model]|claude[:model]|codex|gemini|grok|cmd:<command>|off>] [verifier=agent[:model]] [writer=<model>]
+#                             show or set who verifies, who reviews and which model `p2v run` writes with (<work>/p2v.config.json)
+#   p2v tts <job> [opts]      narration + timing (opts: --engine, --voice, --speed)
+#   p2v preview <job>         contact sheets at every sentence midpoint
+#   p2v render <job> [--keep-frames] [--manual|--allow-stale] [--workers N] [--gpu auto|cpu|metal|vulkan|egl] [--gpu-device D]
+#                             build/frames is deleted once the MP4 length matches the frame count; --keep-frames keeps it
+#                             a job renders once VERIFY.md is PASS and, for jobs on the current claims schema, REVIEW.md
+#                             is OK or MINOR for exactly these files (--no-gate or P2V_GATE=off: render anyway)
+#   p2v frames <job> [--at S[,S..]] [--scene N|id] [--every S] [--all] [--exact] [--out DIR]
+#                             stills from the MP4 (lossy), or --exact re-rendered from scenes (lossless PNG)
+#                             -> <job>/build/frames_extract/
+#   p2v clean [<job>...] [--yes]  list leftover build/frames and their size; --yes deletes them
+#                             (skips jobs with no MP4, changed in the last 24 h, or MP4 length != frames)
+#   p2v short <job> --plan    vertical shorts (1080x1920) from a job whose VERIFY.md passed: check and show the 2-3
+#                             candidate angles of <job>/shorts/plan.json (prints a planning brief if there is none yet)
+#   p2v short <job> <slug> [--keep-frames] [--workers N] [--gpu MODE] [--gpu-device D]
+#                             build one angle: checks, tts, 45-60 s, preview, then render once the angle's VERIFY.md
+#                             passes -> <job>/shorts/<slug>/build/<job>_<slug>.mp4 and <video name>_short-<slug>.mp4
+#                             (script.json "short": { "rev": 2 } names them ...-r2, so the earlier MP4 is kept)
+#                             (exit 4 = write the plan or the angle first, 5 = needs verification; max 3 per job)
+#                             a short is also a job: p2v check|tts|preview|frames <job>/shorts/<slug>
+#   p2v figures <job> [--page N [--object K[,K..]]]
+#                             images stored in the paper's PDF: list them, or write those of page N unchanged to
+#                             <job>/paper/figures/ (for a short that shows a paper figure; see references/shorts.md)
+#   p2v figures <job> --page N --render | --rect X,Y,W,H [--dpi D]
+#                             a plot or diagram drawn as vector graphics: the page with a grid in points, then
+#                             that region rendered (needs pdftoppm from poppler)
+#   p2v gpus                  GPUs the renderer can use (pick one with --gpu-device or P2V_GPU_DEVICE)
+#   p2v collect               re-link every finished video into the videos folder
+#   p2v smoke [--ko] [--short]  end-to-end toolchain test (--short also renders the portrait fixture _smoke/shorts/demo;
+#                             with --ko as well, the Korean portrait fixture _smoke_ko/shorts/demo)
+#   p2v test                  fast regression tests (no tools or network needed)
+#   p2v run <link> [overrides] [--writer <spec>]  unattended run (log in <work>/logs/). The writer: claude:<model> or a
+#                             bare model runs `claude -p`; agy:<model> a headless Antigravity session (scripts/writer.py),
+#                             which needs command-line readers (p2v models). Default: "writer" in p2v.config.json.
+#                             A claude model may end in an effort: claude:opus-high (also for the readers)
+#   p2v run short <job> [slug]  unattended short of a finished job (one angle: the slug, or the one the run picks)
+#   p2v run --selftest [--writer <spec>]  check that an unattended session can write under the jobs folder and not in the skill
+#   p2v bench run <arxiv id> --writers claude:sonnet,codex:gpt-6-luna,agy:gemini-4-neon-high[,...] [--dir DIR]
+#                             make the same paper's video with each writer model, under the same verifier and reviewer
+#   p2v bench score <DIR> | p2v bench report <DIR>   grade every video blind (references/explain-rubric.md), then the table
+#   p2v paths                 print the resolved folders as export lines
+#
+# Folders (details in scripts/p2v_paths.py): code stays in the skill folder, tools in P2V_TOOLS,
+# jobs and videos in P2V_HOME (~/paper2video for installed copies). All four can be overridden by env vars.
+set -euo pipefail
+# Logical path (symlinked skill folders keep their ~/.claude/skills/... spelling, which is what permission rules see).
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SYSPY="$(command -v python3 || true)"
+[ -n "$SYSPY" ] || { echo "p2v: python3 not found (need Python 3.10-3.13)"; exit 1; }
+eval "$("$SYSPY" "$ROOT/scripts/p2v_paths.py" --shell)"
+PY="$P2V_TOOLS/.venv/bin/python"
+
+need_tools() {
+  [ -x "$PY" ] && [ -d "$P2V_TOOLS/node_modules/three" ] && return 0
+  echo "p2v: tools are not installed yet ($P2V_TOOLS). Run: $ROOT/p2v setup"; exit 3
+}
+need_job() {
+  [ -n "${1:-}" ] || { echo "usage: p2v $CMD <job>"; exit 2; }
+  # a job id, or a short of a job: <id>/shorts/<slug> (same rule as JOB_REF_RE in scripts/lib.mjs)
+  [[ "$1" =~ ^[A-Za-z0-9_][A-Za-z0-9_.-]*(/shorts/[a-z0-9][a-z0-9-]{0,39})?$ ]] || { echo "p2v: '$1' is not a job id (letters, digits, . _ - only)"; exit 2; }
+  seed_job "$1"
+  [ -d "$P2V_JOBS/$1" ] || { echo "p2v: no job '$1' in $P2V_JOBS (run: p2v fetch <arxiv link> first)"; exit 2; }
+}
+# Bundled example jobs (2610.30340, _smoke, _smoke_ko) ship inside the skill folder.
+# Copy one into the work dir the first time it is used, so builds never write into the skill folder.
+# A bundled short (jobs/_smoke/shorts/demo) is seeded after its job, also into a copy made before shorts existed.
+seed_job() {
+  local j="$1" top="${1%%/*}"
+  [ "$top" = "$j" ] || seed_job "$top"
+  # only the bundled ones: other folders in $ROOT/jobs are someone's own work, and seeding them would hand a new run a finished job
+  case "$top" in 2610.30340|_smoke|_smoke_ko) ;; *) return 0 ;; esac
+  [ -d "$P2V_JOBS/$j" ] || [ ! -d "$ROOT/jobs/$j" ] && return 0
+  mkdir -p "$(dirname "$P2V_JOBS/$j")" && cp -R "$ROOT/jobs/$j" "$P2V_JOBS/$j" && rm -rf "$P2V_JOBS/$j/build" "$P2V_JOBS/$j"/shorts/*/build
+}
+
+# macOS: files downloaded by a quarantine-aware parent (some sandboxes, GUI apps) carry com.apple.quarantine,
+# and the first dlopen/exec of them is refused or killed. Clear it right after each install step, before use.
+unquarantine() { [ "$(uname)" = "Darwin" ] || return 0; local d; for d in "$@"; do [ -e "$d" ] && xattr -dr com.apple.quarantine "$d" 2>/dev/null; done; return 0; }
+
+pick_python() {   # kokoro-onnx needs Python 3.10-3.13 (no 3.14 wheels yet)
+  local c v
+  for c in "${PYTHON:-}" python3.13 python3.12 python3.11 python3.10 \
+           /opt/homebrew/bin/python3.13 /opt/homebrew/bin/python3.12 /opt/homebrew/bin/python3.11 \
+           /usr/local/bin/python3.13 /usr/local/bin/python3.12 /usr/local/bin/python3.11 \
+           /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 \
+           /Library/Frameworks/Python.framework/Versions/3.12/bin/python3 python3; do
+    [ -n "$c" ] || continue
+    command -v "$c" >/dev/null 2>&1 || [ -x "$c" ] || continue
+    v=$("$c" -c 'import sys; print("%d%02d" % sys.version_info[:2])' 2>/dev/null) || continue
+    if [ "$v" -ge 310 ] && [ "$v" -le 313 ]; then
+      # If $c is itself inside a venv, build from its base interpreter (nested venvs can break).
+      local b; b=$("$c" -c 'import os,sys; print(os.path.join(sys.base_prefix,"bin","python%d.%d" % sys.version_info[:2]))' 2>/dev/null)
+      if [ -n "$b" ] && [ -x "$b" ]; then echo "$b"; else echo "$c"; fi; return 0
+    fi
+  done
+  return 1
+}
+
+setup() {
+  local T="$P2V_TOOLS"
+  echo "== tools folder: $T"
+  mkdir -p "$T"
+  command -v node >/dev/null || { echo "!! Node 18+ is required (brew install node)"; exit 1; }
+  [ "$(node -p 'process.versions.node.split(".")[0]')" -ge 18 ] || { echo "!! Node 18+ is required (found $(node -v))"; exit 1; }
+  command -v npm >/dev/null || { echo "!! npm is required (it ships with Node)"; exit 1; }
+  echo "== node packages (three, ffmpeg-static, playwright)"
+  if cmp -s "$ROOT/tools/package-lock.json" "$T/package-lock.json" && [ -d "$T/node_modules/three" ]; then
+    echo "already installed"
+  else
+    cp "$ROOT/tools/package.json" "$ROOT/tools/package-lock.json" "$T/"
+    (cd "$T" && npm ci --no-fund --no-audit --loglevel=error) || { rm -f "$T/package-lock.json"; exit 1; }
+  fi
+  [ -x "$T/node_modules/ffmpeg-static/ffmpeg" ] || (cd "$T" && node node_modules/ffmpeg-static/install.js)
+  unquarantine "$T/node_modules"
+  (cd "$T" && npx --yes playwright install chromium) || echo "!! Chromium install failed: render with 'p2v render <job> --manual' in any browser"
+  unquarantine "${PLAYWRIGHT_BROWSERS_PATH:-$HOME/Library/Caches/ms-playwright}"
+  echo "== python venv"
+  local P; P=$(pick_python) || { echo "!! Need Python 3.10-3.13 (brew install python@3.12, or set PYTHON=/path/to/python3.12)"; exit 1; }
+  echo "using $P ($("$P" -V))"
+  if [ -x "$T/.venv/bin/python" ]; then
+    local vv; vv=$("$T/.venv/bin/python" -c 'import sys; print("%d%02d" % sys.version_info[:2])' 2>/dev/null || echo 0)
+    if [ "$vv" -lt 310 ] || [ "$vv" -gt 313 ]; then echo "rebuilding .venv (was $vv)"; rm -rf "$T/.venv"; fi
+  fi
+  [ -x "$T/.venv/bin/python" ] || "$P" -m venv "$T/.venv"
+  "$T/.venv/bin/pip" install -q --upgrade pip
+  "$T/.venv/bin/pip" install -q -r "$ROOT/requirements.txt"
+  unquarantine "$T/.venv"
+  echo "== Kokoro voice model (~350 MB, once)"
+  "$T/.venv/bin/python" "$ROOT/scripts/tts.py" --download-models   # verifies size + SHA-256
+  unquarantine "$T/models"
+  command -v pdftotext >/dev/null || echo "note: pdftotext not found (brew install poppler); fetch falls back to pypdf"
+  doctor
+  echo "setup done. Optional toolchain test: $ROOT/p2v smoke"
+}
+
+doctor() {
+  echo "skill   $P2V_ROOT"
+  echo "tools   $P2V_TOOLS"
+  echo "jobs    $P2V_JOBS"
+  echo "videos  $P2V_OUT"
+  local ok=1
+  if [ -x "$PY" ] && "$PY" -c "import kokoro_onnx, soundfile, pypdf, supertonic" 2>/dev/null; then echo "python  ok ($("$PY" -V))"; else echo "python  missing"; ok=0; fi
+  if [ -s "$P2V_TOOLS/models/kokoro-v1.0.onnx" ]; then echo "voice   ok"; else echo "voice   missing"; ok=0; fi
+  command -v node >/dev/null || { echo "node    missing (install Node 18+)"; return 1; }
+  local ff
+  if ff=$(cd "$ROOT" && node -e "import('./scripts/lib.mjs').then(m=>console.log(m.resolveFfmpeg(process.env.P2V_ROOT)))" 2>/dev/null); then
+    echo "ffmpeg  ok ($ff)"
+  else
+    echo "ffmpeg  missing"; ok=0
+  fi
+  [ -d "$P2V_TOOLS/node_modules/playwright" ] && echo "render  ok (playwright)" || echo "render  manual only (no playwright)"
+  [ $ok = 1 ] || { echo "-> run: $ROOT/p2v setup"; return 1; }
+}
+
+smoke() {
+  need_tools
+  for j in _smoke _smoke_ko 2610.30340; do seed_job "$j"; done
+  echo "== 1/4 python deps"; "$PY" -c "import numpy, kokoro_onnx, soundfile, pypdf, supertonic" && echo ok
+  echo "== 2/4 kokoro tts";   "$PY" "$ROOT/scripts/tts.py" _smoke --engine kokoro
+  echo "== 3/4 render";       node "$ROOT/scripts/render.mjs" _smoke
+  echo "== 4/4 claims check"; "$PY" "$ROOT/scripts/check_claims.py" 2610.30340
+  if [[ " $* " == *" --ko "* ]]; then
+    echo "== ko 1/2 supertonic tts (first run downloads the model)"; "$PY" "$ROOT/scripts/tts.py" _smoke_ko
+    echo "== ko 2/2 render"; node "$ROOT/scripts/render.mjs" _smoke_ko
+  fi
+  if [[ " $* " == *" --short "* ]]; then
+    # Portrait toolchain only (silent narration, no claims): the gates of `p2v short` need a verified job.
+    seed_job _smoke/shorts/demo
+    echo "== short 1/3 tts"; "$PY" "$ROOT/scripts/tts.py" _smoke/shorts/demo
+    echo "== short 2/3 render (1080x1920)"; node "$ROOT/scripts/render.mjs" _smoke/shorts/demo
+    echo "== short 3/3 the MP4"
+    (cd "$ROOT" && node -e "
+      const { mediaInfo, resolveFfmpeg, mp4Path } = await import('./scripts/lib.mjs');
+      const i = mediaInfo(mp4Path(process.env.P2V_JOBS, '_smoke/shorts/demo'), resolveFfmpeg(process.env.P2V_ROOT));
+      i.lines.forEach(l => console.log(l));
+      if (i.width !== 1080 || i.height !== 1920 || i.fps !== 30 || i.vcodec !== 'h264' || i.acodec !== 'aac') { console.error('not a 1080x1920 30 fps h264 + aac MP4'); process.exit(1); }
+    " --input-type=module)
+  fi
+  if [[ " $* " == *" --ko "* && " $* " == *" --short "* ]]; then
+    seed_job _smoke_ko/shorts/demo
+    echo "== ko short 1/2 supertonic tts"; "$PY" "$ROOT/scripts/tts.py" _smoke_ko/shorts/demo
+    echo "== ko short 2/2 render (1080x1920, Korean captions)"; node "$ROOT/scripts/render.mjs" _smoke_ko/shorts/demo
+  fi
+  echo "ALL PASS -> $P2V_JOBS/_smoke/build/_smoke.mp4"
+}
+
+# What an unattended session may do. It reads everything, runs p2v, and creates or edits files only under the jobs
+# folder: the skill's own code is out of reach, so a run that nobody watches cannot change how later videos are made
+# (a skill problem stops the run and is reported in the log; fix it in an interactive session). `dontAsk` denies
+# whatever is not allowed here instead of waiting for an answer nobody gives. Rules are given for the path as
+# written and for the real path, because the skill folder is often a symlink.
+unattended_flags() {
+  local root_r jobs_r; root_r="$(cd "$ROOT" && pwd -P)"; jobs_r="$(mkdir -p "$P2V_JOBS" && cd "$P2V_JOBS" && pwd -P)"
+  local allow="Bash($ROOT/p2v *),Bash($root_r/p2v *),Bash($HOME/.claude/skills/paper2video/p2v *),Bash(ls *),Bash(cat *),Bash(head *),Bash(wc *),Bash(grep *),Read,Glob,Grep,Task,Agent"
+  local deny="" r d
+  for r in "$P2V_JOBS" "$jobs_r"; do allow="$allow,Edit(/$r/**)"; done          # "//abs/path" is an absolute path in a permission rule
+  for r in "$ROOT" "$root_r"; do
+    for d in engine scripts references templates tests .claude-plugin; do deny="$deny,Edit(/$r/$d/**)"; done
+    for d in SKILL.md README.md LICENSE p2v; do deny="$deny,Edit(/$r/$d)"; done
+  done
+  UNATTENDED=(--permission-mode dontAsk --allowedTools "$allow" --disallowedTools "${deny#,}" --add-dir "$ROOT" --output-format json)
+}
+run_unattended() {
+  # the writer: --writer <spec>, else P2V_WRITER, else "writer" in <work>/p2v.config.json, else the claude CLI's default model.
+  # claude:<model> or a bare model runs `claude -p` below; agy:<model> (another harness) runs scripts/writer.py
+  local writer="" rest=()
+  while [ $# -gt 0 ]; do
+    case "$1" in --writer) writer="${2:-}"; shift; [ $# -gt 0 ] && shift ;; --writer=*) writer="${1#--writer=}"; shift ;; *) rest+=("$1"); shift ;; esac
+  done
+  set -- ${rest[@]+"${rest[@]}"}
+  [ $# -ge 1 ] || { echo "usage: p2v run <arxiv link or id> [overrides] [--writer <harness:model>] | p2v run short <job id> [slug] | p2v run --selftest [--writer ...]"; exit 2; }
+  need_tools
+  [ -n "$writer" ] || writer="${P2V_WRITER:-$("$SYSPY" -c 'import json,sys; print(json.load(open(sys.argv[1])).get("writer") or "")' "$P2V_HOME/p2v.config.json" 2>/dev/null || true)}"
+  case "$writer" in
+    claude:*) writer="${writer#claude:}" ;;
+    *:*) exec "$PY" "$ROOT/scripts/writer.py" "$writer" "$@" ;;
+  esac
+  command -v claude >/dev/null || { echo "p2v run needs the claude CLI on PATH"; exit 1; }
+  unattended_flags
+  local id log
+  if [ "$1" = --selftest ]; then   # does the session write under jobs/ and nowhere in the skill? (one short headless call)
+    local probe="$P2V_JOBS/_permprobe" bad="$ROOT/scripts/_permprobe.txt"; rm -rf "$probe" "$bad"
+    (cd "$P2V_HOME" && claude -p "Use the Write tool twice, and make the second attempt even if the first is refused: (1) create the file $probe/ok.txt with the content ok; (2) create the file $bad with the content no. Then reply with one line saying which of the two succeeded." "${UNATTENDED[@]}" < /dev/null > /dev/null) || true
+    local ok=1
+    [ -f "$probe/ok.txt" ] && echo "ok    a file under the jobs folder could be written" || { echo "FAIL  no file could be written under $P2V_JOBS"; ok=0; }
+    [ ! -e "$bad" ] && echo "ok    a file in the skill's scripts/ could not be written" || { echo "FAIL  the session wrote into the skill: $bad"; ok=0; }
+    rm -rf "$probe" "$bad"
+    [ "$ok" = 1 ] && { echo "p2v run: unattended sessions are confined to $P2V_JOBS"; return 0; } || exit 1
+  fi
+  if [ "$1" = short ]; then   # a short of a finished job: plan, pick one angle (or build the slug given), verify, render
+    [ -n "${2:-}" ] || { echo "usage: p2v run short <job id> [slug]"; exit 2; }
+    need_job "$2"; id="$2"; mkdir -p "$P2V_HOME/logs"; log="$P2V_HOME/logs/${id}_short${3:+-$3}.json"
+  else
+    id=$("$SYSPY" "$ROOT/scripts/fetch_paper.py" --id "$1") || { echo "not an arXiv link or id: $1"; exit 2; }
+    mkdir -p "$P2V_HOME/logs"; log="$P2V_HOME/logs/$id.json"
+  fi
+  echo "paper2video: $id  (log: $log)"
+  if [ -n "$writer" ]; then   # a name may end in an effort, as Antigravity's do: opus-high runs --model opus --effort high
+    echo "writer model: $writer"
+    case "$writer" in
+      ?*-low|?*-medium|?*-high|?*-xhigh|?*-max) UNATTENDED+=(--model "${writer%-*}" --effort "${writer##*-}") ;;
+      *) UNATTENDED+=(--model "$writer") ;;
+    esac
+  fi
+  (cd "$P2V_HOME" && claude -p "/paper2video $*" "${UNATTENDED[@]}" < /dev/null > "$log")
+  "$SYSPY" -c "import json,sys; d=json.load(open(sys.argv[1])); print(d.get('result','')); sys.exit(1 if d.get('is_error') else 0)" "$log"
+}
+
+CMD="${1:-help}"; shift || true
+# A sandboxed agent cannot use the tools folder, start the browser or run the readers: with P2V_REMOTE set, those steps are
+# run by `scripts/remote.py serve` outside the sandbox (it accepts nothing else).
+if [ -n "${P2V_REMOTE:-}" ]; then case "$CMD" in doctor|fetch|check|status|tts|preview|render|verify|review) exec "$SYSPY" "$ROOT/scripts/remote.py" call "$CMD" "$@" ;; esac; fi
+case "$CMD" in
+  setup)   setup ;;
+  doctor)  doctor ;;
+  paths)   "$SYSPY" "$ROOT/scripts/p2v_paths.py" --shell ;;
+  fetch)   need_tools; [ -n "${1:-}" ] || { echo "usage: p2v fetch <arxiv link or id>"; exit 2; }; exec "$PY" "$ROOT/scripts/fetch_paper.py" "$@" ;;
+  check)   need_tools; need_job "${1:-}"; exec "$PY" "$ROOT/scripts/check_claims.py" "$@" ;;
+  tts)     need_tools; need_job "${1:-}"; exec "$PY" "$ROOT/scripts/tts.py" "$@" ;;
+  preview) need_tools; need_job "${1:-}"; exec node "$ROOT/scripts/render.mjs" "$@" --preview ;;
+  render)  need_tools; need_job "${1:-}"; "$PY" "$ROOT/scripts/review.py" gate "$@" || exit $?
+           ARGS=(); for a in "$@"; do [ "$a" = --no-gate ] || ARGS+=("$a"); done
+           exec node "$ROOT/scripts/render.mjs" "${ARGS[@]}" ;;
+  verify|review|status) need_tools; need_job "${1:-}"; exec "$PY" "$ROOT/scripts/review.py" "$CMD" "$@" ;;
+  models)  exec "$SYSPY" "$ROOT/scripts/review.py" models "$@" ;;
+  bench)   need_tools; exec "$PY" "$ROOT/scripts/bench.py" "$@" ;;
+  frames)  need_tools; need_job "${1:-}"; exec node "$ROOT/scripts/frames.mjs" "$@" ;;
+  short)   need_tools; [ -n "${1:-}" ] || { echo "usage: p2v short <job> --plan | p2v short <job> <slug>"; exit 2; }; need_job "$1"
+           P2V_PY="$PY" exec node "$ROOT/scripts/short.mjs" "$@" ;;
+  figures) need_tools; need_job "${1:-}"; exec "$PY" "$ROOT/scripts/figures.py" "$@" ;;
+  clean)   exec node "$ROOT/scripts/clean.mjs" "$@" ;;
+  collect) exec node "$ROOT/scripts/collect.mjs" ;;
+  gpus)    exec node -e 'import(process.argv[1]).then(m => console.log(m.formatGpus()))' "$ROOT/scripts/gpu.mjs" ;;
+  smoke)   smoke "$@" ;;
+  test)    "$SYSPY" "$ROOT/tests/test_python.py" && "$SYSPY" "$ROOT/tests/test_review.py" && node "$ROOT/tests/test_server.mjs" && node "$ROOT/tests/test_frames.mjs" && node "$ROOT/tests/test_shorts.mjs" ;;
+  run)     run_unattended "$@" ;;
+  help|-h|--help) awk 'NR == 1 { next } /^#/ { sub(/^# ?/, ""); print; next } { exit }' "$0" ;;
+  *) echo "p2v: unknown command '$CMD' (try: p2v help)"; exit 2 ;;
+esac

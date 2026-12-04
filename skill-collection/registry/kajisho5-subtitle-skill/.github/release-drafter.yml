@@ -1,0 +1,67 @@
+name-template: "v$RESOLVED_VERSION"
+tag-template: "v$RESOLVED_VERSION"
+
+categories:
+  - title: "Breaking changes"
+    labels:
+      - "major"
+  - title: "Features"
+    labels:
+      - "feature"
+      - "minor"
+  - title: "Fixes"
+    labels:
+      - "fix"
+      - "bug"
+  - title: "Chores"
+    labels:
+      - "chore"
+
+change-template: "- $TITLE (#$NUMBER)"
+change-title-escapes: '\<*_&'
+
+version-resolver:
+  major:
+    labels:
+      - "major"
+  minor:
+    labels:
+      - "feature"
+      - "minor"
+  patch:
+    labels:
+      - "fix"
+      - "bug"
+      - "dependencies"
+  # Only release-level labels bump: a pull request labelled only chore / ci / docs / test releases nothing
+  # (.github/scripts/release_gate.py, Velisa ADR-023, imagemagick-skill's rule). release-drafter's `default` accepts
+  # only major, minor or patch, so the gate decides "no release" first; `default` is reached only by a pull request
+  # with no label at all, which still ships as a patch.
+  default: patch
+
+# `major` is deliberately NOT autolabeled from title text: the autolabeler runs on
+# pull_request_target, so a fork PR's author controls the title, and a label it adds is
+# never removed after the title is edited -- the version-resolver would then cut a major
+# release on merge. A maintainer applies `major` by hand when a change is actually
+# breaking; only that label feeds the major bump.
+# Dependabot applies `major` / `minor` on its own to a pull request whose dependency moved a major /
+# minor version; release.yml removes a release-level label a bot put on a Dependabot pull request
+# before it resolves the version (scripts/dependabot_release_labels.py).
+autolabeler:
+  - label: "feature"
+    title:
+      - '/^feat(ure)?(\(.+\))?:/i'
+  - label: "fix"
+    title:
+      - '/^fix(\(.+\))?:/i'
+  - label: "chore"
+    title:
+      - '/^(chore|docs|test|ci|refactor|style)(\(.+\))?:/i'
+    files:
+      - "**/*.md"
+      - ".github/**"
+
+template: |
+  ## What's changed
+
+  $CHANGES

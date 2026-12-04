@@ -1,0 +1,10 @@
+# Not uploaded to Starwish (same syntax as .gitignore). The workspace build re-creates node_modules.
+.git/
+.claude/
+node_modules/
+videos/
+docs/
+showcase/
+*.log
+.env
+.env.*

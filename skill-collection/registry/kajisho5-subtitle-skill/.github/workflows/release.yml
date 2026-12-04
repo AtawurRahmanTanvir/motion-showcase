@@ -1,0 +1,224 @@
+name: Release
+
+# Single job, triggered only by a push to main. Deliberately NOT split into a
+# separate tag-triggered workflow: a tag/commit pushed here with the default
+# GITHUB_TOKEN does not trigger other `push` (or `push: tags`) workflow runs
+# (GitHub's anti-recursion rule for GITHUB_TOKEN-authored pushes), so a
+# tag-triggered second workflow would simply never fire. Everything --
+# version resolution, bump, changelog, tag, release, publish -- happens in
+# this one job instead.
+on:
+  push:
+    branches: ["main"]
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  # write: the step before release-drafter removes release-level labels a bot put on Dependabot pull requests
+  pull-requests: write
+
+jobs:
+  release:
+    # This job's own version-bump commit (pushed below) would otherwise
+    # re-trigger this same workflow on the next push event; skip that run
+    # rather than looping.
+    if: ${{ !startsWith(github.event.head_commit.message, 'chore(release):') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Resolve current version and latest release
+        id: current
+        run: |
+          set -euo pipefail
+          CURRENT_VERSION=$(grep -m1 '^version = ' pyproject.toml | sed -E 's/version = "(.*)"/\1/')
+          if ! [[ "$CURRENT_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::pyproject.toml version '$CURRENT_VERSION' is not a plain X.Y.Z semver" >&2
+            exit 1
+          fi
+          LATEST_TAG=$(git tag --list 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | head -n1 || true)
+          LATEST_VERSION="${LATEST_TAG#v}"
+
+          echo "current_version=$CURRENT_VERSION" >> "$GITHUB_OUTPUT"
+          echo "latest_tag=$LATEST_TAG" >> "$GITHUB_OUTPUT"
+
+          # Auto-bump only when the checked-in version still matches the
+          # latest release tag -- i.e. nobody has manually bumped it since.
+          # A manual bump (current_version != latest_version) is respected
+          # as-is: we skip drafting/bumping and just tag+release what's
+          # already checked in.
+          if [ -z "$LATEST_TAG" ] || [ "$CURRENT_VERSION" = "$LATEST_VERSION" ]; then
+            echo "auto_bump=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "auto_bump=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Dependabot labels a pull request `major` when the dependency it bumps moved a major version, which says
+      # nothing about this product's version. A release-level label on a Dependabot pull request counts only when a
+      # person applied it; a failure here fails the release instead of resolving from unchecked labels.
+      - name: Drop release-level labels a bot put on Dependabot pull requests
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/dependabot_release_labels.py
+
+      # Velisa ADR-023: pull requests labelled only chore / ci / docs / test release nothing. release-drafter's
+      # `default` cannot say "no release", so release_gate.py answers that from the merged pull requests' labels.
+      - name: Decide whether anything merged since the latest tag is releasable
+        id: gate
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/release_gate.py
+
+      - name: Draft next version from merged PR labels (no publish, no write)
+        id: drafter
+        if: steps.current.outputs.auto_bump == 'true' && steps.current.outputs.latest_tag != '' && steps.gate.outputs.releasable != 'false'
+        uses: release-drafter/release-drafter@978bb0b30c5ee8cdd332ced253758157150d43f0 # v7.10.0
+        with:
+          config-name: release-drafter.yml
+          dry-run: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Decide target version
+        id: target
+        env:
+          RELEASABLE: ${{ steps.gate.outputs.releasable }}
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.current.outputs.auto_bump }}" = "true" ] && [ -n "${{ steps.current.outputs.latest_tag }}" ] && [ "$RELEASABLE" = "false" ]; then
+            # only chore/ci/docs/test pull requests since the tag: the tagged version again, so the guard below skips it
+            echo "Only chore/ci/docs/test pull requests since ${{ steps.current.outputs.latest_tag }}: nothing to release (Velisa ADR-023)."
+            TARGET_VERSION="${{ steps.current.outputs.current_version }}"
+          elif [ "${{ steps.current.outputs.auto_bump }}" = "true" ] && [ -n "${{ steps.current.outputs.latest_tag }}" ]; then
+            TARGET_VERSION="${{ steps.drafter.outputs.resolved_version }}"
+          else
+            TARGET_VERSION="${{ steps.current.outputs.current_version }}"
+          fi
+          if ! [[ "$TARGET_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::resolved target version '$TARGET_VERSION' is not a plain X.Y.Z semver" >&2
+            exit 1
+          fi
+          echo "target_version=$TARGET_VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Skip if this version is already released
+        id: guard
+        run: |
+          set -euo pipefail
+          if git rev-parse "refs/tags/v${{ steps.target.outputs.target_version }}" >/dev/null 2>&1; then
+            echo "already_tagged=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "already_tagged=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Bump pyproject.toml version
+        if: steps.current.outputs.auto_bump == 'true' && steps.guard.outputs.already_tagged == 'false'
+        # pyproject.toml is the only file that carries the version (docs/adr/ADR-003-single-source-version.md);
+        # the script also checks that __version__, contract --json and doctor --json now report it.
+        env:
+          NEW_VERSION: ${{ steps.target.outputs.target_version }}
+        run: python3 scripts/bump_version.py
+
+      # contract/contract.json carries the version, so it is regenerated here (after any bump) and committed with
+      # the release: the tag's committed file is then that tag's own `contract --json` output.
+      - name: Regenerate the committed contract file
+        if: steps.guard.outputs.already_tagged == 'false'
+        run: python3 contract/generate.py
+
+      - name: Generate changelog entry
+        if: steps.guard.outputs.already_tagged == 'false'
+        run: |
+          set -euo pipefail
+          # git log's own formatting writes commit subjects straight to a
+          # file -- never interpolated through a GitHub Actions expression
+          # (dollar-brace-brace) -- so an untrusted PR title containing shell/YAML
+          # metacharacters can't reach the workflow's own expression parser.
+          {
+            echo "## v${{ steps.target.outputs.target_version }} - $(date -u +%Y-%m-%d)"
+            echo
+            if [ -n "${{ steps.current.outputs.latest_tag }}" ]; then
+              git log "${{ steps.current.outputs.latest_tag }}..HEAD" --no-merges --pretty=format:'- %s (%h)'
+            else
+              git log --no-merges --pretty=format:'- %s (%h)'
+            fi
+            echo
+            echo
+          } > /tmp/changelog-entry.md
+          if [ -f CHANGELOG.md ]; then
+            cat /tmp/changelog-entry.md CHANGELOG.md > /tmp/changelog-full.md
+          else
+            { echo "# Changelog"; echo; cat /tmp/changelog-entry.md; } > /tmp/changelog-full.md
+          fi
+          mv /tmp/changelog-full.md CHANGELOG.md
+
+      - name: Commit version bump and changelog
+        if: steps.guard.outputs.already_tagged == 'false'
+        run: |
+          set -euo pipefail
+          git add pyproject.toml CHANGELOG.md contract/contract.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(release): v${{ steps.target.outputs.target_version }}"
+          fi
+
+      # The release commit is pushed with GITHUB_TOKEN, so no workflow runs on it on main: test it here, before
+      # it is pushed. A failure stops the release; main and the tags stay as they were (Velisa ADR-023).
+      - name: Test the release commit before pushing it
+        if: steps.guard.outputs.already_tagged == 'false'
+        run: |
+          python3 -m pip install -q -e . pytest
+          python3 -m pytest -q tests/test_contract.py tests/test_contract_file.py tests/test_release_labels.py tests/test_version_source.py tests/test_release_gate.py
+
+      - name: Push the release commit
+        if: steps.guard.outputs.already_tagged == 'false'
+        run: |
+          set -euo pipefail
+          if [ "$(git rev-list --count origin/main..HEAD)" != "0" ]; then
+            git push origin HEAD:main
+          fi
+
+      - name: Tag release
+        if: steps.guard.outputs.already_tagged == 'false'
+        run: |
+          set -euo pipefail
+          git tag "v${{ steps.target.outputs.target_version }}"
+          git push origin "v${{ steps.target.outputs.target_version }}"
+
+      - name: Create GitHub Release
+        if: steps.guard.outputs.already_tagged == 'false'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release create "v${{ steps.target.outputs.target_version }}" \
+            --repo "${{ github.repository }}" \
+            --title "v${{ steps.target.outputs.target_version }}" \
+            --notes-file /tmp/changelog-entry.md
+
+      - name: Build package
+        if: steps.guard.outputs.already_tagged == 'false'
+        run: |
+          set -euo pipefail
+          python3 -m pip install --upgrade pip build
+          python3 -m build
+
+      - name: Publish to PyPI
+        if: steps.guard.outputs.already_tagged == 'false'
+        env:
+          PYPI_API_TOKEN: ${{ secrets.PYPI_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${PYPI_API_TOKEN:-}" ]; then
+            echo "No PYPI_API_TOKEN secret configured -- skipping publish (tag and GitHub Release still went out)."
+            exit 0
+          fi
+          python3 -m pip install --upgrade twine
+          python3 -m twine upload --non-interactive -u __token__ -p "$PYPI_API_TOKEN" dist/*
