@@ -1,0 +1,19 @@
+{
+  "name": "cinematic-product-promo-skill",
+  "version": "1.0.0",
+  "description": "Renamed video-shotcraft distribution for cinematic Remotion product promos, with 150+ shot recipes, 200+ motion previews, reusable components, SFX, and a production-ready template.",
+  "author": {
+    "name": "Wei Yihao"
+  },
+  "homepage": "https://github.com/kiki-lgtm-dot/cinematic-product-promo-skill",
+  "repository": "https://github.com/kiki-lgtm-dot/cinematic-product-promo-skill",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "remotion",
+    "motion-design",
+    "product-video",
+    "agent-skill"
+  ],
+  "skills": "./"
+}
