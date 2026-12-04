@@ -1,0 +1,3374 @@
+{
+ "version": 2,
+ "说明": "模板台账。状态：inbox 收件箱 → candidate 候选 → stable 稳定 → retired 退役。晋级稳定的条件：两条成片用过 + 回归样张在。用 kit/workshop.py 改，不要手改状态。",
+ "genres": {
+  "科普原理": {
+   "styles": [
+    "space",
+    "sky",
+    "lab",
+    "glow",
+    "morph",
+    "whiteboard",
+    "anatomy_light"
+   ],
+   "chrome": "question",
+   "components": [
+    "threeCards",
+    "callout",
+    "bigNumber",
+    "compare2"
+   ],
+   "packs_optional": [
+    "glow",
+    "morph",
+    "whiteboard",
+    "anatomy"
+   ]
+  },
+  "历史事件": {
+   "styles": [
+    "archive",
+    "ink",
+    "songink",
+    "collage"
+   ],
+   "chrome": "date",
+   "components": [
+    "dateStamp",
+    "timeline",
+    "lowerThird",
+    "quoteCard",
+    "clip",
+    "sourceTag",
+    "highlight"
+   ],
+   "packs_optional": [
+    "collage"
+   ]
+  },
+  "人物传记": {
+   "styles": [
+    "archive",
+    "space",
+    "ink",
+    "songink",
+    "collage"
+   ],
+   "chrome": "date",
+   "components": [
+    "timeline",
+    "photoCircle",
+    "quoteCard",
+    "lowerThird",
+    "dateStamp"
+   ],
+   "packs_optional": [
+    "collage"
+   ]
+  },
+  "AI与科技": {
+   "styles": [
+    "keynote",
+    "lab",
+    "space",
+    "morph",
+    "whiteboard",
+    "kinetic",
+    "holo",
+    "ui"
+   ],
+   "chrome": "label",
+   "components": [
+    "clip",
+    "callout",
+    "highlight",
+    "compare2",
+    "bigNumber",
+    "specTable",
+    "flowSteps"
+   ],
+   "packs_optional": [
+    "morph",
+    "whiteboard",
+    "kinetic",
+    "holo",
+    "ui"
+   ]
+  },
+  "小说与文学": {
+   "styles": [
+    "ink",
+    "songink",
+    "lacquer"
+   ],
+   "chrome": "label",
+   "components": [
+    "quoteCard",
+    "chapterCard",
+    "timeline",
+    "compare2"
+   ]
+  },
+  "工业零部件": {
+   "styles": [
+    "blueprint",
+    "iso",
+    "holo",
+    "anatomy_light"
+   ],
+   "chrome": "question",
+   "components": [
+    "callout",
+    "specTable",
+    "compare2",
+    "bigNumber",
+    "flowSteps",
+    "clip"
+   ],
+   "packs_optional": [
+    "iso",
+    "holo",
+    "anatomy"
+   ]
+  },
+  "企业介绍": {
+   "styles": [
+    "swiss",
+    "keynote",
+    "whiteboard",
+    "kinetic",
+    "iso",
+    "ui"
+   ],
+   "chrome": "label",
+   "components": [
+    "bigNumber",
+    "timeline",
+    "clip",
+    "lowerThird",
+    "specTable",
+    "quoteCard",
+    "barChart"
+   ],
+   "packs_optional": [
+    "whiteboard",
+    "kinetic",
+    "iso",
+    "ui"
+   ]
+  },
+  "生产流程": {
+   "styles": [
+    "blueprint",
+    "swiss",
+    "iso",
+    "anatomy_light"
+   ],
+   "chrome": "step",
+   "components": [
+    "flowSteps",
+    "clip",
+    "callout",
+    "bigNumber",
+    "compare2",
+    "specTable"
+   ],
+   "packs_optional": [
+    "iso",
+    "anatomy"
+   ]
+  },
+  "数据解读": {
+   "styles": [
+    "chart",
+    "morph"
+   ],
+   "chrome": "label",
+   "components": [
+    "bigNumber",
+    "barChart",
+    "lineChart",
+    "sourceTag",
+    "compare2"
+   ],
+   "packs_optional": [
+    "morph"
+   ]
+  },
+  "新闻解读": {
+   "styles": [
+    "archive",
+    "collage",
+    "kinetic"
+   ],
+   "chrome": "date",
+   "components": [
+    "dateStamp",
+    "timeline",
+    "quoteCard",
+    "highlight",
+    "sourceTag",
+    "lowerThird",
+    "stamp"
+   ],
+   "packs_optional": [
+    "collage",
+    "kinetic"
+   ]
+  },
+  "人物行迹": {
+   "styles": [
+    "songink"
+   ],
+   "packs": [
+    "ink",
+    "figures",
+    "map"
+   ],
+   "chrome": "none",
+   "components": [
+    "map.draw",
+    "layer",
+    "chapter",
+    "vtext",
+    "sealStamp",
+    "scholar",
+    "mountain"
+   ],
+   "narration": "可无旁白（字在画上，配乐带着走），也可有旁白"
+  },
+  "行旅日记": {
+   "styles": [
+    "litho"
+   ],
+   "packs": [
+    "ink",
+    "figures",
+    "map",
+    "litho"
+   ],
+   "chrome": "none",
+   "components": [
+    "page",
+    "plate",
+    "counter",
+    "narr",
+    "poem",
+    "map.draw",
+    "official",
+    "drawCart"
+   ],
+   "narration": "可无旁白"
+  },
+  "双线叙事": {
+   "styles": [
+    "lacquer"
+   ],
+   "packs": [
+    "ink",
+    "lacquer"
+   ],
+   "chrome": "none",
+   "components": [
+    "screen",
+    "side",
+    "from",
+    "vis",
+    "wom",
+    "emp",
+    "tag",
+    "veil"
+   ],
+   "narration": "必须有旁白（一切动作按句子定时）"
+  },
+  "制造业隐形冠军": {
+   "styles": [
+    "industry",
+    "holo",
+    "iso",
+    "blueprint",
+    "host",
+    "anatomy_light"
+   ],
+   "chrome": "label",
+   "components": [
+    "chainMap",
+    "robotBody",
+    "exploded",
+    "shareRing",
+    "vsLocal",
+    "iconWall",
+    "specTable",
+    "barChart",
+    "clipFull",
+    "lowerThird",
+    "sourceTag"
+   ],
+   "packs_optional": [
+    "industry",
+    "holo",
+    "iso",
+    "host",
+    "anatomy"
+   ]
+  },
+  "诗意影像": {
+   "styles": [
+    "songink",
+    "sky",
+    "woodcut",
+    "engrave"
+   ],
+   "chrome": "none",
+   "components": [
+    "beatT",
+    "barT",
+    "beatN",
+    "pulse"
+   ],
+   "packs_optional": [
+    "ink",
+    "art",
+    "woodcut",
+    "engrave"
+   ],
+   "narration": "无旁白或极少旁白；可按节拍网格卡点"
+  },
+  "数学影像": {
+   "styles": [
+    "void"
+   ],
+   "chrome": "none",
+   "components": [
+    "stage",
+    "F",
+    "mix",
+    "frame",
+    "draw",
+    "end",
+    "CAM",
+    "say",
+    "code",
+    "eqn"
+   ],
+   "packs": [
+    "gen"
+   ],
+   "narration": "无旁白；字按 lang 出中文、英文或双语"
+  },
+  "产品宣传": {
+   "mode": "promo",
+   "styles": [
+    "promo",
+    "kinetic",
+    "keynote"
+   ],
+   "chrome": "none",
+   "components": [
+    "clipFull",
+    "callout",
+    "highlight",
+    "bigNumber"
+   ],
+   "packs_optional": [
+    "promo",
+    "kinetic",
+    "ui",
+    "holo"
+   ]
+  },
+  "发布会用片": {
+   "mode": "promo",
+   "styles": [
+    "keynote",
+    "kinetic"
+   ],
+   "chrome": "none",
+   "components": [
+    "clipFull"
+   ],
+   "packs_optional": [
+    "kinetic",
+    "art"
+   ]
+  },
+  "城市形象": {
+   "mode": "promo",
+   "styles": [
+    "swiss",
+    "kinetic"
+   ],
+   "chrome": "none",
+   "components": [
+    "clipFull",
+    "xfade",
+    "dipTo",
+    "lowerThird",
+    "bigNumber",
+    "sourceTag"
+   ],
+   "packs_optional": [
+    "kinetic",
+    "map"
+   ]
+  },
+  "场景与空间": {
+   "mode": "promo",
+   "styles": [
+    "swiss",
+    "iso"
+   ],
+   "chrome": "none",
+   "components": [
+    "clipFull",
+    "lowerThird",
+    "callout",
+    "specTable",
+    "bigNumber"
+   ],
+   "packs_optional": [
+    "iso"
+   ]
+  },
+  "项目推介": {
+   "mode": "promo",
+   "styles": [
+    "swiss",
+    "keynote"
+   ],
+   "chrome": "label",
+   "components": [
+    "flowSteps",
+    "timeline",
+    "bigNumber",
+    "barChart",
+    "sourceTag",
+    "stamp"
+   ],
+   "packs_optional": []
+  },
+  "生产宣传片": {
+   "mode": "promo",
+   "styles": [
+    "swiss",
+    "blueprint"
+   ],
+   "chrome": "none",
+   "components": [
+    "clipFull",
+    "clipSound",
+    "bigNumber",
+    "specTable",
+    "callout"
+   ],
+   "packs_optional": [
+    "iso",
+    "holo"
+   ]
+  },
+  "口播讲解": {
+   "mode": "talk",
+   "styles": [
+    "talk"
+   ],
+   "chrome": "none",
+   "components": [
+    "bigNumber",
+    "barChart",
+    "compare2",
+    "flowSteps",
+    "timeline"
+   ],
+   "packs": [
+    "talk"
+   ]
+  },
+  "人物小传·竖屏": {
+   "styles": [
+    "liubai"
+   ],
+   "packs": [
+    "liubai"
+   ],
+   "chrome": "none",
+   "components": [
+    "masthead",
+    "timebar",
+    "place",
+    "stage",
+    "slip",
+    "calendar",
+    "counter",
+    "figure",
+    "route",
+    "seal",
+    "tablet",
+    "slogan"
+   ],
+   "narration": "旁白",
+   "platform": "xhs_full"
+  }
+ },
+ "themes": [
+  "space",
+  "sky",
+  "lab",
+  "blueprint",
+  "archive",
+  "keynote",
+  "swiss",
+  "ink",
+  "chart",
+  "songink",
+  "litho",
+  "lacquer",
+  "glow",
+  "morph",
+  "whiteboard",
+  "collage",
+  "kinetic",
+  "iso",
+  "holo",
+  "ui",
+  "stick",
+  "host",
+  "engrave",
+  "woodcut",
+  "dossier",
+  "industry",
+  "void",
+  "talk",
+  "promo",
+  "liubai",
+  "anatomy",
+  "anatomy_light"
+ ],
+ "packs": [
+  "ink",
+  "figures",
+  "map",
+  "litho",
+  "lacquer",
+  "glow",
+  "morph",
+  "whiteboard",
+  "collage",
+  "kinetic",
+  "iso",
+  "holo",
+  "ui",
+  "stick",
+  "host",
+  "engrave",
+  "woodcut",
+  "dossier",
+  "industry",
+  "art",
+  "gen",
+  "talk",
+  "promo",
+  "liubai",
+  "renwu",
+  "anatomy"
+ ],
+ "films": [
+  {
+   "title": "青岛：海拔的零点",
+   "date": "2026-10-11",
+   "genre": "城市介绍",
+   "style": "coast",
+   "packs": [],
+   "structure": "问题链·一物一史（水准原点）",
+   "hook": "反常的问题",
+   "angle": "旁观的讲述者，从一间石屋看一座城",
+   "voice": "Charon",
+   "platform": null,
+   "aspect": "16:9"
+  },
+  {
+   "title": "东坡",
+   "date": "旧片",
+   "genre": "人物行迹",
+   "style": "songink",
+   "packs": [
+    "ink",
+    "figures",
+    "map"
+   ],
+   "structure": "旅程·地图",
+   "angle": "后人回看一个人的一生",
+   "hook": "地图上的一条线",
+   "aspect": "16:9"
+  },
+  {
+   "title": "河海昆仑录",
+   "date": "旧片",
+   "genre": "行旅日记",
+   "style": "litho",
+   "packs": [
+    "ink",
+    "figures",
+    "map",
+    "litho"
+   ],
+   "structure": "日记体旅程",
+   "angle": "跟着当事人的日记",
+   "hook": "日记里的一句原文",
+   "aspect": "16:9"
+  },
+  {
+   "title": "王钟儿",
+   "date": "旧片",
+   "genre": "双线叙事",
+   "style": "lacquer",
+   "packs": [
+    "ink",
+    "lacquer"
+   ],
+   "structure": "双线对照·小人物与大时代",
+   "angle": "旁观的讲述者",
+   "hook": "两条线并置",
+   "aspect": "16:9"
+  },
+  {
+   "title": "天为什么是蓝的",
+   "date": "2026-10-08",
+   "genre": "科普原理",
+   "style": "sky",
+   "packs": [],
+   "structure": "问题链",
+   "angle": "老师给孩子讲",
+   "hook": "人人见过却答不上的问题",
+   "aspect": "16:9"
+  },
+  {
+   "title": "轴承为什么省力",
+   "date": "2026-10-08",
+   "genre": "工业零部件",
+   "style": "blueprint",
+   "packs": [],
+   "structure": "拆解",
+   "angle": "老师讲原理",
+   "hook": "日常物件的反常",
+   "aspect": "16:9"
+  },
+  {
+   "title": "一圈会弯的齿：绿的谐波和谐波减速器",
+   "date": "2026-10-09",
+   "genre": "制造业隐形冠军",
+   "style": "industry",
+   "packs": [
+    "industry"
+   ],
+   "structure": "一物一史·对质",
+   "angle": "旁观的讲解员",
+   "hook": "整机里看不见的零件",
+   "voice": "Charon",
+   "aspect": "16:9"
+  },
+  {
+   "title": "浮生六记：一碗粥里的余生",
+   "date": "2026-10-09",
+   "genre": "小说与文学",
+   "style": "songink",
+   "packs": [
+    "ink"
+   ],
+   "structure": "物件回环：热粥—人物愿望—困顿—追忆",
+   "angle": "旁观的阅读者，保留沈复追忆的叙述边界",
+   "hook": "一碗热粥比情话更难忘",
+   "voice": "Charon",
+   "aspect": "16:9"
+  },
+  {
+   "title": "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家",
+   "date": "2026-10-10",
+   "genre": "AI与科技",
+   "style": "swiss",
+   "packs": [],
+   "structure": "你以为…其实…，接拆解（三层 → 一条路线 → 十七个 Skill → 一个入口）",
+   "hook": "反常识：最容易的做法为什么不管用",
+   "angle": "亲历者第一人称复盘",
+   "voice": "zh-CN-YunyangNeural",
+   "platform": null,
+   "aspect": "16:9"
+  },
+  {
+   "title": "浮生六记｜烟火神仙",
+   "date": "2026-10-10",
+   "genre": "小说与文学",
+   "style": "songink",
+   "packs": [
+    "ink"
+   ],
+   "structure": "按六记顺序的回环：以粥开头、以粥和印收尾；后两记写它们怎么失传",
+   "hook": "一件小物比情话更动人",
+   "angle": "现代讲述者带着读，夫妻二人的原话由各自的声音念出",
+   "voice": "Charon",
+   "platform": "bilibili",
+   "aspect": "16:9"
+  },
+  {
+   "title": "一个点 A POINT",
+   "date": "2026-10-10",
+   "genre": "数学影像",
+   "style": "void",
+   "packs": [
+    "gen"
+   ],
+   "structure": "回环：始于一个点，终于一个点；中间每一场是一条规则",
+   "angle": "没有叙述者，字是问题自己",
+   "hook": "一个问题",
+   "voice": null,
+   "platform": null,
+   "aspect": "16:9"
+  },
+  {
+   "title": "视频工坊（给这个 skill 自己做的发布短片）",
+   "date": "2026-10-12",
+   "genre": "产品宣传",
+   "style": "kinetic",
+   "packs": [
+    "kinetic"
+   ],
+   "structure": "痛点—亮相—三条线—证明—口号",
+   "hook": "一拍一个词的连切",
+   "angle": "替想做视频的人说话，产品第 4 秒后出场",
+   "voice": null,
+   "platform": null,
+   "aspect": "16:9"
+  },
+  {
+   "title": "点成一座城",
+   "date": "2026-10-13",
+   "genre": "诗意影像",
+   "style": "space",
+   "packs": [
+    "art"
+   ],
+   "structure": "起承转合（点聚成城 → 点彩里的黄昏到夜 → 钻进一扇窗 → 散成星点）",
+   "hook": "画面的反常：散乱的点自己排成了城",
+   "angle": "旁观，不出人；最后一段推近一扇窗",
+   "voice": null,
+   "platform": null,
+   "aspect": "16:9"
+  },
+  {
+   "title": "师饶的一年",
+   "date": "2026-10-13",
+   "genre": "人物小传·竖屏",
+   "style": "liubai",
+   "packs": [
+    "liubai"
+   ],
+   "structure": "日记书信体·数字串",
+   "hook": "原文四个字",
+   "angle": "今人翻看他自己写下的日历，旁观者讲述",
+   "voice": "Algenib",
+   "platform": "xhs_full",
+   "aspect": "9:16"
+  },
+  {
+   "title": "七十个名字",
+   "date": "2026-10-14",
+   "genre": "人物小传·竖屏",
+   "style": "liubai",
+   "packs": [
+    "liubai",
+    "renwu"
+   ],
+   "structure": "倒叙钩子 + 公文流转（提议—起草—联名—呈送—批令—成书）",
+   "hook": "数字（七十人）",
+   "angle": "今人翻看儿子的日记，旁观者讲述",
+   "voice": "Algenib",
+   "platform": "xhs_full",
+   "aspect": "9:16"
+  },
+  {
+   "title": "他教了半辈子书",
+   "date": "2026-10-14",
+   "genre": "人物小传·竖屏",
+   "style": "liubai",
+   "packs": [
+    "liubai",
+    "renwu"
+   ],
+   "structure": "日记串联：日记原句钩子 → 父亲是谁（清史稿）→ 回到日记：联名、署名、批文 → 清史稿一百多字 → 三样东西并列 → 问观众",
+   "hook": "日记原文一句话",
+   "angle": "读儿子的日记：每段从日记的一页翻开",
+   "voice": "Algenib",
+   "platform": "xhs_full",
+   "aspect": "9:16"
+  },
+  {
+   "title": "四本账，合成一本",
+   "date": "2026-10-15",
+   "genre": "产品宣传",
+   "style": "promo",
+   "packs": [
+    "promo"
+   ],
+   "structure": "痛点（一拍一屏）—四本账—两本账的缝（停一下）—亮相—三个卖点—证明—口号",
+   "hook": "订单越碎 / 账越难算 两屏连切",
+   "angle": "替被四本账折腾的厂长说话，公司名第 12 秒才出场",
+   "voice": null,
+   "platform": "channels",
+   "aspect": "9:16"
+  },
+  {
+   "title": "1300多年前，一个12岁的孩子在作业里催老师放学",
+   "date": "2026-10-16",
+   "genre": "人物小传·竖屏",
+   "style": "liubai",
+   "packs": [
+    "liubai",
+    "renwu"
+   ],
+   "structure": "作业本串联·先人后物：卷尾的诗（钩子）→ 写诗的是谁 → 作业有多长 → 卷尾的诗和错字 → 另一首抬杠诗 → 埋进古墓又出土 → 揭示：郑玄注失传，这卷最长最完整 → 回扣“早放学生归”，问观众",
+   "hook": "一句原文：孩子气的请求",
+   "angle": "今人翻开这卷作业，从卷尾那几句诗读起；旁观者讲述，语气带笑",
+   "voice": "Algenib",
+   "platform": "xhs_full",
+   "aspect": "9:16"
+  },
+  {
+   "title": "他把妻子写成千古知己，却让她过得如此艰难？",
+   "date": "2026-10-17",
+   "genre": "小说与文学解读",
+   "style": "liubai",
+   "packs": [
+    "liubai"
+   ],
+   "structure": "问题链与生活细节对照",
+   "hook": "知己与现实代价的反差",
+   "angle": "当代读者对回忆录的证据阅读",
+   "voice": "Charon",
+   "platform": "xhs_full",
+   "aspect": "9:16"
+  }
+ ],
+ "items": [
+  {
+   "id": "genre.科普原理",
+   "kind": "genre",
+   "name": "科普原理",
+   "status": "candidate",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的"
+   ]
+  },
+  {
+   "id": "genre.历史事件",
+   "kind": "genre",
+   "name": "历史事件",
+   "status": "candidate",
+   "from": "参考其他 skill 的题材模板整理",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "genre.人物传记",
+   "kind": "genre",
+   "name": "人物传记",
+   "status": "candidate",
+   "from": "参考其他 skill 的题材模板整理",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "genre.AI与科技",
+   "kind": "genre",
+   "name": "AI与科技",
+   "status": "candidate",
+   "from": "参考其他 skill 的题材模板整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家"
+   ]
+  },
+  {
+   "id": "genre.小说与文学",
+   "kind": "genre",
+   "name": "小说与文学",
+   "status": "candidate",
+   "from": "参考其他 skill 的题材模板整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "浮生六记：一碗粥里的余生",
+    "浮生六记｜烟火神仙"
+   ]
+  },
+  {
+   "id": "genre.工业零部件",
+   "kind": "genre",
+   "name": "工业零部件",
+   "status": "candidate",
+   "from": "轴承为什么省力",
+   "since": "2026-10-08",
+   "used_in": [
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "genre.企业介绍",
+   "kind": "genre",
+   "name": "企业介绍",
+   "status": "candidate",
+   "from": "参考其他 skill 的题材模板整理",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "genre.生产流程",
+   "kind": "genre",
+   "name": "生产流程",
+   "status": "candidate",
+   "from": "参考其他 skill 的题材模板整理",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "genre.数据解读",
+   "kind": "genre",
+   "name": "数据解读",
+   "status": "candidate",
+   "from": "参考其他 skill 的题材模板整理",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "genre.新闻解读",
+   "kind": "genre",
+   "name": "新闻解读",
+   "status": "candidate",
+   "from": "参考其他 skill 的题材模板整理",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "genre.人物行迹",
+   "kind": "genre",
+   "name": "人物行迹",
+   "status": "candidate",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡"
+   ]
+  },
+  {
+   "id": "genre.行旅日记",
+   "kind": "genre",
+   "name": "行旅日记",
+   "status": "candidate",
+   "from": "河海昆仑录",
+   "since": "2026-10-08",
+   "used_in": [
+    "河海昆仑录"
+   ]
+  },
+  {
+   "id": "genre.双线叙事",
+   "kind": "genre",
+   "name": "双线叙事",
+   "status": "candidate",
+   "from": "王钟儿",
+   "since": "2026-10-08",
+   "used_in": [
+    "王钟儿"
+   ]
+  },
+  {
+   "id": "style.space",
+   "kind": "style",
+   "name": "科普·宇宙",
+   "status": "candidate",
+   "from": "风格预设整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "点成一座城"
+   ],
+   "demo": "components_space"
+  },
+  {
+   "id": "style.sky",
+   "kind": "style",
+   "name": "科普·天空",
+   "status": "candidate",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的"
+   ],
+   "demo": "components_sky"
+  },
+  {
+   "id": "style.lab",
+   "kind": "style",
+   "name": "科普·实验室",
+   "status": "candidate",
+   "from": "风格预设整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "components_lab"
+  },
+  {
+   "id": "style.blueprint",
+   "kind": "style",
+   "name": "工业·蓝图",
+   "status": "candidate",
+   "from": "轴承为什么省力",
+   "since": "2026-10-08",
+   "used_in": [
+    "轴承为什么省力"
+   ],
+   "demo": "components_blueprint"
+  },
+  {
+   "id": "style.archive",
+   "kind": "style",
+   "name": "历史·档案桌",
+   "status": "candidate",
+   "from": "风格预设整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "components_archive"
+  },
+  {
+   "id": "style.keynote",
+   "kind": "style",
+   "name": "科技·发布会",
+   "status": "candidate",
+   "from": "风格预设整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "components_keynote"
+  },
+  {
+   "id": "style.swiss",
+   "kind": "style",
+   "name": "企业·瑞士网格",
+   "status": "candidate",
+   "from": "风格预设整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家"
+   ],
+   "demo": "components_swiss"
+  },
+  {
+   "id": "style.ink",
+   "kind": "style",
+   "name": "文学·淡墨",
+   "status": "candidate",
+   "from": "风格预设整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "components_ink"
+  },
+  {
+   "id": "style.chart",
+   "kind": "style",
+   "name": "数据·图表",
+   "status": "candidate",
+   "from": "风格预设整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "components_chart"
+  },
+  {
+   "id": "style.songink",
+   "kind": "style",
+   "name": "宋式水墨",
+   "status": "candidate",
+   "pack": "ink",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "浮生六记：一碗粥里的余生",
+    "浮生六记｜烟火神仙"
+   ],
+   "demo": "ink",
+   "note": "整片风格用在《东坡》和《浮生六记》；本轮图库存在跨环境基线差异，暂维持候选。"
+  },
+  {
+   "id": "style.litho",
+   "kind": "style",
+   "name": "石印画报",
+   "status": "candidate",
+   "pack": "litho",
+   "from": "河海昆仑录",
+   "since": "2026-10-08",
+   "used_in": [
+    "河海昆仑录"
+   ],
+   "demo": "litho"
+  },
+  {
+   "id": "style.lacquer",
+   "kind": "style",
+   "name": "漆屏风",
+   "status": "candidate",
+   "pack": "lacquer",
+   "from": "王钟儿",
+   "since": "2026-10-08",
+   "used_in": [
+    "王钟儿"
+   ],
+   "demo": "lacquer"
+  },
+  {
+   "id": "pack.ink",
+   "kind": "pack",
+   "name": "水墨引擎（纸、山、雾、竖排字、印、点景）",
+   "status": "stable",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录",
+    "王钟儿",
+    "浮生六记：一碗粥里的余生",
+    "浮生六记｜烟火神仙"
+   ],
+   "demo": "ink"
+  },
+  {
+   "id": "pack.figures",
+   "kind": "pack",
+   "name": "固定人物（宋人文士、清末官员）",
+   "status": "candidate",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录"
+   ],
+   "demo": "ink",
+   "note": "两个人物各只在一条片里用过"
+  },
+  {
+   "id": "pack.map",
+   "kind": "pack",
+   "name": "行迹地图",
+   "status": "stable",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录"
+   ],
+   "demo": "map"
+  },
+  {
+   "id": "pack.litho",
+   "kind": "pack",
+   "name": "石印画报（刻版、题签、版框、行程计数）",
+   "status": "candidate",
+   "from": "河海昆仑录",
+   "since": "2026-10-08",
+   "used_in": [
+    "河海昆仑录"
+   ],
+   "demo": "litho"
+  },
+  {
+   "id": "pack.lacquer",
+   "kind": "pack",
+   "name": "漆屏风（人物、道具、两栏、翻扇）",
+   "status": "candidate",
+   "from": "王钟儿",
+   "since": "2026-10-08",
+   "used_in": [
+    "王钟儿"
+   ],
+   "demo": "lacquer"
+  },
+  {
+   "id": "comp.lowerThird",
+   "kind": "component",
+   "name": "lowerThird",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "symbols": [
+    "lowerThird"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.dateStamp",
+   "kind": "component",
+   "name": "dateStamp",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "symbols": [
+    "dateStamp"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.sourceTag",
+   "kind": "component",
+   "name": "sourceTag",
+   "status": "candidate",
+   "from": "轴承为什么省力",
+   "since": "2026-10-08",
+   "used_in": [
+    "轴承为什么省力",
+    "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家"
+   ],
+   "symbols": [
+    "sourceTag"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.stamp",
+   "kind": "component",
+   "name": "stamp",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器",
+    "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家"
+   ],
+   "symbols": [
+    "stamp"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.highlight",
+   "kind": "component",
+   "name": "highlight",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "symbols": [
+    "highlight"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.timeline",
+   "kind": "component",
+   "name": "timeline",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "symbols": [
+    "timeline"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.flowSteps",
+   "kind": "component",
+   "name": "flowSteps",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "symbols": [
+    "flowSteps"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.bigNumber",
+   "kind": "component",
+   "name": "bigNumber",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "symbols": [
+    "bigNumber"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.barChart",
+   "kind": "component",
+   "name": "barChart",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "symbols": [
+    "barChart"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.lineChart",
+   "kind": "component",
+   "name": "lineChart",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "symbols": [
+    "lineChart"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.specTable",
+   "kind": "component",
+   "name": "specTable",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "symbols": [
+    "specTable"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.compare2",
+   "kind": "component",
+   "name": "compare2",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "symbols": [
+    "compare2"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.callout",
+   "kind": "component",
+   "name": "callout",
+   "status": "candidate",
+   "from": "轴承为什么省力",
+   "since": "2026-10-08",
+   "used_in": [
+    "轴承为什么省力"
+   ],
+   "symbols": [
+    "callout"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.quoteCard",
+   "kind": "component",
+   "name": "quoteCard",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "symbols": [
+    "quoteCard"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.chapterCard",
+   "kind": "component",
+   "name": "chapterCard",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "symbols": [
+    "chapterCard"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.clip",
+   "kind": "component",
+   "name": "clip",
+   "status": "candidate",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的"
+   ],
+   "symbols": [
+    "clip"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.threeCards",
+   "kind": "component",
+   "name": "threeCards",
+   "status": "candidate",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的"
+   ],
+   "symbols": [
+    "threeCards"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.photo",
+   "kind": "component",
+   "name": "photo",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "symbols": [
+    "photo"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.photoCircle",
+   "kind": "component",
+   "name": "photoCircle",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "symbols": [
+    "photoCircle"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.credits",
+   "kind": "component",
+   "name": "credits",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力",
+    "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家"
+   ],
+   "symbols": [
+    "credits"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.creditLines",
+   "kind": "component",
+   "name": "creditLines",
+   "status": "candidate",
+   "from": "参考其他 skill 的常用版式整理",
+   "since": "2026-10-08",
+   "used_in": [],
+   "symbols": [
+    "creditLines"
+   ],
+   "demo": "components_archive"
+  },
+  {
+   "id": "comp.layer",
+   "kind": "component",
+   "name": "分场叠绢",
+   "status": "stable",
+   "pack": "ink",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录",
+    "王钟儿"
+   ],
+   "symbols": [
+    "layer"
+   ],
+   "demo": "ink"
+  },
+  {
+   "id": "comp.vtext",
+   "kind": "component",
+   "name": "竖排逐字显影",
+   "status": "stable",
+   "pack": "ink",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录",
+    "王钟儿",
+    "浮生六记｜烟火神仙"
+   ],
+   "symbols": [
+    "vtext"
+   ],
+   "demo": "ink"
+  },
+  {
+   "id": "comp.seal",
+   "kind": "component",
+   "name": "印章",
+   "status": "stable",
+   "pack": "ink",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录",
+    "王钟儿"
+   ],
+   "symbols": [
+    "makeSeal",
+    "sealStamp"
+   ],
+   "demo": "ink"
+  },
+  {
+   "id": "comp.mountain",
+   "kind": "component",
+   "name": "水墨山",
+   "status": "stable",
+   "pack": "ink",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录",
+    "王钟儿"
+   ],
+   "symbols": [
+    "mountain",
+    "revealDraw",
+    "mist"
+   ],
+   "demo": "ink"
+  },
+  {
+   "id": "comp.chapter",
+   "kind": "component",
+   "name": "章题",
+   "status": "stable",
+   "pack": "ink",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录"
+   ],
+   "symbols": [
+    "chapter",
+    "dateHead"
+   ],
+   "demo": "ink"
+  },
+  {
+   "id": "comp.scholar",
+   "kind": "component",
+   "name": "宋人文士",
+   "status": "candidate",
+   "pack": "figures",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡"
+   ],
+   "symbols": [
+    "scholar",
+    "suDraw"
+   ],
+   "demo": "ink"
+  },
+  {
+   "id": "comp.official",
+   "kind": "component",
+   "name": "清末官员",
+   "status": "candidate",
+   "pack": "figures",
+   "from": "河海昆仑录",
+   "since": "2026-10-08",
+   "used_in": [
+    "河海昆仑录"
+   ],
+   "symbols": [
+    "official",
+    "peiDraw"
+   ],
+   "demo": "litho"
+  },
+  {
+   "id": "comp.routemap",
+   "kind": "component",
+   "name": "行迹地图",
+   "status": "stable",
+   "pack": "map",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": [
+    "东坡",
+    "河海昆仑录"
+   ],
+   "symbols": [
+    "makeMap"
+   ],
+   "demo": "map"
+  },
+  {
+   "id": "comp.page",
+   "kind": "component",
+   "name": "刻版翻页",
+   "status": "candidate",
+   "pack": "litho",
+   "from": "河海昆仑录",
+   "since": "2026-10-08",
+   "used_in": [
+    "河海昆仑录"
+   ],
+   "symbols": [
+    "page"
+   ],
+   "demo": "litho"
+  },
+  {
+   "id": "comp.plate",
+   "kind": "component",
+   "name": "版框题签栏",
+   "status": "candidate",
+   "pack": "litho",
+   "from": "河海昆仑录",
+   "since": "2026-10-08",
+   "used_in": [
+    "河海昆仑录"
+   ],
+   "symbols": [
+    "plate"
+   ],
+   "demo": "litho"
+  },
+  {
+   "id": "comp.counter",
+   "kind": "component",
+   "name": "日数里数计数",
+   "status": "candidate",
+   "pack": "litho",
+   "from": "河海昆仑录",
+   "since": "2026-10-08",
+   "used_in": [
+    "河海昆仑录",
+    "师饶的一年"
+   ],
+   "symbols": [
+    "counter"
+   ],
+   "demo": "litho"
+  },
+  {
+   "id": "comp.slip",
+   "kind": "component",
+   "name": "题签纸条",
+   "status": "candidate",
+   "pack": "litho",
+   "from": "河海昆仑录",
+   "since": "2026-10-08",
+   "used_in": [
+    "河海昆仑录",
+    "四本账，合成一本"
+   ],
+   "symbols": [
+    "say",
+    "narr",
+    "poem"
+   ],
+   "demo": "litho"
+  },
+  {
+   "id": "comp.screen",
+   "kind": "component",
+   "name": "双栏屏风与翻扇",
+   "status": "candidate",
+   "pack": "lacquer",
+   "from": "王钟儿",
+   "since": "2026-10-08",
+   "used_in": [
+    "王钟儿"
+   ],
+   "symbols": [
+    "screen"
+   ],
+   "demo": "lacquer"
+  },
+  {
+   "id": "comp.beats",
+   "kind": "component",
+   "name": "按句定时",
+   "status": "candidate",
+   "pack": "lacquer",
+   "from": "王钟儿",
+   "since": "2026-10-08",
+   "used_in": [
+    "王钟儿",
+    "浮生六记：一碗粥里的余生"
+   ],
+   "symbols": [
+    "from",
+    "upto",
+    "vis",
+    "pr"
+   ],
+   "demo": "lacquer"
+  },
+  {
+   "id": "comp.lqfigures",
+   "kind": "component",
+   "name": "漆画人物",
+   "status": "candidate",
+   "pack": "lacquer",
+   "from": "王钟儿",
+   "since": "2026-10-08",
+   "used_in": [
+    "王钟儿"
+   ],
+   "symbols": [
+    "wom",
+    "emp",
+    "kid"
+   ],
+   "demo": "lacquer"
+  },
+  {
+   "id": "comp.lqtag",
+   "kind": "component",
+   "name": "漆画标签",
+   "status": "candidate",
+   "pack": "lacquer",
+   "from": "王钟儿",
+   "since": "2026-10-08",
+   "used_in": [
+    "王钟儿"
+   ],
+   "symbols": [
+    "tag"
+   ],
+   "demo": "lacquer"
+  },
+  {
+   "id": "check.facts",
+   "kind": "check",
+   "name": "断言台账",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.assets",
+   "kind": "check",
+   "name": "素材授权",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.asr",
+   "kind": "check",
+   "name": "配音回听",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.read",
+   "kind": "check",
+   "name": "阅读时长",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.frame",
+   "kind": "check",
+   "name": "文字出画",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.subzone",
+   "kind": "check",
+   "name": "字幕带",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.overlap",
+   "kind": "check",
+   "name": "文字重叠",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.small",
+   "kind": "check",
+   "name": "小字",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.dead",
+   "kind": "check",
+   "name": "画面空档",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.hook",
+   "kind": "check",
+   "name": "开场",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "check.glyph",
+   "kind": "check",
+   "name": "字体缺字",
+   "status": "candidate",
+   "from": "收编旧片",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "flow.silent",
+   "kind": "flow",
+   "name": "无旁白段落（silent + dur）",
+   "status": "candidate",
+   "from": "东坡",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "flow.guqin",
+   "kind": "flow",
+   "name": "五声拨弦配乐，分章换调",
+   "status": "candidate",
+   "from": "收编旧片",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "flow.review",
+   "kind": "flow",
+   "name": "独立审稿审片",
+   "status": "stable",
+   "from": "天为什么是蓝的",
+   "since": "2026-10-08",
+   "used_in": [
+    "天为什么是蓝的",
+    "轴承为什么省力"
+   ]
+  },
+  {
+   "id": "inbox-001",
+   "kind": "component",
+   "name": "交叉淡化和 J/L 剪接（声音先进、画面后到）",
+   "status": "retired",
+   "from": "上一轮分析留下的未做项",
+   "since": "2026-10-08",
+   "used_in": [],
+   "changed": "2026-10-08",
+   "note": "已完成：做成 clipFull/xfade/dipTo/wipe/clipSound"
+  },
+  {
+   "id": "inbox-002",
+   "kind": "flow",
+   "name": "按逐字稿选素材入出点（先转写，再按句子挑片段）",
+   "status": "retired",
+   "from": "上一轮分析留下的未做项",
+   "since": "2026-10-08",
+   "used_in": [],
+   "changed": "2026-10-08",
+   "note": "已完成：做成 transcribe + pick"
+  },
+  {
+   "id": "inbox-003",
+   "kind": "component",
+   "name": "风格包的竖版短片版式（现在竖版只有通用版式）",
+   "status": "inbox",
+   "from": "收编旧片时发现",
+   "since": "2026-10-08",
+   "used_in": [],
+   "note": "《浮生六记》在仓库外实现原生竖版入口、扫描与指纹；上游fc5338f另已新增原生画布与安全区，本片适配器继续留在项目，独立短稿门禁待完善。"
+  },
+  {
+   "id": "inbox-004",
+   "kind": "component",
+   "name": "地图换成可授权的底图瓦片或更细的海岸线",
+   "status": "inbox",
+   "from": "收编旧片时发现",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "inbox-005",
+   "kind": "style",
+   "name": "全字库毛笔体和草书（现在只有旧片用过的一千多字）",
+   "status": "inbox",
+   "from": "收编旧片时发现",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "inbox-006",
+   "kind": "component",
+   "name": "漆屏风的墓志/碑刻组件放开文字参数",
+   "status": "inbox",
+   "from": "王钟儿",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "style.glow",
+   "kind": "style",
+   "name": "扁平发光世界",
+   "status": "candidate",
+   "pack": "glow",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "glow"
+  },
+  {
+   "id": "pack.glow",
+   "kind": "pack",
+   "name": "扁平发光世界",
+   "status": "candidate",
+   "pack": "glow",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "glow"
+  },
+  {
+   "id": "style.morph",
+   "kind": "style",
+   "name": "概念形变",
+   "status": "candidate",
+   "pack": "morph",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "morph"
+  },
+  {
+   "id": "pack.morph",
+   "kind": "pack",
+   "name": "概念形变",
+   "status": "candidate",
+   "pack": "morph",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "morph"
+  },
+  {
+   "id": "style.whiteboard",
+   "kind": "style",
+   "name": "白板手写",
+   "status": "candidate",
+   "pack": "whiteboard",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "whiteboard"
+  },
+  {
+   "id": "pack.whiteboard",
+   "kind": "pack",
+   "name": "白板手写",
+   "status": "candidate",
+   "pack": "whiteboard",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "whiteboard"
+  },
+  {
+   "id": "style.collage",
+   "kind": "style",
+   "name": "桌面拼贴",
+   "status": "candidate",
+   "pack": "collage",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "collage"
+  },
+  {
+   "id": "pack.collage",
+   "kind": "pack",
+   "name": "桌面拼贴",
+   "status": "candidate",
+   "pack": "collage",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "collage"
+  },
+  {
+   "id": "style.kinetic",
+   "kind": "style",
+   "name": "动态文字",
+   "status": "candidate",
+   "pack": "kinetic",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [
+    "视频工坊（给这个 skill 自己做的发布短片）"
+   ],
+   "demo": "kinetic"
+  },
+  {
+   "id": "pack.kinetic",
+   "kind": "pack",
+   "name": "动态文字",
+   "status": "candidate",
+   "pack": "kinetic",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [
+    "视频工坊（给这个 skill 自己做的发布短片）"
+   ],
+   "demo": "kinetic"
+  },
+  {
+   "id": "style.iso",
+   "kind": "style",
+   "name": "等距沙盘",
+   "status": "candidate",
+   "pack": "iso",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "iso"
+  },
+  {
+   "id": "pack.iso",
+   "kind": "pack",
+   "name": "等距沙盘",
+   "status": "candidate",
+   "pack": "iso",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "iso"
+  },
+  {
+   "id": "style.holo",
+   "kind": "style",
+   "name": "全息界面",
+   "status": "candidate",
+   "pack": "holo",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "holo"
+  },
+  {
+   "id": "pack.holo",
+   "kind": "pack",
+   "name": "全息界面",
+   "status": "candidate",
+   "pack": "holo",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "holo"
+  },
+  {
+   "id": "style.ui",
+   "kind": "style",
+   "name": "活体录屏",
+   "status": "candidate",
+   "pack": "ui",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "ui"
+  },
+  {
+   "id": "pack.ui",
+   "kind": "pack",
+   "name": "活体录屏",
+   "status": "candidate",
+   "pack": "ui",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "since": "2026-10-08",
+   "used_in": [],
+   "demo": "ui"
+  },
+  {
+   "id": "inbox-007",
+   "kind": "component",
+   "name": "封面和竖版跟随主题：封面用主题背景 bg、标题用主题字体（现在固定黑体加渐变）",
+   "status": "inbox",
+   "from": "新风格包报告",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "inbox-008",
+   "kind": "component",
+   "name": "txt() 可切换画笔，让带字的包组件也能画进封面",
+   "status": "inbox",
+   "from": "新风格包报告",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "inbox-009",
+   "kind": "check",
+   "name": "画面空档阈值对细线风格（概念形变、录屏只有指针在动）可能太粗，需要实测",
+   "status": "inbox",
+   "from": "新风格包报告",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "inbox-010",
+   "kind": "check",
+   "name": "阅读时长对跟着镜头进出画面的文字放宽，或提供不计时标记",
+   "status": "inbox",
+   "from": "新风格包报告",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "inbox-011",
+   "kind": "check",
+   "name": "检查加“文字压在图形上”（现在只查文字压文字）",
+   "status": "inbox",
+   "from": "新风格包报告",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "inbox-012",
+   "kind": "style",
+   "name": "简笔角色、讲解员、铜版画、木刻、案卷五套风格做成风格包",
+   "status": "retired",
+   "from": "风格模板",
+   "since": "2026-10-08",
+   "used_in": [],
+   "changed": "2026-10-08",
+   "note": "已完成：五套都做成了风格包（stick host engrave woodcut dossier）"
+  },
+  {
+   "id": "style.stick",
+   "kind": "style",
+   "name": "简笔角色故事",
+   "pack": "stick",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "stick",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "pack.stick",
+   "kind": "pack",
+   "name": "简笔角色故事",
+   "pack": "stick",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "stick",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "style.host",
+   "kind": "style",
+   "name": "讲解员串场",
+   "pack": "host",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "host",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "pack.host",
+   "kind": "pack",
+   "name": "讲解员串场",
+   "pack": "host",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "host",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "style.engrave",
+   "kind": "style",
+   "name": "铜版画",
+   "pack": "engrave",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "engrave",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "pack.engrave",
+   "kind": "pack",
+   "name": "铜版画",
+   "pack": "engrave",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "engrave",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "style.woodcut",
+   "kind": "style",
+   "name": "木刻版画",
+   "pack": "woodcut",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "woodcut",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "pack.woodcut",
+   "kind": "pack",
+   "name": "木刻版画",
+   "pack": "woodcut",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "woodcut",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "style.dossier",
+   "kind": "style",
+   "name": "案卷",
+   "pack": "dossier",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "dossier",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "pack.dossier",
+   "kind": "pack",
+   "name": "案卷",
+   "pack": "dossier",
+   "from": "自己实现（参考其他 skill 的风格规则）",
+   "demo": "dossier",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "style.industry",
+   "kind": "style",
+   "name": "产业图谱",
+   "pack": "industry",
+   "from": "自己实现（为制造业隐形冠军题材新做）",
+   "demo": "industry",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ]
+  },
+  {
+   "id": "pack.industry",
+   "kind": "pack",
+   "name": "产业图谱",
+   "pack": "industry",
+   "from": "自己实现（为制造业隐形冠军题材新做）",
+   "demo": "industry",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ]
+  },
+  {
+   "id": "genre.制造业隐形冠军",
+   "kind": "genre",
+   "name": "制造业隐形冠军",
+   "from": "题材模板第 14 张卡",
+   "used_in": [
+    "一圈会弯的齿：绿的谐波和谐波减速器"
+   ],
+   "status": "candidate",
+   "since": "2026-10-08"
+  },
+  {
+   "id": "comp.clipFull",
+   "kind": "component",
+   "name": "clipFull 满屏片段（铺满/留边、慢推、淡入淡出、入出点）",
+   "symbols": [
+    "clipFull"
+   ],
+   "from": "剪辑能力（收件箱 001）",
+   "demo": "recut",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": [
+    "青岛：海拔的零点"
+   ]
+  },
+  {
+   "id": "comp.clipSound",
+   "kind": "component",
+   "name": "clipSound 原声单独一轨（J/L 剪接，旁白时自动压低）",
+   "symbols": [
+    "clipSound"
+   ],
+   "from": "剪辑能力（收件箱 001）",
+   "demo": "recut",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "comp.xfade",
+   "kind": "component",
+   "name": "xfade / dipTo / wipe 片段之间的转场",
+   "symbols": [
+    "xfade",
+    "dipTo",
+    "wipe"
+   ],
+   "from": "剪辑能力（收件箱 001）",
+   "demo": "recut",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "flow.transcribe",
+   "kind": "flow",
+   "name": "transcribe 素材转写 + pick 挑镜头（按句子定入出点）",
+   "from": "剪辑能力（收件箱 002）",
+   "demo": "recut",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "check.tier",
+   "kind": "check",
+   "name": "断言来源层级（政府名单/公司披露/公司自述/第三方报告/媒体）",
+   "from": "制造业隐形冠军题材",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "check.must_show",
+   "kind": "check",
+   "name": "必须出现的声明（brief 的 must_show，如“不构成投资建议”）",
+   "from": "制造业隐形冠军题材",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "check.proof",
+   "kind": "check",
+   "name": "licensed 素材必须有授权凭证 proof_file",
+   "from": "剪辑能力",
+   "status": "candidate",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "inbox-013",
+   "kind": "component",
+   "name": "timeline() 朝下的条目：年份字压到上面一条的标签（y+126 对 y+186），要错开",
+   "status": "retired",
+   "from": "讲解员风格包样片",
+   "since": "2026-10-08",
+   "used_in": [],
+   "changed": "2026-10-08",
+   "note": "已修复：朝下条目的年份移到说明字下方（y+212），讲解员样片去掉了绕开它的写法"
+  },
+  {
+   "id": "inbox-014",
+   "kind": "flow",
+   "name": "用一家真实企业（选题库里的）做一条完整的制造业隐形冠军成片，让题材卡和产业图谱包过一次实战",
+   "status": "inbox",
+   "from": "制造业隐形冠军题材",
+   "since": "2026-10-08",
+   "used_in": []
+  },
+  {
+   "id": "check.excerpt",
+   "kind": "check",
+   "name": "引用片段：有下载网址和版权方、每段≤15秒、合计≤30%",
+   "status": "candidate",
+   "from": "用户要求",
+   "since": "2026-10-08",
+   "used_in": [
+    "用户要求"
+   ]
+  },
+  {
+   "id": "inbox-015",
+   "kind": "component",
+   "name": "industry 包收进谐波啮合示意 mesh()（刚轮/柔轮/波发生器，运动关系已验证）和六轴机械臂线稿 arm()",
+   "status": "inbox",
+   "from": "一圈会弯的齿",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-016",
+   "kind": "component",
+   "name": "components.js 加 push()：静止画面慢推，避开画面空档；sourceTag 加对齐参数",
+   "status": "inbox",
+   "from": "一圈会弯的齿",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-017",
+   "kind": "component",
+   "name": "quoteCard 折行不拆专名（公司名、人名）",
+   "status": "inbox",
+   "from": "一圈会弯的齿",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-018",
+   "kind": "check",
+   "name": "引语卡的引号“”和第一行文字被检查报重叠（误报），检查里排除引号或组件把引号放进文字框外",
+   "status": "inbox",
+   "from": "一圈会弯的齿",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "flow.创意立项",
+   "kind": "flow",
+   "name": "拆提示词 → 三个方向（五样至少三样不同）→ 选定写进 brief.direction → 导演阐述",
+   "from": "用户要求：讲故事不能千篇一律",
+   "status": "candidate",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "flow.叙事手法库",
+   "kind": "flow",
+   "name": "十四种叙事结构（一物一史、问题链、拆解、旅程、日记书信体、双线、悬念倒叙……）",
+   "from": "用户要求；从六条成片里总结",
+   "status": "candidate",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "check.叙事线",
+   "kind": "check",
+   "name": "叙事线：direction 写全、问了要答、中段有转折、结尾回扣、和最近六条不太像",
+   "from": "用户要求",
+   "status": "candidate",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "flow.配音语气",
+   "kind": "flow",
+   "name": "声音按方向定：brief.voice + 句子 tone，走 TTS instructions 字段（Gemini 实测有效，提示不会被读出）",
+   "from": "2026-10-09 实测",
+   "status": "candidate",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "flow.竖版平台",
+   "kind": "flow",
+   "name": "原生竖版：platform 预设（抖音、视频号 9:16，小红书 3:4）、安全区、竖版字幕、竖版封面",
+   "from": "用户要求：发抖音、小红书、视频号",
+   "demo": "vertical",
+   "status": "candidate",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "comp.safeBox",
+   "kind": "component",
+   "name": "safeBox() 平台安全区内可用区域（竖版不含字幕带）",
+   "symbols": [
+    "safeBox"
+   ],
+   "from": "竖版",
+   "demo": "vertical",
+   "status": "candidate",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "check.平台遮挡区",
+   "kind": "check",
+   "name": "竖版：字不能停在平台标题、文案、按钮会盖住的地方",
+   "from": "竖版",
+   "status": "candidate",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-019",
+   "kind": "check",
+   "name": "成片的平台遮挡在真机 App 里实测一次，校准安全区数字（现在是保守值）",
+   "status": "inbox",
+   "from": "竖版",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-020",
+   "kind": "flow",
+   "name": "试更多 Gemini 声音并记下每个声音的性格（现在只试过 Charon、Kore、Puck、Sulafat）",
+   "status": "inbox",
+   "from": "配音语气",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-021",
+   "kind": "check",
+   "name": "回听记录保存 WAV 的 SHA-256、模型和阈值，换了同名配音文件要重跑（评审 P1）",
+   "status": "inbox",
+   "from": "评审 docs/review-2026-10-09.md",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-022",
+   "kind": "check",
+   "name": "check、render、mix 各存输入指纹，final 要求三者同一版本（现在只比 scenes.js 的时间）（评审 P1）",
+   "status": "inbox",
+   "from": "评审 docs/review-2026-10-09.md",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-023",
+   "kind": "check",
+   "name": "short 竖版摘要也要过检查（文字、字幕、来源）（评审 P2）",
+   "status": "inbox",
+   "from": "评审 docs/review-2026-10-09.md",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-024",
+   "kind": "flow",
+   "name": "回归样张记录字体文件哈希、浏览器版本、系统和画布参数，区分同环境回归和跨平台差异（评审 P2；用户电脑上 125/148 帧和云端基线不同）",
+   "status": "inbox",
+   "from": "评审 docs/review-2026-10-09.md",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-025",
+   "kind": "check",
+   "name": "断言台账来源结构化：版本/卷章/段落/摘录；严格校验网址；原话、转述、解读分开标（评审 P2，文学类）",
+   "status": "inbox",
+   "from": "评审 docs/review-2026-10-09.md",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "inbox-026",
+   "kind": "flow",
+   "name": "配音缓存按文本、模型、声音、语速、语气做键，原子写入（现在只按“有没有 mp3”跳过）（评审 P2）",
+   "status": "inbox",
+   "from": "评审 docs/review-2026-10-09.md",
+   "since": "2026-10-09",
+   "used_in": []
+  },
+  {
+   "id": "pack.art",
+   "kind": "pack",
+   "name": "艺术引擎（重绘、后期、转场、绘画与动效库）",
+   "pack": "art",
+   "from": "改自 alchaincyf/huashu-art-motion（MIT），模块在 kit/packs/art/，接合层自己写",
+   "demo": "art",
+   "status": "candidate",
+   "since": "2026-10-10",
+   "used_in": [
+    "点成一座城"
+   ]
+  },
+  {
+   "id": "check.motion",
+   "kind": "check",
+   "name": "动效：逐帧运动面积、跳变、逐帧不动、渲染耗时、确定性（同一时刻画两遍）",
+   "from": "照 huashu-art-motion qa.py 的量法重写",
+   "status": "candidate",
+   "since": "2026-10-10",
+   "used_in": [
+    "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家"
+   ]
+  },
+  {
+   "id": "genre.诗意影像",
+   "kind": "genre",
+   "name": "诗意影像（无旁白，可卡点）",
+   "from": "题材模板第 15 张卡",
+   "used_in": [
+    "点成一座城"
+   ],
+   "status": "candidate",
+   "since": "2026-10-10"
+  },
+  {
+   "id": "comp.beatgrid",
+   "kind": "component",
+   "name": "节拍网格：brief.bpm、段落按 bars/beats 定长、beatT/barT/beatAt/beatN/pulse、合成配乐跟拍、build.py beats 量速度",
+   "from": "用户要求（文艺向、卡点）",
+   "symbols": [
+    "beatT",
+    "barT",
+    "beatAt",
+    "beatN",
+    "pulse"
+   ],
+   "demo": "beat",
+   "status": "stable",
+   "since": "2026-10-10",
+   "used_in": [
+    "视频工坊（给这个 skill 自己做的发布短片）",
+    "点成一座城",
+    "四本账，合成一本"
+   ],
+   "changed": "2026-10-13"
+  },
+  {
+   "id": "flow.article",
+   "kind": "flow",
+   "name": "文章转视频：article.py 取文（公众号、网页、纯文本）、内容分析、题材和风格建议、待核实清单",
+   "from": "用户要求",
+   "status": "candidate",
+   "since": "2026-10-10",
+   "used_in": [
+    "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家"
+   ]
+  },
+  {
+   "id": "check.原文依据",
+   "kind": "check",
+   "name": "原文依据：文章是谁的、授权凭证、画面注明出处、旁白不照念原文",
+   "from": "文章转视频",
+   "status": "candidate",
+   "since": "2026-10-10",
+   "used_in": [
+    "先拆岗位，再拆流程：我怎样把一个顾问做成 AI 专家"
+   ]
+  },
+  {
+   "id": "inbox-027",
+   "kind": "component",
+   "name": "高亮过渡三件套收进 components.js：turn(t,a,b) 轮到谁（带过渡的开和关）、mixc(色A,色B,k) 颜色过渡、halo() 当前项外圈呼吸；带 on 0..1 的小牌子 chip()",
+   "status": "inbox",
+   "from": "成片《先拆岗位，再拆流程》",
+   "since": "2026-10-10",
+   "used_in": []
+  },
+  {
+   "id": "inbox-028",
+   "kind": "component",
+   "name": "六步路线 route()（站点、已走过的线、走动的圆点、空心站先出）和文件小图标 doc() 通用化",
+   "status": "inbox",
+   "from": "成片《先拆岗位，再拆流程》",
+   "since": "2026-10-10",
+   "used_in": []
+  },
+  {
+   "id": "inbox-029",
+   "kind": "flow",
+   "name": "文章转视频出原生竖版：现在的竖版摘要是把横版画面缩进一条带子里，画面里的字太小，只有大字幕读得清",
+   "status": "inbox",
+   "from": "成片《先拆岗位，再拆流程》",
+   "since": "2026-10-10",
+   "used_in": []
+  },
+  {
+   "id": "inbox-030",
+   "kind": "flow",
+   "name": "混音：真峰值先到顶时响度到不了 -14 LUFS（这条片 -16），加一道限幅再归一",
+   "status": "inbox",
+   "from": "成片《先拆岗位，再拆流程》",
+   "since": "2026-10-10",
+   "used_in": []
+  },
+  {
+   "id": "pack.gen",
+   "kind": "pack",
+   "name": "生成艺术（一批点，一场一条规则）",
+   "pack": "gen",
+   "from": "《一个点》",
+   "demo": "gen",
+   "status": "candidate",
+   "since": "2026-10-10",
+   "used_in": [
+    "一个点"
+   ]
+  },
+  {
+   "id": "genre.数学影像",
+   "kind": "genre",
+   "name": "数学影像（生成艺术短片）",
+   "from": "题材模板第 16 张卡，出自《一个点》",
+   "used_in": [
+    "一个点",
+    "一个点 A POINT"
+   ],
+   "status": "candidate",
+   "since": "2026-10-10"
+  },
+  {
+   "id": "theme.void",
+   "kind": "theme",
+   "name": "void 近黑的底",
+   "from": "《一个点》",
+   "status": "candidate",
+   "since": "2026-10-10",
+   "used_in": [
+    "一个点"
+   ]
+  },
+  {
+   "id": "genre.产品宣传",
+   "kind": "genre",
+   "name": "产品宣传与发布（宣传线）",
+   "status": "stable",
+   "from": "题材模板第 17–22 张卡，宣传片.md；样片《青梧》",
+   "since": "2026-10-11",
+   "used_in": [
+    "视频工坊（给这个 skill 自己做的发布短片）",
+    "四本账，合成一本"
+   ],
+   "demo": "promo",
+   "changed": "2026-10-15"
+  },
+  {
+   "id": "genre.发布会用片",
+   "kind": "genre",
+   "name": "发布会用片：开场片、演示段、大屏循环片（宣传线）",
+   "status": "candidate",
+   "from": "题材模板第 17–22 张卡，宣传片.md；样片《青梧》",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "genre.城市形象",
+   "kind": "genre",
+   "name": "城市形象（宣传线，靠实拍）",
+   "status": "candidate",
+   "from": "题材模板第 17–22 张卡，宣传片.md；样片《青梧》",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "genre.场景与空间",
+   "kind": "genre",
+   "name": "场景与空间介绍：园区、展厅、工厂、门店（宣传线）",
+   "status": "candidate",
+   "from": "题材模板第 17–22 张卡，宣传片.md；样片《青梧》",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "genre.项目推介",
+   "kind": "genre",
+   "name": "项目推介：招商、申报、路演（宣传线）",
+   "status": "candidate",
+   "from": "题材模板第 17–22 张卡，宣传片.md；样片《青梧》",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "genre.生产宣传片",
+   "kind": "genre",
+   "name": "生产宣传片（宣传线，生产流程卡的宣传版）",
+   "status": "candidate",
+   "from": "题材模板第 17–22 张卡，宣传片.md；样片《青梧》",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "check.pace",
+   "kind": "check",
+   "name": "镜头节奏（宣传线）：镜头数、平均和最长镜头、快慢对比、换镜头是否在拍点上、口号落幅",
+   "status": "candidate",
+   "from": "宣传线，样片《青梧》",
+   "since": "2026-10-11",
+   "used_in": [
+    "视频工坊（给这个 skill 自己做的发布短片）"
+   ],
+   "demo": "promo"
+  },
+  {
+   "id": "flow.promo",
+   "kind": "flow",
+   "name": "宣传线 mode:promo：阅读时长按扫一眼算、两秒不动提醒、片头不垫封面；做法在 宣传片.md",
+   "status": "candidate",
+   "from": "宣传线，样片《青梧》",
+   "since": "2026-10-11",
+   "used_in": [
+    "视频工坊（给这个 skill 自己做的发布短片）"
+   ],
+   "demo": "promo"
+  },
+  {
+   "id": "pack.talk",
+   "kind": "pack",
+   "name": "口播版式（人像在角上，卡片内容跟着话换，要点累加，大字幕）",
+   "pack": "talk",
+   "from": "用户给的视频号参考截图（只学版式骨架），自己实现",
+   "demo": "talk",
+   "status": "candidate",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "style.talk",
+   "kind": "style",
+   "name": "口播版式的浅色主题 talk",
+   "pack": "talk",
+   "from": "口播线",
+   "demo": "talk",
+   "status": "candidate",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "genre.口播讲解",
+   "kind": "genre",
+   "name": "口播讲解（口播线：录好的口播配上跟着讲话走的画面）",
+   "from": "题材模板第 23 张卡，口播片.md",
+   "status": "candidate",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "genre.城市介绍",
+   "kind": "genre",
+   "name": "城市介绍（讲解线：让没来过的人认识一座城）",
+   "from": "题材模板第 24 张卡，出自《青岛：海拔的零点》",
+   "status": "candidate",
+   "since": "2026-10-11",
+   "used_in": [
+    "青岛：海拔的零点"
+   ]
+  },
+  {
+   "id": "flow.talk",
+   "kind": "flow",
+   "name": "口播线 mode:talk 和 build.py talk：转写、稿子草稿、收紧停顿剪口播、逐字时间来自原声",
+   "from": "口播线",
+   "demo": "talk",
+   "status": "candidate",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "check.talk_proof",
+   "kind": "check",
+   "name": "口播校对：复核识别的存疑字要有人听过、专有名词要有依据、校对单要有人确认",
+   "from": "《春节的来历和习俗》：用户指出识别出来的字会错",
+   "status": "candidate",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "inbox-031",
+   "kind": "component",
+   "name": "宣传线的两个小件收进 kinetic 包：still(图, t, t0, 时长) 铺满的定格慢推；point(序号, 四字卖点, 一句话) 题卡",
+   "status": "inbox",
+   "from": "成片《视频工坊》发布短片",
+   "since": "2026-10-12",
+   "used_in": []
+  },
+  {
+   "id": "pack.promo",
+   "kind": "pack",
+   "name": "宣传片的五种样子（bold、glass、studio、grid、pop）：字的进场、换屏、画框跟着样子换",
+   "pack": "promo",
+   "from": "用户要求宣传片风格多样、按产品特性选",
+   "demo": "looks",
+   "status": "candidate",
+   "since": "2026-10-12",
+   "used_in": [
+    "四本账，合成一本"
+   ]
+  },
+  {
+   "id": "style.promo",
+   "kind": "style",
+   "name": "宣传片主题 promo（五种样子的配色）",
+   "pack": "promo",
+   "from": "同上",
+   "demo": "looks",
+   "status": "candidate",
+   "since": "2026-10-12",
+   "used_in": [
+    "四本账，合成一本"
+   ]
+  },
+  {
+   "id": "flow.promo_look",
+   "kind": "flow",
+   "name": "按产品选样子：brief.product、build.py look、promo_looks.json；样子带出配乐、拍速、镜头节奏的缺省值",
+   "from": "同上",
+   "demo": "looks",
+   "status": "candidate",
+   "since": "2026-10-12",
+   "used_in": []
+  },
+  {
+   "id": "flow.music_band",
+   "kind": "flow",
+   "name": "四种有鼓有低音的合成配乐 drive、pulse、warm、bright，按章节强弱起落",
+   "from": "同上",
+   "demo": "looks",
+   "status": "candidate",
+   "since": "2026-10-12",
+   "used_in": []
+  },
+  {
+   "id": "inbox-032",
+   "kind": "component",
+   "name": "镜头表 shots()：实拍镜头按时刻排队、相邻叠化、当前镜头只显示一条署名（scn 逐句淡入淡出会闪黑）",
+   "status": "inbox",
+   "from": "青岛：海拔的零点",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "inbox-033",
+   "kind": "component",
+   "name": "实拍上的字：shade() 压暗 + plate() 软底板 + note() 右上角标注（资料画面/示意/今日）",
+   "status": "inbox",
+   "from": "青岛：海拔的零点",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "inbox-034",
+   "kind": "component",
+   "name": "双语画面字：中文宋体 + 英文窄体的 tag()/yr()；英文字幕轨 en_srt 随成片出",
+   "status": "inbox",
+   "from": "青岛：海拔的零点",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "inbox-035",
+   "kind": "check",
+   "name": "检查：public-domain 素材要填 pd_reason，发表不足 50 年拦下；署名条的阅读时长按署名而不是正文算",
+   "status": "inbox",
+   "from": "青岛：海拔的零点",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "inbox-036",
+   "kind": "genre",
+   "name": "题材卡 24 城市介绍：实战第二条时补占比和常见错",
+   "status": "inbox",
+   "from": "青岛：海拔的零点",
+   "since": "2026-10-11",
+   "used_in": []
+  },
+  {
+   "id": "pack.liubai",
+   "kind": "pack",
+   "name": "史书留白（竖屏人物小传）",
+   "status": "stable",
+   "from": "师饶的一年",
+   "since": "2026-10-13",
+   "used_in": [
+    "师饶的一年",
+    "七十个名字",
+    "他教了半辈子书",
+    "1300多年前，一个12岁的孩子在作业里催老师放学"
+   ],
+   "pack": "liubai",
+   "demo": "liubai",
+   "changed": "2026-10-14"
+  },
+  {
+   "id": "style.liubai",
+   "kind": "style",
+   "name": "史书留白",
+   "status": "stable",
+   "from": "师饶的一年",
+   "since": "2026-10-13",
+   "used_in": [
+    "师饶的一年",
+    "七十个名字",
+    "他教了半辈子书",
+    "1300多年前，一个12岁的孩子在作业里催老师放学",
+    "他把妻子写成千古知己，却让她过得如此艰难？"
+   ],
+   "pack": "liubai",
+   "demo": "liubai",
+   "changed": "2026-10-14"
+  },
+  {
+   "id": "genre.人物小传竖屏",
+   "kind": "genre",
+   "name": "人物小传·竖屏（史书留白）",
+   "status": "stable",
+   "from": "师饶的一年",
+   "since": "2026-10-13",
+   "used_in": [
+    "师饶的一年",
+    "七十个名字",
+    "他教了半辈子书",
+    "1300多年前，一个12岁的孩子在作业里催老师放学"
+   ],
+   "changed": "2026-10-14"
+  },
+  {
+   "id": "comp.brand",
+   "kind": "component",
+   "name": "brand() 品牌字",
+   "status": "candidate",
+   "from": "师饶的一年",
+   "since": "2026-10-13",
+   "used_in": [
+    "师饶的一年",
+    "他把妻子写成千古知己，却让她过得如此艰难？"
+   ],
+   "symbols": [
+    "brand"
+   ]
+  },
+  {
+   "id": "pack.renwu",
+   "kind": "pack",
+   "name": "古代人物库（朝代 × 身份 × 动作）",
+   "status": "stable",
+   "from": "师饶的一年",
+   "since": "2026-10-13",
+   "used_in": [
+    "师饶的一年",
+    "七十个名字"
+   ],
+   "pack": "renwu",
+   "demo": "renwu",
+   "changed": "2026-10-14"
+  },
+  {
+   "id": "inbox-037",
+   "kind": "component",
+   "name": "liubai 加三个通用画法：pic（插画铺满画心 + 慢推 + 示意标注）、diaryPage（红格竖栏日记页 + 日期签）、card（白底说明卡）；《他教了半辈子书》里写在 scenes.js，下一条史书留白再用就收进包",
+   "status": "inbox",
+   "from": "他教了半辈子书",
+   "since": "2026-10-14",
+   "used_in": []
+  },
+  {
+   "id": "inbox-038",
+   "kind": "check",
+   "name": "器物几何审计：遮挡顺序和真实前后一致、不穿模、管线端头落在接口上、零件有支撑（check 的“器物几何”，build.py anatomy）",
+   "status": "candidate",
+   "from": "wheresryan22/anatomy（MIT）",
+   "since": "2026-10-15",
+   "used_in": [],
+   "pack": "anatomy",
+   "symbols": [
+    "AU",
+    "anatomyScan"
+   ],
+   "demo": "anatomy",
+   "changed": "2026-10-16"
+  },
+  {
+   "id": "inbox-039",
+   "kind": "check",
+   "name": "器物线头检查：纹理线两头落在线、轮廓、圆点上（check 的“器物线头”）",
+   "status": "candidate",
+   "from": "wheresryan22/anatomy（MIT）",
+   "since": "2026-10-15",
+   "used_in": [],
+   "pack": "anatomy",
+   "symbols": [
+    "lineEnds"
+   ],
+   "demo": "anatomy",
+   "changed": "2026-10-16"
+  },
+  {
+   "id": "inbox-040",
+   "kind": "component",
+   "name": "器物光效：发热、火焰、蒸汽、灯光、水面、火花（WebGL，和零件同一个相机）",
+   "status": "candidate",
+   "from": "wheresryan22/anatomy（MIT）",
+   "since": "2026-10-15",
+   "used_in": [],
+   "pack": "anatomy",
+   "symbols": [
+    "fx"
+   ],
+   "demo": "anatomy3d",
+   "changed": "2026-10-16"
+  },
+  {
+   "id": "inbox-041",
+   "kind": "component",
+   "name": "器物 3D 转动：凸零件按组转、滑、铰、自由运动，画布画家逐帧画；轨道审计用片子自己的每一帧",
+   "status": "candidate",
+   "from": "wheresryan22/anatomy（MIT）",
+   "since": "2026-10-15",
+   "used_in": [],
+   "pack": "anatomy",
+   "symbols": [
+    "turn3d"
+   ],
+   "demo": "anatomy3d",
+   "changed": "2026-10-16"
+  },
+  {
+   "id": "pack.anatomy",
+   "kind": "pack",
+   "name": "器物解剖（等距精密器械：实体零件、四档明暗、一处高亮、回转体、管线、画框读数）",
+   "pack": "anatomy",
+   "from": "改自 wheresryan22/anatomy（MIT），几何在 kit/packs/anatomy/，接合层、镜头、动作、招牌零件自己写",
+   "demo": "anatomy",
+   "status": "candidate",
+   "since": "2026-10-15",
+   "used_in": []
+  },
+  {
+   "id": "style.anatomy",
+   "kind": "style",
+   "name": "器物解剖·深灰",
+   "pack": "anatomy",
+   "from": "改自 wheresryan22/anatomy（MIT），几何在 kit/packs/anatomy/，接合层、镜头、动作、招牌零件自己写",
+   "demo": "anatomy",
+   "status": "candidate",
+   "since": "2026-10-15",
+   "used_in": []
+  },
+  {
+   "id": "style.anatomy_light",
+   "kind": "style",
+   "name": "器物解剖·纸白",
+   "pack": "anatomy",
+   "from": "改自 wheresryan22/anatomy（MIT），几何在 kit/packs/anatomy/，接合层、镜头、动作、招牌零件自己写",
+   "demo": "anatomy",
+   "status": "candidate",
+   "since": "2026-10-15",
+   "used_in": []
+  },
+  {
+   "id": "flow.器物即解释",
+   "kind": "flow",
+   "name": "招牌镜头先想一台机器：它是什么、什么在动、动代表什么，零件清单写够再画；读数和零件从同一个模型算",
+   "from": "wheresryan22/anatomy 的做图方法（MIT）",
+   "status": "candidate",
+   "since": "2026-10-15",
+   "used_in": []
+  },
+  {
+   "id": "flow.推近审看",
+   "kind": "flow",
+   "name": "审片推近看：招牌镜头放大到三四倍逐处看线头、穿模、遮挡、没收尾的纹理（build.py zoom）",
+   "from": "wheresryan22/anatomy 的审图方法（MIT）",
+   "status": "candidate",
+   "since": "2026-10-15",
+   "used_in": []
+  },
+  {
+   "id": "check.3D轨道",
+   "kind": "check",
+   "name": "3D 轨道：读 build.py anatomy --turn 留下的结果（没跑或过期提醒，有问题不通过）",
+   "pack": "anatomy",
+   "from": "wheresryan22/anatomy（MIT）的引擎，接到逐帧画法上的那一层自己写",
+   "status": "candidate",
+   "since": "2026-10-16",
+   "used_in": [],
+   "demo": "anatomy3d"
+  },
+  {
+   "id": "inbox-042",
+   "kind": "component",
+   "name": "liubai 收进 chip（题签式说明卡）、note（画心底注）、ring（朱笔圈字，带呼吸）、竖排缺字回落（KT 没有的字换宋体）、poemPage（乌丝栏诗页逐字写出）",
+   "status": "inbox",
+   "from": "1300多年前，一个12岁的孩子在作业里催老师放学",
+   "since": "2026-10-16",
+   "used_in": []
+  },
+  {
+   "id": "inbox-043",
+   "kind": "component",
+   "name": "liubai 横向长卷展开：墨行竖排、卷轴杆、篇名红线经过时依次点亮下方题签",
+   "status": "inbox",
+   "from": "1300多年前，一个12岁的孩子在作业里催老师放学",
+   "since": "2026-10-16",
+   "used_in": []
+  },
+  {
+   "id": "inbox-044",
+   "kind": "component",
+   "name": "liubai 加 pic（插画铺满画心 + 推拉平移 + 纸色暗角）、boy 式立绘（抠图、呼吸、跳、歪头）、rays 光束、splash 墨点飞溅、chip 弹出；与 inbox-037 的 pic 合并",
+   "status": "inbox",
+   "from": "1300多年前，一个12岁的孩子在作业里催老师放学",
+   "since": "2026-10-16",
+   "used_in": []
+  }
+ ],
+ "retros": [
+  {
+   "date": "2026-10-13",
+   "film": null,
+   "kind": "full",
+   "note": "分档之前，每条片都做的是完整复盘；从这里开始数"
+  },
+  {
+   "date": "2026-10-13",
+   "film": "点成一座城",
+   "kind": "light"
+  },
+  {
+   "date": "2026-10-13",
+   "film": "师饶的一年",
+   "kind": "full"
+  },
+  {
+   "date": "2026-10-14",
+   "film": "七十个名字",
+   "kind": "light"
+  },
+  {
+   "date": "2026-10-14",
+   "film": "他教了半辈子书",
+   "kind": "full"
+  },
+  {
+   "date": "2026-10-15",
+   "film": "四本账，合成一本",
+   "kind": "light"
+  },
+  {
+   "date": "2026-10-16",
+   "film": "1300多年前，一个12岁的孩子在作业里催老师放学",
+   "kind": "full"
+  },
+  {
+   "date": "2026-10-17",
+   "film": "他把妻子写成千古知己，却让她过得如此艰难？",
+   "kind": "light"
+  }
+ ],
+ "pending": [
+  {
+   "type": "func",
+   "film": "他把妻子写成千古知己，却让她过得如此艰难？",
+   "name": "frame",
+   "calls": 1,
+   "head": "function frame(){brand(()=>{txt('史书留白',88,150,36,INK,'SongB');});}"
+  },
+  {
+   "type": "func",
+   "film": "他把妻子写成千古知己，却让她过得如此艰难？",
+   "name": "imagePan",
+   "calls": 1,
+   "head": "function imagePan(id,t,st){const im=IM[id];if(!im)return;const x=52,y=385,w=976,h=935;const q=(t-st);const z=1"
+  },
+  {
+   "type": "func",
+   "film": "他把妻子写成千古知己，却让她过得如此艰难？",
+   "name": "opening",
+   "calls": 1,
+   "head": "function opening(t){g.save();g.translate(540,800);g.rotate(-.025+Math.sin(t*.12)*.013);g.fillStyle='#dfc995';g"
+  },
+  {
+   "type": "trial",
+   "film": "他把妻子写成千古知己，却让她过得如此艰难？",
+   "id": "comp.brand",
+   "name": "brand() 品牌字"
+  }
+ ]
+}
