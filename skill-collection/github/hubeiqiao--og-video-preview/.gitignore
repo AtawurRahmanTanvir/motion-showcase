@@ -1,0 +1,11 @@
+frames/
+.DS_Store
+__pycache__/
+node_modules/
+.wrangler/
+examples/*/work/
+eval/work/
+_site/
+site/og/work/
+.cache/
+frame0-diff.png
