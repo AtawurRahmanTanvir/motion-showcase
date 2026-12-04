@@ -1,0 +1,15 @@
+engine/manim/.venv
+engine/tts/.venv
+engine/tts/.venv-turbo
+__pycache__/
+*.pyc
+gallery/build/
+gallery/out/
+gallery/assets/
+
+# This machine's settings (make config, the installer, /setup-clayducation)
+config.json
+
+# The clay kit: made by "make bake" and "make clay"
+styles/library/clay/cache/
+styles/library/clay/sheets/

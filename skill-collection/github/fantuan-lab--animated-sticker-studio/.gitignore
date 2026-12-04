@@ -1,0 +1,6 @@
+out/
+__pycache__/
+*.index.png
+.DS_Store
+.env*
+wechat-submission/

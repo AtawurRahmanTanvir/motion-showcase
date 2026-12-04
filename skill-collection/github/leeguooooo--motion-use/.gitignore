@@ -1,0 +1,23 @@
+node_modules/
+dist/
+out/
+.DS_Store
+.env
+# Generated narration in examples: regenerate with `motion-use voiceover` (edge-tts output is not cleared for publishing)
+examples/*/voiceover/*/*.mp3
+examples/*/voiceover/.motion-use-voiceover.json
+.env.*
+# three.js example: build output and generated score
+examples/*/vendor/
+examples/*/package-lock.json
+examples/*/audio/*.wav
+# `motion-use reference` output: third-party prompts and videos, for study only
+/references/*/
+examples/*/references/*/
+# native renderer build output
+native/target/
+.claude/
+/.instruments-build/
+
+# Local task journals and resumable batch state
+.motion-use/
