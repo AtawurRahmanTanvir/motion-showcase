@@ -1,0 +1,320 @@
+// Post-render quality control: container/stream checks, loudness, silence gaps,
+// black frames, frozen/slideshow segments, and per-scene frame samples for visual review.
+import { mkdirSync, rmSync } from "node:fs";
+import { join } from "node:path";
+import { inflateSync } from "node:zlib";
+import { ffmpeg, ffprobe } from "../core/ffmpeg.mjs";
+import { LOUDNESS_DEFAULTS } from "../core/audio-settings.mjs";
+import { pool } from "../core/http.mjs";
+
+export const QC_DEFAULTS = {
+  loudness: LOUDNESS_DEFAULTS,
+  durationTolerance: 0.5,
+  silence: { noiseDb: -45, maxGap: 1.2 },
+  black: { luma: 10, maxRun: 0.6 },
+  // A sample is static when it barely differs from the one `window` seconds earlier,
+  // so slow continuous drift counts as motion, as the viewer perceives it.
+  frozen: { diff: 0.6, maxRun: 8, window: 1 },
+  staticRatioMax: 0.45,
+  sampleFps: 2,
+};
+
+export const qcSampleStep = (fps, thresholds) => Math.max(1, Math.round(fps / (thresholds?.sampleFps ?? QC_DEFAULTS.sampleFps)));
+
+const SAMPLE_WIDTH = 64, SAMPLE_HEIGHT = 36;
+const SAMPLE_SIZE = SAMPLE_WIDTH * SAMPLE_HEIGHT;
+
+function hasPictureDetail(frame, level) {
+  const visited = new Uint8Array(frame.length);
+  for (let i = 0; i < frame.length; i++) {
+    if (visited[i] || frame[i] < level) continue;
+    const region = [i];
+    visited[i] = 1;
+    let left = SAMPLE_WIDTH, right = 0, top = SAMPLE_HEIGHT, bottom = 0;
+    for (let k = 0; k < region.length; k++) {
+      const j = region[k];
+      const x = j % SAMPLE_WIDTH, y = Math.floor(j / SAMPLE_WIDTH);
+      left = Math.min(left, x); right = Math.max(right, x);
+      top = Math.min(top, y); bottom = Math.max(bottom, y);
+      const add = (n) => {
+        if (!visited[n] && frame[n] >= level) {
+          visited[n] = 1;
+          region.push(n);
+        }
+      };
+      if (x > 0) add(j - 1);
+      if (x < SAMPLE_WIDTH - 1) add(j + 1);
+      if (y > 0) add(j - SAMPLE_WIDTH);
+      if (y < SAMPLE_HEIGHT - 1) add(j + SAMPLE_WIDTH);
+    }
+    if (region.length >= 0.01 * frame.length && (bottom - top >= 3 || right - left >= 0.25 * SAMPLE_WIDTH)) return true;
+  }
+  return false;
+}
+
+function isBlackPicture(frame, luma, boxes) {
+  if (frame.length !== SAMPLE_SIZE) return frame.every((v) => v < luma);
+  const mask = boxes?.length ? new Uint8Array(frame.length) : null;
+  for (const [left, top, right, bottom] of boxes ?? []) {
+    const x0 = Math.max(0, Math.floor(left * SAMPLE_WIDTH) - 1);
+    const y0 = Math.max(0, Math.floor(top * SAMPLE_HEIGHT) - 1);
+    const x1 = Math.min(SAMPLE_WIDTH, Math.ceil(right * SAMPLE_WIDTH) + 1);
+    const y1 = Math.min(SAMPLE_HEIGHT, Math.ceil(bottom * SAMPLE_HEIGHT) + 1);
+    for (let y = y0; y < y1; y++) mask.fill(1, y * SAMPLE_WIDTH + x0, y * SAMPLE_WIDTH + x1);
+  }
+  // Older renders lack overlay bounds, so use the legacy center band and connected detail.
+  const y0 = boxes ? 0 : 8, y1 = boxes ? SAMPLE_HEIGHT : 26;
+  let sum = 0, detail = 0, highlights = 0, pixels = 0;
+  const picture = mask ? Uint8Array.from(frame) : frame;
+  for (let i = y0 * SAMPLE_WIDTH; i < y1 * SAMPLE_WIDTH; i++) {
+    if (mask?.[i]) { picture[i] = 0; continue; }
+    const v = picture[i];
+    sum += v;
+    detail += Number(v >= 1.6 * luma);
+    highlights += Number(v >= 3 * luma);
+    pixels++;
+  }
+  return sum < luma * pixels && detail < 0.05 * pixels && highlights < 0.01 * pixels
+    && !hasPictureDetail(picture, 1.6 * luma);
+}
+
+// Minimal PNG decoder for 8-bit grayscale, non-interlaced images (what ffmpeg emits with format=gray).
+export function decodeGrayPng(buf) {
+  let off = 8, w = 0, h = 0;
+  const idat = [];
+  while (off < buf.length) {
+    const len = buf.readUInt32BE(off);
+    const type = buf.toString("ascii", off + 4, off + 8);
+    const data = buf.subarray(off + 8, off + 8 + len);
+    if (type === "IHDR") {
+      w = data.readUInt32BE(0); h = data.readUInt32BE(4);
+      if (data[8] !== 8 || data[9] !== 0 || data[12] !== 0) throw new Error("expected 8-bit gray non-interlaced PNG");
+    } else if (type === "IDAT") idat.push(data);
+    else if (type === "IEND") break;
+    off += 12 + len;
+  }
+  const raw = inflateSync(Buffer.concat(idat));
+  const px = new Uint8Array(w * h);
+  for (let y = 0; y < h; y++) {
+    const ft = raw[y * (w + 1)];
+    const row = raw.subarray(y * (w + 1) + 1, (y + 1) * (w + 1));
+    for (let x = 0; x < w; x++) {
+      const a = x > 0 ? px[y * w + x - 1] : 0;
+      const b = y > 0 ? px[(y - 1) * w + x] : 0;
+      const c = x > 0 && y > 0 ? px[(y - 1) * w + x - 1] : 0;
+      let v = row[x];
+      if (ft === 1) v += a;
+      else if (ft === 2) v += b;
+      else if (ft === 3) v += (a + b) >> 1;
+      else if (ft === 4) {
+        const p = a + b - c, pa = Math.abs(p - a), pb = Math.abs(p - b), pc = Math.abs(p - c);
+        v += pa <= pb && pa <= pc ? a : pb <= pc ? b : c;
+      }
+      px[y * w + x] = v & 255;
+    }
+  }
+  return { width: w, height: h, pixels: px };
+}
+
+// Group consecutive true flags into [startSec, endSec] runs.
+export function runs(flags, step) {
+  const out = [];
+  let s = -1;
+  flags.forEach((f, i) => {
+    if (f && s < 0) s = i;
+    if (!f && s >= 0) { out.push([s * step, i * step]); s = -1; }
+  });
+  if (s >= 0) out.push([s * step, flags.length * step]);
+  return out;
+}
+
+export function analyzeFrames(frames, fps, t = QC_DEFAULTS, overlaySamples = []) {
+  const step = 1 / fps;
+  const means = frames.map((f) => f.reduce((s, v) => s + v, 0) / f.length);
+  const lag = Math.max(1, Math.round((t.frozen.window ?? step) * fps));
+  const diffs = frames.map((f, i) => {
+    if (i < lag) return Infinity;
+    const p = frames[i - lag];
+    let d = 0;
+    for (let j = 0; j < f.length; j++) d += Math.abs(f[j] - p[j]);
+    return d / f.length;
+  });
+  const total = frames.length * step;
+  const black = runs(frames.map((f, i) => isBlackPicture(f, t.black.luma, overlaySamples[i])), step)
+    .filter(([a, b]) => b - a > t.black.maxRun && a > 0.5 && b < total - 0.5);
+  const staticFlags = diffs.map((d) => d < t.frozen.diff);
+  const frozen = runs(staticFlags, step).filter(([a, b]) => b - a > t.frozen.maxRun);
+  const staticRatio = staticFlags.filter(Boolean).length / Math.max(1, frames.length);
+  return { black, frozen, staticRatio, means, diffs };
+}
+
+function parseLoudnorm(stderr) {
+  const m = stderr.match(/\{\s*"input_i"[\s\S]*?\}/);
+  if (!m) return null;
+  const j = JSON.parse(m[0]);
+  return { integrated: Number(j.input_i), truePeak: Number(j.input_tp), lra: Number(j.input_lra) };
+}
+
+function parseSilence(stderr) {
+  const out = [];
+  let start = null;
+  for (const line of stderr.split("\n")) {
+    const s = line.match(/silence_start:\s*(-?[\d.]+)/);
+    const e = line.match(/silence_end:\s*([\d.]+)/);
+    if (s) start = Number(s[1]);
+    if (e && start !== null) { out.push([Math.max(0, start), Number(e[1])]); start = null; }
+  }
+  return out;
+}
+
+const speechLines = (scene, offset, span) => (scene.lines ?? [])
+  .map(({ start, end }) => [Math.max(start, offset - scene.start), Math.min(end, scene.duration, offset + span - scene.start)])
+  .filter(([start, end]) => end - start >= 0.05);
+
+const speechGap = (start, end, silence) => Math.min(silence.maxGap, 0.8 * (end - start));
+
+export function voiceGaps(timeline, { readVoice, offset = 0, span = timeline.duration - offset, silence = QC_DEFAULTS.silence } = {}) {
+  const gaps = [];
+  const level = 32768 * 10 ** (silence.noiseDb / 20);
+  for (const scene of timeline.scenes) {
+    const lines = speechLines(scene, offset, span);
+    if (!lines.length) continue;
+    let voice;
+    try {
+      if (scene.audio) voice = readVoice?.(scene.audio);
+    } catch { /* An unreadable source cannot contribute any narration. */ }
+    for (const [start, end] of lines) {
+      const at = scene.start - offset;
+      if (!voice) { gaps.push([start + at, end + at]); continue; }
+      const { samples, channels, sampleRate } = voice;
+      const first = Math.round(start * sampleRate), last = Math.round(end * sampleRate);
+      const min = Math.ceil(speechGap(start, end, silence) * sampleRate);
+      let quiet = first;
+      const record = (i) => { if (i - quiet >= min) gaps.push([quiet / sampleRate + at, i / sampleRate + at]); };
+      for (let i = first; i < last; i++) {
+        for (let c = 0; c < channels; c++) {
+          if (Math.abs(samples[i * channels + c] ?? 0) < level) continue;
+          record(i);
+          quiet = i + 1;
+          break;
+        }
+      }
+      record(last);
+    }
+  }
+  return gaps;
+}
+
+export async function sampleGrayFrames(video, step) {
+  const bytesPerFrame = SAMPLE_SIZE;
+  const frames = [];
+  let pending = Buffer.alloc(0), index = 0;
+  // Bundled FFmpeg has no fps/select filter; stream grayscale frames and subsample in Node.
+  await ffmpeg(["-loglevel", "error", "-i", video, "-an", "-vf", `scale=${SAMPLE_WIDTH}:${SAMPLE_HEIGHT},format=gray`, "-c:v", "rawvideo", "-threads", "1", "-f", "image2pipe", "pipe:1"], {
+    onStdout(chunk) {
+      const bytes = pending.length ? Buffer.concat([pending, chunk]) : chunk;
+      let start = 0;
+      for (; start + bytesPerFrame <= bytes.length; start += bytesPerFrame) {
+        if (index++ % step === 0) frames.push(Buffer.from(bytes.subarray(start, start + bytesPerFrame)));
+      }
+      pending = bytes.subarray(start);
+    },
+  });
+  if (pending.length) throw new Error("FFmpeg returned an incomplete grayscale frame");
+  return frames;
+}
+
+// A part render starts `offset` seconds into the timeline and runs `span` seconds: the duration
+// check, the narration intervals and the scene samples are taken on the file's own clock.
+export async function runQc({ video, timeline, outDir, bounds, readVoice, thresholds = {}, offset = 0, span = timeline.duration - offset }) {
+  const t = deepMerge(QC_DEFAULTS, thresholds);
+  const checks = [];
+  const add = (id, status, detail) => checks.push({ id, status, detail });
+  const voice = bounds?.voice;
+  const fallback = voice?.fallbackFor ? voice : bounds?.voiceFallback;
+  if (fallback?.fallbackFor) add("voice-fallback", "warn", fallback.provider &&
+      (fallback.provider !== "mango" || (fallback.fallbackFor.provider && fallback.fallbackFor.provider !== "mango"))
+    ? `used ${fallback.provider} (${fallback.model}) for all narration instead of ${fallback.fallbackFor.provider} (${fallback.fallbackFor.model})`
+    : `used stock voice "${fallback.voice}" (${fallback.model}) instead of the requested clone (${fallback.fallbackFor.model})`);
+
+  const probe = await ffprobe(video);
+  const v = probe.streams.find((s) => s.codec_type === "video");
+  const a = probe.streams.find((s) => s.codec_type === "audio");
+  const duration = Number(probe.format.duration);
+  if (!v) add("video-stream", "fail", "no video stream");
+  else {
+    add("video-codec", v.codec_name === "h264" ? "pass" : "warn", `${v.codec_name} ${v.pix_fmt}`);
+    add("resolution", v.width === timeline.width && v.height === timeline.height ? "pass" : "fail", `${v.width}x${v.height} (expected ${timeline.width}x${timeline.height})`);
+    const [num, den] = String(v.r_frame_rate).split("/").map(Number);
+    const fps = den ? num / den : num;
+    add("fps", Math.abs(fps - timeline.fps) < 0.01 ? "pass" : "fail", `${fps.toFixed(3)} fps (expected ${timeline.fps})`);
+  }
+  if (!a) add("audio-stream", "fail", "no audio stream");
+  else add("audio-codec", a.codec_name === "aac" ? "pass" : "warn", `${a.codec_name} ${a.sample_rate}Hz ${a.channels}ch`);
+  add("duration", Math.abs(duration - span) <= t.durationTolerance ? "pass" : "fail", `${duration.toFixed(2)}s (${offset ? `part from ${offset}s: ${+span.toFixed(2)}` : `timeline ${timeline.duration}`}s)`);
+
+  const fmt = (rs) => rs.map(([s, e]) => `${s.toFixed(1)}–${e.toFixed(1)}s`).join(", ");
+  const scheduled = timeline.scenes.flatMap((s) => speechLines(s, offset, span)
+    .map(([start, end]) => [start + s.start - offset, end + s.start - offset]));
+  let loud = null;
+  if (a) {
+    const minGap = scheduled.reduce((min, [s, e]) => Math.min(min, speechGap(s, e, t.silence)), t.silence.maxGap);
+    const { stderr } = await ffmpeg(["-i", video, "-vn", "-af", `silencedetect=noise=${t.silence.noiseDb}dB:d=${minGap},loudnorm=I=${t.loudness.target}:TP=${t.loudness.maxTruePeak}:print_format=json`, "-f", "null", "-"]);
+    loud = parseLoudnorm(stderr);
+    const silences = parseSilence(stderr);
+    const deadAir = silences.filter(([s, e]) => e - s >= t.silence.maxGap && s > 0.5 && e < duration - 1);
+    const cutSpeech = scheduled.flatMap(([start, end]) => silences
+      .map(([s, e]) => [Math.max(s, start), Math.min(e, end)])
+      .filter(([s, e]) => e - s >= speechGap(start, end, t.silence)));
+    if (loud) {
+      const off = Math.abs(loud.integrated - t.loudness.target);
+      add("loudness", off <= t.loudness.tolerance ? "pass" : off <= t.loudness.tolerance * 2 ? "warn" : "fail", `${loud.integrated.toFixed(1)} LUFS (target ${t.loudness.target}±${t.loudness.tolerance})`);
+      add("true-peak", loud.truePeak <= t.loudness.maxTruePeak ? "pass" : "warn", `${loud.truePeak.toFixed(1)} dBTP (max ${t.loudness.maxTruePeak})`);
+    } else add("loudness", "warn", "loudnorm produced no measurement");
+    add("dead-air", deadAir.length ? "warn" : "pass", deadAir.length ? fmt(deadAir) : `no gap > ${t.silence.maxGap}s`);
+    add("silence-in-mix-narration", cutSpeech.length ? "fail" : "pass", cutSpeech.length
+      ? fmt(cutSpeech) : scheduled.length ? "no silent gaps during scheduled speech" : "no narration scheduled");
+  }
+  const inSpeech = voiceGaps(timeline, { readVoice, offset, span, silence: t.silence });
+  add("silence-in-narration", inSpeech.length ? "fail" : "pass", inSpeech.length
+    ? `silent or missing voice stem: ${fmt(inSpeech)}`
+    : scheduled.length ? "no gaps in the voice stem" : "no narration scheduled");
+
+  const step = qcSampleStep(timeline.fps, t);
+  const frames = await sampleGrayFrames(video, step);
+  const overlaySamples = bounds ? frames.map((_, i) => {
+    const frame = i * step;
+    return frame % bounds.step === 0 ? bounds.samples[frame / bounds.step] : undefined;
+  }) : undefined;
+  const fa = analyzeFrames(frames, timeline.fps / step, t, overlaySamples);
+  add("black-frames", fa.black.length ? "fail" : "pass", fa.black.length ? fmt(fa.black) : "none");
+  add("frozen-segments", fa.frozen.length ? "warn" : "pass", fa.frozen.length ? `${fmt(fa.frozen)} (> ${t.frozen.maxRun}s without motion)` : "none");
+  add("static-ratio", fa.staticRatio <= t.staticRatioMax ? "pass" : "warn", `${(fa.staticRatio * 100).toFixed(0)}% of samples nearly static (max ${(t.staticRatioMax * 100).toFixed(0)}%)`);
+
+  // One frame per scene at 60% of its length (after entrances settle) for visual review.
+  const framesDir = join(outDir, "frames");
+  rmSync(framesDir, { recursive: true, force: true });
+  mkdirSync(framesDir, { recursive: true });
+  const samples = timeline.scenes.map((s, i) => ({ scene: s.id, type: s.type, at: Math.max(0, Math.min(duration - 0.05, s.start + s.duration * 0.6 - offset)), file: join(framesDir, `${String(i + 1).padStart(2, "0")}-${s.id}.jpg`), inFile: s.start + s.duration > offset && s.start < offset + duration }))
+    .filter((x) => x.inFile);
+  await pool(samples, 4, (s) => ffmpeg(["-ss", s.at.toFixed(3), "-i", video, "-frames:v", "1", "-vf", "scale=960:-2", "-c:v", "mjpeg", "-q:v", "4", "-y", s.file]));
+
+  const verdict = checks.some((c) => c.status === "fail") ? "fail" : checks.some((c) => c.status === "warn") ? "warn" : "pass";
+  return {
+    checkedAt: new Date().toISOString(),
+    video,
+    verdict,
+    probe: { duration, width: v?.width, height: v?.height, videoCodec: v?.codec_name, audioCodec: a?.codec_name, sizeBytes: Number(probe.format.size) },
+    loudness: loud,
+    ...(voice && { voice }),
+    ...(bounds?.audio && { audio: bounds.audio }),
+    checks,
+    frames: samples.map(({ scene, type, at, file }) => ({ scene, type, at: Math.round((at + offset) * 100) / 100, file })),
+  };
+}
+
+function deepMerge(a, b) {
+  const out = { ...a };
+  for (const [k, v] of Object.entries(b ?? {})) out[k] = v && typeof v === "object" && !Array.isArray(v) ? deepMerge(a[k] ?? {}, v) : v;
+  return out;
+}

@@ -1,0 +1,67 @@
+// @ts-check
+import { clamp01 } from "./ease.mjs";
+
+const LEAD = 0.05;
+const LINGER = 0.25;
+const FADE = 0.12;
+const MIN_READING = 0.6;
+const MAX_LINGER = 0.45;
+
+/** @typedef {{start: number, end: number, scene?: string, text?: string}} CaptionLine */
+/** @template {CaptionLine} T @param {T[]} items @param {ReadonlyMap<string, {start: number, end: number}>} [sceneBounds] */
+export function captionWindows(items, sceneBounds) {
+  const sorted = [...items].sort((a, b) => a.start - b.start);
+  const natural = sorted.map((item) => {
+    const bounds = item.scene === undefined ? undefined : sceneBounds?.get(item.scene);
+    const start = Math.max(bounds?.start ?? 0, item.start - LEAD);
+    const readingUnits = [...(item.text ?? "")].reduce((n, ch) => n
+      + (/\p{Script=Han}/u.test(ch) ? 1 : /[\p{L}\p{N}]/u.test(ch) ? 0.5 : 0), 0);
+    const linger = item.text
+      ? Math.min(MAX_LINGER, Math.max(LINGER, start + Math.max(MIN_READING, readingUnits / 12) - item.end))
+      : LINGER;
+    return { start, end: Math.min(bounds?.end ?? Infinity, item.end + linger) };
+  });
+  const joins = (/** @type {number} */ first, /** @type {number} */ next) => sorted[first].scene === sorted[next].scene
+    && natural[next].start <= natural[first].end + 1e-6;
+  return sorted.map((item, i) => {
+    const joinedIn = i > 0 && joins(i - 1, i);
+    const joinedOut = i + 1 < sorted.length && joins(i, i + 1);
+    return {
+      item,
+      start: joinedIn ? item.start : natural[i].start,
+      end: joinedOut ? sorted[i + 1].start : natural[i].end,
+      joinedIn,
+      joinedOut,
+    };
+  });
+}
+
+/** @template {CaptionLine} T @param {ReturnType<typeof captionWindows<T>>} windows @param {number} t */
+export function captionAt(windows, t) {
+  let lo = 0, hi = windows.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (t >= windows[mid].start) lo = mid + 1;
+    else hi = mid;
+  }
+  const window = windows[lo - 1];
+  if (!window || t >= window.end) return undefined;
+  const fadeIn = window.joinedIn ? 1 : clamp01((t - window.start) / FADE);
+  const fadeOut = window.joinedOut ? 1 : clamp01((window.end - t) / FADE);
+  return { item: window.item, fadeIn, opacity: Math.min(fadeIn, fadeOut) };
+}
+
+/** @param {{text: string, start: number, end: number, words?: {text: string, startMs: number, endMs: number}[]}} item
+ * @param {number} t */
+export function captionSpokenCount(item, t) {
+  if (item.words?.length) {
+    let spoken = 0;
+    for (const word of item.words) {
+      if (t * 1000 + 1e-6 < word.startMs) break;
+      spoken += [...word.text].length;
+    }
+    return spoken;
+  }
+  const progress = clamp01((t - item.start) / Math.max(0.1, item.end - item.start));
+  return Math.floor(progress * [...item.text].length + 0.5);
+}

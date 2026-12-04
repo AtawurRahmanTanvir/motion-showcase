@@ -1,0 +1,76 @@
+#!/usr/bin/env node
+// OneVideo CLI — a staged, gated pipeline for narrated data/documentary videos on Remotion.
+import { parseArgs } from "./lib/core/args.mjs";
+import { UserError } from "./lib/core/project.mjs";
+import * as plan from "./commands/plan.mjs";
+import * as media from "./commands/media.mjs";
+import { bgm } from "./commands/bgm.mjs";
+import { mix } from "./commands/mix.mjs";
+import { narration } from "./commands/narration.mjs";
+import { sfx } from "./commands/sfx.mjs";
+import * as render from "./commands/render.mjs";
+import * as library from "./commands/library.mjs";
+import * as director from "./commands/director.mjs";
+import * as archive from "./commands/archive.mjs";
+import { dispatch } from "./lib/core/worker.mjs";
+
+const COMMANDS = {
+  init: [plan.init, "init <dir> [--pipeline data-explainer] [--mode draft|preview|release] [--runtime remotion] [--style midnight-data] [--aspect 16:9] [--title …] [--example spacex-motion|spacex-ipo|promo-demo]"],
+  status: [plan.status, "status                       stage table + next director doc"],
+  validate: [plan.validate, "validate [--strict]          schemas + pre-compose gates"],
+  fix: [plan.fix, "fix [--apply]                the gates' own fixes (sticker positions, a late opening cue), re-checked; --apply writes plan/storyboard.json"],
+  approve: [plan.approve, "approve <stage> [--note …]   human sign-off (hash-locked)"],
+  tts: [media.tts, "tts [--sample] [--audition \"描述1|描述2\"] [--dry] [--force] [--only s1,s2]   sentence-level narration → plan/timings.json; --audition: several designed voices read the opening line → out/audition/"],
+  narration: [narration, "narration [--aspect 9:16]   record an existing measured narration take without synthesizing"],
+  mix: [mix, "mix [--aspect 9:16] [--compare [MP4]]   render shadow PCM stems and master; optionally compare with rendered AAC"],
+  music: [media.music, "music [--preset ambient|pulse|documentary|bright] [--sfx name,…] [--force]   BGM + legacy SFX preparation"],
+  bgm: [bgm, "bgm [--preset ambient|pulse|documentary|bright|story] [--duration SEC] [--aspect 9:16] [--force]   prepare background music without preparing sound effects"],
+  sfx: [sfx, "sfx [name,…] [--aspect 9:16] [--force]   prepare sound effects without preparing BGM"],
+  timeline: [media.timeline, "timeline [--force]           compile plan/timeline.json"],
+  assets: [media.assets, "assets search <query> [--provider …] [--kind video] | assets suggest [--scene id,…] [--per 3] [--kind both|image|video] [--write [--no-generate]] [--no-llm] | assets fetch [--only id] [--force] [--jobs 3]   (suggest: licensed footage + photos per scene before the storyboard, an AI still where nothing fits; generate: AI image / video)"],
+  capture: [media.capture, "capture <url> --id <asset> [--device phone|tablet|desktop] [--wait ms] [--click sel,…] [--rects name=sel,…] [--full] [--dark]   real UI screenshot → public/assets/<id>.png (+ named rects)"],
+  screen: [media.screen, "screen <asset> [--at s] [--threshold 40]   corners of a dark device screen in footage → footage.props.screen"],
+  depth: [media.depth, "depth [asset ids] [--step N] [--force]   depth maps for parallax / text-behind-subject (VM python + ONNX)"],
+  decide: [media.decide, "decide <category> <subject> --selected X [--options a,b] [--reason …]"],
+  render: [render.render, "render [--legacy-audio] [--draft] [--scenes a,b | --from s --to s | --frames 0-90] [--aspect 9:16] [--note …] [--concurrency N] [--force]   → out/versions/vN (--aspect: out/<name>.9x16.mp4)"],
+  versions: [render.versions, "versions [--json]            render log (out/renders.json): v, kind, range, timeline hash, note"],
+  stills: [render.stills, "stills [--scene id,id] [--at 0.7|0.3,0.9] [--aspect 9:16]   JPEG per scene (and fraction) → out/stills/"],
+  preview: [render.preview, "preview [--at 0.3,0.8] [--force]   stills of every scene → out/qc/preview-NN.jpg + plan/preview.json; the user approves it before the full render"],
+  sheet: [director.sheet, "sheet [--fps 1] [--from s] [--to s] [--cols 6] [--video v3|prev|file] [--vs v2|prev]   contact sheets → out/qc/sheet-NN.jpg (compare-NN.jpg with --vs)"],
+  look: [director.look, "look [--focus …] [--models a,b] [--passes 2] [--jobs 3] [--fps N] [--from s] [--to s] [--video v3|prev|file]   vision-model review of the render → out/qc/look.json"],
+  studio: [render.studio, "studio [--port 3000]         Remotion Studio on this project"],
+  qc: [render.qc, "qc [--video v3|prev|file]    post-render review → plan/review.json"],
+  publish: [render.publish, "publish [--force] [--stems] [--formats 9:16,1:1] [--no-web | --web-only] [--no-archive]  SRT/VTT, chapters, description, web renditions 1080p/720p/480p for the player site (+ stems, + other sizes with their captions) → out/publish/ (needs approved review); then archive when ONEVIDEO_DRIVE_URL is set; --web-only only encodes the renditions of the cut already published (no review needed)"],
+  stems: [render.stems, "stems [--video v3|file] [--aspect 9:16] [--only voice,music,sfx,master]  locate the render's PCM stems"],
+  build: [render.build, "build [--mode draft|preview|release | --draft] [--concurrency N]   prepare inputs, then draft render, preview, or approved release render → qc"],
+  lib: [library.lib, "lib list [--kind sfx|lottie] [--category c] | search <words> | import <candidates.json> | merge <catalog.json> | verify | recipe [<name> --id x --set k=v]"],
+  archive: [archive.archive, "archive [--dry] [--stems] [--prune [--keep 2]] [--settle s] [--takeover] | archive --all [--in dir]   renders, publish kit, plan, voice, source media → MangoDrive (sha256 read-back) + plan/archive.json; --prune drops older renders here; --all: every project under dir (skips files written in the last 600s); a project archived from another machine is skipped unless --takeover"],
+  restore: [archive.restore, "restore [paths…] [--force] | restore <project> [--into dir]   bring archived files back from MangoDrive"],
+  handoff: [director.handoff, "handoff [--lock …] [--next …]   where the project stands → plan/handoff.md (read it when taking over)"],
+  doctor: [render.doctor, "doctor                       environment check"],
+};
+
+function help() {
+  console.log("onevideo <command> [options]\n");
+  for (const [, usage] of Object.values(COMMANDS)) console.log(`  ${usage}`);
+  console.log("\nDocs: SKILL.md · stages/*.md · references/*.md");
+}
+
+const [cmd, ...rest] = process.argv.slice(2);
+const wantsHelp = (a) => a === "--help" || a === "-h";
+if (!cmd || cmd === "help" || wantsHelp(cmd)) help();
+// `<command> --help` prints its usage; it must never run the command (render, publish …).
+else if (COMMANDS[cmd] && rest.some(wantsHelp)) console.log(`onevideo ${COMMANDS[cmd][1]}`);
+else if (!COMMANDS[cmd]) {
+  console.error(`unknown command "${cmd}"\n`);
+  help();
+  process.exitCode = 2;
+} else {
+  try {
+    // render / build / depth / stills / preview / publish --formats go to a worker when ONEVIDEO_WORKERS is set (--local: run here).
+    if (!(await dispatch(cmd, rest))) await COMMANDS[cmd][0](parseArgs(rest, { booleans: ["force", "dry", "sample", "draft", "strict", "json", "stems", "full", "dark", "local", "write", "noLlm", "prune", "noArchive", "noWeb", "webOnly", "all", "noGenerate", "legacyAudio"] }));
+  } catch (e) {
+    console.error(`✗ ${e instanceof UserError ? e.message : e.stack ?? e.message}`);
+    process.exitCode = 1;
+  }
+}

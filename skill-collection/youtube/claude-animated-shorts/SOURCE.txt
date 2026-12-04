@@ -1,0 +1,6 @@
+Item: mromidev — claude-animated-shorts (cartoon-3d-short skill, 6k stars)
+Type: GitHub repo clone
+Source URL: https://github.com/mromidev/claude-animated-shorts
+Found via: sabbirz.com guide linked from search results
+Downloaded: 2026-12-03 (git clone --depth 1; download only, no scripts executed)
+Use: 55-70s vertical animated story shorts: 2D characters in 3D worlds (three.js in Remotion); style guide measured from 20 reference shorts + 38 reference frames.

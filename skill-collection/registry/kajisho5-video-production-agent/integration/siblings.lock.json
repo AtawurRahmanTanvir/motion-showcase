@@ -1,0 +1,167 @@
+{
+  "format": "video-agent/siblings-lock@1",
+  "note": "Written by scripts/repin.py (ADR-117): the release each sibling Skill's pin was taken from. Integration clones each sibling at this tag and checks the commit.",
+  "siblings": {
+    "artifacts": {
+      "repo": "kajisho5/artifacts-skill",
+      "tag": "v0.5.0",
+      "sha": "61ca0cad95438ace958939b7ea222abaad246470",
+      "version": "0.5.0",
+      "pin": "src/video_agent/tools/artifacts/contract_0.5.0.json"
+    },
+    "audio-production": {
+      "repo": "kajisho5/audio-production-skill",
+      "tag": "v1.6.1",
+      "sha": "a1fc06f185d72c196b7f02cc94250165143a04d8",
+      "version": "1.6.1",
+      "pin": "src/video_agent/tools/audio_production/contract_1.6.1.json"
+    },
+    "blender": {
+      "repo": "kajisho5/blender-skill",
+      "tag": "blender-skill-v0.32.0",
+      "sha": "80fee8491bae7cae5d60f7059324b4384544be08",
+      "version": "0.32.0",
+      "pin": "src/video_agent/skills/pins/blender-skill_0.32.0.json"
+    },
+    "color-grading": {
+      "repo": "kajisho5/color-grading-skill",
+      "tag": "v1.2.1",
+      "sha": "07e40a42ea7ae62d25174fd83cbd732a4f40ff5a",
+      "version": "1.2.1",
+      "pin": "src/video_agent/tools/color_grading/contract_1.2.1.json"
+    },
+    "detection": {
+      "repo": "kajisho5/detection-skill",
+      "tag": "v0.2.7",
+      "sha": "eeb0bf0d8000bbbd0e1004305b35cdddf54a53f3",
+      "version": "0.2.7",
+      "pin": "src/video_agent/tools/detection/contract_0.2.7.json"
+    },
+    "diarization": {
+      "repo": "kajisho5/diarization-skill",
+      "tag": "v1.0.1",
+      "sha": "e49556e997e61c3fb7a882439f5fba796030a880",
+      "version": "1.0.1",
+      "pin": "src/video_agent/tools/diarization/contract_1.0.1.json"
+    },
+    "dubbing": {
+      "repo": "kajisho5/dubbing-skill",
+      "tag": "v1.1.3",
+      "sha": "2d5804c2018e4ecc6dc4226d97e0fd1802743eb8",
+      "version": "1.1.3",
+      "pin": "src/video_agent/tools/dubbing/contract_1.1.3.json"
+    },
+    "hyperframes": {
+      "repo": "kajisho5/hyperframes-skill",
+      "tag": "v0.15.2",
+      "sha": "e71726f01211b41c2de51e9d04b2f32cf20e8683",
+      "version": "0.15.2",
+      "pin": "src/video_agent/skills/pins/hyperframes-skill_0.15.2.json"
+    },
+    "imagemagick": {
+      "repo": "kajisho5/imagemagick-skill",
+      "tag": "v1.0.0",
+      "sha": "5a8eb0048571cfa225edfcbc7096d4e3773914dd",
+      "version": "1.0.0",
+      "pin": "src/video_agent/tools/imagemagick/contract_1.0.0.json"
+    },
+    "ingest": {
+      "repo": "kajisho5/ingest-skill",
+      "tag": "v1.1.0",
+      "sha": "9f5247e46c02b3b8707aa6bcff10b63a75899013",
+      "version": "1.1.0",
+      "pin": "src/video_agent/tools/ingest/contract_1.1.0.json"
+    },
+    "media-analysis": {
+      "repo": "kajisho5/media-analysis-skill",
+      "tag": "v0.3.0",
+      "sha": "093254f7ac887e53c7c658c6f99a844848a37fb9",
+      "version": "0.3.0",
+      "pin": "src/video_agent/tools/media_analysis/contract_0.3.0.json"
+    },
+    "motion-graphics": {
+      "repo": "kajisho5/motion-graphics-skill",
+      "tag": "v1.0.0",
+      "sha": "a7b92dcb395c309d17ef835e5a0c068ad6441626",
+      "version": "1.0.0",
+      "pin": "src/video_agent/tools/motion_graphics/contract_1.0.0.json"
+    },
+    "nle-bridge": {
+      "repo": "kajisho5/nle-bridge-skill",
+      "tag": "v0.1.4",
+      "sha": "3f1a0bd3535fd069083f868fda5d96191399700e",
+      "version": "0.1.4",
+      "pin": "src/video_agent/tools/nle_bridge/contract_0.1.4.json"
+    },
+    "publish": {
+      "repo": "kajisho5/publish-skill",
+      "tag": "v1.0.0",
+      "sha": "ec82a9634e638279d0eba7e4fc370c5650b9b944",
+      "version": "1.0.0",
+      "pin": "src/video_agent/tools/publish/contract_1.0.0.json"
+    },
+    "qc": {
+      "repo": "kajisho5/qc-skill",
+      "tag": "v1.4.5",
+      "sha": "ae132e29f93c88d016108bad896019330190adf4",
+      "version": "1.4.5",
+      "pin": "src/video_agent/tools/qc/contract_1.4.5.json"
+    },
+    "remotion-ffmpeg": {
+      "repo": "kajisho5/remotion-ffmpeg-skill",
+      "tag": "v0.21.1",
+      "sha": "104fdd1f62d122d4decba8759fc7e56c475af1f5",
+      "version": "0.21.1",
+      "pin": "src/video_agent/tools/remotion/contract_0.21.1.json"
+    },
+    "slide-sync": {
+      "repo": "kajisho5/slide-sync-skill",
+      "tag": "v0.1.3",
+      "sha": "5d8dfd77222f1a032ba8329d147677d1b2e6c2d1",
+      "version": "0.1.3",
+      "pin": "src/video_agent/tools/slide_sync/contract_0.1.3.json"
+    },
+    "sound-design": {
+      "repo": "kajisho5/sound-design-skill",
+      "tag": "v0.3.6",
+      "sha": "438a490bef0e79e93338a3c6bf12300d6724eedd",
+      "version": "0.3.6",
+      "pin": "src/video_agent/tools/sound_design/contract_0.3.6.json"
+    },
+    "subtitle": {
+      "repo": "kajisho5/subtitle-skill",
+      "tag": "v1.1.0",
+      "sha": "3d7cee55c13e2f52e41c00cdcc3ea56148625a59",
+      "version": "1.1.0",
+      "pin": "src/video_agent/tools/subtitle/contract_1.1.0.json"
+    },
+    "thumbnail": {
+      "repo": "kajisho5/thumbnail-skill",
+      "tag": "v1.0.0",
+      "sha": "fc4b4edeb2298228e2f6db336918f5269cd0c52b",
+      "version": "1.0.0",
+      "pin": "src/video_agent/tools/thumbnail/contract_1.0.0.json"
+    },
+    "transcription": {
+      "repo": "kajisho5/transcription-skill",
+      "tag": "v0.16.2",
+      "sha": "521f577de9cc30c040412e97f36ad55feba4d070",
+      "version": "0.16.2",
+      "pin": "src/video_agent/tools/transcription/contract_0.16.2.json"
+    },
+    "video-editing": {
+      "repo": "kajisho5/video-editing-skill",
+      "tag": "v0.10.1",
+      "sha": "38301b2a902c049bbe9621603ee65b9feec598a0",
+      "version": "0.10.1",
+      "pin": "src/video_agent/tools/video_editing/contract_0.10.1.json"
+    },
+    "voice-enhance": {
+      "repo": "kajisho5/voice-enhance-skill",
+      "tag": "v1.1.0",
+      "sha": "81846e288be7366e1b301d9426da51378fc85a74",
+      "version": "1.1.0",
+      "pin": "src/video_agent/tools/voice_enhance/contract_1.1.0.json"
+    }
+  }
+}

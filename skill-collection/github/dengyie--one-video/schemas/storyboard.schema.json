@@ -1,0 +1,3836 @@
+{
+  "$id": "onevideo/storyboard",
+  "title": "plan/storyboard.json — visuals per scene (types = template scene components)",
+  "type": "object",
+  "required": [
+    "scenes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/scene"
+      }
+    }
+  },
+  "$defs": {
+    "transitionType": {
+      "enum": [
+        "fade",
+        "slide",
+        "push",
+        "whip",
+        "zoom",
+        "punch",
+        "iris",
+        "wipe",
+        "clock",
+        "dip",
+        "through",
+        "cut"
+      ]
+    },
+    "transition": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/transitionType"
+        },
+        {
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "$ref": "#/$defs/transitionType"
+            },
+            "duration": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "direction": {
+              "enum": [
+                "left",
+                "right",
+                "up",
+                "down"
+              ]
+            },
+            "sfx": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "sound for this boundary; null silences it"
+            },
+            "focus": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "through: screen point [x, y] (0–1) to dive at; default the outgoing subject from its depth map"
+            }
+          }
+        }
+      ]
+    },
+    "camera": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/cameraMove"
+        },
+        {
+          "type": "object",
+          "required": [
+            "move"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "move": {
+              "$ref": "#/$defs/cameraMove"
+            },
+            "amount": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3
+            }
+          }
+        }
+      ]
+    },
+    "cameraMove": {
+      "enum": [
+        "static",
+        "drift",
+        "push",
+        "pull",
+        "pan-left",
+        "pan-right",
+        "rise",
+        "handheld"
+      ]
+    },
+    "at": {
+      "oneOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "required": [
+            "phrase"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "phrase": {
+              "type": "string",
+              "minLength": 1
+            },
+            "offset": {
+              "type": "number"
+            }
+          }
+        }
+      ]
+    },
+    "compareSide": {
+      "type": "object",
+      "required": [
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "cue": {
+          "type": "string",
+          "description": "name of a cue in scene.cues; this side appears when it resolves"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "value": {
+          "type": "number"
+        },
+        "format": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "prefix": {
+              "type": "string"
+            },
+            "suffix": {
+              "type": "string"
+            },
+            "decimals": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "compact": {
+              "enum": [
+                "none",
+                "zh",
+                "en"
+              ]
+            }
+          }
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "itemCues": {
+          "type": "array",
+          "items": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "description": "cue name per item (null = the side's stagger); the item appears when its cue resolves, e.g. on the words that say it"
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^(#[0-9A-Fa-f]{3,8}|[a-z]+)$"
+        },
+        "asset": {
+          "type": "string"
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "required": [
+        "id",
+        "type"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "type": {
+          "enum": [
+            "title",
+            "chapter",
+            "stat-cards",
+            "bar-compare",
+            "bar-race",
+            "line-chart",
+            "share",
+            "timeline",
+            "quote",
+            "bullets",
+            "media",
+            "compare",
+            "sources",
+            "kinetic",
+            "headline",
+            "unit-grid",
+            "scale-compare",
+            "price-chart",
+            "map",
+            "focus",
+            "split",
+            "photo-stack",
+            "footage",
+            "parallax",
+            "canvas",
+            "tableau",
+            "device",
+            "match-cut"
+          ]
+        },
+        "props": {
+          "type": "object"
+        },
+        "header": {
+          "type": "object",
+          "required": [
+            "title"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "subtitle": {
+              "type": "string"
+            }
+          }
+        },
+        "chapter": {
+          "type": "string"
+        },
+        "cues": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/at"
+          }
+        },
+        "sfx": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "sound"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "sound": {
+                "type": "string",
+                "pattern": "^(synth:)?[a-z0-9][a-z0-9-]*$",
+                "description": "library id or category (onevideo lib list), a procedural sound (whoosh, tick, impact, riser, pop, chime), or synth:<name> to force the procedural one"
+              },
+              "at": {
+                "$ref": "#/$defs/at"
+              },
+              "volume": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          }
+        },
+        "enter": {
+          "$ref": "#/$defs/transition",
+          "description": "transition into this scene; wins over the previous scene's exit"
+        },
+        "camera": {
+          "$ref": "#/$defs/camera"
+        },
+        "exit": {
+          "$ref": "#/$defs/transition"
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0.5
+        },
+        "minDuration": {
+          "type": "number",
+          "minimum": 0.5
+        },
+        "hold": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "background": {
+          "enum": [
+            "default",
+            "plain",
+            "grid",
+            "stars",
+            "aurora",
+            "particles",
+            "waves",
+            "media"
+          ]
+        },
+        "backdrop": {
+          "description": "Full-bleed photo or footage behind the scene (charts sit on frosted cards above it).",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "asset"
+          ],
+          "properties": {
+            "asset": {
+              "type": "string"
+            },
+            "dim": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "blur": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 40
+            },
+            "motion": {
+              "enum": [
+                "in",
+                "out",
+                "left",
+                "right",
+                "up",
+                "none"
+              ]
+            },
+            "startFrom": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "captions": {
+          "type": "boolean"
+        },
+        "captionY": {
+          "description": "Top edge of narration captions as a fraction of frame height, by aspect. Device scenes keep their reserved caption slot.",
+          "type": "object",
+          "propertyNames": { "enum": ["16:9", "9:16", "1:1", "4:5"] },
+          "additionalProperties": { "type": "number", "minimum": 0, "maximum": 0.85 }
+        },
+        "intent": {
+          "type": "string"
+        },
+        "overlays": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/overlay"
+          }
+        },
+        "shots": {
+          "description": "camera shot track over the whole scene (content + overlays): \"auto\" = one framing per caption line alternating moves and cuts, or a list of shots",
+          "oneOf": [
+            {
+              "const": "auto"
+            },
+            {
+              "type": "object",
+              "required": [
+                "auto"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "auto": {
+                  "const": true
+                },
+                "each": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "zoom": {
+                      "type": "number",
+                      "minimum": 0.5,
+                      "maximum": 3
+                    },
+                    "rotate": {
+                      "type": "number",
+                      "minimum": -10,
+                      "maximum": 10
+                    },
+                    "ease": {
+                      "type": "number",
+                      "minimum": 0.05,
+                      "maximum": 4
+                    },
+                    "cut": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/shot"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "format": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "prefix": {
+          "type": "string"
+        },
+        "suffix": {
+          "type": "string"
+        },
+        "decimals": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "compact": {
+          "enum": [
+            "none",
+            "zh",
+            "en"
+          ]
+        }
+      }
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^(#[0-9A-Fa-f]{3,8}|[a-z]+)$"
+    },
+    "overlay": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "additionalProperties": false,
+      "description": "motion graphic layered over the scene at a cue; x/y/from/to/rect are fractions of the frame, size is in layout units (px at 1080)",
+      "properties": {
+        "type": {
+          "enum": [
+            "lottie",
+            "icon",
+            "burst",
+            "confetti",
+            "arrow",
+            "mark",
+            "callout",
+            "stamp",
+            "lower-third",
+            "spotlight",
+            "flash",
+            "image",
+            "word"
+          ]
+        },
+        "at": {
+          "$ref": "#/$defs/at"
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0.1,
+          "description": "seconds on screen; default until the scene ends"
+        },
+        "sfx": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^(auto|(synth:)?[a-z0-9][a-z0-9-]*)$"
+            },
+            {
+              "type": "object",
+              "required": [
+                "sound"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "sound": {
+                  "type": "string",
+                  "pattern": "^(auto|(synth:)?[a-z0-9][a-z0-9-]*)$"
+                },
+                "volume": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            }
+          ],
+          "description": "sound at the overlay's cue: library id/category, \"auto\" (by overlay type), or null for none"
+        },
+        "x": {
+          "type": "number",
+          "minimum": -0.5,
+          "maximum": 1.5
+        },
+        "y": {
+          "type": "number",
+          "minimum": -0.5,
+          "maximum": 1.5
+        },
+        "aspects": {
+          "description": "x/y/size (offset for a sticker pinned with `on`) for one frame only, e.g. {\"9:16\": {\"y\": 0.3}}: a sticker that fits the main cut but covers text in a variant (onevideo stills --aspect reports it, onevideo fix writes it)",
+          "type": "object",
+          "propertyNames": { "pattern": "^[0-9]+:[0-9]+$" },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "minProperties": 1,
+            "properties": {
+              "x": { "type": "number", "minimum": -0.5, "maximum": 1.5 },
+              "y": { "type": "number", "minimum": -0.5, "maximum": 1.5 },
+              "size": { "type": "number", "minimum": 8 },
+              "offset": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
+            }
+          }
+        },
+        "size": {
+          "type": "number",
+          "minimum": 8
+        },
+        "color": {
+          "$ref": "#/$defs/color"
+        },
+        "src": {
+          "type": "string",
+          "minLength": 1,
+          "description": "lottie: library id or category (onevideo lib list --kind lottie) or a .json under public/"
+        },
+        "tint": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "lottie: recolour every static fill/stroke (black line icons are tinted to the theme text colour automatically)"
+        },
+        "loop": {
+          "type": "boolean"
+        },
+        "speed": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 4
+        },
+        "icon": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string"
+        },
+        "ring": {
+          "type": "boolean"
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 300
+        },
+        "origin": {
+          "enum": [
+            "top",
+            "point"
+          ]
+        },
+        "from": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number",
+            "minimum": -0.5,
+            "maximum": 1.5
+          }
+        },
+        "to": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number",
+            "minimum": -0.5,
+            "maximum": 1.5
+          }
+        },
+        "curve": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "kind": {
+          "enum": [
+            "circle",
+            "box",
+            "underline",
+            "highlight",
+            "strike"
+          ]
+        },
+        "rect": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "number",
+            "minimum": -0.5,
+            "maximum": 1.5
+          }
+        },
+        "on": {
+          "description": "pin to a scene element instead of x/y/rect, so it follows the content in any aspect: stat-cards card1…/a card cue, compare left/right/left-value/right-value, share ring/seg1…/a segment cue, bar-compare bar1…/an item cue, bar-race bar1…/rank1…/period, line-chart point1…/last/s2-point1…/note1…/an annotation cue, canvas an item id",
+          "type": "string",
+          "minLength": 1
+        },
+        "place": {
+          "description": "where on the `on` element (default: top-right for stamp/icon/lottie/image/callout, centre otherwise)",
+          "enum": ["center", "top", "bottom", "left", "right", "top-left", "top-right", "bottom-left", "bottom-right"]
+        },
+        "offset": {
+          "description": "[dx, dy] in layout units from the `place` point, for a sticker beside a small element (a chart point) instead of on it",
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "text": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "side": {
+          "enum": [
+            "left",
+            "right"
+          ]
+        },
+        "rotate": {
+          "type": "number"
+        },
+        "scrim": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "word: backing strength for legibility; set over media automatically, 0 = none"
+        },
+        "asset": {
+          "type": "string",
+          "minLength": 1
+        },
+        "shape": {
+          "enum": [
+            "circle",
+            "rounded"
+          ]
+        },
+        "style": {
+          "enum": [
+            "slam",
+            "rise",
+            "type"
+          ],
+          "description": "word overlay entrance"
+        }
+      }
+    },
+    "when": {
+      "description": "like `at`, plus {beat: n} = the nth music beat counted from the scene start",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/at"
+        },
+        {
+          "type": "object",
+          "required": [
+            "beat"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "beat": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "offset": {
+              "type": "number"
+            }
+          }
+        }
+      ]
+    },
+    "shot": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "one framing on the scene's shot track; cut = jump on this frame, else travel in `ease` s",
+      "properties": {
+        "at": {
+          "$ref": "#/$defs/when"
+        },
+        "cue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 3
+        },
+        "x": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "focus": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "number",
+            "minimum": -0.5,
+            "maximum": 1.5
+          },
+          "description": "[x, y, w, h] region (frame fractions) to frame"
+        },
+        "rotate": {
+          "type": "number",
+          "minimum": -10,
+          "maximum": 10
+        },
+        "cut": {
+          "type": "boolean"
+        },
+        "ease": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 4
+        },
+        "snap": {
+          "type": "boolean",
+          "description": "false = do not snap to a beat"
+        },
+        "offset": {
+          "type": "number",
+          "description": "seconds added to a cue"
+        }
+      }
+    }
+  },
+  "props": {
+    "title": {
+      "type": "object",
+      "required": [
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kicker": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        }
+      }
+    },
+    "chapter": {
+      "type": "object",
+      "required": [
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "index": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitle": {
+          "type": "string"
+        }
+      }
+    },
+    "stat-cards": {
+      "type": "object",
+      "required": [
+        "cards"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "columns": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "cards": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "value",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "type": "number"
+              },
+              "from": {
+                "type": "number"
+              },
+              "format": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "prefix": {
+                    "type": "string"
+                  },
+                  "suffix": {
+                    "type": "string"
+                  },
+                  "decimals": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 4
+                  },
+                  "compact": {
+                    "enum": [
+                      "none",
+                      "zh",
+                      "en"
+                    ]
+                  }
+                }
+              },
+              "label": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "noteCue": {
+                "type": "string",
+                "description": "name of a cue in scene.cues; the note appears when it resolves, e.g. on the words that say it"
+              },
+              "color": {
+                "type": "string",
+                "pattern": "^(#[0-9A-Fa-f]{3,8}|[a-z]+)$"
+              },
+              "cue": {
+                "type": "string",
+                "description": "name of a cue in scene.cues; the item appears when it resolves"
+              }
+            }
+          }
+        }
+      }
+    },
+    "bar-compare": {
+      "type": "object",
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "format": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "prefix": {
+              "type": "string"
+            },
+            "suffix": {
+              "type": "string"
+            },
+            "decimals": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "compact": {
+              "enum": [
+                "none",
+                "zh",
+                "en"
+              ]
+            }
+          }
+        },
+        "sort": {
+          "enum": [
+            "none",
+            "desc",
+            "asc"
+          ]
+        },
+        "max": {
+          "type": "number"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "number"
+              },
+              "color": {
+                "type": "string",
+                "pattern": "^(#[0-9A-Fa-f]{3,8}|[a-z]+)$"
+              },
+              "highlight": {
+                "type": "boolean"
+              },
+              "note": {
+                "type": "string"
+              },
+              "cue": {
+                "type": "string",
+                "description": "name of a cue in scene.cues; the item appears when it resolves"
+              }
+            }
+          }
+        }
+      }
+    },
+    "bar-race": {
+      "type": "object",
+      "required": [
+        "periods",
+        "series"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "format": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "prefix": {
+              "type": "string"
+            },
+            "suffix": {
+              "type": "string"
+            },
+            "decimals": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "compact": {
+              "enum": [
+                "none",
+                "zh",
+                "en"
+              ]
+            }
+          }
+        },
+        "top": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 15
+        },
+        "periods": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string"
+          }
+        },
+        "series": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "values"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "color": {
+                "type": "string",
+                "pattern": "^(#[0-9A-Fa-f]{3,8}|[a-z]+)$"
+              },
+              "group": {
+                "type": "string"
+              },
+              "values": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              },
+              "cue": {
+                "type": "string",
+                "description": "cue name: this bar is called out (glow, lit value, settling to a faint glow after ~2.4s) from when the cue resolves, e.g. on the words that say its name or value"
+              }
+            }
+          }
+        },
+        "groupColors": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^(#[0-9A-Fa-f]{3,8}|[a-z]+)$"
+          }
+        },
+        "maxSwapDuration": {
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 1.6,
+          "description": "Maximum duration in seconds of each ranking swap (default 1.6)"
+        },
+        "periodCues": {
+          "type": "array",
+          "items": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "description": "cue name per period (null = auto); the swap into period k starts when its cue resolves"
+        }
+      }
+    },
+    "line-chart": {
+      "type": "object",
+      "required": [
+        "series"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "xLabel": {
+          "type": "string"
+        },
+        "yLabel": {
+          "type": "string"
+        },
+        "format": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "prefix": {
+              "type": "string"
+            },
+            "suffix": {
+              "type": "string"
+            },
+            "decimals": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "compact": {
+              "enum": [
+                "none",
+                "zh",
+                "en"
+              ]
+            }
+          }
+        },
+        "yMin": {
+          "type": "number"
+        },
+        "yMax": {
+          "type": "number"
+        },
+        "series": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "points"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "color": {
+                "type": "string",
+                "pattern": "^(#[0-9A-Fa-f]{3,8}|[a-z]+)$"
+              },
+              "points": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": [
+                      "number",
+                      "string"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "annotations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "x",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "x": {
+                "type": [
+                  "number",
+                  "string"
+                ]
+              },
+              "label": {
+                "type": "string"
+              },
+              "series": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "cue": {
+                "type": "string",
+                "description": "name of a cue in scene.cues; the item appears when it resolves"
+              }
+            }
+          }
+        },
+        "drawCue": {
+          "type": "string",
+          "description": "name of a cue in scene.cues; the item appears when it resolves"
+        },
+        "pointCues": {
+          "type": "array",
+          "items": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "description": "cue name per point (null = auto); the line reaches point k when its cue resolves"
+        },
+        "xScale": {
+          "enum": [
+            "auto",
+            "time",
+            "category"
+          ],
+          "description": "auto (default) and time: date labels (2024, 2024.12, 2024-12-31, 2025年3月, 2024Q3) sit at their dates so uneven gaps keep the slope true; category spaces the labels evenly"
+        }
+      }
+    },
+    "share": {
+      "type": "object",
+      "required": [
+        "segments"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "format": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "prefix": {
+              "type": "string"
+            },
+            "suffix": {
+              "type": "string"
+            },
+            "decimals": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "compact": {
+              "enum": [
+                "none",
+                "zh",
+                "en"
+              ]
+            }
+          }
+        },
+        "segments": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "number"
+              },
+              "color": {
+                "type": "string",
+                "pattern": "^(#[0-9A-Fa-f]{3,8}|[a-z]+)$"
+              },
+              "cue": {
+                "type": "string",
+                "description": "name of a cue in scene.cues; the item appears when it resolves"
+              }
+            }
+          }
+        },
+        "total": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "a headline row above the legend with the sum of all segments",
+          "properties": {
+            "label": {
+              "type": "string",
+              "description": "defaults to 合计"
+            },
+            "cue": {
+              "type": "string",
+              "description": "name of a cue in scene.cues; the row appears when it resolves (default: with the ring)"
+            }
+          }
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "required": [
+        "events"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "events": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "required": [
+              "date",
+              "title"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "highlight": {
+                "type": "boolean"
+              },
+              "cue": {
+                "type": "string",
+                "description": "name of a cue in scene.cues; the item appears when it resolves"
+              }
+            }
+          }
+        }
+      }
+    },
+    "quote": {
+      "type": "object",
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "asset": {
+          "type": "string"
+        }
+      }
+    },
+    "bullets": {
+      "type": "object",
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "note": {
+                    "type": "string"
+                  },
+                  "icon": {
+                    "type": "string"
+                  },
+                  "cue": {
+                    "type": "string",
+                    "description": "name of a cue in scene.cues; the item appears when it resolves"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "required": [
+        "asset"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "caption": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "motion": {
+          "enum": [
+            "in",
+            "out",
+            "left",
+            "right",
+            "up",
+            "none"
+          ]
+        },
+        "fit": {
+          "enum": [
+            "cover",
+            "contain"
+          ]
+        },
+        "portraitFit": {
+          "description": "override fit in 9:16",
+          "enum": [
+            "cover",
+            "contain"
+          ]
+        },
+        "dim": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "startFrom": {
+          "type": "number"
+        },
+        "muted": {
+          "type": "boolean"
+        }
+      }
+    },
+    "compare": {
+      "type": "object",
+      "required": [
+        "left",
+        "right"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "vs": {
+          "type": "string"
+        },
+        "left": {
+          "$ref": "#/$defs/compareSide"
+        },
+        "right": {
+          "$ref": "#/$defs/compareSide"
+        }
+      }
+    },
+    "sources": {
+      "type": "object",
+      "required": [],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "auto": {
+          "type": "boolean"
+        }
+      }
+    },
+    "kinetic": {
+      "type": "object",
+      "required": [
+        "lines"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": [
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "style": {
+                "enum": [
+                  "rise",
+                  "slam",
+                  "type",
+                  "blur"
+                ]
+              },
+              "emphasis": {
+                "type": "array",
+                "minItems": 0,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "size": {
+                "type": "number",
+                "minimum": 0.3,
+                "maximum": 3
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              }
+            }
+          }
+        },
+        "align": {
+          "enum": [
+            "left",
+            "center"
+          ]
+        },
+        "kicker": {
+          "type": "string"
+        },
+        "number": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "number"
+            },
+            "format": {
+              "$ref": "#/$defs/format"
+            },
+            "label": {
+              "type": "string"
+            },
+            "cue": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "headline": {
+      "type": "object",
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": [
+              "outlet",
+              "title"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "outlet": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "excerpt": {
+                "type": "string"
+              },
+              "highlight": {
+                "type": "string"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "asset": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "unit-grid": {
+      "type": "object",
+      "required": [
+        "groups"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 400
+        },
+        "columns": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 40
+        },
+        "icon": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "groups": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": [
+              "count",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "label": {
+                "type": "string"
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "scale-compare": {
+      "type": "object",
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "shape": {
+          "enum": [
+            "circle",
+            "square"
+          ]
+        },
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0
+              },
+              "format": {
+                "$ref": "#/$defs/format"
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "price-chart": {
+      "type": "object",
+      "required": [],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "format": {
+          "$ref": "#/$defs/format"
+        },
+        "drawCue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "baseline": {
+          "type": "number"
+        },
+        "area": {
+          "type": "boolean"
+        },
+        "points": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": [
+                "string",
+                "number"
+              ]
+            }
+          }
+        },
+        "candles": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "array",
+            "minItems": 5,
+            "maxItems": 5,
+            "items": {
+              "type": [
+                "string",
+                "number"
+              ]
+            }
+          }
+        },
+        "events": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "x",
+              "label"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "x": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "tone": {
+                "enum": [
+                  "up",
+                  "down",
+                  "neutral"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "map": {
+      "type": "object",
+      "required": [],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "map",
+            "globe"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "spin": {
+          "type": "number"
+        },
+        "fly": {
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 5
+        },
+        "detail": {
+          "enum": [
+            "auto",
+            "110m",
+            "50m"
+          ]
+        },
+        "views": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "center",
+              "zoom"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "center": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "type": "number"
+                }
+              },
+              "zoom": {
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 40
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "at": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "highlight": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              },
+              "label": {
+                "type": "string"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "pins": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 16,
+          "items": {
+            "type": "object",
+            "required": [
+              "lon",
+              "lat"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "lon": {
+                "type": "number"
+              },
+              "lat": {
+                "type": "number"
+              },
+              "label": {
+                "type": "string"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              }
+            }
+          }
+        },
+        "routes": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "from",
+              "to"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "from": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "type": "number"
+                }
+              },
+              "to": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "type": "number"
+                }
+              },
+              "label": {
+                "type": "string"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              },
+              "duration": {
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 6
+              }
+            }
+          }
+        }
+      }
+    },
+    "focus": {
+      "type": "object",
+      "required": [
+        "asset",
+        "regions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "hold": {
+          "type": "number",
+          "minimum": 0
+        },
+        "regions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": [
+              "x",
+              "y",
+              "w",
+              "h"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "w": {
+                "type": "number",
+                "minimum": 0.02,
+                "maximum": 1
+              },
+              "h": {
+                "type": "number",
+                "minimum": 0.02,
+                "maximum": 1
+              },
+              "label": {
+                "type": "string"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "shape": {
+                "enum": [
+                  "box",
+                  "circle"
+                ]
+              },
+              "zoom": {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 4
+              }
+            }
+          }
+        }
+      }
+    },
+    "split": {
+      "type": "object",
+      "required": [
+        "left",
+        "right"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "split",
+            "pip"
+          ]
+        },
+        "left": {
+          "type": "object",
+          "required": [],
+          "additionalProperties": false,
+          "properties": {
+            "asset": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "text": {
+              "type": "string"
+            },
+            "value": {
+              "type": "number"
+            },
+            "format": {
+              "$ref": "#/$defs/format"
+            },
+            "caption": {
+              "type": "string"
+            },
+            "color": {
+              "$ref": "#/$defs/color"
+            },
+            "cue": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "right": {
+          "type": "object",
+          "required": [],
+          "additionalProperties": false,
+          "properties": {
+            "asset": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "text": {
+              "type": "string"
+            },
+            "value": {
+              "type": "number"
+            },
+            "format": {
+              "$ref": "#/$defs/format"
+            },
+            "caption": {
+              "type": "string"
+            },
+            "color": {
+              "$ref": "#/$defs/color"
+            },
+            "cue": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "ratio": {
+          "type": "number",
+          "minimum": 0.25,
+          "maximum": 0.75
+        },
+        "corner": {
+          "enum": [
+            "top-right",
+            "bottom-right",
+            "top-left",
+            "bottom-left"
+          ]
+        }
+      }
+    },
+    "photo-stack": {
+      "type": "object",
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "asset"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "asset": {
+                "type": "string"
+              },
+              "caption": {
+                "type": "string"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "footage": {
+      "type": "object",
+      "required": [
+        "asset"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "startFrom": {
+          "type": "number",
+          "minimum": 0
+        },
+        "portraitBackdropBlur": {
+          "description": "9:16 only: keep the full asset sharp over a blurred cover copy at the same source time",
+          "type": "number",
+          "minimum": 1,
+          "maximum": 40
+        },
+        "ramp": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "speed"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "at": {
+                "$ref": "#/$defs/when"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "speed": {
+                "type": "number",
+                "minimum": 0.05,
+                "maximum": 8
+              },
+              "offset": {
+                "type": "number",
+                "description": "seconds added to a cue"
+              },
+              "snap": {
+                "type": "boolean",
+                "description": "false: keep this exact time instead of snapping to the music"
+              }
+            }
+          },
+          "description": "speed ramp: from each point the clip plays at `speed` (blended over 0.3 s)"
+        },
+        "dim": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "tint": {
+          "type": "string"
+        },
+        "title": {
+          "type": "object",
+          "required": [
+            "text"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "at": {
+              "$ref": "#/$defs/when"
+            },
+            "cue": {
+              "type": "string",
+              "minLength": 1
+            },
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "size": {
+              "type": "number",
+              "minimum": 20,
+              "maximum": 600
+            },
+            "color": {
+              "$ref": "#/$defs/color"
+            },
+            "kicker": {
+              "type": "string"
+            },
+            "behind": {
+              "type": "boolean",
+              "description": "put the title behind the subject (needs onevideo depth on the asset)"
+            },
+            "matte": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "which pixels count as the subject: subject = nearer than surroundings (thin subjects: a rocket, a tower), near = depth above threshold, default the frame's own near/far split (a person filling the frame)",
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "subject",
+                    "near"
+                  ]
+                },
+                "threshold": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "soft": {
+                  "type": "number",
+                  "minimum": 0.005,
+                  "maximum": 0.5
+                }
+              }
+            },
+            "style": {
+              "enum": [
+                "rise",
+                "slam"
+              ]
+            },
+            "duration": {
+              "type": "number",
+              "minimum": 0.2,
+              "description": "seconds on screen, then a 0.3 s fade"
+            },
+            "offset": {
+              "type": "number",
+              "description": "seconds added to a cue"
+            }
+          }
+        },
+        "screen": {
+          "type": "object",
+          "required": [
+            "asset",
+            "corners"
+          ],
+          "additionalProperties": false,
+          "description": "real UI pinned to a dark screen in the footage: four corners TL, TR, BR, BL in 0–1 of the frame (onevideo screen <asset> finds them); static device only",
+          "properties": {
+            "asset": {
+              "type": "string"
+            },
+            "corners": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "at": {
+              "$ref": "#/$defs/when"
+            },
+            "cue": {
+              "type": "string",
+              "minLength": 1
+            },
+            "offset": {
+              "type": "number"
+            },
+            "steps": {
+              "type": "array",
+              "minItems": 1,
+              "description": "the UI moving on the inserted screen: switch to another capture (asset) or scroll a tall one (scroll 0 top … 1 bottom)",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "at": {
+                    "$ref": "#/$defs/when"
+                  },
+                  "cue": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "offset": {
+                    "type": "number"
+                  },
+                  "asset": {
+                    "type": "string"
+                  },
+                  "scroll": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                }
+              }
+            },
+            "blend": {
+              "enum": [
+                "screen",
+                "normal"
+              ],
+              "description": "screen (default) keeps the glass's reflections; normal covers them"
+            },
+            "opacity": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "occlude": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "what stays in front of the screen (a finger): a mask asset (white = in front) or the depth matte",
+              "properties": {
+                "asset": {
+                  "type": "string"
+                },
+                "matte": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "which pixels count as the subject: subject = nearer than surroundings (thin subjects: a rocket, a tower), near = depth above threshold, default the frame's own near/far split (a person filling the frame)",
+                  "properties": {
+                    "mode": {
+                      "enum": [
+                        "subject",
+                        "near"
+                      ]
+                    },
+                    "threshold": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "soft": {
+                      "type": "number",
+                      "minimum": 0.005,
+                      "maximum": 0.5
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "windows": {
+          "type": "object",
+          "required": [
+            "asset"
+          ],
+          "additionalProperties": false,
+          "description": "a second picture revealed through vertical windows opening behind the subject (needs onevideo depth on the footage)",
+          "properties": {
+            "asset": {
+              "type": "string"
+            },
+            "count": {
+              "type": "integer",
+              "minimum": 2,
+              "maximum": 8
+            },
+            "at": {
+              "$ref": "#/$defs/when"
+            },
+            "cue": {
+              "type": "string",
+              "minLength": 1
+            },
+            "offset": {
+              "type": "number"
+            },
+            "stagger": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "gap": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "matte": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "which pixels count as the subject: subject = nearer than surroundings (thin subjects: a rocket, a tower), near = depth above threshold, default the frame's own near/far split (a person filling the frame)",
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "subject",
+                    "near"
+                  ]
+                },
+                "threshold": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "soft": {
+                  "type": "number",
+                  "minimum": 0.005,
+                  "maximum": 0.5
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "parallax": {
+      "type": "object",
+      "required": [
+        "asset"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "move": {
+          "enum": [
+            "dolly-in",
+            "dolly-out",
+            "truck-left",
+            "truck-right",
+            "crane-up",
+            "orbit"
+          ]
+        },
+        "amount": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "dim": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "title": {
+          "type": "object",
+          "required": [
+            "text"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "at": {
+              "$ref": "#/$defs/when"
+            },
+            "cue": {
+              "type": "string",
+              "minLength": 1
+            },
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "size": {
+              "type": "number",
+              "minimum": 20,
+              "maximum": 600
+            },
+            "color": {
+              "$ref": "#/$defs/color"
+            },
+            "kicker": {
+              "type": "string"
+            },
+            "behind": {
+              "type": "boolean",
+              "description": "put the title behind the subject (needs onevideo depth on the asset)"
+            },
+            "matte": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "which pixels count as the subject: subject = nearer than surroundings (thin subjects: a rocket, a tower), near = depth above threshold, default the frame's own near/far split (a person filling the frame)",
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "subject",
+                    "near"
+                  ]
+                },
+                "threshold": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "soft": {
+                  "type": "number",
+                  "minimum": 0.005,
+                  "maximum": 0.5
+                }
+              }
+            },
+            "style": {
+              "enum": [
+                "rise",
+                "slam"
+              ]
+            },
+            "duration": {
+              "type": "number",
+              "minimum": 0.2,
+              "description": "seconds on screen, then a 0.3 s fade"
+            },
+            "offset": {
+              "type": "number",
+              "description": "seconds added to a cue"
+            }
+          }
+        }
+      }
+    },
+    "canvas": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "inherit": {
+          "type": "boolean",
+          "description": "continue the previous canvas scene's world and camera"
+        },
+        "floor": {
+          "type": "boolean",
+          "description": "dot-lattice floor that moves with the camera (default: on unless the scene has a backdrop)"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false,
+            "description": "world item; x/y = centre, w/h = size, in layout units (1u = 1px at 1080 short edge; the first screen spans 0–1920 × 0–1080 in 16:9)",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "at": {
+                "$ref": "#/$defs/when"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "enum": [
+                  "stat",
+                  "text",
+                  "bar",
+                  "dot",
+                  "image"
+                ]
+              },
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "w": {
+                "type": "number",
+                "minimum": 1
+              },
+              "h": {
+                "type": "number",
+                "minimum": 1
+              },
+              "radius": {
+                "type": "number",
+                "minimum": 0
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              },
+              "opacity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "value": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "label": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "size": {
+                "type": "number",
+                "minimum": 8
+              },
+              "asset": {
+                "type": "string"
+              },
+              "format": {
+                "$ref": "#/$defs/format"
+              },
+              "morph": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "at": {
+                      "$ref": "#/$defs/when"
+                    },
+                    "cue": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "dur": {
+                      "type": "number",
+                      "minimum": 0.05,
+                      "maximum": 4
+                    },
+                    "type": {
+                      "enum": [
+                        "stat",
+                        "text",
+                        "bar",
+                        "dot",
+                        "image"
+                      ]
+                    },
+                    "x": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    },
+                    "w": {
+                      "type": "number",
+                      "minimum": 1
+                    },
+                    "h": {
+                      "type": "number",
+                      "minimum": 1
+                    },
+                    "radius": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "color": {
+                      "$ref": "#/$defs/color"
+                    },
+                    "opacity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "value": {
+                      "type": "number"
+                    },
+                    "max": {
+                      "type": "number"
+                    },
+                    "label": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "size": {
+                      "type": "number",
+                      "minimum": 8
+                    },
+                    "asset": {
+                      "type": "string"
+                    },
+                    "format": {
+                      "$ref": "#/$defs/format"
+                    },
+                    "offset": {
+                      "type": "number",
+                      "description": "seconds added to a cue"
+                    }
+                  }
+                }
+              },
+              "offset": {
+                "type": "number",
+                "description": "seconds added to a cue"
+              }
+            }
+          }
+        },
+        "path": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "camera stop: frame item id(s) or a point; fly = travel seconds",
+            "properties": {
+              "at": {
+                "$ref": "#/$defs/when"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "focus": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "required": [
+                      "x",
+                      "y"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "x": {
+                        "type": "number"
+                      },
+                      "y": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                ]
+              },
+              "zoom": {
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 4
+              },
+              "cut": {
+                "type": "boolean"
+              },
+              "fly": {
+                "type": "number",
+                "minimum": 0.05,
+                "maximum": 5
+              },
+              "offset": {
+                "type": "number",
+                "description": "seconds added to a cue"
+              },
+              "snap": {
+                "type": "boolean",
+                "description": "false: keep this exact time instead of snapping to the music"
+              }
+            }
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "from",
+              "to"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "from": {
+                "type": "string"
+              },
+              "to": {
+                "type": "string"
+              },
+              "at": {
+                "$ref": "#/$defs/when"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              },
+              "dashed": {
+                "type": "boolean"
+              },
+              "offset": {
+                "type": "number",
+                "description": "seconds added to a cue"
+              }
+            }
+          }
+        }
+      }
+    },
+    "tableau": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "inherit": {
+          "type": "boolean",
+          "description": "continue the previous tableau: its elements in their final state, the camera where it stopped"
+        },
+        "elements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false,
+            "description": "one piece of the picture; an inheriting scene continues an earlier element by id (no type)",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "enum": [
+                  "sky",
+                  "stars",
+                  "moon",
+                  "sun",
+                  "clouds",
+                  "sea",
+                  "cliff",
+                  "lighthouse",
+                  "hut",
+                  "boat",
+                  "shore",
+                  "figure",
+                  "fire",
+                  "rain",
+                  "lightning",
+                  "title",
+                  "hills",
+                  "fog",
+                  "town",
+                  "trees",
+                  "birds",
+                  "snow"
+                ]
+              },
+              "at": {
+                "$ref": "#/$defs/when"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fade": {
+                "type": "number",
+                "minimum": 0,
+                "description": "entrance fade seconds"
+              },
+              "depth": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "0 = sky at infinity, 1 = nearest layer (parallax share of the camera)"
+              },
+              "tone": {
+                "enum": [
+                  "night",
+                  "storm",
+                  "dusk",
+                  "dawn",
+                  "day"
+                ],
+                "description": "sky: palette (night, storm, dusk, dawn, day); a keyframe cross-fades it"
+              },
+              "x": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 2,
+                "description": "frame fraction"
+              },
+              "y": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 2,
+                "description": "frame fraction"
+              },
+              "r": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "radius, fraction of the short edge"
+              },
+              "h": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2,
+                "description": "height, fraction of the frame height"
+              },
+              "size": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2,
+                "description": "fraction of the short edge"
+              },
+              "opacity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "density": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2,
+                "description": "stars"
+              },
+              "cover": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "clouds: 0 clear … 1 overcast"
+              },
+              "speed": {
+                "type": "number",
+                "description": "clouds / fog / birds: drift per second"
+              },
+              "seed": {
+                "type": "integer"
+              },
+              "swell": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.5,
+                "description": "sea: 0 glass … 1 storm"
+              },
+              "reflect": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "sea: moon/sun glint"
+              },
+              "side": {
+                "enum": [
+                  "left",
+                  "right"
+                ]
+              },
+              "lit": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "lighthouse lamp 0..1 (in between it flickers); town: share of windows lit"
+              },
+              "beam": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "sweep": {
+                "type": "number",
+                "description": "lighthouse: beam degrees per second"
+              },
+              "window": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "hut: window light"
+              },
+              "rock": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 3,
+                "description": "boat: roll on the swell"
+              },
+              "lantern": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "keyLight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "local directional light on a figure or lighthouse"
+              },
+              "facing": {
+                "enum": [
+                  -1,
+                  1
+                ]
+              },
+              "intensity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.5,
+                "description": "fire / rain / snow"
+              },
+              "wind": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1,
+                "description": "rain / snow slant; trees sway in it"
+              },
+              "spread": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 3,
+                "description": "town / trees: width of the row (frame fraction), centred on x"
+              },
+              "count": {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 60,
+                "description": "town: buildings; trees: pines; birds: flock size"
+              },
+              "rough": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "hills: 0 rolling, 1 jagged peaks"
+              },
+              "layers": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 6,
+                "description": "hills: ridgelines, far to near"
+              },
+              "cap": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "hills: snow on the peaks"
+              },
+              "text": {
+                "type": "string"
+              },
+              "on": {
+                "type": "string",
+                "minLength": 1,
+                "description": "stand on another element (by id): x/y from its anchor point, depth from it unless set"
+              },
+              "anchor": {
+                "type": "string",
+                "minLength": 1,
+                "description": "anchor point: center, top, base; lighthouse gallery/lamp, hut window, boat deck/lantern, figure head/lantern"
+              },
+              "dx": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1,
+                "description": "offset from the anchor (frame fraction)"
+              },
+              "dy": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1,
+                "description": "offset from the anchor (frame fraction)"
+              },
+              "crop": {
+                "type": "boolean",
+                "description": "meant to be cut by the frame edge (framing gate stays quiet)"
+              },
+              "to": {
+                "type": "array",
+                "description": "keyframes: blend to these fields over dur seconds",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "at": {
+                      "$ref": "#/$defs/when"
+                    },
+                    "cue": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "dur": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "depth": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "0 = sky at infinity, 1 = nearest layer (parallax share of the camera)"
+                    },
+                    "tone": {
+                      "enum": [
+                        "night",
+                        "storm",
+                        "dusk",
+                        "dawn",
+                        "day"
+                      ],
+                      "description": "sky: palette (night, storm, dusk, dawn, day); a keyframe cross-fades it"
+                    },
+                    "x": {
+                      "type": "number",
+                      "minimum": -1,
+                      "maximum": 2,
+                      "description": "frame fraction"
+                    },
+                    "y": {
+                      "type": "number",
+                      "minimum": -1,
+                      "maximum": 2,
+                      "description": "frame fraction"
+                    },
+                    "r": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "radius, fraction of the short edge"
+                    },
+                    "h": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 2,
+                      "description": "height, fraction of the frame height"
+                    },
+                    "size": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 2,
+                      "description": "fraction of the short edge"
+                    },
+                    "opacity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "density": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 2,
+                      "description": "stars"
+                    },
+                    "cover": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "clouds: 0 clear … 1 overcast"
+                    },
+                    "speed": {
+                      "type": "number",
+                      "description": "clouds / fog / birds: drift per second"
+                    },
+                    "seed": {
+                      "type": "integer"
+                    },
+                    "swell": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1.5,
+                      "description": "sea: 0 glass … 1 storm"
+                    },
+                    "reflect": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "sea: moon/sun glint"
+                    },
+                    "side": {
+                      "enum": [
+                        "left",
+                        "right"
+                      ]
+                    },
+                    "lit": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "lighthouse lamp 0..1 (in between it flickers); town: share of windows lit"
+                    },
+                    "beam": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "sweep": {
+                      "type": "number",
+                      "description": "lighthouse: beam degrees per second"
+                    },
+                    "window": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "hut: window light"
+                    },
+                    "rock": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 3,
+                      "description": "boat: roll on the swell"
+                    },
+                    "lantern": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "keyLight": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "facing": {
+                      "enum": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "intensity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1.5,
+                      "description": "fire / rain / snow"
+                    },
+                    "wind": {
+                      "type": "number",
+                      "minimum": -1,
+                      "maximum": 1,
+                      "description": "rain / snow slant; trees sway in it"
+                    },
+                    "spread": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 3,
+                      "description": "town / trees: width of the row (frame fraction), centred on x"
+                    },
+                    "count": {
+                      "type": "number",
+                      "minimum": 1,
+                      "maximum": 60,
+                      "description": "town: buildings; trees: pines; birds: flock size"
+                    },
+                    "rough": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "hills: 0 rolling, 1 jagged peaks"
+                    },
+                    "layers": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 6,
+                      "description": "hills: ridgelines, far to near"
+                    },
+                    "cap": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1,
+                      "description": "hills: snow on the peaks"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "strikes": {
+                "type": "array",
+                "description": "lightning: strike moments",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "at": {
+                      "$ref": "#/$defs/when"
+                    },
+                    "cue": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "x": {
+                      "type": "number",
+                      "minimum": -1,
+                      "maximum": 2
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "camera": {
+          "type": "array",
+          "description": "camera keyframes: focus point (frame fractions) and zoom; the first is the opening framing",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "at": {
+                "$ref": "#/$defs/when"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "x": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 2
+              },
+              "y": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 2
+              },
+              "zoom": {
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 8
+              },
+              "dur": {
+                "type": "number",
+                "minimum": 0,
+                "description": "flight seconds (default 2)"
+              },
+              "cut": {
+                "type": "boolean"
+              },
+              "sway": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 3,
+                "description": "handheld drift (storm)"
+              },
+              "on": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                ],
+                "description": "look at an element (or frame several): the compiler solves x/y through the parallax, and zoom to `fill` when not set"
+              },
+              "anchor": {
+                "type": "string",
+                "minLength": 1,
+                "description": "anchor point: center, top, base; lighthouse gallery/lamp, hut window, boat deck/lantern, figure head/lantern (one element)"
+              },
+              "place": {
+                "type": "array",
+                "items": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "minItems": 2,
+                "maxItems": 2,
+                "description": "where on screen the point lands, [x, y] frame fractions (default centre)"
+              },
+              "fill": {
+                "type": "number",
+                "minimum": 0.05,
+                "maximum": 1.5,
+                "description": "with on and no zoom: share of the frame height the element(s) fill (default 0.5)"
+              },
+              "snap": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    },
+    "device": {
+      "type": "object",
+      "required": [
+        "screens"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "device": {
+          "enum": [
+            "phone",
+            "browser",
+            "laptop"
+          ],
+          "description": "default: phone in portrait, browser in landscape"
+        },
+        "screens": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "asset"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "asset": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "at": {
+                "$ref": "#/$defs/when"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "offset": {
+                "type": "number"
+              },
+              "snap": {
+                "type": "boolean"
+              },
+              "screen": {
+                "description": "switch to this screen (index or id)",
+                "oneOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ]
+              },
+              "scroll": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "scroll a tall capture: 0 top, 1 bottom"
+              },
+              "tap": {
+                "description": "[x, y] in 0–1 of the screen, or a rect name (its centre)",
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ]
+              },
+              "expand": {
+                "type": "object",
+                "additionalProperties": false,
+                "description": "a card grows out of `rect` (default: around the tap) to `to` (default: centred, as large as fits)",
+                "properties": {
+                  "rect": {
+                    "description": "[x, y, w, h] in 0–1 of the screen, or a rect name from onevideo capture --rects",
+                    "oneOf": [
+                      {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "minItems": 4,
+                        "maxItems": 4
+                      },
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    ]
+                  },
+                  "to": {
+                    "description": "[x, y, w, h] in 0–1 of the screen, or a rect name from onevideo capture --rects",
+                    "oneOf": [
+                      {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "minItems": 4,
+                        "maxItems": 4
+                      },
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    ]
+                  },
+                  "asset": {
+                    "type": "string",
+                    "description": "what the open card shows (default: that part of the screen, enlarged)"
+                  }
+                }
+              },
+              "collapse": {
+                "type": "boolean",
+                "description": "fold the open card back into its place"
+              },
+              "camera": {
+                "enum": [
+                  "device",
+                  "page",
+                  "result"
+                ],
+                "description": "framing override; default: page on a tap, result on an expand, device on a collapse"
+              },
+              "focus": {
+                "description": "[x, y, w, h] in 0–1 of the screen, or a rect name from onevideo capture --rects",
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ]
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "url": {
+          "type": "string"
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 4,
+          "description": "page-level zoom on a tap"
+        },
+        "color": {
+          "$ref": "#/$defs/color"
+        },
+        "caption": {
+          "type": "string"
+        }
+      }
+    },
+    "match-cut": {
+      "type": "object",
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "asset"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "asset": {
+                "type": "string"
+              },
+              "at": {
+                "$ref": "#/$defs/when"
+              },
+              "cue": {
+                "type": "string",
+                "minLength": 1
+              },
+              "offset": {
+                "type": "number"
+              },
+              "snap": {
+                "type": "boolean"
+              },
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "scale": {
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 3
+              },
+              "label": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "every": {
+          "description": "seconds per still, or beat / bar to cut on the music",
+          "oneOf": [
+            {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 5
+            },
+            {
+              "enum": [
+                "beat",
+                "bar"
+              ]
+            }
+          ]
+        },
+        "from": {
+          "type": "number",
+          "minimum": 0,
+          "description": "first cut, scene seconds"
+        },
+        "size": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 1,
+          "description": "still size as a share of the short edge (default 0.62)"
+        },
+        "background": {
+          "$ref": "#/$defs/color"
+        },
+        "title": {
+          "type": "string",
+          "description": "closing title over the last still"
+        },
+        "flash": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

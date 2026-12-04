@@ -1,0 +1,211 @@
+// Picture gates, run on the compiled timeline before anything is rendered: layout (what a contact
+// sheet would otherwise catch only after a full render), overlay refitting for other aspects, and
+// material density. Overlay boxes are frame fractions; the camera, caption band, reveal rhythm and
+// map labels come from shared/, the renderer's own models.
+import { normalizeLicense } from "../core/license.mjs";
+import { captionBand, seenBox, viewAt } from "../../../shared/camera.mjs";
+import { meets } from "../../../shared/boxes.mjs";
+import { textEms } from "../../../shared/labels.mjs";
+import { paceOf } from "../../../shared/reveal.mjs";
+import { authoredCaptionBox, deviceCaptionSlot } from "../../../shared/safe-layout.mjs";
+import { LAID_OUT_ZOOM, laidOut } from "../timeline/shots.mjs";
+import { mapBoxes } from "./map-model.mjs";
+import { assetRefs } from "./gates-plan.mjs";
+import { STATIC_TYPES, issue } from "./issue.mjs";
+
+// Layout, checked on the compiled timeline before anything is rendered: what a contact sheet
+// would otherwise catch only after a full render. Boxes are frame fractions; overlays ride with
+// the shot track, so the caption band is mapped into the scene's own coordinates at each moment.
+// - an overlay over a spoken caption (error): the caption is unreadable or the sticker is cut;
+// - an overlay partly out of frame, two stickers on top of each other, a sticker too small to read,
+//   a keyword or sticker over a map pin or a pin, country or route label;
+// - a shot pushed in so far that left-aligned or wide text leaves the frame.
+const BOXED = new Set(["image", "icon", "lottie", "stamp"]);
+const LEFT_TEXT = (sc, portrait) => (sc.type === "kinetic" && sc.props?.align === "left") || sc.type === "bullets" || (sc.type === "chapter" && !portrait);
+const TEXT_TYPES = new Set([...STATIC_TYPES, "kinetic"]);
+export const LAYOUT_DEFAULTS = { minSticker: 240, maxTextZoom: 1.25 };
+
+function overlayBox(o, width, height) {
+  if (o.on || (!BOXED.has(o.type) && o.type !== "word") || (o.x === undefined && o.y === undefined)) return null;
+  const u = Math.min(width, height) / 1080;
+  const x = o.x ?? 0.5, y = o.y ?? 0.5;
+  // A keyword is one line at `size` px (CJK ≈ 1em per character, the rest ≈ 0.6em).
+  if (o.type === "word") {
+    const size = (o.size ?? 150) * u;
+    const w = textEms(o.text ?? "") * size / width, h = size / height;
+    return [x - w / 2, y - h / 2, x + w / 2, y + h / 2];
+  }
+  // A stamp's box is its text at `size` px per character plus padding; the rest are size×size.
+  const w = (o.type === "stamp" ? ((o.size ?? 72) * [...(o.text ?? "")].length + 80) : (o.size ?? 160)) * u / width;
+  const h = (o.type === "stamp" ? (o.size ?? 72) * 1.5 : (o.size ?? 160)) * u / height;
+  // An image or icon label hangs under it.
+  const below = (o.type === "image" || o.type === "icon") && o.label ? 64 * u / height : 0;
+  return [x - w / 2, y - h / 2, x + w / 2, y + h / 2 + below];
+}
+export function layoutGate(timeline, config) {
+  const g = { ...LAYOUT_DEFAULTS, ...(config.gates ?? {}) };
+  const { width, height } = timeline;
+  const portrait = height >= width * 1.5;
+  const pace = paceOf(timeline.theme?.motion?.pace);
+  const out = [];
+  const spoken = timeline.captions?.enabled !== false && timeline.captions?.style !== "none" ? timeline.captions.items ?? [] : [];
+  for (const sc of timeline.scenes) {
+    const slot = sc.type === "device" ? { ...deviceCaptionSlot(height, Math.min(width, height) / 1080, portrait), height } : undefined;
+    const captions = spoken.filter((c) => c.scene === sc.id && (slot || !c.top)).map((c) => ({
+      ...c, box: !slot && c.y !== undefined ? authoredCaptionBox(c.text, c.y, width, height, portrait) : undefined,
+    }));
+    const placed = [];
+    const boxes = (sc.overlays ?? []).map((o) => overlayBox(o, width, height));
+    for (const [i, o] of (sc.overlays ?? []).entries()) {
+      const box = boxes[i];
+      if (!box) continue;
+      const at = { scene: sc.id, from: sc.start + o.t, to: sc.start + Math.min(o.end, sc.duration), field: `overlays[${i}]` };
+      const name = `scene "${sc.id}" overlay ${i} (${o.type}${o.asset ? ` ${o.asset}` : ""}${o.text ? ` "${o.text}"` : ""})`;
+      // The band is checked through the whole overlap: a push-in partway through can carry the overlay into it.
+      const inBand = (c, bx = box) => {
+        const a = Math.max(o.t, c.start - sc.start), b = Math.min(o.end, c.end - sc.start);
+        for (let t = a; t < b; t += 0.25) if (meets(bx, captionBand(sc.shots, t, portrait, slot, c.box))) return true;
+        return false;
+      };
+      const bandHit = (bx) => sc.captions !== false && captions.find((c) => inBand(c, bx));
+      // The part of the frame on screen through the overlay's whole life: a push-in crops its edges.
+      const vis = seenBox(sc.shots, o.t, Math.min(o.end, sc.duration));
+      const mapped = [];
+      if (sc.type === "map") for (let t = o.t; t < o.end; t += 0.25) mapped.push(...mapBoxes(sc, t, width, height, pace));
+      // Where to move it: pulled inside the frame on screen (0.02 margin), then up or down to the first place that
+      // stays out of the caption band through every shot move and clear of every sticker up at the same
+      // time and of the map's pins and labels. Heights are tried in hundredths, so the suggestion is a value to type in.
+      const others = boxes.filter((b, k) => b && k !== i && sc.overlays[k].t < o.end && o.t < sc.overlays[k].end);
+      const r2 = (v) => Math.round(v * 100) / 100;
+      const spot = () => {
+        const w = box[2] - box[0], room = vis[2] - vis[0] - 0.04;
+        let size;
+        if (w > room) {
+          if (o.type !== "word") return null;
+          size = Math.floor((o.size ?? 150) * (room - 0.02) / w);
+          if (size < 8) return null;
+        }
+        const fit = size === undefined ? box : overlayBox({ ...o, size }, width, height);
+        const dx = fit[0] < vis[0] + 0.02 ? vis[0] + 0.02 - fit[0] : fit[2] > vis[2] - 0.02 ? vis[2] - 0.02 - fit[2] : 0;
+        const y0 = o.y ?? 0.5;
+        const lo = Math.ceil((y0 + vis[1] + 0.02 - fit[1]) * 100 - 1e-6);
+        const hi = Math.floor((y0 + vis[3] - 0.02 - fit[3]) * 100 + 1e-6);
+        const start = Math.min(hi, Math.max(lo, y0 * 100));
+        for (const [first, step] of [[Math.floor(start + 1e-6), -1], [Math.ceil(start + 1e-6), 1]]) {
+          for (let row = first; row >= lo && row <= hi; row += step) {
+            const y = row / 100, dy = y - y0;
+            const bx = [fit[0] + dx, fit[1] + dy, fit[2] + dx, fit[3] + dy];
+            if (bandHit(bx) || others.some((b) => meets(b, bx)) || mapped.some((m) => meets(m.box, bx))) continue;
+            const set = { ...(dx && { x: r2((o.x ?? 0.5) + dx) }), y, ...(size !== undefined && { size }) };
+            const move = dx ? `move it to x ${set.x}, y ${set.y}` : `move it ${dy < 0 ? "up " : dy > 0 ? "down " : ""}to y ${set.y}`;
+            const text = size === undefined ? move : `reduce its size to ${size}${dx || dy ? ` and ${move}` : ""}`;
+            return { text, fix: { scene: sc.id, path: ["overlays", i], set } };
+          }
+        }
+        return null;
+      };
+      const moved = spot();
+      const cropped = box[0] < vis[0] - 0.01 || box[1] < vis[1] - 0.01 || box[2] > vis[2] + 0.01 || box[3] > vis[3] + 0.01;
+      if (cropped) out.push(issue("warn", "layout", `${name} runs off the frame at x ${o.x ?? 0.5}, y ${o.y ?? 0.5}${box[0] < -0.01 || box[1] < -0.01 || box[2] > 1.01 || box[3] > 1.01 ? "" : " once the shot pushes in"} — ${moved?.text ?? "move it inward"}`, at, moved?.fix));
+      if (o.type === "image" && (o.size ?? 160) < g.minSticker) out.push(issue("warn", "layout", `${name}: size ${o.size ?? 160} reads as a thumbnail — use ${g.minSticker}+ or make it a backdrop / photo-stack (gates.minSticker)`, at));
+      const hit = bandHit(box);
+      if (hit) out.push(issue("error", "layout", `${name} sits in the caption band while "${hit.text}" is spoken — ${moved?.text ?? (hit.box ? "move it clear vertically" : `move it above y ${portrait ? 0.7 : 0.8}`)} or to a side`, at, moved?.fix));
+      for (const p of placed) if (p.o.t < o.end && o.t < p.o.end && meets(p.box, box)) out.push(issue("warn", "layout", `${name} overlaps overlay ${p.i} (${p.o.type}) — space them out or stagger their times`, at));
+      if (sc.type === "map") {
+        const hits = new Set(mapped.filter((m) => meets(m.box, box)).map((m) => m.what));
+        if (hits.size) out.push(issue("warn", "layout", `${name} covers the map ${[...hits].join(", ")} — move it clear of the pins and labels or show it after the camera has moved on`, at));
+      }
+      placed.push({ i, o, box });
+    }
+    // Charts and cards are laid out to the frame's edges under a header that stays put: a push crops
+    // their outer labels and slides their top under the header.
+    if (laidOut(sc.type)) {
+      const sh = (sc.shots ?? []).find((s) => (s.zoom ?? 1) > LAID_OUT_ZOOM);
+      if (sh) out.push(issue("warn", "layout", `scene "${sc.id}" (${sc.type}) shot at ${sh.t}s pushes to zoom ${sh.zoom}; labels and cards near the edges leave the frame or slide under the header — check with onevideo stills, or reveal with cues instead (keep shots within ${LAID_OUT_ZOOM})`, { scene: sc.id, from: sc.start + sh.t, to: sc.start + sc.duration, field: "shots" }));
+      continue;
+    }
+    if (!TEXT_TYPES.has(sc.type)) continue;
+    for (const sh of sc.shots ?? []) {
+      const z = sh.zoom ?? 1;
+      if (z <= 1.02) continue;
+      const left = (sh.x ?? 0.5) - 0.5 / z;
+      if (LEFT_TEXT(sc, portrait) && left > 0.06) { out.push(issue("warn", "layout", `scene "${sc.id}" shot at ${sh.t}s (zoom ${z}) crops the left edge where its left-aligned text starts — centre the text (props.align) or keep the shot wider`, { scene: sc.id, from: sc.start + sh.t, to: sc.start + sc.duration, field: "shots" })); break; }
+      if (z > g.maxTextZoom) { out.push(issue("warn", "layout", `scene "${sc.id}" shot at ${sh.t}s pushes text to zoom ${z} (max ${g.maxTextZoom}); wide lines leave the frame — check with onevideo stills (gates.maxTextZoom)`, { scene: sc.id, from: sc.start + sh.t, to: sc.start + sc.duration, field: "shots" })); break; }
+    }
+  }
+  return out;
+}
+
+// A cut in another frame (--aspect 9:16) keeps the storyboard's fractional overlay spots, which can
+// land in that frame's taller caption band or off its narrower edges: each such overlay takes the
+// spot layoutGate suggests, in that cut's timeline only. A few passes, since one move can block another.
+export function fitOverlays(timeline, config) {
+  const moved = [];
+  for (const sc of timeline.scenes) {
+    if (!sc.overlays?.length) continue;
+    const scope = { ...timeline, scenes: [sc] };
+    const fixes = () => layoutGate(scope, config).map((i) => i.fix).filter((f) => f?.path[0] === "overlays");
+    let current = fixes();
+    for (let pass = 0; pass < 3 && current.length; pass++) {
+      for (const i of new Set(current.map((f) => f.path[1]))) {
+        const fix = current.find((f) => f.path[1] === i);
+        const o = sc.overlays[i];
+        if (!fix || Object.entries(fix.set).every(([k, v]) => o[k] === v)) continue;
+        Object.assign(o, fix.set);
+        moved.push({ scene: sc.id, i, set: fix.set });
+        current = fixes();
+      }
+    }
+  }
+  return moved;
+}
+
+// Material density on the compiled timeline: distinct assets (photos, footage, captures, logos and
+// AI-generated stills and clips alike) per minute, and text-only scenes held with nothing to look at.
+// Charts, maps and timelines are their own evidence and are not flagged.
+export const DENSITY_DEFAULTS = { minAssetsPerMinute: 4, goodAssetsPerMinute: 8, bareTextMax: 6 };
+export function densityGate(timeline, assets, config) {
+  const g = { ...DENSITY_DEFAULTS, ...(config.gates ?? {}) };
+  // A drawn project has no media by design (the drawn gate holds it to that).
+  if (config.drawn) return [];
+  if (!g.minAssetsPerMinute && !g.goodAssetsPerMinute) return [];
+  const generated = new Set((assets?.items ?? []).filter((a) => a.generate || normalizeLicense(a.license) === "generated").map((a) => a.id));
+  const out = [];
+  const minutes = Math.max(timeline.duration, 1) / 60;
+  const refs = [...assetRefs(timeline.scenes)];
+  const rate = refs.length / minutes;
+  const ai = refs.filter((r) => generated.has(r)).length;
+  const msg = `${refs.length} assets${ai ? ` (${ai} AI-generated)` : ""} in ${Math.round(timeline.duration)}s (${rate.toFixed(1)}/min)`;
+  if (g.minAssetsPerMinute && rate < g.minAssetsPerMinute) out.push(issue("error", "density", `${msg}; min ${g.minAssetsPerMinute}/min — run onevideo assets suggest and put photos/footage behind the talk (gates.minAssetsPerMinute, 0 disables)`));
+  else if (g.goodAssetsPerMinute && rate < g.goodAssetsPerMinute) out.push(issue("warn", "density", `${msg}; ${g.goodAssetsPerMinute}/min reads as well-sourced — onevideo assets suggest finds more (gates.goodAssetsPerMinute)`));
+  for (const sc of timeline.scenes) {
+    if (!TEXT_TYPES.has(sc.type) || sc.type === "sources" || sc.duration <= g.bareTextMax) continue;
+    if (!assetRefs(sc).size) out.push(issue("warn", "density", `scene "${sc.id}" is ${sc.duration.toFixed(1)}s of ${sc.type} text with no photo, footage or logo — add a backdrop, photo-stack or image overlay`));
+  }
+  return out;
+}
+
+const HEAVY_UPSCALE = 1.75;
+export function footageUpscaleGate(timeline, assets) {
+  const byId = new Map((assets?.items ?? []).map((a) => [a.id, a]));
+  const out = [];
+  for (const sc of timeline.scenes) {
+    if (sc.type !== "footage") continue;
+    const a = byId.get(sc.props.asset);
+    if (a?.kind !== "video" || !(a.width > 0 && a.height > 0)) continue;
+    const fit = timeline.aspect === "9:16" && sc.props.portraitBackdropBlur ? "contain" : "cover";
+    const scales = [timeline.width / a.width, timeline.height / a.height];
+    const scaleToFrame = fit === "contain" ? Math.min(...scales) : Math.max(...scales);
+    let peak = 0, peakFrame = 0;
+    for (let frame = 0; frame < sc.durationInFrames + (sc.transitionOut?.tail ?? 0); frame++) {
+      const scale = scaleToFrame * viewAt(sc.shots, frame / timeline.fps).zoom;
+      if (scale > peak) { peak = scale; peakFrame = frame; }
+    }
+    if (peak < HEAVY_UPSCALE) continue;
+    const from = sc.start + peakFrame / timeline.fps;
+    const framing = fit === "contain" ? "contain fit" : "cover crop";
+    out.push(issue("warn", "assets", `scene "${sc.id}" footage "${a.id}": ${a.width}×${a.height} source enlarged up to ${peak.toFixed(2)}× by ${framing} and shot zoom; use a higher-resolution or aspect-matched clip, or reduce the shot zoom`,
+      { scene: sc.id, from, to: from + 1 / timeline.fps }));
+  }
+  return out;
+}

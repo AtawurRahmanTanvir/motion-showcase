@@ -1,0 +1,223 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { adoptLegacy, frameRange, publishedVersion, readRenders, recordRender, resolveVideo, versionFile } from "../cli/lib/publish/renders.mjs";
+import { qcBoundsPath, readQcBounds, writeQcBounds } from "../cli/lib/core/qc-bounds.mjs";
+import { deliveryStemsPath } from "../cli/lib/core/render-stems.mjs";
+
+const TL = { fps: 30, duration: 10, scenes: [{ id: "a", from: 0, durationInFrames: 90 }, { id: "b", from: 90, durationInFrames: 120 }, { id: "c", from: 210, durationInFrames: 90 }] };
+
+test("frameRange: scenes, seconds, or nothing", () => {
+  assert.deepEqual(frameRange(TL, { scenes: "b" }), [90, 209]);
+  assert.deepEqual(frameRange(TL, { scenes: "c,a" }), [0, 299]);
+  assert.deepEqual(frameRange(TL, { from: 2, to: 4 }), [60, 119]);
+  assert.deepEqual(frameRange(TL, { from: 8 }), [240, 299]);
+  assert.equal(frameRange(TL, {}), null);
+  assert.throws(() => frameRange(TL, { scenes: "a,zz" }), /unknown scene\(s\): zz/);
+  assert.throws(() => frameRange(TL, { from: 5, to: 5 }), /empty range/);
+  assert.deepEqual(frameRange(TL, { frames: "60-119" }), [60, 119]);
+  assert.deepEqual(frameRange(TL, { frames: "0-9999" }), [0, 299]);
+  assert.throws(() => frameRange(TL, { frames: "90" }), /--frames takes/);
+  assert.throws(() => frameRange(TL, { frames: "200-100" }), /empty range/);
+  // A bare --from parses as true, not as 0.
+  assert.throws(() => frameRange(TL, { from: true }), /--from takes seconds/);
+  assert.throws(() => frameRange(TL, { to: "soon" }), /--to takes seconds/);
+});
+
+function project() {
+  const root = mkdtempSync(join(tmpdir(), "ov-renders-"));
+  mkdirSync(join(root, "out", "versions"), { recursive: true });
+  return { root, config: { name: "demo", render: { keepVersions: 2 } }, paths: { out: join(root, "out") } };
+}
+
+function render(p, opts = {}, content) {
+  const { v, file } = versionFile(p, opts);
+  writeFileSync(file, content ?? `render ${v}`);
+  const alias = join(p.paths.out, `demo${opts.part ? ".part" : opts.draft ? ".draft" : ""}.mp4`);
+  return recordRender(p, { v, file, draft: Boolean(opts.draft), part: Boolean(opts.part), offset: opts.offset ?? 0, frames: [0, 9], timeline: "h" }, { alias });
+}
+
+test("render bounds follow the alias, reject substituted MP4s, and are pruned with the version", () => {
+  const p = project();
+  const { file, v } = versionFile(p, {});
+  const alias = join(p.paths.out, "demo.mp4");
+  const voice = { provider: "qwen3-tts-local", model: "qwen", revision: "abc", reference: { file: "ref.wav", sha256: "123" } };
+  const bounds = { step: 15, samples: [[], [[0.25, 0.8, 0.75, 0.9]], null],
+    voice,
+    voiceFallback: { model: "stock", voice: "白桦", fallbackFor: { model: "clone" } } };
+  writeFileSync(file, "first");
+  const stems = deliveryStemsPath(file);
+  mkdirSync(stems);
+  writeFileSync(join(stems, "stems.json"), "{}");
+  writeQcBounds(file, bounds);
+  recordRender(p, { file, v, voice }, { alias });
+  assert.deepEqual(readRenders(p)[0].voice, voice);
+  assert.deepEqual(readQcBounds(alias), bounds);
+  assert.deepEqual(readQcBounds(file), bounds);
+  writeFileSync(file, "other");
+  assert.equal(readQcBounds(file), null, "same-size replacement must not reuse the bounds");
+  render(p);
+  assert.equal(existsSync(qcBoundsPath(alias)), false);
+  assert.equal(existsSync(stems), true);
+  render(p);
+  assert.equal(existsSync(qcBoundsPath(file)), false);
+  assert.equal(existsSync(stems), false);
+});
+
+test("recordRender: numbered versions, alias to the newest, old ones pruned but logged", () => {
+  const p = project();
+  const r1 = render(p, { draft: true });
+  assert.equal(r1.file, "out/versions/v1-draft.mp4");
+  assert.equal(r1.alias, "out/demo.draft.mp4");
+  render(p, { draft: true });
+  // The alias is re-pointed, never written through: v1 keeps its own bytes.
+  assert.equal(readFileSync(join(p.paths.out, "demo.draft.mp4"), "utf8"), "render 2");
+  assert.equal(readFileSync(join(p.paths.out, "versions", "v1-draft.mp4"), "utf8"), "render 1");
+  render(p, { part: true, offset: 3 });
+  const log = readRenders(p);
+  assert.deepEqual(log.map((r) => [r.v, Boolean(r.pruned)]), [[1, true], [2, false], [3, false]]);
+  assert.ok(!existsSync(join(p.paths.out, "versions", "v1-draft.mp4")));
+  assert.equal(log[2].file, "out/versions/v3-part.mp4");
+  assert.equal(log[2].bytes, statSync(join(p.root, log[2].file)).size);
+});
+
+test("resolveVideo: newest, prev, vN, N, a path or an alias", () => {
+  const p = project();
+  const fallback = join(p.paths.out, "demo.mp4");
+  assert.deepEqual(resolveVideo(p, undefined, fallback), { file: fallback, offset: 0, entry: null });
+  render(p, {});
+  render(p, { part: true, offset: 4.5 });
+  assert.equal(resolveVideo(p).entry.v, 2);
+  assert.equal(resolveVideo(p).offset, 4.5);
+  assert.equal(resolveVideo(p, "prev").entry.v, 1);
+  assert.equal(resolveVideo(p, "v1").file, join(p.root, "out/versions/v1.mp4"));
+  assert.equal(resolveVideo(p, "2").offset, 4.5);
+  assert.equal(resolveVideo(p, join(p.paths.out, "demo.part.mp4")).entry.v, 2);
+  assert.equal(resolveVideo(p, "/elsewhere/x.mp4").entry, null);
+  assert.throws(() => resolveVideo(p, "v9"), /no render v9/);
+  render(p, {});
+  assert.throws(() => resolveVideo(p, "v1"), /was pruned/);
+  // Archived before it was pruned: point at restore.
+  mkdirSync(join(p.root, "plan"), { recursive: true });
+  writeFileSync(join(p.root, "plan", "archive.json"), JSON.stringify({ files: { "out/versions/v1.mp4": { pruned: true } } }));
+  assert.throws(() => resolveVideo(p, "v1"), /on the drive only: onevideo restore out\/versions\/v1\.mp4/);
+});
+
+test("publishing an unversioned main MP4 exports its delivered stems from the adopted version", () => {
+  const p = project();
+  const main = join(p.paths.out, "demo.mp4");
+  writeFileSync(join(p.root, "onevideo.json"), '{"name":"demo"}');
+  writeFileSync(main, "custom delivered MP4");
+  const bundle = deliveryStemsPath(main);
+  mkdirSync(bundle);
+  const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
+  const stems = { videoSha256: hash(readFileSync(main)), tracks: [{ role: "master", file: "master.wav" }] };
+  writeFileSync(join(bundle, "stems.json"), JSON.stringify(stems));
+  writeFileSync(join(bundle, "master.wav"), "delivered PCM");
+
+  const version = publishedVersion(p, main);
+  assert.equal(version, "out/versions/v1.mp4");
+  assert.equal(existsSync(bundle), false);
+  assert.equal(hash(readFileSync(join(p.root, version))), stems.videoSha256);
+  const module = new URL("../cli/commands/render.mjs", import.meta.url);
+  execFileSync(process.execPath, ["--input-type=module", "-e",
+    `import { stems } from ${JSON.stringify(module.href)}; await stems({ publish: true, video: process.argv[1] });`, version], { cwd: p.root });
+  const dir = join(p.paths.out, "publish", "stems");
+  assert.equal(readFileSync(join(dir, "master.wav"), "utf8"), "delivered PCM");
+  assert.deepEqual(JSON.parse(readFileSync(join(dir, "stems.json"), "utf8")), stems);
+});
+
+test("publish --stems uses the Remotion export for a Remotion-audio MP4 even with an audio snapshot", (t) => {
+  const p = project();
+  t.after(() => rmSync(p.root, { recursive: true, force: true }));
+  writeFileSync(join(p.root, "onevideo.json"), '{"name":"demo"}');
+  mkdirSync(join(p.root, "plan"));
+  writeFileSync(join(p.root, "plan", "timeline.json"), JSON.stringify({ ...TL, music: { src: "music.wav" } }));
+  const { file, v } = versionFile(p, {});
+  writeFileSync(file, "legacy delivery");
+  const digest = "a".repeat(64);
+  const bounds = { step: 15, samples: [], audioDelivery: "remotion",
+    audio: { profile: "legacy-shadow", path: `plan/audio/snapshots/${digest}.json`, sha256: digest, frames: [0, 299] } };
+  writeQcBounds(file, bounds);
+  const alias = join(p.paths.out, "demo.mp4");
+  recordRender(p, { v, file }, { alias });
+  assert.deepEqual(readQcBounds(alias), bounds);
+  const portrait = join(p.paths.out, "demo.9x16.mp4");
+  writeFileSync(portrait, "legacy portrait delivery");
+  writeQcBounds(portrait, bounds);
+  writeFileSync(join(p.root, "plan", "timeline.9x16.json"), JSON.stringify({ ...TL, music: { src: "music.wav" } }));
+
+  const module = new URL("../cli/commands/render.mjs", import.meta.url);
+  execFileSync(process.execPath, ["--input-type=module", "-e", `
+    import assert from "node:assert/strict";
+    import cp from "node:child_process";
+    import { EventEmitter } from "node:events";
+    import { readFileSync, writeFileSync } from "node:fs";
+    import { syncBuiltinESMExports } from "node:module";
+    cp.spawn = (bin, args) => {
+      assert.match(bin, /remotion$/);
+      assert.equal(args[0], "render");
+      assert.ok(args.includes("--codec=wav"));
+      const props = JSON.parse(readFileSync(args.find((arg) => arg.startsWith("--props=")).slice(8)));
+      assert.equal(props.stem, "music");
+      writeFileSync(args[3], "Remotion PCM");
+      const child = new EventEmitter();
+      queueMicrotask(() => child.emit("close", 0));
+      return child;
+    };
+    syncBuiltinESMExports();
+    const { stems } = await import(${JSON.stringify(module.href)});
+    await stems({ publish: true, video: process.argv[1] });
+    assert.equal(readFileSync("out/publish/stems/music.wav", "utf8"), "Remotion PCM");
+    await stems({});
+    writeFileSync("out/publish/stems/stems.json", "external manifest");
+    writeFileSync("out/publish/stems/master.wav", "external master");
+    writeFileSync("out/publish/stems/music.wav", "published PCM");
+    await stems({ video: process.argv[1] });
+    assert.equal(readFileSync("out/publish/stems/music.wav", "utf8"), "published PCM");
+    assert.equal(readFileSync("out/publish/stems/master.wav", "utf8"), "external master");
+    assert.equal(readFileSync("out/publish/stems/stems.json", "utf8"), "external manifest");
+    assert.equal(readFileSync("out/stems/v1.mp4/music.wav", "utf8"), "Remotion PCM");
+    await stems({ aspect: "9:16" });
+  `, file], { cwd: p.root });
+  assert.equal(readFileSync(join(p.paths.out, "publish", "stems", "music.wav"), "utf8"), "published PCM");
+  assert.deepEqual(JSON.parse(readFileSync(join(p.paths.out, "stems.9x16", "stems.json"), "utf8")), {
+    videoSha256: createHash("sha256").update(readFileSync(portrait)).digest("hex"),
+    tracks: [{ role: "music", file: "music.wav" }],
+  });
+  assert.equal(existsSync(deliveryStemsPath(file)), false);
+  assert.equal(readFileSync(file, "utf8"), "legacy delivery");
+});
+
+test("adoptLegacy: an unversioned render becomes v1 instead of being overwritten", () => {
+  const p = project();
+  const alias = join(p.paths.out, "demo.mp4");
+  writeFileSync(alias, "old cut");
+  const old = adoptLegacy(p, alias);
+  assert.equal(old.v, 1);
+  assert.equal(old.legacy, true);
+  assert.equal(readFileSync(join(p.root, old.file), "utf8"), "old cut");
+  assert.ok(!existsSync(alias));
+  const r2 = render(p);
+  assert.equal(r2.v, 2);
+  // Now the alias is a logged version's link: nothing to adopt.
+  assert.equal(adoptLegacy(p, alias), null);
+  assert.equal(adoptLegacy(p, join(p.paths.out, "missing.mp4")), null);
+  assert.deepEqual(readRenders(p).map((r) => r.v), [1, 2]);
+});
+
+test("adoptLegacy: an alias the log already knows is not adopted again", () => {
+  const p = project();
+  const alias = join(p.paths.out, "demo.mp4");
+  render(p);
+  render(p);
+  render(p); // v1 pruned
+  // A copy (not a link) of a logged render, e.g. after rsync or a filesystem without hard links.
+  writeFileSync(alias, "render 3");
+  assert.equal(adoptLegacy(p, alias), null);
+  assert.deepEqual(readRenders(p).map((r) => r.v), [1, 2, 3]);
+});

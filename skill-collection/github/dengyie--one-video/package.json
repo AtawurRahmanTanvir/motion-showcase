@@ -1,0 +1,19 @@
+{
+  "name": "onevideo",
+  "version": "1.1.0",
+  "description": "Staged, gated pipeline for narrated data & documentary videos: research → script → storyboard → TTS-driven timeline → Remotion render → QC → publish.",
+  "type": "module",
+  "license": "MIT",
+  "author": "dengyie",
+  "bin": { "onevideo": "cli/onevideo.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "setup": "npm ci --prefix template",
+    "typecheck": "cd template && npx tsc -p . --noEmit",
+    "web:sync": "node web/sync.mjs",
+    "web:deploy": "node web/deploy.mjs"
+  },
+  "repository": { "type": "git", "url": "https://github.com/dengyie/one-video.git" },
+  "keywords": ["video", "remotion", "tts", "claude-code", "skill", "data-visualization"]
+}

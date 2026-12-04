@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "home",
+      "kind": "image",
+      "title": "放映页（手机，打开演示视频）",
+      "license": "own",
+      "capture": {
+        "url": "https://vedio.mangoqwq.com/w/promo-demo",
+        "device": "phone",
+        "wait": 2500,
+        "selectors": {
+          "player": ".player",
+          "meta": ".meta",
+          "card": ".card:not([aria-current])"
+        }
+      }
+    },
+    {
+      "id": "detail",
+      "kind": "image",
+      "title": "放映页详情（手机，点开展示的卡片后）",
+      "license": "own",
+      "capture": {
+        "url": "https://vedio.mangoqwq.com/w/promo-demo",
+        "device": "phone",
+        "wait": 2500,
+        "click": [".card:not([aria-current])"],
+        "selectors": {
+          "player": ".player",
+          "summary": ".summary",
+          "chapters": ".chapters",
+          "chapter": ".chapters button[data-i=\"1\"]",
+          "actions": ".actions"
+        }
+      }
+    },
+    {
+      "id": "chapter-result",
+      "kind": "image",
+      "title": "跳转后（守灯人第二章）",
+      "license": "own",
+      "capture": {
+        "url": "https://vedio.mangoqwq.com/w/promo-demo",
+        "device": "phone",
+        "wait": 7500,
+        "click": [".card:not([aria-current])", ".chapters button[data-i=\"1\"]"],
+        "selectors": {
+          "player": ".player",
+          "activeChapter": ".chapters button[data-i=\"1\"][aria-current=\"true\"]"
+        }
+      }
+    }
+  ]
+}
