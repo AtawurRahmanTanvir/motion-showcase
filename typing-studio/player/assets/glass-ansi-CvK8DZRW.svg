@@ -1,0 +1,1283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg id="keyboard-layout" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+     viewBox="0 0 683.3 254" style="enable-background:new 0 0 683.3 254;" xml:space="preserve">
+<style type="text/css">
+    #keyboard-layout path.deadkey{fill: orange;}
+    #keyboard-layout text {user-select: none; opacity: 0;}
+    #keyboard-layout text.active{fill:#FFFFFF;}
+    #keyboard-layout text.correct{}
+
+    #keyboard-layout .edc-st1{
+        font-family:'Roboto';
+        opacity: 0;
+        font-size:14px;
+    }
+
+    #keyboard-layout .edc-st2{
+        opacity: 1;
+        fill:#111;
+    }
+
+    #keyboard-layout .b{font-size:20px;}
+    #keyboard-layout .b2{font-size:24px; transform: translate(0, -5); }
+    #keyboard-layout .s{font-size:12px;}
+
+
+
+    .theme-dark #keyboard-layout .background {
+        fill:#2a2b27;
+    }
+    .theme-dark #keyboard-layout .side-shadow {
+        fill: #4a4a4a;
+    }
+    .theme-dark #keyboard-layout .upper-shadow {
+        fill: #3E3F3C;
+    }
+    .theme-dark #keyboard-layout .lower-shadow {
+        fill: #5e5f5f;
+    }
+    .theme-dark #keyboard-layout .edc-st1, .theme-dark #keyboard-layout .t4{
+        fill: #ababab;
+    }
+    .theme-dark #keyboard-layout .stroke {
+        fill:none;stroke:#7b7b7b;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-dark #keyboard-layout .edc-st1.edc-st2.active,.edc-st1.edc-st2.b.active, .theme-dark #keyboard-layout .t4.active, .theme-dark #keyboard-layout .b2.active, .theme-dark #keyboard-layout .s.active {
+        fill:white;
+    }
+    .theme-dark #keyboard-layout .edc-st1.edc-st2.b.incorrect, .theme-dark #keyboard-layout .t4.incorrect {
+        fill:white;
+    }
+    .theme-dark #keyboard-layout .correct .uppershadow{
+        fill:#8BC8FD;
+    }
+    .theme-dark #keyboard-layout .correct .background {
+        opacity:1;
+        stroke:#8BC53F;
+        stroke-width:4;
+        fill:#2a2b27;
+    }
+    .theme-dark #keyboard-layout .correct .upper-shadow {
+        fill:#3E3F3C;
+    }
+    .theme-dark #keyboard-layout .correct .lower-shadow {
+        fill:#5e5f5f;
+    }
+    .theme-dark #keyboard-layout .correct .side-shadow{
+        fill:#4d4e4c;
+    }
+
+
+    .theme-robot #keyboard-layout .background {
+        fill:#1c1e2d;
+    }
+    .theme-robot #keyboard-layout .side-shadow {
+        fill: #35384a;
+    }
+    .theme-robot #keyboard-layout .upper-shadow {
+        fill: #333440;
+    }
+    .theme-robot #keyboard-layout .lower-shadow {
+        fill: #3B3A48;
+    }
+    .theme-robot #keyboard-layout .edc-st1, .theme-robot #keyboard-layout .t4 {
+        fill: #bbbfc7;
+    }
+    .theme-robot #keyboard-layout .edc-st1.edc-st2.active,.edc-st1.edc-st2.b.active, .theme-robot #keyboard-layout .t4.active, .theme-robot #keyboard-layout .b2.active, .theme-robot #keyboard-layout .s.active {
+        fill:white;
+    }
+    .theme-robot #keyboard-layout .stroke {
+        fill:none;stroke:#898da7;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-robot #keyboard-layout .correct .uppershadow{
+        fill:#8BC8FD;
+    }
+    .theme-robot #keyboard-layout .correct .background {
+        stroke:#8BC53F;
+        stroke-width:4;
+        fill:#1c1e2d;
+    }
+    .theme-robot #keyboard-layout .correct .upper-shadow {
+        fill:#333440;
+    }
+    .theme-robot #keyboard-layout .correct .lower-shadow {
+        fill:#3B3A48;
+    }
+    .theme-robot #keyboard-layout .correct .side-shadow{
+        fill:#35384a;
+    }
+
+
+    .theme-kingfish #keyboard-layout .edc-st1.edc-st2.active,.edc-st1.edc-st2.b.active, .theme-kingfish #keyboard-layout .t4.active, .theme-kingfish #keyboard-layout .b2.active, .theme-kingfish #keyboard-layout .s.active {
+        fill:white;
+    }
+    .theme-kingfish #keyboard-layout .edc-st1, .theme-kingfish #keyboard-layout .t4 {
+        fill: #bbbfc7;
+    }
+    .theme-kingfish #keyboard-layout .background {
+        fill:#131f33;
+    }
+    .theme-kingfish #keyboard-layout .side-shadow {
+        fill: #343d4e;
+    }
+    .theme-kingfish #keyboard-layout .upper-shadow {
+        fill: #283346;
+    }
+    .theme-kingfish #keyboard-layout .lower-shadow  {
+        fill: #404a5d;
+    }
+    .theme-kingfish #keyboard-layout .stroke {
+        fill:none;stroke:#a3a6ab;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-kingfish #keyboard-layout .correct .background {
+        fill:#131f33;
+    }
+    .theme-kingfish #keyboard-layout .correct .side-shadow {
+        fill: #343d4e;
+    }
+    .theme-kingfish #keyboard-layout .correct .upper-shadow {
+        fill: #283346;
+    }
+
+    .theme-kingfish #keyboard-layout .correct .lower-shadow  {
+        fill: #404a5d;
+    }
+
+
+    .theme-codder #keyboard-layout .edc-st1.edc-st2.active,.edc-st1.edc-st2.b.active, .theme-codder #keyboard-layout .t4.active, .theme-codder #keyboard-layout .b2.active, .theme-codder #keyboard-layout .s.active {
+        fill:white;
+    }
+    .theme-codder #keyboard-layout .background {
+        fill:#081010;
+    }
+    .theme-codder #keyboard-layout .side-shadow {
+        fill: #1d2724;
+    }
+    .theme-codder #keyboard-layout .upper-shadow {
+        fill: #171f1f;
+    }
+    .theme-codder #keyboard-layout .lower-shadow  {
+        fill: #4c402b;
+    }
+    .theme-codder #keyboard-layout .stroke {
+        fill:none;stroke:#7b7b7b;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-codder #keyboard-layout .correct .background {
+        fill:#151918;
+        stroke:#8BC53F;
+    }
+    .theme-codder #keyboard-layout .correct .side-shadow {
+        fill: #353838;
+    }
+    .theme-codder #keyboard-layout .correct .upper-shadow {
+        fill: #272A2A;
+    }
+    .theme-codder #keyboard-layout .correct .lower-shadow  {
+        fill: #4F5152;
+    }
+    .theme-codder #keyboard-layout .edc-st1, .theme-codder #keyboard-layout .t4 {
+        fill: #929d9e;
+    }
+
+
+    .theme-penguin-land #keyboard-layout .background {
+        fill:#f7e5ec;
+    }
+    .theme-penguin-land #keyboard-layout .side-shadow {
+        fill: #fff3f7;
+    }
+    .theme-penguin-land #keyboard-layout .upper-shadow {
+        fill: #f9d2dd;
+    }
+    .theme-penguin-land #keyboard-layout .lower-shadow  {
+        fill: #f3d0da;
+    }
+    .theme-penguin-land #keyboard-layout .stroke {
+        fill:none;stroke:#824545;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-penguin-land #keyboard-layout .correct .background {
+        fill:#f7e5ec;
+    }
+    .theme-penguin-land #keyboard-layout .correct .side-shadow {
+        fill: #fff3f7;
+    }
+    .theme-penguin-land #keyboard-layout .correct .upper-shadow {
+        fill: #f9d2dd;
+    }
+    .theme-penguin-land #keyboard-layout .correct .lower-shadow  {
+        fill: #f3d0da;
+    }
+
+
+    .theme-early-birds #keyboard-layout .background {
+        fill:#d7dbef;
+    }
+    .theme-early-birds #keyboard-layout .side-shadow {
+        fill: #edeef7;
+    }
+    .theme-early-birds #keyboard-layout .upper-shadow {
+        fill: #c9cbe4;
+    }
+    .theme-early-birds #keyboard-layout .lower-shadow  {
+        fill: #c1c5de;
+    }
+    .theme-early-birds #keyboard-layout .stroke {
+        fill:none;stroke:#675c88;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-early-birds #keyboard-layout .correct .background {
+        fill:#d7dbef;
+    }
+    .theme-early-birds #keyboard-layout .correct .side-shadow {
+        fill: #edeef7;
+    }
+    .theme-early-birds #keyboard-layout .correct .upper-shadow {
+        fill: #c9cbe4;
+    }
+    .theme-early-birds #keyboard-layout .correct .lower-shadow  {
+        fill: #c1c5de;
+    }
+
+
+    .theme-eddie #keyboard-layout .background {
+        fill:#d0eaf1;
+    }
+    .theme-eddie #keyboard-layout .side-shadow {
+        fill: #e7f8fc;
+    }
+    .theme-eddie #keyboard-layout .upper-shadow {
+        fill: #c0dfe4;
+    }
+    .theme-eddie #keyboard-layout .lower-shadow  {
+        fill: #a2c5ca;
+    }
+    .theme-eddie #keyboard-layout .stroke {
+        fill:none;stroke:#557aa0;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-eddie #keyboard-layout .correct .background {
+        fill:#d0eaf1;
+    }
+    .theme-eddie #keyboard-layout .correct .side-shadow {
+        fill: #e7f8fc;
+    }
+    .theme-eddie #keyboard-layout .correct .upper-shadow {
+        fill: #c0dfe4;
+    }
+    .theme-eddie #keyboard-layout .correct .lower-shadow  {
+        fill: #a2c5ca;
+    }
+
+
+    .theme-squirrel #keyboard-layout .background {
+        fill:#cce8e6;
+    }
+    .theme-squirrel #keyboard-layout .side-shadow {
+        fill: #dff7f5;
+    }
+    .theme-squirrel #keyboard-layout .upper-shadow {
+        fill: #b9dcda;
+    }
+    .theme-squirrel #keyboard-layout .lower-shadow  {
+        fill: #a2cac9;
+    }
+    .theme-squirrel #keyboard-layout .stroke {
+        fill:none;stroke:#427d7d;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-squirrel #keyboard-layout .correct .background {
+        fill:#cce8e6;
+    }
+    .theme-squirrel #keyboard-layout .correct .side-shadow {
+        fill: #dff7f5;
+    }
+    .theme-squirrel #keyboard-layout .correct .upper-shadow {
+        fill: #b9dcda;
+    }
+
+    .theme-squirrel #keyboard-layout .correct .lower-shadow  {
+        fill: #a2cac9;
+    }
+
+
+    .theme-yellow-taxi #keyboard-layout .background {
+        fill:#fff7c4;
+    }
+    .theme-yellow-taxi #keyboard-layout .side-shadow {
+        fill: #fffdf0;
+    }
+    .theme-yellow-taxi #keyboard-layout .upper-shadow {
+        fill: #f7eca9;
+    }
+
+    .theme-yellow-taxi #keyboard-layout .lower-shadow  {
+        fill: #f1e093;
+    }
+    .theme-yellow-taxi #keyboard-layout .stroke {
+        fill:none;stroke:#8a4804;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    .theme-yellow-taxi #keyboard-layout .correct .background {
+        fill:#fff7c4;
+    }
+    .theme-yellow-taxi #keyboard-layout .correct .side-shadow {
+        fill: #fffdf0;
+    }
+    .theme-yellow-taxi #keyboard-layout .correct .upper-shadow {
+        fill: #f7eca9;
+    }
+
+    .theme-yellow-taxi #keyboard-layout .correct .lower-shadow  {
+        fill: #f1e093;
+    }
+
+
+    #keyboard-layout .correct .background {
+        stroke:#B1E55E;
+        stroke-width:4;
+        fill:#F4F4F5;
+    }
+    #keyboard-layout .correct .upper-shadow {
+        fill:#e2e2e2;
+    }
+    #keyboard-layout .correct .lower-shadow {
+        fill:#c5c5c5;
+    }
+    #keyboard-layout .correct .side-shadow{
+        fill:#fff;
+    }
+    #keyboard-layout .incorrect .background {
+        stroke:#E97E7E;
+        fill:#E97E7E;
+    }
+    #keyboard-layout .incorrect .upper-shadow {
+        fill:#ED9FA1;
+    }
+    #keyboard-layout .incorrect .lower-shadow {
+        fill:#DD6062;
+    }
+    #keyboard-layout .incorrect .side-shadow{
+        fill:#E97E7E;
+    }
+    #keyboard-layout .edc-st1.edc-st2.b.incorrect, .t4.incorrect {
+        fill:white;
+    }
+    #keyboard-layout text.incorrect{fill:white;}
+
+    #keyboard-layout .t4 {
+        fill:#111;
+        font-family:'Roboto-Regular';
+        font-size:10px;
+    }
+    #keyboard-layout .background {
+        opacity:1;
+        fill:#F4F4F5;
+    }
+    #keyboard-layout .active .background {
+        opacity:1;
+        fill:#61B4FF;
+    }
+    #keyboard-layout .upper-shadow {
+        opacity:1;
+        fill:#e2e2e2;
+    }
+    #keyboard-layout .active .upper-shadow {
+        opacity:1;
+        fill:#8BC8FD;
+    }
+    #keyboard-layout .stroke {
+        fill:none;stroke:#3A3A3A;stroke-width:0.35;stroke-miterlimit:10;
+    }
+    #keyboard-layout .active .stroke {
+        fill:none;stroke:#33A0E2;stroke-width:0.25;stroke-miterlimit:10;
+    }
+    #keyboard-layout .lower-shadow {
+        opacity:1;
+        fill:#c5c5c5;
+    }
+    #keyboard-layout .active .lower-shadow {
+        opacity:1;fill:#33A0E2;
+    }
+    #keyboard-layout .side-shadow {
+        opacity:1;
+        fill:#fff;
+    }
+    #keyboard-layout .active .side-shadow {
+        visibility: hidden;
+    }
+    #keyboard-layout .light {
+        fill: #FFFFFF;
+    }
+
+    .theme-dark #keyboard-layout .light, .theme-robot #keyboard-layout .light, .theme-kingfish #keyboard-layout .light, .theme-codder #keyboard-layout .light {
+        fill: none;
+    }
+
+
+</style>
+<g id="keys" style="transform: translate(-90px, -113px);">
+    <g>
+        <g id="control">
+            <path class="background" d="M194.8,340.4c0,8.3-6.8,15-15.2,15h-58.4c-8.4,0-15.2-6.7-15.2-15v-18
+                c0-8.3,6.8-15,15.2-15h58.4c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+            <path class="lower-shadow" d="M194.8,337.3v3c0,8.3-6.8,15-15.2,15h-58.4c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h58.4C188,352.3,194.8,345.6,194.8,337.3z"/>
+            <path class="upper-shadow" d="M194.8,322.4v6c0-8.3-6.8-15-15.2-15h-58.4c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h58.4C188,307.4,194.8,314.1,194.8,322.4z"/>
+            <path class="side-shadow" d="M194.8,322.4v18c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-18
+                c0-8.3-6.8-15-15.2-15h5C188,307.4,194.8,314.1,194.8,322.4z"/>
+            <path class="light" d="M110.3,318.8c-0.9-4.4,4.2-7.7,7.8-5.1C116.9,317.4,114.2,319.1,110.3,318.8z"/>
+            <path class="stroke" d="M194.8,340.4c0,8.3-6.8,15-15.2,15h-58.4c-8.4,0-15.2-6.7-15.2-15v-18c0-8.3,6.8-15,15.2-15
+                h58.4c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+        </g>
+        <g id="option-left">
+            <path class="background" d="M272.2,340.4c0,8.3-6.8,15-15.2,15h-44.4c-8.4,0-15.2-6.7-15.2-15v-18
+                c0-8.3,6.8-15,15.2-15H257c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+            <path class="lower-shadow" d="M272.2,337.3v3c0,8.3-6.8,15-15.2,15h-44.4c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15H257C265.4,352.3,272.2,345.6,272.2,337.3z"/>
+            <path class="upper-shadow" d="M272.2,322.4v6c0-8.3-6.8-15-15.2-15h-44.4c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15H257C265.4,307.4,272.2,314.1,272.2,322.4z"/>
+            <path class="side-shadow" d="M272.2,322.4v18c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-18
+                c0-8.3-6.8-15-15.2-15h5C265.4,307.4,272.2,314.1,272.2,322.4z"/>
+            <path class="light" d="M202.1,318.8c-0.9-4.4,4.2-7.7,7.8-5.1C208.7,317.4,206,319.1,202.1,318.8z"/>
+            <path class="stroke" d="M272.2,340.4c0,8.3-6.8,15-15.2,15h-44.4c-8.4,0-15.2-6.7-15.2-15v-18c0-8.3,6.8-15,15.2-15
+                H257c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+        </g>
+        <g id="space">
+            <path class="background" d="M552.8,340.4c0,8.3-6.8,15-15.2,15h-248c-8.4,0-15.2-6.7-15.2-15v-18
+                c0-8.3,6.8-15,15.2-15h248c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+            <path class="lower-shadow" d="M552.8,337.3v3c0,8.3-6.8,15-15.2,15h-248c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h248C546,352.3,552.8,345.6,552.8,337.3z"/>
+            <path class="upper-shadow" d="M552.8,322.4v6c0-8.3-6.8-15-15.2-15h-248c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h248C546,307.4,552.8,314.1,552.8,322.4z"/>
+            <path class="side-shadow" d="M552.8,322.4v18c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-18
+                c0-8.3-6.8-15-15.2-15h5C546,307.4,552.8,314.1,552.8,322.4z"/>
+            <path class="light" d="M279,318.8c-0.9-4.4,4.2-7.7,7.8-5.1C285.5,317.4,282.8,319.1,279,318.8z"/>
+            <path class="stroke" d="M552.8,340.4c0,8.3-6.8,15-15.2,15h-248c-8.4,0-15.2-6.7-15.2-15v-18c0-8.3,6.8-15,15.2-15
+                h248c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+        </g>
+        <g id="option-right">
+            <path class="background" d="M624.9,340.4c0,8.3-6.8,15-15.2,15h-38.7c-8.4,0-15.2-6.7-15.2-15v-18
+                c0-8.3,6.8-15,15.2-15h38.7c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+            <path class="lower-shadow" d="M624.8,337.3v3c0,8.3-6.8,15-15.2,15h-38.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h38.7C618,352.3,624.8,345.6,624.8,337.3z"/>
+            <path class="upper-shadow" d="M624.8,322.4v6c0-8.3-6.8-15-15.2-15h-38.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h38.7C618,307.4,624.8,314.1,624.8,322.4z"/>
+            <path class="side-shadow" d="M624.9,322.4v18c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-18
+                c0-8.3-6.8-15-15.2-15h5C618,307.4,624.9,314.1,624.9,322.4z"/>
+            <path class="light" d="M560.1,318.8c-0.9-4.4,4.2-7.7,7.8-5.1C566.7,317.4,564,319.1,560.1,318.8z"/>
+            <path class="stroke" d="M624.9,340.4c0,8.3-6.8,15-15.2,15h-38.7c-8.4,0-15.2-6.7-15.2-15v-18c0-8.3,6.8-15,15.2-15
+                h38.7c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+        </g>
+        <g>
+            <path class="background" d="M758.3,340.4c0,8.3-6.8,15-15.2,15H642c-8.4,0-15.2-6.7-15.2-15v-18
+                c0-8.3,6.8-15,15.2-15h101.1c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+            <path class="lower-shadow" d="M758.3,337.3v3c0,8.3-6.8,15-15.2,15H642c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h101.1C751.5,352.3,758.3,345.6,758.3,337.3z"/>
+            <path class="upper-shadow" d="M758.3,322.4v6c0-8.3-6.8-15-15.2-15H642c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h101.1C751.5,307.4,758.3,314.1,758.3,322.4z"/>
+            <path class="side-shadow" d="M758.3,322.4v18c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-18
+                c0-8.3-6.8-15-15.2-15h5C751.5,307.4,758.3,314.1,758.3,322.4z"/>
+            <path class="light" d="M631.3,318.8c-0.9-4.4,4.2-7.7,7.8-5.1C637.8,317.4,635.2,319.1,631.3,318.8z"/>
+            <path class="stroke" d="M758.3,340.4c0,8.3-6.8,15-15.2,15H642c-8.4,0-15.2-6.7-15.2-15v-18c0-8.3,6.8-15,15.2-15
+                h101.1c8.4,0,15.2,6.7,15.2,15V340.4z"/>
+        </g>
+        <g id="shift-left">
+            <path class="background" d="M205.6,289.8c0,8.3-6.8,15-15.2,15h-69.5c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h69.5c8.4,0,15.2,6.7,15.2,15V289.8z"/>
+            <path class="lower-shadow" d="M205.6,286.8v3c0,8.3-6.8,15-15.2,15h-69.5c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h69.5C198.8,301.8,205.6,295.1,205.6,286.8z"/>
+            <path class="upper-shadow" d="M205.6,278.4v6c0-8.3-6.8-15-15.2-15h-69.5c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h69.5C198.8,263.4,205.6,270.1,205.6,278.4z"/>
+            <path class="side-shadow" d="M205.4,278.4v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C198.6,263.4,205.4,270.1,205.4,278.4z"/>
+            <path class="light" d="M110.3,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C116.9,273.5,114.2,275.2,110.3,274.9z"/>
+            <path class="stroke" d="M205.6,289.8c0,8.3-6.8,15-15.2,15h-69.5c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h69.5c8.4,0,15.2,6.7,15.2,15V289.8z"/>
+        </g>
+        <g id="z">
+            <path class="background" d="M250.4,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M250.4,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C243.6,301.7,250.4,295,250.4,286.7z"/>
+            <path class="upper-shadow" d="M250.4,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C243.6,263.3,250.4,270,250.4,278.3z"/>
+            <path class="side-shadow" d="M250.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C243.6,263.3,250.4,270,250.4,278.3z"/>
+            <path class="light" d="M212.7,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C219.2,273.5,216.5,275.2,212.7,274.9z"/>
+            <path class="stroke" d="M250.4,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="x">
+            <path class="background" d="M295.4,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M295.4,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C288.6,301.7,295.4,295,295.4,286.7z"/>
+            <path class="upper-shadow" d="M295.4,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C288.6,263.3,295.4,270,295.4,278.3z"/>
+            <path class="side-shadow" d="M295.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C288.6,263.3,295.4,270,295.4,278.3z"/>
+            <path class="light" d="M257.9,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C264.4,273.5,261.8,275.2,257.9,274.9z"/>
+            <path class="stroke" d="M295.4,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="c">
+            <path class="background" d="M340.4,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M340.4,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C333.6,301.7,340.4,295,340.4,286.7z"/>
+            <path class="upper-shadow" d="M340.4,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C333.6,263.3,340.4,270,340.4,278.3z"/>
+            <path class="side-shadow" d="M340.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C333.6,263.3,340.4,270,340.4,278.3z"/>
+            <path class="light" d="M302.6,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C309.1,273.5,306.5,275.2,302.6,274.9z"/>
+            <path class="stroke" d="M340.4,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="v">
+            <path class="background" d="M385.5,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M385.5,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C378.7,301.7,385.5,295,385.5,286.7z"/>
+            <path class="upper-shadow" d="M385.5,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C378.7,263.3,385.5,270,385.5,278.3z"/>
+            <path class="side-shadow" d="M385.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C378.6,263.3,385.4,270,385.4,278.3z"/>
+            <path class="light" d="M347.8,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C354.3,273.5,351.6,275.2,347.8,274.9z"/>
+            <path class="stroke" d="M385.5,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="b">
+            <path class="background" d="M430.5,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M430.5,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C423.7,301.7,430.5,295,430.5,286.7z"/>
+            <path class="upper-shadow" d="M430.5,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C423.7,263.3,430.5,270,430.5,278.3z"/>
+            <path class="side-shadow" d="M430.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C423.6,263.3,430.4,270,430.4,278.3z"/>
+            <path class="light" d="M392.8,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C399.4,273.5,396.7,275.2,392.8,274.9z"/>
+            <path class="stroke" d="M430.5,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="n">
+            <path class="background" d="M475.6,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M475.6,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C468.8,301.7,475.6,295,475.6,286.7z"/>
+            <path class="upper-shadow" d="M475.6,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C468.8,263.3,475.6,270,475.6,278.3z"/>
+            <path class="side-shadow" d="M475.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C468.6,263.3,475.4,270,475.4,278.3z"/>
+            <path class="light" d="M437.9,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C444.4,273.5,441.8,275.2,437.9,274.9z"/>
+            <path class="stroke" d="M475.6,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="m">
+            <path class="background" d="M520.6,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M520.6,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C513.8,301.7,520.6,295,520.6,286.7z"/>
+            <path class="upper-shadow" d="M520.6,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C513.8,263.3,520.6,270,520.6,278.3z"/>
+            <path class="side-shadow" d="M520.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C513.6,263.3,520.4,270,520.4,278.3z"/>
+            <path class="light" d="M482.9,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C489.4,273.5,486.8,275.2,482.9,274.9z"/>
+            <path class="stroke" d="M520.6,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="comma">
+            <path class="background" d="M565.7,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M565.7,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C558.9,301.7,565.7,295,565.7,286.7z"/>
+            <path class="upper-shadow" d="M565.7,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C558.9,263.3,565.7,270,565.7,278.3z"/>
+            <path class="side-shadow" d="M565.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C558.6,263.3,565.4,270,565.4,278.3z"/>
+            <path class="light" d="M528.1,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C534.6,273.5,531.9,275.2,528.1,274.9z"/>
+            <path class="stroke" d="M565.7,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="dot">
+            <path class="background" d="M610.7,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M610.7,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C603.9,301.7,610.7,295,610.7,286.7z"/>
+            <path class="upper-shadow" d="M610.7,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C603.9,263.3,610.7,270,610.7,278.3z"/>
+            <path class="side-shadow" d="M610.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C603.6,263.3,610.4,270,610.4,278.3z"/>
+            <path class="light" d="M573.1,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C579.6,273.5,576.9,275.2,573.1,274.9z"/>
+            <path class="stroke" d="M610.7,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="slash">
+            <path class="background" d="M655.8,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+            <path class="lower-shadow" d="M655.8,286.7v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C649,301.7,655.8,295,655.8,286.7z"/>
+            <path class="upper-shadow" d="M655.8,278.3v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C649,263.3,655.8,270,655.8,278.3z"/>
+            <path class="side-shadow" d="M655.4,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C648.6,263.3,655.4,270,655.4,278.3z"/>
+            <path class="light" d="M618.1,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C624.7,273.5,622,275.2,618.1,274.9z"/>
+            <path class="stroke" d="M655.8,289.7c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V289.7z"/>
+        </g>
+        <g id="shift-right">
+            <path class="background" d="M758.3,290c0,8.3-6.8,15-15.2,15h-69.8c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h69.8c8.4,0,15.2,6.7,15.2,15V290z"/>
+            <path class="lower-shadow" d="M758.3,287v3c0,8.3-6.8,15-15.2,15h-69.8c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h69.8C751.5,302,758.3,295.3,758.3,287z"/>
+            <path class="upper-shadow" d="M758.3,278.6v6c0-8.3-6.8-15-15.2-15h-69.8c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h69.8C751.5,263.6,758.3,270.4,758.3,278.6z"/>
+            <path class="side-shadow" d="M758.3,278.3v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C751.5,263.3,758.3,270,758.3,278.3z"/>
+            <path class="light" d="M663.1,274.9c-0.9-4.4,4.2-7.7,7.8-5.1C669.6,273.5,666.9,275.2,663.1,274.9z"/>
+            <path class="stroke" d="M758.3,290c0,8.3-6.8,15-15.2,15h-69.8c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h69.8c8.4,0,15.2,6.7,15.2,15V290z"/>
+        </g>
+        <g id="capslock">
+            <path class="background" d="M181.8,245.8c0,8.3-6.8,15-15.2,15h-45.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h45.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M181.8,242.8v3c0,8.3-6.8,15-15.2,15h-45.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h45.7C175,257.8,181.8,251.1,181.8,242.8z"/>
+            <path class="upper-shadow" d="M181.8,234.5v6c0-8.3-6.8-15-15.2-15h-45.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h45.7C175,219.5,181.8,226.2,181.8,234.5z"/>
+            <path class="side-shadow" d="M182,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C175.2,219.5,182,226.2,182,234.5z"/>
+            <path class="light" d="M110.3,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C116.9,229.4,114.2,231.1,110.3,230.8z"/>
+            <path class="stroke" d="M181.8,245.8c0,8.3-6.8,15-15.2,15h-45.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h45.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="a">
+            <path class="background" d="M227,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M227,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C220.2,257.8,227,251.1,227,242.8z"/>
+            <path class="upper-shadow" d="M227,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C220.2,219.5,227,226.2,227,234.5z"/>
+            <path class="side-shadow" d="M227,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C220.2,219.5,227,226.2,227,234.5z"/>
+            <path class="light" d="M189.3,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C195.8,229.4,193.2,231.1,189.3,230.8z"/>
+            <path class="stroke" d="M227,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="s">
+            <path class="background" d="M272,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M272,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C265.2,257.8,272,251.1,272,242.8z"/>
+            <path class="upper-shadow" d="M272,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C265.2,219.5,272,226.2,272,234.5z"/>
+            <path class="side-shadow" d="M272,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C265.2,219.5,272,226.2,272,234.5z"/>
+            <path class="light" d="M234.5,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C241,229.4,238.4,231.1,234.5,230.8z"/>
+            <path class="stroke" d="M272,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="d">
+            <path class="background" d="M317,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M317,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C310.2,257.8,317,251.1,317,242.8z"/>
+            <path class="upper-shadow" d="M317,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C310.2,219.5,317,226.2,317,234.5z"/>
+            <path class="side-shadow" d="M317,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C310.2,219.5,317,226.2,317,234.5z"/>
+            <path class="light" d="M279.7,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C286.2,229.4,283.5,231.1,279.7,230.8z"/>
+            <path class="stroke" d="M317,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="f">
+            <path class="background" d="M362,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M362,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C355.2,257.8,362,251.1,362,242.8z"/>
+            <path class="upper-shadow" d="M362,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C355.2,219.5,362,226.2,362,234.5z"/>
+            <path class="side-shadow" d="M362,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C355.2,219.5,362,226.2,362,234.5z"/>
+            <path class="light" d="M324.9,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C331.4,229.4,328.7,231.1,324.9,230.8z"/>
+            <path class="stroke" d="M362,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="g">
+            <path class="background" d="M407,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M407,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C400.2,257.8,407,251.1,407,242.8z"/>
+            <path class="upper-shadow" d="M407,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C400.2,219.5,407,226.2,407,234.5z"/>
+            <path class="side-shadow" d="M407,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C400.2,219.5,407,226.2,407,234.5z"/>
+            <path class="light" d="M370.1,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C376.6,229.4,373.9,231.1,370.1,230.8z"/>
+            <path class="stroke" d="M407,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="h">
+            <path class="background" d="M452,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M452,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C445.2,257.8,452,251.1,452,242.8z"/>
+            <path class="upper-shadow" d="M452,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C445.2,219.5,452,226.2,452,234.5z"/>
+            <path class="side-shadow" d="M452,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C445.2,219.5,452,226.2,452,234.5z"/>
+            <path class="light" d="M415.3,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C421.8,229.4,419.1,231.1,415.3,230.8z"/>
+            <path class="stroke" d="M452,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="j">
+            <path class="background" d="M497,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M497,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C490.2,257.8,497,251.1,497,242.8z"/>
+            <path class="upper-shadow" d="M497,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C490.2,219.5,497,226.2,497,234.5z"/>
+            <path class="side-shadow" d="M497,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C490.2,219.5,497,226.2,497,234.5z"/>
+            <path class="light" d="M459.5,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C466,229.4,463.3,231.1,459.5,230.8z"/>
+            <path class="stroke" d="M497,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="k">
+            <path class="background" d="M542,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M542,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C535.2,257.8,542,251.1,542,242.8z"/>
+            <path class="upper-shadow" d="M542,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C535.2,219.5,542,226.2,542,234.5z"/>
+            <path class="side-shadow" d="M542,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C535.2,219.5,542,226.2,542,234.5z"/>
+            <path class="light" d="M504.6,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C511.2,229.4,508.5,231.1,504.6,230.8z"/>
+            <path class="stroke" d="M542,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="l">
+            <path class="background" d="M587,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M587,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C580.2,257.8,587,251.1,587,242.8z"/>
+            <path class="upper-shadow" d="M587,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C580.2,219.5,587,226.2,587,234.5z"/>
+            <path class="side-shadow" d="M587,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C580.2,219.5,587,226.2,587,234.5z"/>
+            <path class="light" d="M549.8,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C556.4,229.4,553.7,231.1,549.8,230.8z"/>
+            <path class="stroke" d="M587,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="semicolon">
+            <path class="background" d="M632,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M632,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C625.2,257.8,632,251.1,632,242.8z"/>
+            <path class="upper-shadow" d="M632,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C625.2,219.5,632,226.2,632,234.5z"/>
+            <path class="side-shadow" d="M632,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C625.2,219.5,632,226.2,632,234.5z"/>
+            <path class="light" d="M595,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C601.6,229.4,598.9,231.1,595,230.8z"/>
+            <path class="stroke" d="M632,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="quote">
+            <path class="background" d="M677,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M677,242.8v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C670.2,257.8,677,251.1,677,242.8z"/>
+            <path class="upper-shadow" d="M677,234.5v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C670.2,219.5,677,226.2,677,234.5z"/>
+            <path class="side-shadow" d="M677,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C670.2,219.5,677,226.2,677,234.5z"/>
+            <path class="light" d="M639.2,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C645.8,229.4,643.1,231.1,639.2,230.8z"/>
+            <path class="stroke" d="M677,245.8c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="enter">
+            <path class="background" d="M758.3,245.8c0,8.3-6.8,15-15.2,15h-48c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h48c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+            <path class="lower-shadow" d="M758.3,242.8v3c0,8.3-6.8,15-15.2,15h-48c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h48C751.5,257.8,758.3,251.1,758.3,242.8z"/>
+            <path class="upper-shadow" d="M758.3,234.5v6c0-8.3-6.8-15-15.2-15h-48c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h48C751.5,219.5,758.3,226.2,758.3,234.5z"/>
+            <path class="side-shadow" d="M758.3,234.5v11.4c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C751.5,219.5,758.3,226.2,758.3,234.5z"/>
+            <path class="light" d="M684.4,230.8c-0.9-4.4,4.2-7.7,7.8-5.1C691,229.4,688.3,231.1,684.4,230.8z"/>
+            <path class="stroke" d="M758.3,245.8c0,8.3-6.8,15-15.2,15h-48c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h48c8.4,0,15.2,6.7,15.2,15V245.8z"/>
+        </g>
+        <g id="tab">
+            <path class="background" d="M171.6,202c0,8.3-6.8,15-15.2,15h-35.4c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h35.4c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M171.6,199v3c0,8.3-6.8,15-15.2,15h-35.4c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h35.4C164.8,214,171.6,207.3,171.6,199z"/>
+            <path class="upper-shadow" d="M171.6,190.6v6c0-8.3-6.8-15-15.2-15h-35.4c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h35.4C164.8,175.6,171.6,182.3,171.6,190.6z"/>
+            <path class="side-shadow" d="M171.6,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C164.8,175.6,171.6,182.3,171.6,190.6z"/>
+            <path class="light" d="M110.3,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C116.9,185.7,114.2,187.4,110.3,187.1z"/>
+            <path class="stroke" d="M171.6,202c0,8.3-6.8,15-15.2,15h-35.4c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h35.4c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="q">
+            <path class="background" d="M216.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M216.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C209.5,214,216.3,207.3,216.3,199z"/>
+            <path class="upper-shadow" d="M216.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C209.5,175.6,216.3,182.3,216.3,190.6z"/>
+            <path class="side-shadow" d="M216.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C209.5,175.6,216.3,182.3,216.3,190.6z"/>
+            <path class="light" d="M179.1,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C185.6,185.7,182.9,187.4,179.1,187.1z"/>
+            <path class="stroke" d="M216.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="w">
+            <path class="background" d="M261.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M261.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C254.5,214,261.3,207.3,261.3,199z"/>
+            <path class="upper-shadow" d="M261.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C254.5,175.6,261.3,182.3,261.3,190.6z"/>
+            <path class="side-shadow" d="M261.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C254.5,175.6,261.3,182.3,261.3,190.6z"/>
+            <path class="light" d="M223.8,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C230.3,185.7,227.7,187.4,223.8,187.1z"/>
+            <path class="stroke" d="M261.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="e">
+            <path class="background" d="M306.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M306.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C299.5,214,306.3,207.3,306.3,199z"/>
+            <path class="upper-shadow" d="M306.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C299.5,175.6,306.3,182.3,306.3,190.6z"/>
+            <path class="side-shadow" d="M306.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C299.5,175.6,306.3,182.3,306.3,190.6z"/>
+            <path class="light" d="M269.1,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C275.6,185.7,272.9,187.4,269.1,187.1z"/>
+            <path class="stroke" d="M306.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="r">
+            <path class="background" d="M351.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M351.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C344.5,214,351.3,207.3,351.3,199z"/>
+            <path class="upper-shadow" d="M351.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C344.5,175.6,351.3,182.3,351.3,190.6z"/>
+            <path class="side-shadow" d="M351.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C344.5,175.6,351.3,182.3,351.3,190.6z"/>
+            <path class="light" d="M314.3,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C320.9,185.7,318.2,187.4,314.3,187.1z"/>
+            <path class="stroke" d="M351.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="t">
+            <path class="background" d="M396.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M396.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C389.5,214,396.3,207.3,396.3,199z"/>
+            <path class="upper-shadow" d="M396.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C389.5,175.6,396.3,182.3,396.3,190.6z"/>
+            <path class="side-shadow" d="M396.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C389.5,175.6,396.3,182.3,396.3,190.6z"/>
+            <path class="light" d="M358.6,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C365.2,185.7,362.5,187.4,358.6,187.1z"/>
+            <path class="stroke" d="M396.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="y">
+            <path class="background" d="M441.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M441.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C434.5,214,441.3,207.3,441.3,199z"/>
+            <path class="upper-shadow" d="M441.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C434.5,175.6,441.3,182.3,441.3,190.6z"/>
+            <path class="side-shadow" d="M441.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C434.5,175.6,441.3,182.3,441.3,190.6z"/>
+            <path class="light" d="M403.9,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C410.4,185.7,407.8,187.4,403.9,187.1z"/>
+            <path class="stroke" d="M441.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="u">
+            <path class="background" d="M486.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M486.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C479.5,214,486.3,207.3,486.3,199z"/>
+            <path class="upper-shadow" d="M486.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C479.5,175.6,486.3,182.3,486.3,190.6z"/>
+            <path class="side-shadow" d="M486.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C479.5,175.6,486.3,182.3,486.3,190.6z"/>
+            <path class="light" d="M449.2,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C455.7,185.7,453.1,187.4,449.2,187.1z"/>
+            <path class="stroke" d="M486.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="i">
+            <path class="background" d="M531.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M531.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C524.5,214,531.3,207.3,531.3,199z"/>
+            <path class="upper-shadow" d="M531.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C524.5,175.6,531.3,182.3,531.3,190.6z"/>
+            <path class="side-shadow" d="M531.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C524.5,175.6,531.3,182.3,531.3,190.6z"/>
+            <path class="light" d="M494.5,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C501,185.7,498.3,187.4,494.5,187.1z"/>
+            <path class="stroke" d="M531.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="o">
+            <path class="background" d="M576.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M576.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C569.5,214,576.3,207.3,576.3,199z"/>
+            <path class="upper-shadow" d="M576.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C569.5,175.6,576.3,182.3,576.3,190.6z"/>
+            <path class="side-shadow" d="M576.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C569.5,175.6,576.3,182.3,576.3,190.6z"/>
+            <path class="light" d="M538.8,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C545.3,185.7,542.6,187.4,538.8,187.1z"/>
+            <path class="stroke" d="M576.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="p">
+            <path class="background" d="M621.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M621.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C614.5,214,621.3,207.3,621.3,199z"/>
+            <path class="upper-shadow" d="M621.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C614.5,175.6,621.3,182.3,621.3,190.6z"/>
+            <path class="side-shadow" d="M621.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C614.5,175.6,621.3,182.3,621.3,190.6z"/>
+            <path class="light" d="M584,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C590.6,185.7,587.9,187.4,584,187.1z"/>
+            <path class="stroke" d="M621.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="open-bracket">
+            <path class="background" d="M666.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M666.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C659.5,214,666.3,207.3,666.3,199z"/>
+            <path class="upper-shadow" d="M666.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C659.5,175.6,666.3,182.3,666.3,190.6z"/>
+            <path class="side-shadow" d="M666.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C659.5,175.6,666.3,182.3,666.3,190.6z"/>
+            <path class="light" d="M629.3,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C635.8,185.7,633.2,187.4,629.3,187.1z"/>
+            <path class="stroke" d="M666.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="close-bracket">
+            <path class="background" d="M711.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M711.3,199v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C704.5,214,711.3,207.3,711.3,199z"/>
+            <path class="upper-shadow" d="M711.3,190.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C704.5,175.6,711.3,182.3,711.3,190.6z"/>
+            <path class="side-shadow" d="M711.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C704.5,175.6,711.3,182.3,711.3,190.6z"/>
+            <path class="light" d="M674.6,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C681.1,185.7,678.5,187.4,674.6,187.1z"/>
+            <path class="stroke" d="M711.3,202c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="backslash">
+            <path class="background" d="M758.3,202c0,8.3-6.8,15-15.2,15h-13.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h13.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+            <path class="lower-shadow" d="M758.3,199v3c0,8.3-6.8,15-15.2,15h-13.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h13.7C751.5,214,758.3,207.3,758.3,199z"/>
+            <path class="upper-shadow" d="M758.3,190.6v6c0-8.3-6.8-15-15.2-15h-13.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h13.7C751.5,175.6,758.3,182.3,758.3,190.6z"/>
+            <path class="side-shadow" d="M758.3,190.6V202c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C751.5,175.6,758.3,182.3,758.3,190.6z"/>
+            <path class="light" d="M718.9,187.1c-0.9-4.4,4.2-7.7,7.8-5.1C725.4,185.7,722.7,187.4,718.9,187.1z"/>
+            <path class="stroke" d="M758.3,202c0,8.3-6.8,15-15.2,15h-13.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h13.7c8.4,0,15.2,6.7,15.2,15V202z"/>
+        </g>
+        <g id="tilda">
+            <path class="background" d="M147.8,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M147.8,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C141,170,147.8,163.3,147.8,155z"/>
+            <path class="upper-shadow" d="M147.8,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C141,131.6,147.8,138.3,147.8,146.6z"/>
+            <path class="side-shadow" d="M147.8,146.6V158c0,1.8-0.3,3.6-1,5.2c-2.1,5.7-7.7,9.8-14.3,9.8h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.5,0,12.1,4.1,14.3,9.8C147.5,143,147.8,144.8,147.8,146.6z"/>
+            <path class="light" d="M110.3,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C116.9,141.7,114.2,143.4,110.3,143.1z"/>
+            <path class="stroke" d="M147.8,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-1">
+            <path class="background" d="M193,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M193,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C186.2,170,193,163.3,193,155z"/>
+            <path class="upper-shadow" d="M193,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C186.2,131.6,193,138.3,193,146.6z"/>
+            <path class="side-shadow" d="M193,146.6V158c0,1.8-0.3,3.6-1,5.2c-2.2,5.7-7.7,9.8-14.3,9.8h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.5,0,12.1,4.1,14.3,9.8C192.7,143,193,144.8,193,146.6z"/>
+            <path class="light" d="M155.4,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C161.9,141.7,159.3,143.4,155.4,143.1z"/>
+            <path class="stroke" d="M193,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-2">
+            <path class="background" d="M238.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15H223c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M238.2,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15H223C231.4,170,238.2,163.3,238.2,155z"/>
+            <path class="upper-shadow" d="M238.2,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15H223C231.4,131.6,238.2,138.3,238.2,146.6z"/>
+            <path class="side-shadow" d="M238.2,146.6V158c0,2-0.4,4-1.2,5.7c-2.3,5.4-7.7,9.3-14.1,9.3h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.3,0,11.8,3.8,14.1,9.3C237.8,142.7,238.2,144.6,238.2,146.6z"/>
+            <path class="light" d="M200.5,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C207,141.7,204.3,143.4,200.5,143.1z"/>
+            <path class="stroke" d="M238.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                H223c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-3">
+            <path class="background" d="M283,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M283,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C276.2,170,283,163.3,283,155z"/>
+            <path class="upper-shadow" d="M283,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C276.2,131.6,283,138.3,283,146.6z"/>
+            <path class="side-shadow" d="M283,146.6V158c0,1.9-0.4,3.7-1,5.4c-2.2,5.6-7.7,9.6-14.2,9.6h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.5,0,12,4,14.2,9.7C282.7,142.9,283,144.8,283,146.6z"/>
+            <path class="light" d="M245.5,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C252.1,141.7,249.4,143.4,245.5,143.1z"/>
+            <path class="stroke" d="M283,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-4">
+            <path class="background" d="M328.1,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M328.1,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C321.3,170,328.1,163.3,328.1,155z"/>
+            <path class="upper-shadow" d="M328.1,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C321.3,131.6,328.1,138.3,328.1,146.6z"/>
+            <path class="side-shadow" d="M328.1,146.6V158c0,2-0.4,3.9-1.1,5.6c-2.2,5.5-7.7,9.4-14.1,9.4h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.4,0,11.9,3.9,14.1,9.4C327.7,142.8,328.1,144.7,328.1,146.6z"/>
+            <path class="light" d="M290.6,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C297.1,141.7,294.5,143.4,290.6,143.1z"/>
+            <path class="stroke" d="M328.1,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-5">
+            <path class="background" d="M373,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M373,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C366.2,170,373,163.3,373,155z"/>
+            <path class="upper-shadow" d="M373,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C366.2,131.6,373,138.3,373,146.6z"/>
+            <path class="side-shadow" d="M373,146.6V158c0,1.9-0.4,3.8-1,5.5c-2.2,5.6-7.7,9.5-14.2,9.5h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.4,0,11.9,4,14.2,9.5C372.7,142.9,373,144.7,373,146.6z"/>
+            <path class="light" d="M335.7,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C342.2,141.7,339.5,143.4,335.7,143.1z"/>
+            <path class="stroke" d="M373,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-6">
+            <path class="background" d="M418,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M418,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3c0,8.3,6.8,15,15.2,15
+                h11.7C411.2,170,418,163.3,418,155z"/>
+            <path class="upper-shadow" d="M418,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C411.2,131.6,418,138.3,418,146.6z"/>
+            <path class="side-shadow" d="M418,146.6V158c0,1.8-0.3,3.6-1,5.2c-2.2,5.7-7.7,9.8-14.3,9.8h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.5,0,12.1,4.1,14.3,9.8C417.7,143,418,144.8,418,146.6z"/>
+            <path class="light" d="M380.7,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C387.3,141.7,384.6,143.4,380.7,143.1z"/>
+            <path class="stroke" d="M418,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-7">
+            <path class="background" d="M463.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15H448c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M463.2,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15H448C456.4,170,463.2,163.3,463.2,155z"/>
+            <path class="upper-shadow" d="M463.2,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15H448C456.4,131.6,463.2,138.3,463.2,146.6z"/>
+            <path class="side-shadow" d="M463.2,146.6V158c0,2-0.4,4-1.2,5.7c-2.3,5.4-7.7,9.3-14.1,9.3h-5c8.4,0,15.2-6.7,15.2-15
+                v-11.4c0-8.3-6.8-15-15.2-15h5c6.3,0,11.8,3.8,14.1,9.3C462.8,142.7,463.2,144.6,463.2,146.6z"/>
+            <path class="light" d="M425.8,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C432.3,141.7,429.7,143.4,425.8,143.1z"/>
+            <path class="stroke" d="M463.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                H448c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-8">
+            <path class="background" d="M508,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M508,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C501.2,170,508,163.3,508,155z"/>
+            <path class="upper-shadow" d="M508,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C501.2,131.6,508,138.3,508,146.6z"/>
+            <path class="side-shadow" d="M508,146.6V158c0,1.8-0.3,3.6-1,5.2c-2.2,5.7-7.7,9.8-14.3,9.8h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.5,0,12.1,4.1,14.3,9.8C507.7,143,508,144.8,508,146.6z"/>
+            <path class="light" d="M470.9,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C477.4,141.7,474.7,143.4,470.9,143.1z"/>
+            <path class="stroke" d="M508,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-9">
+            <path class="background" d="M553.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15H538c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M553.2,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15H538C546.4,170,553.2,163.3,553.2,155z"/>
+            <path class="upper-shadow" d="M553.2,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15H538C546.4,131.6,553.2,138.3,553.2,146.6z"/>
+            <path class="side-shadow" d="M553.2,146.6V158c0,1.9-0.4,3.8-1.1,5.5c-2.2,5.6-7.7,9.5-14.2,9.5h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.4,0,11.9,4,14.2,9.5C552.9,142.9,553.2,144.7,553.2,146.6z"/>
+            <path class="light" d="M515.9,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C522.5,141.7,519.8,143.4,515.9,143.1z"/>
+            <path class="stroke" d="M553.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                H538c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="key-0">
+            <path class="background" d="M598.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15H583c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M598.2,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15H583C591.4,170,598.2,163.3,598.2,155z"/>
+            <path class="upper-shadow" d="M598.2,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15H583C591.4,131.6,598.2,138.3,598.2,146.6z"/>
+            <path class="side-shadow" d="M598.2,146.6V158c0,1.9-0.4,3.8-1.1,5.5c-2.2,5.6-7.7,9.5-14.2,9.5h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.4,0,11.9,4,14.2,9.5C597.9,142.9,598.2,144.7,598.2,146.6z"/>
+            <path class="light" d="M561,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C567.5,141.7,564.9,143.4,561,143.1z"/>
+            <path class="stroke" d="M598.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                H583c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="minus">
+            <path class="background" d="M643.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15H628c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M643.2,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15H628C636.4,170,643.2,163.3,643.2,155z"/>
+            <path class="upper-shadow" d="M643.2,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15H628C636.4,131.6,643.2,138.3,643.2,146.6z"/>
+            <path class="side-shadow" d="M643.2,146.6V158c0,2-0.4,4-1.2,5.7c-2.3,5.4-7.7,9.3-14.1,9.3h-5
+                c8.4,0,15.2-6.7,15.2-15v-11.4c0-8.3-6.8-15-15.2-15h5c6.3,0,11.8,3.8,14.1,9.3C642.8,142.7,643.2,144.6,643.2,146.6z"/>
+            <path class="light" d="M606.1,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C612.6,141.7,609.9,143.4,606.1,143.1z"/>
+            <path class="stroke" d="M643.2,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                H628c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="equal">
+            <path class="background" d="M688,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M688,155v3c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h11.7C681.2,170,688,163.3,688,155z"/>
+            <path class="upper-shadow" d="M688,146.6v6c0-8.3-6.8-15-15.2-15h-11.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h11.7C681.2,131.6,688,138.3,688,146.6z"/>
+            <path class="side-shadow" d="M688,146.6V158c0,2.1-0.5,4.2-1.3,6c-2.3,5.3-7.7,9-13.9,9h-5c8.4,0,15.2-6.7,15.2-15
+                v-11.4c0-8.3-6.8-15-15.2-15h5c6.2,0,11.6,3.7,13.9,9C687.6,142.5,688,144.5,688,146.6z"/>
+            <path class="light" d="M651.1,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C657.7,141.7,655,143.4,651.1,143.1z"/>
+            <path class="stroke" d="M688,158c0,8.3-6.8,15-15.2,15h-11.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h11.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+        <g id="backspace">
+            <path class="background" d="M758.6,158c0,8.3-6.8,15-15.2,15h-37.7c-8.4,0-15.2-6.7-15.2-15v-11.4
+                c0-8.3,6.8-15,15.2-15h37.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+            <path class="lower-shadow" d="M758.6,155v3c0,8.3-6.8,15-15.2,15h-37.7c-8.4,0-15.2-6.7-15.2-15v-3
+                c0,8.3,6.8,15,15.2,15h37.7C751.8,170,758.6,163.3,758.6,155z"/>
+            <path class="upper-shadow" d="M758.6,146.6v6c0-8.3-6.8-15-15.2-15h-37.7c-8.4,0-15.2,6.7-15.2,15v-6
+                c0-8.3,6.8-15,15.2-15h37.7C751.8,131.6,758.6,138.3,758.6,146.6z"/>
+            <path class="side-shadow" d="M758.6,146.6V158c0,8.3-6.8,15-15.2,15h-5c8.4,0,15.2-6.7,15.2-15v-11.4
+                c0-8.3-6.8-15-15.2-15h5C751.8,131.6,758.6,138.4,758.6,146.6z"/>
+            <path class="light" d="M696.2,143.1c-0.9-4.4,4.2-7.7,7.8-5.1C702.7,141.7,700.1,143.4,696.2,143.1z"/>
+            <path class="stroke" d="M758.6,158c0,8.3-6.8,15-15.2,15h-37.7c-8.4,0-15.2-6.7-15.2-15v-11.4c0-8.3,6.8-15,15.2-15
+                h37.7c8.4,0,15.2,6.7,15.2,15V158z"/>
+        </g>
+    </g>
+</g>
+
+<g id="letters">
+    <g style="transform: translate(-1px, 3px);">
+        <text transform="matrix(1 0 0 1 33.4903 33.804)" class="edc-st1">~</text>
+        <text transform="matrix(1 0 0 1 35.8009 52.6643)" class="edc-st1">`</text>
+        <text transform="matrix(1 0 0 1 78.626 50.4071)" class="edc-st1">1</text>
+        <text transform="matrix(1 0 0 1 123.299 51.1765)" class="edc-st1">2</text>
+        <text transform="matrix(1 0 0 1 169.6841 51.404)" class="edc-st1">3</text>
+        <text transform="matrix(1 0 0 1 213.0758 51.404)" class="edc-st1">4</text>
+        <text transform="matrix(1 0 0 1 258.0724 51.404)" class="edc-st1">5</text>
+        <text transform="matrix(1 0 0 1 303.2822 51.0891)" class="edc-st1">6</text>
+        <text transform="matrix(1 0 0 1 349.5064 51.0891)" class="edc-st1">7</text>
+        <text transform="matrix(1 0 0 1 393.281 51.2157)" class="edc-st1">8</text>
+        <text transform="matrix(1 0 0 1 438.5742 51.2157)" class="edc-st1">9</text>
+        <text transform="matrix(1 0 0 1 483.4907 51.2157)" class="edc-st1">0</text>
+        <text transform="matrix(1 0 0 1 530.4011 50.4071)" class="edc-st1">-</text>
+        <text transform="matrix(1 0 0 1 573.5195 51.2157)" class="edc-st1">=</text>
+        <text transform="matrix(1 0 0 1 80.5513 31.7605)" class="edc-st1">!</text>
+        <text transform="matrix(1 0 0 1 119.8565 30.45)" class="edc-st1">@</text>
+        <text transform="matrix(1 0 0 1 169.6841 31.76)" class="edc-st1">#</text>
+        <text transform="matrix(1 0 0 1 213.0758 31.2171)" class="edc-st1">$</text>
+        <text transform="matrix(1 0 0 1 255.5748 30.8318)" class="edc-st1">%</text>
+        <text transform="matrix(1 0 0 1 303.9556 32.4427)" class="edc-st1">^</text>
+        <text transform="matrix(1 0 0 1 348.2554 31.76)" class="edc-st1">&amp;</text>
+        <text transform="matrix(1 0 0 1 394.5334 32.8236)" class="edc-st1">*</text>
+        <text transform="matrix(1 0 0 1 440.3076 30.6435)" class="edc-st1">(</text>
+        <text transform="matrix(1 0 0 1 485.1645 30.6435)" class="edc-st1">)</text>
+        <text transform="matrix(1 0 0 1 528.7588 25.5423)" class="edc-st1">_</text>
+        <text transform="matrix(1 0 0 1 573.5195 32.4422)" class="edc-st1">+</text>
+        <text transform="matrix(1 0 0 1 100.9088 75.4743)" class="edc-st1">Q</text>
+        <text transform="matrix(1 0 0 1 100.9088 93.4743)" class="edc-st1">q</text>
+        <text transform="matrix(1 0 0 1 145.3644 75.4744)" class="edc-st1">W</text>
+        <text transform="matrix(1 0 0 1 145.3644 93.4744)" class="edc-st1">w</text>
+        <text transform="matrix(1 0 0 1 190.5943 75.4744)" class="edc-st1">E</text>
+        <text transform="matrix(1 0 0 1 190.5943 93.4744)" class="edc-st1">e</text>
+        <text transform="matrix(1 0 0 1 236.9933 75.4743)" class="edc-st1">R</text>
+        <text transform="matrix(1 0 0 1 236.9933 93.4743)" class="edc-st1">r</text>
+        <text transform="matrix(1 0 0 1 280.6080 75.4744)" class="edc-st1">T</text>
+        <text transform="matrix(1 0 0 1 280.6080 93.4744)" class="edc-st1">t</text>
+        <text transform="matrix(1 0 0 1 326.5138 75.4744)" class="edc-st1">Y</text>
+        <text transform="matrix(1 0 0 1 326.5138 93.4744)" class="edc-st1">y</text>
+        <text transform="matrix(1 0 0 1 371.1386 75.4743)" class="edc-st1">U</text>
+        <text transform="matrix(1 0 0 1 371.1386 93.4743)" class="edc-st1">u</text>
+        <text transform="matrix(1 0 0 1 418.5557 75.4743)" class="edc-st1">I</text>
+        <text transform="matrix(1 0 0 1 418.5557 93.4743)" class="edc-st1">i</text>
+        <text transform="matrix(1 0 0 1 459.9639 75.4743)" class="edc-st1">O</text>
+        <text transform="matrix(1 0 0 1 459.9639 93.4743)" class="edc-st1">o</text>
+        <text transform="matrix(1 0 0 1 506.9335 75.4743)" class="edc-st1">P</text>
+        <text transform="matrix(1 0 0 1 506.9335 93.4743)" class="edc-st1">p</text>
+        <text transform="matrix(1 0 0 1 112.1346 120.3303)" class="edc-st1">A</text>
+        <text transform="matrix(1 0 0 1 112.1346 138.3303)" class="edc-st1">a</text>
+        <text transform="matrix(1 0 0 1 156.0135 120.3303)" class="edc-st1">S</text>
+        <text transform="matrix(1 0 0 1 156.0135 138.3303)" class="edc-st1">s</text>
+        <text transform="matrix(1 0 0 1 201.5241 120.3303)" class="edc-st1">D</text>
+        <text transform="matrix(1 0 0 1 201.5241 138.3303)" class="edc-st1">d</text>
+        <text transform="matrix(1 0 0 1 247.1121 120.3303)" class="edc-st1">F</text>
+        <text transform="matrix(1 0 0 1 247.1121 138.3303)" class="edc-st1">f</text>
+        <text transform="matrix(1 0 0 1 289.4753 120.3303)" class="edc-st1">G</text>
+        <text transform="matrix(1 0 0 1 289.4753 138.3303)" class="edc-st1">g</text>
+        <text transform="matrix(1 0 0 1 335.5886 120.3303)" class="edc-st1">H</text>
+        <text transform="matrix(1 0 0 1 335.5886 138.3303)" class="edc-st1">h</text>
+        <text transform="matrix(1 0 0 1 382.2692 120.3303)" class="edc-st1">J</text>
+        <text transform="matrix(1 0 0 1 382.2692 138.3303)" class="edc-st1">j</text>
+        <text transform="matrix(1 0 0 1 426.0182 120.3303)" class="edc-st1">K</text>
+        <text transform="matrix(1 0 0 1 426.0182 138.3303)" class="edc-st1">k</text>
+        <text transform="matrix(1 0 0 1 470.8706 120.3303)" class="edc-st1">L</text>
+        <text transform="matrix(1 0 0 1 470.8706 138.3303)" class="edc-st1">l</text>
+        <text transform="matrix(1 0 0 1 134.7896 163.7458)" class="edc-st1">Z</text>
+        <text transform="matrix(1 0 0 1 134.7896 181.7458)" class="edc-st1">z</text>
+        <text transform="matrix(1 0 0 1 179.2339 163.7458)" class="edc-st1">X</text>
+        <text transform="matrix(1 0 0 1 179.2339 181.7458)" class="edc-st1">x</text>
+        <text transform="matrix(1 0 0 1 222.5416 163.7458)" class="edc-st1">C</text>
+        <text transform="matrix(1 0 0 1 222.5416 181.7458)" class="edc-st1">c</text>
+        <text transform="matrix(1 0 0 1 269.3973 163.7458)" class="edc-st1">V</text>
+        <text transform="matrix(1 0 0 1 269.3973 181.7458)" class="edc-st1">v</text>
+        <text transform="matrix(1 0 0 1 314.0098 163.7458)" class="edc-st1">B</text>
+        <text transform="matrix(1 0 0 1 314.0098 181.7458)" class="edc-st1">b</text>
+        <text transform="matrix(1 0 0 1 358.4863 163.7458)" class="edc-st1">N</text>
+        <text transform="matrix(1 0 0 1 358.4863 181.7458)" class="edc-st1">n</text>
+        <text transform="matrix(1 0 0 1 401.6816 163.7458)" class="edc-st1">M</text>
+        <text transform="matrix(1 0 0 1 401.6816 181.7458)" class="edc-st1">m</text>
+        <text transform="matrix(1 0 0 1 519.074 136.7127)" class="edc-st1">;</text>
+        <text transform="matrix(1 0 0 1 519.074 119.3763)" class="edc-st1">:</text>
+        <text transform="matrix(1 0 0 1 451.3285 180.0409)" class="edc-st1">,</text>
+        <text transform="matrix(1 0 0 1 450.2827 164.3396)" class="edc-st1">&lt;</text>
+        <text transform="matrix(1 0 0 1 495.9731 181.0409)" class="edc-st1">.</text>
+        <text transform="matrix(1 0 0 1 494.9274 164.3396)" class="edc-st1">&gt;</text>
+        <text transform="matrix(1 0 0 1 543.4077 181.0408)" class="edc-st1">/</text>
+        <text transform="matrix(1 0 0 1 541.3276 163.2498)" class="edc-st1">?</text>
+        <text transform="matrix(1 0 0 1 565.621 138.7127)" class="edc-st1">&apos;</text>
+        <text transform="matrix(1 0 0 1 565.621 120.3763)" class="edc-st1">&quot;</text>
+        <text transform="matrix(1 0 0 1 553.3923 94.426)" class="edc-st1">[</text>
+        <text transform="matrix(1 0 0 1 552.9709 74.8769)" class="edc-st1">{</text>
+        <text transform="matrix(1 0 0 1 598.7657 94.426)" class="edc-st1">]</text>
+        <text transform="matrix(1 0 0 1 598.3443 74.7849)" class="edc-st1">}</text>
+        <text transform="matrix(1 0 0 1 644.3574 96.8807)" class="edc-st1">\</text>
+        <text transform="matrix(1 0 0 1 644.4941 74.8769)" class="edc-st1">|</text>
+    </g>
+    <g style="transform: translate(-90px, -113px);">
+        <text id="text-tab" transform="matrix(1 0 0 1 114.1797 206.9351)" class="t4">tab</text>
+        <text id="text-shift-left" transform="matrix(1 0 0 1 114.1801 295.1812)" class="t4">shift</text>
+        <text id="text-shift-right" transform="matrix(1 0 0 1 726.8587 295.1812)" class="t4">shift</text>
+        <text id="text-backspace" transform="matrix(1 0 0 1 700.0173 164.2681)" class="t4">Backspace</text>
+        <text id="text-enter" transform="matrix(1 0 0 1 725.3914 251.1048)" class="t4">enter</text>
+        <text id="text-control" transform="matrix(1 0 0 1 114.1801 345.5731)" class="t4">control </text>
+        <text id="text-caps-lock" transform="matrix(1 0 0 1 114.1797 250.8896)" class="t4">caps lock</text>
+        <text id="text-option-left" transform="matrix(1 0 0 1 220.7212 345.5731)" class="t4">option</text>
+        <text id="text-space" transform="matrix(1 0 0 1 400.2044 345.5731)" class="t4">space</text>
+        <text id="text-option-right" transform="matrix(1 0 0 1 576.1799 345.5731)" class="t4">option</text>
+    </g>
+</g>
+</svg>

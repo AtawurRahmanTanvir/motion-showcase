@@ -1,0 +1,1090 @@
+[
+  {
+    "code": "ar",
+    "keyboards": [
+      {
+        "name": "Arabic-QWERTY",
+        "slug": "ar,arabic-qwerty"
+      },
+      {
+        "name": "Arabic",
+        "slug": "ar,arabic"
+      },
+      {
+        "name": "Arabic PC",
+        "slug": "ar,arabic101-pc",
+        "default": true
+      }
+    ],
+    "name": "Arabic",
+    "nativeName": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629"
+  },
+  {
+    "code": "hy",
+    "keyboards": [
+      {
+        "name": "Armenian-Western QWERTY",
+        "slug": "hy,armenian-western-qwerty",
+        "default": true
+      },
+      {
+        "name": "Armenian-HM QWERTY",
+        "slug": "hy,armenian-hm-qwerty"
+      }
+    ],
+    "name": "Armenian",
+    "nativeName": "\u0540\u0561\u0575\u0565\u0580\u0565\u0576"
+  },
+  {
+    "code": "az",
+    "keyboards": [
+      {
+        "name": "Azeri PC",
+        "slug": "az,azeri-pc",
+        "default": true
+      },
+      {
+        "name": "Azeri",
+        "slug": "az,azeri"
+      }
+    ],
+    "name": "Azerbaijani",
+    "nativeName": "az\u0259rbaycan dili"
+  },
+  {
+    "code": "be",
+    "keyboards": [
+      {
+        "name": "Byelorussian",
+        "slug": "be,byelorussian"
+      },
+      {
+        "name": "Byelorussian PC",
+        "slug": "be,byelorussian-pc",
+        "default": true
+      }
+    ],
+    "name": "Belarusian",
+    "nativeName": "\u0411\u0435\u043b\u0430\u0440\u0443\u0441\u043a\u0430\u044f"
+  },
+  {
+    "code": "bg",
+    "keyboards": [
+      {
+        "name": "Bulgarian PC",
+        "slug": "bg,bulgarian-pc",
+        "default": true
+      },
+      {
+        "name": "Bulgarian - Phonetic",
+        "slug": "bg,bulgarian-phonetic"
+      },
+      {
+        "name": "Bulgarian PhoneticPC",
+        "slug": "bg,bulgarian-phonetic-pc"
+      },
+      {
+        "name": "Bulgarian - Traditional",
+        "slug": "bg,bulgarian-traditional-pc"
+      },
+      {
+        "name": "Bulgarian - Typewriter",
+        "slug": "bg,bulgarian-typewriter-pc"
+      },
+      {
+        "name": "Bulgarian",
+        "slug": "bg,bulgarian"
+      }
+    ],
+    "name": "Bulgarian",
+    "nativeName": "\u0431\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438 \u0435\u0437\u0438\u043a"
+  },
+  {
+    "code": "my",
+    "keyboards": [
+      {
+        "name": "Myanmar-QWERTY",
+        "slug": "my,myanmar-qwerty",
+        "default": true
+      }
+    ],
+    "name": "Burmese",
+    "nativeName": "\u1019\u103c\u1014\u103a\u1019\u102c\u1005\u102c"
+  },
+  {
+    "code": "chr",
+    "keyboards": [
+      {
+        "name": "Cherokee-Nation",
+        "slug": "chr,cherokee-nation"
+      },
+      {
+        "name": "Cherokee-Nation PC",
+        "slug": "chr,cherokee-nation-pc"
+      },
+      {
+        "name": "Cherokee-QWERTY",
+        "slug": "chr,cherokee-qwerty",
+        "default": true
+      }
+    ],
+    "name": "Cherokee-Nation",
+    "nativeName": "Cherokee-Nation"
+  },
+  {
+    "code": "zh",
+    "keyboards": [
+      {
+        "name": "Pinyin",
+        "slug": "zh,pinyin",
+        "default": true
+      }
+    ],
+    "name": "Chinese",
+    "nativeName": "\u4e2d\u6587"
+  },
+  {
+    "code": "hr",
+    "keyboards": [
+      {
+        "name": "Croatian",
+        "slug": "hr,croatian"
+      },
+      {
+        "name": "Croatian PC",
+        "slug": "hr,croatian-pc",
+        "default": true
+      }
+    ],
+    "name": "Croatian",
+    "nativeName": "hrvatski"
+  },
+  {
+    "code": "cs",
+    "keyboards": [
+      {
+        "name": "Czech-QWERTZ PC",
+        "slug": "cs,czech-pc",
+        "default": true
+      },
+      {
+        "name": "Czech-QWERTY",
+        "slug": "cs,czech-qwerty"
+      },
+      {
+        "name": "Czech-QWERTZ",
+        "slug": "cs,czech"
+      }
+    ],
+    "name": "Czech",
+    "nativeName": "\u010desky, \u010de\u0161tina"
+  },
+  {
+    "code": "da",
+    "keyboards": [
+      {
+        "name": "Danish PC",
+        "slug": "da,danish-pc",
+        "default": true
+      },
+      {
+        "name": "Danish",
+        "slug": "da,danish"
+      }
+    ],
+    "name": "Danish",
+    "nativeName": "dansk"
+  },
+  {
+    "code": "nl",
+    "keyboards": [
+      {
+        "name": "Dutch PC",
+        "slug": "nl,dutch-pc",
+        "default": true
+      },
+      {
+        "name": "Dutch",
+        "slug": "nl,dutch"
+      },
+      {
+        "name": "U.S. International",
+        "slug": "en,us-international"
+      },
+      {
+        "name": "AZERTY PC",
+        "slug": "nl,azerty-pc"
+      },
+      {
+        "name": "AZERTY MAC",
+        "slug": "nl,azerty-mac"
+      }
+    ],
+    "name": "Dutch",
+    "nativeName": "Nederlands, Vlaams"
+  },
+  {
+    "code": "en",
+    "keyboards": [
+      {
+        "name": "United States",
+        "slug": "en,us",
+        "default": true
+      },
+      {
+        "name": "United States PC",
+        "slug": "en,us-pc"
+      },
+      {
+        "name": "U.S. International",
+        "slug": "en,us-international"
+      },
+      {
+        "name": "Dvorak",
+        "slug": "en,dvorak"
+      },
+      {
+        "name": "QWERTZ International",
+        "slug": "en,qwertz-international"
+      },
+      {
+        "name": "Colemak",
+        "slug": "en,colemak"
+      },
+      {
+        "name": "QWERTY International",
+        "slug": "en,qwerty-international",
+        "browserOnly": true
+      },
+      {
+        "name": "British",
+        "slug": "en,british"
+      },
+      {
+        "name": "British ISO",
+        "slug": "en,british-iso"
+      },
+      {
+        "name": "British HP",
+        "slug": "en,british-hp",
+        "standard_theme": true
+      },
+      {
+        "name": "British PC",
+        "slug": "en,british-pc"
+      },
+      {
+        "name": "Canadian",
+        "slug": "en,canadian"
+      },
+      {
+        "name": "Australian",
+        "slug": "en,australian"
+      },
+      {
+        "name": "Canadian French",
+        "slug": "en,canadian-french"
+      }
+    ],
+    "name": "English",
+    "nativeName": "English"
+  },
+  {
+    "code": "et",
+    "keyboards": [
+      {
+        "name": "Estonian PC",
+        "slug": "et,estonian-pc",
+        "default": true
+      },
+      {
+        "name": "Estonian",
+        "slug": "et,estonian"
+      }
+    ],
+    "name": "Estonian",
+    "nativeName": "eesti, eesti keel"
+  },
+  {
+    "code": "fo",
+    "keyboards": [
+      {
+        "name": "Faroese PC",
+        "slug": "fo,faroese-pc",
+        "default": true
+      },
+      {
+        "name": "Faroese",
+        "slug": "fo,faroese"
+      }
+    ],
+    "name": "Faroese",
+    "nativeName": "f\u00f8royskt"
+  },
+  {
+    "code": "fi",
+    "keyboards": [
+      {
+        "name": "Finnish PC",
+        "slug": "fi,finnish-pc",
+        "default": true
+      },
+      {
+        "name": "Finnish",
+        "slug": "fi,finnish"
+      },
+      {
+        "name": "Finnish Extended",
+        "slug": "fi,finnish-extended"
+      }
+    ],
+    "name": "Finnish",
+    "nativeName": "suomi, suomen kieli"
+  },
+  {
+    "code": "fr",
+    "keyboards": [
+      {
+        "name": "French PC",
+        "slug": "fr,french-pc",
+        "default": true
+      },
+      {
+        "name": "French/Belgian PC",
+        "slug": "fr,french-belgian-pc"
+      },
+      {
+        "name": "French MAC",
+        "slug": "fr,french-mac"
+      },
+      {
+        "name": "French/Belgian ANSI",
+        "slug": "fr,french-belgian"
+      },
+      {
+        "name": "Swiss French",
+        "slug": "fr,swiss-french"
+      },
+      {
+        "name": "Canadian - CSA",
+        "slug": "fr,canadian-csa"
+      },
+      {
+        "name": "French - Bépo",
+        "slug": "fr,french-bepo"
+      },
+      {
+        "name": "French New AZERTY",
+        "slug": "fr,new-azerty-pc",
+        "browserOnly": true
+      }
+    ],
+    "name": "French",
+    "nativeName": "fran\u00e7ais, langue fran\u00e7aise"
+  },
+  {
+    "code": "de",
+    "keyboards": [
+      {
+        "name": "German",
+        "slug": "de,german",
+        "default": true
+      },
+      {
+        "name": "German PC",
+        "slug": "de,german-pc"
+      },
+      {
+        "name": "Austrian",
+        "slug": "de,austrian"
+      },
+      {
+        "name": "Swiss German",
+        "slug": "de,swiss-german",
+        "browserOnly": true
+      },
+      {
+        "name": "Swiss German ISO",
+        "slug": "de,swiss-german-iso",
+        "browserOnly": true
+      },
+      {
+        "name": "Swiss German PC",
+        "slug": "de,swiss-german-pc",
+        "browserOnly": true
+      }
+    ],
+    "name": "German",
+    "nativeName": "Deutsch"
+  },
+  {
+    "code": "el",
+    "keyboards": [
+      {
+        "name": "Greek PC",
+        "slug": "el,greek-pc",
+        "default": true
+      },
+      {
+        "name": "Greek",
+        "slug": "el,greek"
+      },
+      {
+        "name": "Greek Polytonic",
+        "slug": "el,greek-polytonic"
+      }
+    ],
+    "name": "Greek, Modern",
+    "nativeName": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac"
+  },
+  {
+    "code": "gu",
+    "keyboards": [
+      {
+        "name": "Gujarati PC",
+        "slug": "gu,gujarati-pc",
+        "default": true
+      },
+      {
+        "name": "Gujarati",
+        "slug": "gu,gujarati"
+      },
+      {
+        "name": "Gujarati-QWERTY",
+        "slug": "gu,gujarati-qwerty"
+      }
+    ],
+    "name": "Gujarati",
+    "nativeName": "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0"
+  },
+  {
+    "code": "haw",
+    "keyboards": [
+      {
+        "name": "Hawaiian PC",
+        "slug": "haw,hawaiian-pc",
+        "default": true
+      },
+      {
+        "name": "Hawaiian",
+        "slug": "haw,hawaiian"
+      }
+    ],
+    "name": "Hawaiian",
+    "nativeName": "Hawaiian"
+  },
+  {
+    "code": "he",
+    "keyboards": [
+      {
+        "name": "Hebrew PC",
+        "slug": "he,hebrew-pc",
+        "default": true
+      },
+      {
+        "name": "Hebrew-QWERTY",
+        "slug": "he,hebrew-qwerty"
+      },
+      {
+        "name": "Hebrew",
+        "slug": "he,hebrew"
+      }
+    ],
+    "name": "Hebrew",
+    "nativeName": "\u05e2\u05d1\u05e8\u05d9\u05ea"
+  },
+  {
+    "code": "hu",
+    "keyboards": [
+      {
+        "name": "Hungarian PC",
+        "slug": "hu,hungarian-pc",
+        "default": true
+      },
+      {
+        "name": "Hungarian QWERTY PC",
+        "slug": "hu,hungarian-qwerty-pc"
+      },
+      {
+        "name": "Hungarian",
+        "slug": "hu,hungarian"
+      }
+    ],
+    "name": "Hungarian",
+    "nativeName": "Magyar"
+  },
+  {
+    "code": "is",
+    "keyboards": [
+      {
+        "name": "Icelandic PC",
+        "slug": "is,icelandic-pc",
+        "default": true
+      },
+      {
+        "name": "Icelandic",
+        "slug": "is,icelandic"
+      }
+    ],
+    "name": "Icelandic",
+    "nativeName": "\u00cdslenska"
+  },
+  {
+    "code": "iu",
+    "keyboards": [
+      {
+        "name": "Inuktitut-Nutaaq",
+        "slug": "iu,inuktitut-nutaaq"
+      },
+      {
+        "name": "Inuktitut-QWERTY",
+        "slug": "iu,inuktitut-qwerty",
+        "default": true
+      },
+      {
+        "name": "Inuktitut-Nunavut",
+        "slug": "iu,inuktitut-nunavut"
+      },
+      {
+        "name": "Inuttitut Nunavik",
+        "slug": "iu,inuttitut-nunavik"
+      }
+    ],
+    "name": "Inuktitut",
+    "nativeName": "\u1403\u14c4\u1483\u144e\u1450\u1466"
+  },
+  {
+    "code": "ga",
+    "keyboards": [
+      {
+        "name": "Irish PC",
+        "slug": "ga,irish-pc",
+        "default": true
+      },
+      {
+        "name": "Irish",
+        "slug": "ga,irish"
+      },
+      {
+        "name": "Irish Extended",
+        "slug": "ga,irish-extended"
+      }
+    ],
+    "name": "Irish",
+    "nativeName": "Gaeilge"
+  },
+  {
+    "code": "it",
+    "keyboards": [
+      {
+        "name": "Italian - Pro",
+        "slug": "it,italian-pro"
+      },
+      {
+        "name": "Italian PC",
+        "slug": "it,italian-pc",
+        "default": true
+      },
+      {
+        "name": "Italian",
+        "slug": "it,italian"
+      }
+    ],
+    "name": "Italian",
+    "nativeName": "Italiano"
+  },
+  {
+    "code": "ja",
+    "keyboards": [
+      {
+        "name": "Japanese JIS-QWERTY",
+        "slug": "ja,japanese-jis-qwerty",
+        "standard_theme": true,
+        "default": true
+      }
+    ],
+    "name": "Japanese",
+    "nativeName": "\u65e5\u672c\u8a9e"
+  },
+  {
+    "code": "ko",
+    "keyboards": [
+      {
+        "name": "Korean 2-set Hanja",
+        "slug": "ko,2-set-hanja",
+        "default": true
+      }
+    ],
+    "name": "Korean",
+    "nativeName": "한국인"
+  },
+  {
+    "code": "lv",
+    "keyboards": [
+      {
+        "name": "Latvian PC",
+        "slug": "lv,latvian-pc",
+        "default": true
+      },
+      {
+        "name": "Latvian",
+        "slug": "lv,latvian"
+      }
+    ],
+    "name": "Latvian",
+    "nativeName": "latvie\u0161u valoda"
+  },
+  {
+    "code": "lt",
+    "keyboards": [
+      {
+        "name": "Lithuanian PC",
+        "slug": "lt,lithuanian-pc",
+        "default": true
+      },
+      {
+        "name": "Lithuanian",
+        "slug": "lt,lithuanian"
+      }
+    ],
+    "name": "Lithuanian",
+    "nativeName": "lietuvi\u0173 kalba"
+  },
+  {
+    "code": "mk",
+    "keyboards": [
+      {
+        "name": "Macedonian PC",
+        "slug": "mk,macedonian-pc",
+        "default": true
+      },
+      {
+        "name": "Macedonian",
+        "slug": "mk,macedonian"
+      }
+    ],
+    "name": "Macedonian",
+    "nativeName": "\u043c\u0430\u043a\u0435\u0434\u043e\u043d\u0441\u043a\u0438 \u0458\u0430\u0437\u0438\u043a"
+  },
+  {
+    "code": "mi",
+    "keyboards": [
+      {
+        "name": "Maori PC",
+        "slug": "mi,maori-pc",
+        "default": true
+      },
+      {
+        "name": "Maori",
+        "slug": "mi,maori"
+      }
+    ],
+    "name": "M\u0101ori",
+    "nativeName": "te reo M\u0101ori"
+  },
+  {
+    "code": "ne",
+    "keyboards": [
+      {
+        "name": "Nepali PC",
+        "slug": "ne,nepali-pc"
+      },
+      {
+        "name": "Nepali",
+        "slug": "ne,nepali",
+        "default": true
+      }
+    ],
+    "name": "Nepali",
+    "nativeName": "\u0928\u0947\u092a\u093e\u0932\u0940"
+  },
+  {
+    "code": "se",
+    "keyboards": [
+      {
+        "name": "Northern Sami",
+        "slug": "se,northern-sami",
+        "default": true
+      }
+    ],
+    "name": "Northern Sami",
+    "nativeName": "Davvis\u00e1megiella"
+  },
+  {
+    "code": "no",
+    "keyboards": [
+      {
+        "name": "Norwegian PC",
+        "slug": "no,norwegian-pc",
+        "default": true
+      },
+      {
+        "name": "Norwegian",
+        "slug": "no,norwegian"
+      },
+      {
+        "name": "Norwegian Extended",
+        "slug": "no,norwegian-extended"
+      }
+    ],
+    "name": "Norwegian",
+    "nativeName": "Norsk"
+  },
+  {
+    "code": "ps",
+    "keyboards": [
+      {
+        "name": "Afghan Pashto",
+        "slug": "ps,afghan-pashto",
+        "default": true
+      }
+    ],
+    "name": "Pashto, Pushto",
+    "nativeName": "\u067e\u069a\u062a\u0648"
+  },
+  {
+    "code": "fa",
+    "keyboards": [
+      {
+        "name": "Persian PC",
+        "slug": "fa,persian-pc",
+        "default": true
+      },
+      {
+        "name": "Persian",
+        "slug": "fa,persian"
+      },
+      {
+        "name": "Persian-ISIRI 2901",
+        "slug": "fa,persian-isiri-2901"
+      },
+      {
+        "name": "Afghan Dari",
+        "slug": "fa,afghan-dari"
+      }
+    ],
+    "name": "Persian",
+    "nativeName": "\u0641\u0627\u0631\u0633\u06cc"
+  },
+  {
+    "code": "pl",
+    "keyboards": [
+      {
+        "name": "Polish PC",
+        "slug": "pl,polish-pc",
+        "default": true
+      },
+      {
+        "name": "Polish",
+        "slug": "pl,polish"
+      },
+      {
+        "name": "Polish Pro",
+        "slug": "pl,polish-pro"
+      }
+    ],
+    "name": "Polish",
+    "nativeName": "polski"
+  },
+  {
+    "code": "pt",
+    "keyboards": [
+      {
+        "name": "Brazilian",
+        "slug": "pt,brazilian"
+      },
+      {
+        "name": "Portuguese",
+        "slug": "pt,portuguese"
+      },
+      {
+        "name": "Portuguese PC",
+        "slug": "pt,portuguese-pc",
+        "default": true
+      },
+      {
+        "name": "Brazilian ABNT2",
+        "slug": "pt,brazil-abnt2"
+      }
+    ],
+    "name": "Portuguese",
+    "nativeName": "Portugu\u00eas"
+  },
+  {
+    "code": "ro",
+    "keyboards": [
+      {
+        "name": "Romanian PC",
+        "slug": "ro,romanian-pc",
+        "default": true
+      },
+      {
+        "name": "Romanian",
+        "slug": "ro,romanian"
+      }
+    ],
+    "name": "Romanian",
+    "nativeName": "rom\u00e2n\u0103"
+  },
+  {
+    "code": "ru",
+    "keyboards": [
+      {
+        "name": "Russian PC",
+        "slug": "ru,russian-pc",
+        "default": true
+      },
+      {
+        "name": "Russian PC-ANSI",
+        "slug": "ru,russian-pc-ansi"
+      },
+      {
+        "name": "Russian MAC",
+        "slug": "ru,russian-mac"
+      },
+      {
+        "name": "Russian ANSI",
+        "slug": "ru,russian"
+      },
+      {
+        "name": "Russian - Phonetic",
+        "slug": "ru,russian-phonetic"
+      },
+      {
+        "name": "Russian Typewriter",
+        "slug": "ru,russian-typewriter"
+      }
+    ],
+    "name": "Russian",
+    "nativeName": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u044f\u0437\u044b\u043a"
+  },
+  {
+    "code": "sr",
+    "keyboards": [
+      {
+        "name": "Serbian PC",
+        "slug": "sr,serbian-pc",
+        "default": true
+      },
+      {
+        "name": "Serbian",
+        "slug": "sr,serbian"
+      },
+      {
+        "name": "Serbian-Latin",
+        "slug": "sr,serbian-latin"
+      },
+      {
+        "name": "Serbian-Latin PC",
+        "slug": "sr,serbian-latin-pc"
+      }
+    ],
+    "name": "Serbian",
+    "nativeName": "\u0441\u0440\u043f\u0441\u043a\u0438 \u0458\u0435\u0437\u0438\u043a"
+  },
+  {
+    "code": "sk",
+    "keyboards": [
+      {
+        "name": "Slovak",
+        "slug": "sk,slovak",
+        "default": true
+      },
+      {
+        "name": "Slovak-QWERTY",
+        "slug": "sk,slovak-qwerty"
+      },
+      {
+        "name": "Slovak-PC",
+        "slug": "sk,slovak-pc"
+      }
+    ],
+    "name": "Slovak",
+    "nativeName": "sloven\u010dina"
+  },
+  {
+    "code": "sl",
+    "keyboards": [
+      {
+        "name": "Slovenian PC",
+        "slug": "sl,slovenian-pc",
+        "default": true
+      },
+      {
+        "name": "Slovenian",
+        "slug": "sl,slovenian"
+      }
+    ],
+    "name": "Slovene",
+    "nativeName": "sloven\u0161\u010dina"
+  },
+  {
+    "code": "es",
+    "keyboards": [
+      {
+        "name": "Spanish",
+        "slug": "es,spanish"
+      },
+      {
+        "name": "Spanish - ISO",
+        "slug": "es,spanish-iso",
+        "default": true
+      },
+      {
+        "name": "Spanish - ANSI",
+        "slug": "es,spanish-ansi"
+      },
+      {
+        "name": "Latin American",
+        "slug": "es,latin-american"
+      },
+      {
+        "name": "Latin American - PC",
+        "slug": "es,latin-american-pc"
+      },
+      {
+        "name": "Dvorak Spanish",
+        "slug": "es,dvorak"
+      }
+    ],
+    "name": "Spanish",
+    "nativeName": "espa\u00f1ol, castellano"
+  },
+  {
+    "code": "sv",
+    "keyboards": [
+      {
+        "name": "Swedish PC",
+        "slug": "sv,swedish-pc",
+        "default": true
+      },
+      {
+        "name": "Swedish",
+        "slug": "sv,swedish"
+      },
+      {
+        "name": "Swedish - Pro",
+        "slug": "sv,swedish-pro"
+      }
+    ],
+    "name": "Swedish",
+    "nativeName": "svenska"
+  },
+  {
+    "code": "ta",
+    "keyboards": [
+      {
+        "name": "Tamil 99",
+        "slug": "ta,tamil-99",
+        "default": true
+      }
+    ],
+    "name": "Tamil",
+    "nativeName": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd"
+  },
+  {
+    "code": "th",
+    "keyboards": [
+      {
+        "name": "Thai",
+        "slug": "th,thai",
+        "default": true
+      },
+      {
+        "name": "Thai-PattaChote",
+        "slug": "th,thai-pattachote"
+      }
+    ],
+    "name": "Thai",
+    "nativeName": "\u0e44\u0e17\u0e22"
+  },
+  {
+    "code": "tr",
+    "keyboards": [
+      {
+        "name": "Turkish-QWERTY-PC",
+        "slug": "tr,turkish-qwerty-pc"
+      },
+      {
+        "name": "Turkish-QWERTY",
+        "slug": "tr,turkish-qwerty",
+        "default": true
+      },
+      {
+        "name": "Turkish",
+        "slug": "tr,turkish"
+      },
+      {
+        "name": "Turkish PC",
+        "slug": "tr,turkish-pc",
+        "browserOnly": true
+      }
+    ],
+    "name": "Turkish",
+    "nativeName": "T\u00fcrk\u00e7e"
+  },
+  {
+    "code": "uk",
+    "keyboards": [
+      {
+        "name": "Ukrainian PC",
+        "slug": "uk,ukrainian-pc",
+        "default": true
+      },
+      {
+        "name": "Ukrainian MAC",
+        "slug": "uk,ukrainian"
+      },
+      {
+        "name": "Ukrainian ANSI",
+        "slug": "uk,ukrainian-ansi"
+      }
+    ],
+    "name": "Ukrainian",
+    "nativeName": "\u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430"
+  },
+  {
+    "code": "uz",
+    "keyboards": [
+      {
+        "name": "Afghan Uzbek PC",
+        "slug": "uz,afghan-uzbek-pc",
+        "default": true
+      },
+      {
+        "name": "Afghan Uzbek",
+        "slug": "uz,afghan-uzbek"
+      }
+    ],
+    "name": "Uzbek",
+    "nativeName": "zbek, \u040e\u0437\u0431\u0435\u043a, \u0623\u06c7\u0632\u0628\u06d0\u0643\u200e"
+  },
+  {
+    "code": "vi",
+    "keyboards": [
+      {
+        "name": "Vietnamese PC",
+        "slug": "vi,vietnamese-pc",
+        "default": true
+      },
+      {
+        "name": "Vietnamese",
+        "slug": "vi,vietnamese"
+      }
+    ],
+    "name": "Vietnamese",
+    "nativeName": "Ti\u1ebfng Vi\u1ec7t"
+  },
+  {
+    "code": "cy",
+    "keyboards": [
+      {
+        "name": "Welsh",
+        "slug": "cy,welsh",
+        "default": true
+      }
+    ],
+    "name": "Welsh",
+    "nativeName": "Cymraeg"
+  }
+]

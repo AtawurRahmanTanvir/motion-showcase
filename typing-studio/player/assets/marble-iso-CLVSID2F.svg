@@ -1,0 +1,911 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="keyboard-layout" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+	 y="0px" viewBox="0 0 800 300" style="enable-background:new 0 0 800 300;" xml:space="preserve">
+<style type="text/css">
+    @import url('https://fonts.googleapis.com/css?family=Roboto');
+    #keyboard-layout path.deadkey{fill: orange;}
+    #keyboard-layout text {user-select: none; fill:#c1c1c1; opacity: 0;}
+    #keyboard-layout g.active>text, text.active{fill:#FFFFFF;}
+    #keyboard-layout text.correct{}
+    #keyboard-layout .t4{
+        font-family:'Roboto';
+        font-size: 11px;
+    }
+    #keyboard-layout .edc-st1{
+        font-family:'Roboto';
+        opacity: 0;
+        font-size:14px;
+    }
+
+    #keyboard-layout .edc-st2{
+        opacity: 1;
+        fill:#c1c1c1;
+    }
+
+    #keyboard-layout .b{font-size:19px;}
+    #keyboard-layout .b2{font-size:24px; transform: translate(0, -5); }
+    #keyboard-layout .s{font-size:12px;}
+
+    #keyboard-layout .background{fill:#424242; stroke:#none;}
+    #keyboard-layout .upper-shadow{fill:#525252;}
+    #keyboard-layout .lower-shadow{fill:#2f2f2f;}
+    #keyboard-layout .active .background{fill:#65B5FD;}
+    #keyboard-layout .active .upper-shadow{fill:#7dc0fd;}
+    #keyboard-layout .active .lower-shadow{fill:#3E99DD;}
+    #keyboard-layout .edc-st3{fill:none;}
+    #keyboard-layout .edc-st4{fill:#FFFFFF;}
+    #keyboard-layout .edc-st6{font-size:11px;}
+    #keyboard-layout .edc-st7{letter-spacing:7;}
+    #keyboard-layout .edc-st8{font-size:15px;}
+    #keyboard-layout .edc-st9{letter-spacing:9;}
+    #keyboard-layout .edc-st10{font-size:10px;}
+
+    #keyboard-layout text.incorrect{
+        fill:#ffffff;
+    }
+    #keyboard-layout .incorrect .background{
+        fill:#E97E7E;
+    }
+    #keyboard-layout .incorrect .upper-shadow{
+        fill:#ED9FA1;
+    }
+    #keyboard-layout .incorrect .lower-shadow{
+        fill:#DD6062;
+    }
+    #keyboard-layout .correct .background{
+        stroke-width:3;
+        stroke:#B1E55E;
+    }
+
+
+
+    .theme-yellow-taxi #keyboard-layout .background{
+        fill: #f5f4f0;
+        stroke: #ecdca7;
+    }
+    .theme-yellow-taxi #keyboard-layout .lower-shadow{
+        fill: #e4d29b;
+    }
+    .theme-yellow-taxi #keyboard-layout .upper-shadow{
+        fill: #ffffff;
+    }
+    .theme-yellow-taxi #keyboard-layout text{
+        user-select: none;
+        fill:#867853;
+    }
+    .theme-yellow-taxi #keyboard-layout g.active>text, .theme-yellow-taxi #keyboard-layout text.active{
+        fill:#ffffff;
+    }
+    .theme-yellow-taxi #keyboard-layout .edc-st2{
+        fill:#867853;
+    }
+    .theme-yellow-taxi #keyboard-layout .edc-st1.active{
+        fill:#ffffff;
+    }
+
+
+
+
+    .theme-penguin-land #keyboard-layout .background{
+        fill:#f5f5f5;
+        stroke:#ecbdcb;
+    }
+    .theme-penguin-land #keyboard-layout .lower-shadow{
+        fill:#e6cad2;
+    }
+    .theme-penguin-land #keyboard-layout text{
+        user-select: none;
+        fill:#8a6d7a;
+    }
+    .theme-penguin-land #keyboard-layout .edc-st2{
+        fill:#8a6d7a;
+    }
+
+    .theme-squirrel #keyboard-layout .background{
+        fill:#f6f6f6;
+        stroke:#b1dcd8;
+    }
+    .theme-squirrel #keyboard-layout .lower-shadow{
+        fill: #b4ccc9;
+    }
+
+
+   .theme-early-birds #keyboard-layout .background{
+        fill:#f5f6f9;
+        stroke:#cacde2;
+    }
+    .theme-early-birds #keyboard-layout .lower-shadow{
+        fill:#b0b4ca;
+    }
+    .theme-early-birds #keyboard-layout text{
+        user-select: none;
+        fill:#606580;
+    }
+    .theme-early-birds #keyboard-layout .edc-st2{
+        fill:#606580;
+    }
+
+    .theme-bees #keyboard-layout .background{
+        fill:#f7f8f8; stroke:#aabbbf;
+    }
+    .theme-bees #keyboard-layout .upper-shadow{
+    fill:#ffffff;
+    }
+    .theme-bees #keyboard-layout .lower-shadow{
+    fill:#d3dae0;
+    }
+    .theme-bees #keyboard-layout .active .background{
+    fill:#65B5FD;
+    }
+    .theme-bees #keyboard-layout .active .upper-shadow{
+    fill:#7dc0fd;
+    }
+    .theme-bees #keyboard-layout .active .lower-shadow{
+    fill:#3E99DD;
+    }
+    .theme-bees #keyboard-layout text{
+        fill:#707485;
+    }
+    .theme-bees #keyboard-layout .edc-st2{
+        fill:#707485;
+    }
+
+
+    .theme-eddie #keyboard-layout .background{
+        fill:#f4f7f7;
+        stroke:#b7dde4;
+    }
+    .theme-eddie #keyboard-layout .lower-shadow{
+        fill:#9ac2c7;
+    }
+    .theme-eddie #keyboard-layout text{
+        user-select: none;
+        fill:#587379;
+    }
+    .theme-eddie #keyboard-layout .edc-st2{
+        fill:#587379;
+    }
+
+
+    .theme-kingfish #keyboard-layout .lower-shadow{
+        fill:#23334a;
+    }
+    .theme-kingfish #keyboard-layout .background{
+        fill:#2a3a50;
+        stroke:none;
+    }
+    .theme-kingfish #keyboard-layout .upper-shadow{
+        fill:#38495f;
+    }
+    .theme-kingfish #keyboard-layout text{
+        user-select: none;
+        fill:#c3d1e6;
+    }
+    .theme-kingfish #keyboard-layout .edc-st2{
+        fill:#c3d1e6;
+    }
+
+
+    .theme-dark #keyboard-layout .lower-shadow{
+        fill:#353532;
+    }
+    .theme-dark #keyboard-layout .background{
+        fill:#3c3c38;
+        stroke:none;
+    }
+    .theme-dark #keyboard-layout .upper-shadow{
+        fill:#4c4c49;
+    }
+    .theme-dark #keyboard-layout text{
+        user-select: none;
+        fill:#d4d4d4;
+    }
+    .theme-dark #keyboard-layout .edc-st2{
+        fill:#d4d4d4;
+    }
+
+    .theme-codder #keyboard-layout .lower-shadow{
+        fill:#171e21;
+    }
+    .theme-codder #keyboard-layout .background{
+        fill:#1b2427;
+        stroke:none;
+    }
+    .theme-codder #keyboard-layout .upper-shadow{
+        fill:#263033;
+    }
+    .theme-codder #keyboard-layout text{
+        user-select: none;
+        fill:#9c9c9c;
+    }
+    .theme-codder #keyboard-layout .edc-st2{
+        fill:#9c9c9c;
+    }
+    .theme-codder #keyboard-layout g.active>text, .theme-codder #keyboard-layout text.active{
+        fill:#ffffff;
+    }
+
+
+    .theme-robot #keyboard-layout .active .background{
+        fill:#65B5FD;
+        stroke:none;
+    }
+    .theme-robot #keyboard-layout .active .upper-shadow{
+        fill:#7dc0fd;
+    }
+    .theme-robot #keyboard-layout .lower-shadow{
+        fill:#c1c1c1;
+    }
+
+    .theme-robot #keyboard-layout .background{
+        fill:#f1f1f1;
+    }
+
+
+    .theme-squirrel #keyboard-layout text, .theme-robot #keyboard-layout text{
+        user-select: none;
+        fill:#585d5b;
+    }
+
+    .theme-squirrel #keyboard-layout .edc-st2, .theme-robot #keyboard-layout .edc-st2{
+        fill:#585d5b;
+    }
+
+
+
+    .theme-yellow-taxi #keyboard-layout .active .background, .theme-penguin-land #keyboard-layout .active .background, .theme-squirrel #keyboard-layout .active .background, .theme-early-birds #keyboard-layout .active .background, .theme-eddie #keyboard-layout .active .background, .theme-kingfish #keyboard-layout .active .background, .theme-dark #keyboard-layout .active .background, .theme-codder #keyboard-layout .active .background{
+        fill:#65B5FD;
+    }
+
+    .theme-yellow-taxi #keyboard-layout .active .upper-shadow, .theme-penguin-land #keyboard-layout .active .upper-shadow, .theme-squirrel #keyboard-layout .active .upper-shadow, .theme-early-birds #keyboard-layout .active .upper-shadow, .theme-eddie #keyboard-layout .active .upper-shadow, .theme-kingfish #keyboard-layout .active .upper-shadow, .theme-dark #keyboard-layout .active .upper-shadow, .theme-codder #keyboard-layout .active .upper-shadow{
+        fill:#7dc0fd;
+    }
+
+    .theme-penguin-land #keyboard-layout text.active, .theme-early-birds #keyboard-layout text.active, .theme-squirrel #keyboard-layout text.active, .theme-eddie #keyboard-layout text.active, .theme-robot #keyboard-layout text.active, .theme-kingfish #keyboard-layout text.active, .theme-dark #keyboard-layout text.active, .theme-squirrel #keyboard-layout text.active, .theme-squirrel #keyboard-layout text.active, .theme-bees #keyboard-layout text.active,
+    .theme-penguin-land #keyboard-layout g.active>text, .theme-early-birds #keyboard-layout g.active>text, .theme-squirrel #keyboard-layout g.active>text, .theme-eddie #keyboard-layout g.active>text, .theme-robot #keyboard-layout g.active>text, .theme-kingfish #keyboard-layout g.active>text, .theme-dark #keyboard-layout g.active>text, .theme-squirrel #keyboard-layout g.active>text, .theme-squirrel #keyboard-layout g.active>text, .theme-bees #keyboard-layout g.active>text    {
+        user-select: none; fill:#ffffff;
+    }
+
+
+    .theme-penguin-land #keyboard-layout .upper-shadow, .theme-early-birds #keyboard-layout .upper-shadow, .theme-squirrel #keyboard-layout .upper-shadow, .theme-eddie #keyboard-layout .upper-shadow, .theme-robot #keyboard-layout .upper-shadow{
+        fill:#ffffff;
+    }
+
+    .theme-yellow-taxi #keyboard-layout .active .lower-shadow, .theme-penguin-land #keyboard-layout .active .lower-shadow, .theme-early-birds #keyboard-layout .active .lower-shadow, .theme-squirrel #keyboard-layout .active .lower-shadow, .theme-eddie #keyboard-layout .active .lower-shadow, .theme-robot #keyboard-layout .active .lower-shadow, .theme-kingfish #keyboard-layout .active .lower-shadow, .theme-dark #keyboard-layout .active .lower-shadow, .theme-codder #keyboard-layout .active .lower-shadow{
+        fill:#3E99DD;
+    }
+
+    .theme-yellow-taxi #keyboard-layout .incorrect .lower-shadow, .theme-penguin-land #keyboard-layout .incorrect .lower-shadow, .theme-early-birds #keyboard-layout .incorrect .lower-shadow, .theme-squirrel #keyboard-layout .incorrect .lower-shadow, .theme-eddie #keyboard-layout .incorrect .lower-shadow, .theme-robot #keyboard-layout .incorrect .lower-shadow, .theme-kingfish #keyboard-layout .incorrect .lower-shadow, .theme-dark #keyboard-layout .incorrect .lower-shadow, .theme-codder #keyboard-layout .incorrect .lower-shadow, .theme-bees #keyboard-layout .incorrect .lower-shadow{
+        fill:#DD6062;
+    }
+
+    .theme-yellow-taxi #keyboard-layout .incorrect .upper-shadow, .theme-penguin-land #keyboard-layout .incorrect .upper-shadow, .theme-early-birds #keyboard-layout .incorrect .upper-shadow, .theme-squirrel #keyboard-layout .incorrect .upper-shadow, .theme-eddie #keyboard-layout .incorrect .upper-shadow, .theme-robot #keyboard-layout .incorrect .upper-shadow, .theme-kingfish #keyboard-layout .incorrect .upper-shadow, .theme-dark #keyboard-layout .incorrect .upper-shadow, .theme-codder #keyboard-layout .incorrect .upper-shadow, .theme-bees #keyboard-layout .incorrect .upper-shadow{
+        fill:#ED9FA1;
+    }
+
+    .theme-yellow-taxi #keyboard-layout .incorrect .background, .theme-penguin-land #keyboard-layout .incorrect .background, .theme-early-birds #keyboard-layout .incorrect .background, .theme-squirrel #keyboard-layout .incorrect .background, .theme-eddie #keyboard-layout .incorrect .background, .theme-robot #keyboard-layout .incorrect .background, .theme-kingfish #keyboard-layout .incorrect .background, .theme-dark #keyboard-layout .incorrect .background, .theme-codder #keyboard-layout .incorrect .background, .theme-bees #keyboard-layout .incorrect .background{
+        fill:#E97E7E;
+    }
+
+    .theme-yellow-taxi #keyboard-layout text.incorrect, .theme-penguin-land #keyboard-layout text.incorrect, .theme-early-birds #keyboard-layout text.incorrect, .theme-squirrel #keyboard-layout text.incorrect, .theme-eddie #keyboard-layout text.incorrect, .theme-robot #keyboard-layout text.incorrect, .theme-kingfish #keyboard-layout text.incorrect, .theme-codder #keyboard-layout text.incorrect, .theme-dark #keyboard-layout text.incorrect, .theme-bees #keyboard-layout text.incorrect{
+        fill:#ffffff;
+    }
+
+    .theme-yellow-taxi #keyboard-layout .correct .background, .theme-penguin-land #keyboard-layout .correct .background, .theme-early-birds #keyboard-layout .correct .background, .theme-squirrel #keyboard-layout .correct .background, .theme-eddie #keyboard-layout .correct .background, .theme-robot #keyboard-layout .correct .background, .theme-kingfish #keyboard-layout .correct .background, .theme-dark #keyboard-layout .correct .background, .theme-codder #keyboard-layout .correct .background, .theme-bees #keyboard-layout .correct .background{
+        stroke-width:3;
+        stroke:#B1E55E;
+    }
+
+</style>
+<g id="keys" style="transform: scale(1.16) translate(-60px, -21px);">
+<g id="iso-key">
+	<path class="background" d="M116,43.1v31.4c0,2.8-2.2,5-5,5H78.6c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3c0,0,0,0,0-0.1
+		c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H111C113.8,38.1,116,40.3,116,43.1z"/>
+	<path class="upper-shadow" d="M74,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5H78.6c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5H111
+		c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7H78.5C76.6,40.1,74.8,41.3,74,43z"/>
+	<path class="lower-shadow" d="M116.1,70.5v4c0,2.8-2.2,5-5,5H78.6c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h32.5
+		C113.8,75.5,116.1,73.3,116.1,70.5z"/>
+</g>
+<g id="key-1">
+	<path class="background" d="M161.1,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C158.9,38.1,161.1,40.3,161.1,43.1z"/>
+	<path class="upper-shadow" d="M119,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5
+		H156c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C121.6,40.1,119.8,41.3,119,43z"/>
+	<path class="lower-shadow" d="M161.1,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h32.5
+		C158.8,75.5,161.1,73.3,161.1,70.5z"/>
+</g>
+<g id="key-2">
+	<path class="background" d="M206.1,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C203.9,38.1,206.1,40.3,206.1,43.1z"/>
+	<path class="upper-shadow" d="M164,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5
+		H201c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C166.5,40.1,164.8,41.3,164,43z"/>
+	<path class="lower-shadow" d="M206.1,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h32.5
+		C203.8,75.5,206.1,73.3,206.1,70.5z"/>
+</g>
+<g id="key-3">
+	<path class="background" d="M251,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4H246C248.8,38.1,251,40.3,251,43.1z"/>
+	<path class="upper-shadow" d="M209,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5
+		H246c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C211.5,40.1,209.8,41.3,209,43z"/>
+	<path class="lower-shadow" d="M251,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5H246
+		C248.8,75.5,251,73.3,251,70.5z"/>
+</g>
+<g id="key-4">
+	<path class="background" d="M296,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4H291C293.8,38.1,296,40.3,296,43.1z"/>
+	<path class="upper-shadow" d="M254,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5
+		H291c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C256.5,40.1,254.8,41.3,254,43z"/>
+	<path class="lower-shadow" d="M296,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5H291
+		C293.8,75.5,296,73.3,296,70.5z"/>
+</g>
+<g id="key-5">
+	<path class="background" d="M341,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H336C338.7,38.1,341,40.3,341,43.1z"/>
+	<path class="upper-shadow" d="M299,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5
+		H336c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C301.5,40.1,299.7,41.3,299,43z"/>
+	<path class="lower-shadow" d="M341,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5H336
+		C338.7,75.5,341,73.3,341,70.5z"/>
+</g>
+<g id="key-6">
+	<path class="background" d="M386,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H381C383.7,38.1,386,40.3,386,43.1z"/>
+	<path class="upper-shadow" d="M344,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5
+		H381c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C346.5,40.1,344.7,41.3,344,43z"/>
+	<path class="lower-shadow" d="M386,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5H381
+		C383.7,75.5,386,73.3,386,70.5z"/>
+</g>
+<g id="key-7">
+	<path class="background" d="M431,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H426C428.8,38.1,431,40.3,431,43.1z"/>
+	<path class="upper-shadow" d="M388.9,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5
+		h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C391.5,40.1,389.7,41.3,388.9,43z"/>
+	<path class="lower-shadow" d="M431,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5H426
+		C428.7,75.5,431,73.3,431,70.5z"/>
+</g>
+<g id="key-8">
+	<path class="background" d="M475.9,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C473.7,38.1,475.9,40.3,475.9,43.1z"/>
+	<path class="upper-shadow" d="M433.9,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5
+		h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C436.4,40.1,434.7,41.3,433.9,43z"/>
+	<path class="lower-shadow" d="M475.9,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h32.5
+		C473.7,75.5,475.9,73.3,475.9,70.5z"/>
+</g>
+<g id="key-9">
+	<path class="background" d="M520.9,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C518.7,38.1,520.9,40.3,520.9,43.1z"/>
+	<path class="upper-shadow" d="M478.9,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C481.4,40.1,479.7,41.3,478.9,43z"/>
+	<path class="lower-shadow" d="M520.9,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h32.5
+		C518.7,75.5,520.9,73.3,520.9,70.5z"/>
+</g>
+<g id="key-0">
+	<path class="background" d="M565.9,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C563.7,38.1,565.9,40.3,565.9,43.1z"/>
+	<path class="upper-shadow" d="M523.9,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C526.4,40.1,524.7,41.3,523.9,43z"/>
+	<path class="lower-shadow" d="M565.9,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h32.5
+		C563.7,75.5,565.9,73.3,565.9,70.5z"/>
+</g>
+<g id="minus">
+	<path class="background" d="M610.9,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C608.6,38.1,610.9,40.3,610.9,43.1z"/>
+	<path class="upper-shadow" d="M568.9,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C571.4,40.1,569.6,41.3,568.9,43z"/>
+	<path class="lower-shadow" d="M610.9,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h32.5
+		C608.6,75.5,610.9,73.3,610.9,70.5z"/>
+</g>
+<g id="equal">
+	<path class="background" d="M655.9,43.1v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C653.6,38.1,655.9,40.3,655.9,43.1z"/>
+	<path class="upper-shadow" d="M613.9,43l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V43.1
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C616.4,40.1,614.6,41.3,613.9,43z"/>
+	<path class="lower-shadow" d="M655.9,70.5v4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h32.5
+		C653.6,75.5,655.9,73.3,655.9,70.5z"/>
+</g>
+<g id="backspace">
+	<path class="background" d="M721.5,79.5h-57.9c-2.8,0-5-2.2-5-5V43.1c0-2.8,2.2-5,5-5h57.9c2.8,0,5,2.2,5,5v31.4
+		C726.5,77.3,724.2,79.5,721.5,79.5z"/>
+	<path class="upper-shadow" d="M663.6,40.1c-0.5,0-1,0.1-1.4,0.2l63,33.5c-0.9,1-2.2,1.7-3.7,1.7h-57.9
+		c-2.8,0-5-2.2-5-5V43.1l0,0c0-1.5,0.7-2.8,1.7-3.7l0,0c0.9-0.8,2-1.2,3.3-1.2h57.9c2.8,0,5,2.2,5,5v2c0-2.8-2.2-5-5-5L663.6,40.1
+		L663.6,40.1z"/>
+	<path class="lower-shadow" d="M726.5,70.5v4c0,2.8-2.2,5-5,5h-57.9c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h57.9
+		C724.2,75.5,726.5,73.3,726.5,70.5z"/>
+</g>
+<g id="shift-left">
+	<path class="background" d="M127,174.9v31.4c0,2.8-2.2,5-5,5H78.5c-2.8,0-5-2.2-5-5v-31.4c0-2.1,1.3-3.9,3.2-4.6
+		c0.6-0.2,1.2-0.4,1.8-0.4h43.4c0.3,0,0.7,0,1,0.1c0.2,0,0.3,0.1,0.5,0.1s0.3,0.1,0.5,0.2c0.3,0.1,0.6,0.3,0.9,0.5s0.5,0.4,0.7,0.6
+		C126.4,172.3,127,173.5,127,174.9z"/>
+	<path class="upper-shadow" d="M74.1,174.9l45.3,32.5H78.6c-2.8,0-5-2.2-5-5V175c0-2.8,2.2-5,5-5H122c2.8,0,5,2.2,5,5
+		v1.7c-0.2-2.6-2.3-4.7-5-4.7H78.6C76.6,171.9,74.9,173.1,74.1,174.9z"/>
+	<path class="lower-shadow" d="M127,202.3v4c0,2.8-2.2,5-5,5H78.6c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5H122
+		C124.7,207.3,127,205,127,202.3z"/>
+</g>
+<g id="shift-right">
+	<path class="background" d="M721.5,211.2H631c-2.8,0-5-2.2-5-5v-31.3c0-2.8,2.2-5,5-5h90.5c2.8,0,5,2.2,5,5v31.3
+		C726.5,209,724.2,211.2,721.5,211.2z"/>
+	<path class="upper-shadow" d="M721.4,171.9H634c0,0,57.5,35.4,54.7,35.4h-57.8c-2.8,0-5-2.2-5-5v-27.4
+		c0-2.1,1.3-3.9,3.2-4.6c0.6-0.2,1.2-0.4,1.8-0.4h90.5c2.8,0,5,2.2,5,5v2C726.4,174.1,724.2,171.9,721.4,171.9z"/>
+	<path class="lower-shadow" d="M726.5,202.2v4c0,2.8-2.2,5-5,5H631c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h90.5
+		C724.2,207.2,726.5,205,726.5,202.2z"/>
+</g>
+<g id="capslock">
+	<path class="background" d="M149.9,131v31.4c0,0.2,0,0.3,0,0.4c-0.2,2.6-2.4,4.6-5,4.6H78.6c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H145C147.7,126,149.9,128.2,149.9,131z"/>
+	<path class="upper-shadow" d="M144.9,128H89.6l44.9,35.4H78.6c-2.8,0-5-2.2-5-5V131c0-2.8,2.2-5,5-5H145
+		c2.8,0,5,2.2,5,5v2C149.9,130.2,147.7,128,144.9,128z"/>
+	<path class="lower-shadow" d="M149.9,158.4v4c0,2.8-2.1,5-4.9,5H78.6c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5H145
+		C147.7,163.4,149.9,161.1,149.9,158.4z"/>
+</g>
+<g id="option-right">
+	<path class="background" d="M587.5,261.8h-58.9c-2.8,0-5-2.2-5-5v-37.9c0-2.8,2.2-5,5-5h58.9c2.8,0,5,2.2,5,5v37.9
+		C592.5,259.6,590.2,261.8,587.5,261.8z"/>
+	<path class="upper-shadow" d="M587.5,215.9h-58.3l62.2,40.1c0,0-1.3,1.8-3.9,1.8h-58.9c-2.8,0-5-2.2-5-5v-33.9
+		c0-2.8,2.2-5,5-5h58.9c2.8,0,5,2.2,5,5v2C592.5,218.1,590.2,215.9,587.5,215.9z"/>
+	<path class="lower-shadow" d="M592.5,252.8v4c0,2.8-2.2,5-5,5h-58.9c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h58.9
+		C590.2,257.8,592.5,255.6,592.5,252.8z"/>
+</g>
+<g id="option-left">
+	<path class="background" d="M235.2,261.8h-65c-2.8,0-5-2.2-5-5v-37.9c0-2.8,2.2-5,5-5h65c2.8,0,5,2.2,5,5v37.9
+		C240.2,259.6,238,261.8,235.2,261.8z"/>
+	<path class="upper-shadow" d="M235.2,215.9h-64.3l59.6,41.9h-60.3c-2.8,0-5-2.2-5-5v-33.9c0-2.8,2.2-5,5-5h65
+		c2.8,0,5,2.2,5,5v2C240.2,218.1,238,215.9,235.2,215.9z"/>
+	<path class="lower-shadow" d="M240.2,252.8v4c0,2.8-2.2,5-5,5h-65c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h65
+		C238,257.8,240.2,255.6,240.2,252.8z"/>
+    <!-- control -->
+	<path class="background" d="M157.7,261.8H78.5c-2.8,0-5-2.2-5-5v-37.9c0-2.8,2.2-5,5-5h79.1c2.8,0,5,2.2,5,5v37.9
+		C162.7,259.6,160.4,261.8,157.7,261.8z"/>
+	<path class="upper-shadow" d="M157.7,215.9H87l56.6,41.9H78.5c-2.8,0-5-2.2-5-5v-33.9c0-2.8,2.2-5,5-5h79.1
+		c2.8,0,5,2.2,5,5v2C162.7,218.1,160.4,215.9,157.7,215.9z"/>
+	<path class="lower-shadow" d="M162.7,252.8v4c0,2.8-2.2,5-5,5H78.6c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h79.1
+		C160.4,257.8,162.7,255.6,162.7,252.8z"/>
+    <text id="text-control" transform="matrix(1 0 0 1 80.1801 250.5731)" class="t4"> control</text>
+</g>
+<g id="space">
+	<path class="background" d="M516,261.8H247.2c-2.8,0-5-2.2-5-5v-37.9c0-2.8,2.2-5,5-5H516c2.8,0,5,2.2,5,5v37.9
+		C521,259.6,518.8,261.8,516,261.8z"/>
+	<path class="upper-shadow" d="M516,215.9H331.9l65.4,41.9H247.2c-2.8,0-5-2.2-5-5v-33.9c0-2.8,2.2-5,5-5H516
+		c2.8,0,5,2.2,5,5v2C521,218.1,518.8,215.9,516,215.9z"/>
+	<path class="lower-shadow" d="M521.1,252.8v4c0,2.8-2.2,5-5,5H247.2c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h268.9
+		C518.8,257.8,521.1,255.6,521.1,252.8z"/>
+</g>
+<g>
+	<path class="background" d="M721.2,261.9H600c-2.8,0-5-2.2-5-5v-38c0-2.8,2.2-5,5-5h121.3c2.8,0,5,2.2,5,5v38
+		C726.2,259.7,724,261.9,721.2,261.9z"/>
+	<path class="upper-shadow" d="M721.2,215.9h-92.8l64.5,41.9H600c-2.8,0-5-2.2-5-5v-33.9c0-2.8,2.2-5,5-5h121.3
+		c2.8,0,5,2.2,5,5v2C726.2,218.1,724,215.9,721.2,215.9z"/>
+	<path class="lower-shadow" d="M726.3,252.9v4c0,2.8-2,5-4.8,5H600c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h121.5
+		C724.2,257.9,726.3,255.7,726.3,252.9z"/>
+</g>
+<g id="backslash">
+	<path class="background" d="M687.7,167.4h-35.1c-2.8,0-5-2.2-5-5V131c0-2.8,2.2-5,5-5h35.1c2.8,0,5,2.2,5,5v31.4
+		C692.7,165.1,690.4,167.4,687.7,167.4z"/>
+	<path class="upper-shadow" d="M687.7,128h-33.8l38.8,30.8c-0.2,2.6-2.4,4.6-5,4.6h-35.1c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5h35.1c2.8,0,5,2.2,5,5v2C692.7,130.2,690.4,128,687.7,128z"/>
+	<path class="lower-shadow" d="M692.7,158.4v4c0,2.8-2.2,5-5,5h-35.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h35.1
+		C690.4,163.4,692.7,161.1,692.7,158.4z"/>
+</g>
+<g id="q">
+	<path class="background" d="M184.7,87v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C182.4,82,184.7,84.2,184.7,87z"/>
+	<path class="upper-shadow" d="M142.7,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C145.2,84,143.5,85.2,142.7,86.9z"/>
+	<path class="lower-shadow" d="M184.7,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C182.5,119.3,184.7,117,184.7,114.3z"/>
+</g>
+<g id="a">
+	<g id="background_28_">
+		<path class="background" d="M195.1,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3c0,0,0,0,0-0.1
+			c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C192.9,126,195.1,128.2,195.1,131z"/>
+	</g>
+	<g id="upper-shadow_28_">
+		<path class="upper-shadow" d="M153,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-2.8,2.2-5,5-5H190c2.8,0,5,2.2,5,5
+			v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C155.6,127.9,153.8,129.2,153,130.9z"/>
+	</g>
+	<path class="lower-shadow" d="M195.1,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C192.8,163.3,195.1,161.1,195.1,158.3z"/>
+</g>
+<g id="z">
+	<path class="background" d="M218.4,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C216.2,169.9,218.4,172.2,218.4,174.9z"/>
+	<path class="upper-shadow" d="M176.4,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C178.9,171.9,177.2,173.1,176.4,174.9z"/>
+	<path class="lower-shadow" d="M218.4,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C216.1,207.3,218.4,205,218.4,202.3z"/>
+</g>
+<g id="tilda">
+	<path class="background" d="M172.7,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C170.5,169.9,172.7,172.2,172.7,174.9z"/>
+	<path class="upper-shadow" d="M130.7,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C133.2,171.9,131.5,173.1,130.7,174.9z"/>
+	<path class="lower-shadow" d="M172.7,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C170.4,207.3,172.7,205,172.7,202.3z"/>
+</g>
+<g id="x">
+	<path class="background" d="M263.4,174.9v27.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-27.4c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C261.2,169.9,263.4,172.2,263.4,174.9z"/>
+	<path class="upper-shadow" d="M221.4,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C223.9,171.9,222.2,173.1,221.4,174.9z"/>
+	<path class="lower-shadow" d="M263.4,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C261.2,207.3,263.4,205,263.4,202.3z"/>
+</g>
+<g id="c">
+	<path class="background" d="M308.4,174.9v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.4c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C306.1,169.9,308.4,172.2,308.4,174.9z"/>
+	<path class="upper-shadow" d="M266.4,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C268.9,171.9,267.1,173.1,266.4,174.9z"/>
+	<path class="lower-shadow" d="M308.4,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C306.2,207.3,308.4,205,308.4,202.3z"/>
+</g>
+<g id="v">
+	<g id="background_58_">
+		<path class="background" d="M353.3,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3c0,0,0,0,0-0.1
+			c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C351.1,169.9,353.3,172.2,353.3,174.9z"/>
+	</g>
+	<path class="upper-shadow" d="M311.3,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C313.9,171.9,312.1,173.1,311.3,174.9z"/>
+	<path class="lower-shadow" d="M353.3,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C351.1,207.3,353.3,205,353.3,202.3z"/>
+</g>
+<g id="b">
+	<path class="background" d="M398.3,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C396.1,169.9,398.3,172.2,398.3,174.9z"/>
+	<path class="upper-shadow" d="M356.3,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C358.8,171.9,357.1,173.1,356.3,174.9z"/>
+	<path class="lower-shadow" d="M398.3,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C396,207.3,398.3,205,398.3,202.3z"/>
+</g>
+<g id="n">
+	<path class="background" d="M443.3,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C441.1,169.9,443.3,172.2,443.3,174.9z"/>
+	<path class="upper-shadow" d="M401.3,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C403.8,171.9,402.1,173.1,401.3,174.9z"/>
+	<path class="lower-shadow" d="M443.3,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C441,207.3,443.3,205,443.3,202.3z"/>
+</g>
+<g id="m">
+	<path class="background" d="M488.3,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C486,169.9,488.3,172.2,488.3,174.9z"/>
+	<path class="upper-shadow" d="M446.3,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C448.8,171.9,447.1,173.1,446.3,174.9z"/>
+	<path class="lower-shadow" d="M488.3,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C486.1,207.3,488.3,205,488.3,202.3z"/>
+</g>
+<g id="comma">
+	<path class="background" d="M533.3,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C531,169.9,533.3,172.2,533.3,174.9z"/>
+	<path class="upper-shadow" d="M491.3,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C493.8,171.9,492,173.1,491.3,174.9z"/>
+	<path class="lower-shadow" d="M533.3,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C531.1,207.3,533.3,205,533.3,202.3z"/>
+</g>
+<g id="dot">
+	<path class="background" d="M578.2,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C576,169.9,578.2,172.2,578.2,174.9z"/>
+	<path class="upper-shadow" d="M536.2,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C538.8,171.9,537,173.1,536.2,174.9z"/>
+	<path class="lower-shadow" d="M578.2,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C576,207.3,578.2,205,578.2,202.3z"/>
+</g>
+<g id="slash">
+	<path class="background" d="M623.2,174.9v31.5c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5v-31.5c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C621,169.9,623.2,172.2,623.2,174.9z"/>
+	<path class="upper-shadow" d="M581.2,174.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V175
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C583.7,171.9,582,173.1,581.2,174.9z"/>
+	<path class="lower-shadow" d="M623.2,202.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C621,207.3,623.2,205,623.2,202.3z"/>
+</g>
+<g id="s">
+	<path class="background" d="M240.1,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C237.9,126,240.1,128.2,240.1,131z"/>
+	<path class="upper-shadow" d="M198,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H235c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C200.6,127.9,198.8,129.2,198,130.9z"/>
+	<path class="lower-shadow" d="M240.1,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C237.8,163.3,240.1,161.1,240.1,158.3z"/>
+</g>
+<g id="d">
+	<path class="background" d="M285,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4H280C282.8,126,285,128.2,285,131z"/>
+	<path class="upper-shadow" d="M243,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H280c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C245.6,127.9,243.8,129.2,243,130.9z"/>
+	<path class="lower-shadow" d="M285,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C282.8,163.3,285,161.1,285,158.3z"/>
+</g>
+<g id="f">
+	<path class="background" d="M330,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H325C327.8,126,330,128.2,330,131z"/>
+	<path class="upper-shadow" d="M288,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H325c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C290.6,127.9,288.8,129.2,288,130.9z"/>
+	<path class="lower-shadow" d="M330,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C327.8,163.3,330,161.1,330,158.3z"/>
+</g>
+<g id="g">
+	<path class="background" d="M375,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H370C372.8,126,375,128.2,375,131z"/>
+	<path class="upper-shadow" d="M333,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-2.8,2.2-5,5-5
+		H370c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C335.6,127.9,333.8,129.2,333,130.9z"/>
+	<path class="lower-shadow" d="M375,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C372.8,163.3,375,161.1,375,158.3z"/>
+</g>
+<g id="h">
+	<path class="background" d="M420,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H415C417.8,126,420,128.2,420,131z"/>
+	<path class="upper-shadow" d="M378,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H415c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C380.6,127.9,378.8,129.2,378,130.9z"/>
+	<path class="lower-shadow" d="M420,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C417.8,163.3,420,161.1,420,158.3z"/>
+</g>
+<g id="j">
+	<path class="background" d="M465,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H460C462.8,126,465,128.2,465,131z"/>
+	<path class="upper-shadow" d="M423,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H460c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C425.6,127.9,423.8,129.2,423,130.9z"/>
+	<path class="lower-shadow" d="M465,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C462.8,163.3,465,161.1,465,158.3z"/>
+</g>
+<g id="k">
+	<path class="background" d="M510,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4H505C507.8,126,510,128.2,510,131z"/>
+	<path class="upper-shadow" d="M468,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H505c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C470.6,127.9,468.8,129.2,468,130.9z"/>
+	<path class="lower-shadow" d="M510,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C507.8,163.3,510,161.1,510,158.3z"/>
+</g>
+<g id="l">
+	<path class="background" d="M555,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4H550C552.8,126,555,128.2,555,131z"/>
+	<path class="upper-shadow" d="M513,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H550c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C515.6,127.9,513.8,129.2,513,130.9z"/>
+	<path class="lower-shadow" d="M555,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C552.8,163.3,555,161.1,555,158.3z"/>
+</g>
+<g id="semicolon">
+	<path class="background" d="M600,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4H595C597.8,126,600,128.2,600,131z"/>
+	<path class="upper-shadow" d="M558,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H595c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C560.6,127.9,558.8,129.2,558,130.9z"/>
+	<path class="lower-shadow" d="M600,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C597.8,163.3,600,161.1,600,158.3z"/>
+</g>
+<g id="quote">
+	<path class="background" d="M645,131v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4H640C642.8,126,645,128.2,645,131z"/>
+	<path class="upper-shadow" d="M603,130.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V131
+		c0-2.8,2.2-5,5-5H640c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C605.6,127.9,603.8,129.2,603,130.9z"/>
+	<path class="lower-shadow" d="M645,158.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C642.8,163.3,645,161.1,645,158.3z"/>
+</g>
+<g id="w">
+	<path class="background" d="M229.7,87v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C227.4,82,229.7,84.2,229.7,87z"/>
+	<path class="upper-shadow" d="M187.7,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C190.2,84,188.4,85.2,187.7,86.9z"/>
+	<path class="lower-shadow" d="M229.7,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C227.5,119.3,229.7,117,229.7,114.3z"/>
+</g>
+<g id="e">
+	<path class="background" d="M274.7,87v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C272.5,82,274.7,84.2,274.7,87z"/>
+	<path class="upper-shadow" d="M232.6,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C235.2,84,233.4,85.2,232.6,86.9z"/>
+	<path class="lower-shadow" d="M274.7,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C272.5,119.3,274.7,117,274.7,114.3z"/>
+</g>
+<g id="r">
+	<path class="background" d="M319.7,87v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C317.5,82,319.7,84.2,319.7,87z"/>
+	<path class="upper-shadow" d="M277.6,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C280.1,84,278.4,85.2,277.6,86.9z"/>
+	<path class="lower-shadow" d="M319.7,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C317.3,119.3,319.7,117,319.7,114.3z"/>
+</g>
+<g id="t">
+	<path class="background" d="M364.7,87v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C362.5,82,364.7,84.2,364.7,87z"/>
+	<path class="upper-shadow" d="M322.6,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C325.1,84,323.4,85.2,322.6,86.9z"/>
+	<path class="lower-shadow" d="M364.7,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C362.3,119.3,364.7,117,364.7,114.3z"/>
+</g>
+<g id="y">
+	<path class="background" d="M409.7,87v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C407.5,82,409.7,84.2,409.7,87z"/>
+	<path class="upper-shadow" d="M367.6,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C370.1,84,368.4,85.2,367.6,86.9z"/>
+	<path class="lower-shadow" d="M409.7,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C407.3,119.3,409.7,117,409.7,114.3z"/>
+</g>
+<g id="u">
+	<path class="background" d="M454.6,87v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C452.3,82,454.6,84.2,454.6,87z"/>
+	<path class="upper-shadow" d="M412.6,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C415.1,84,413.4,85.2,412.6,86.9z"/>
+	<path class="lower-shadow" d="M454.6,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C452.4,119.3,454.6,117,454.6,114.3z"/>
+</g>
+<g id="i">
+	<path class="background" d="M499.6,87v31.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3
+		c0,0,0,0,0-0.1c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C497.3,82,499.6,84.2,499.6,87z"/>
+	<path class="upper-shadow" d="M457.6,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5h-32.5c-2.8,0-5-2.2-5-5V87
+		c0-2.8,2.2-5,5-5h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7h-32.5C460.1,84,458.3,85.2,457.6,86.9z"/>
+	<path class="lower-shadow" d="M499.6,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C497.4,119.3,499.6,117,499.6,114.3z"/>
+</g>
+<g id="o">
+	<path class="background" d="M544.5,87v31.4c0,2.8-2.2,5-5,5H507c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3c0,0,0,0,0-0.1
+		c0.1-1.3,0.7-2.5,1.6-3.3s2.1-1.4,3.4-1.4h32.5C542.3,82,544.5,84.2,544.5,87z"/>
+	<path class="upper-shadow" d="M502.5,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5H507c-2.8,0-5-2.2-5-5V87c0-2.8,2.2-5,5-5
+		h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7H507C505.1,84,503.3,85.2,502.5,86.9z"/>
+	<path class="lower-shadow" d="M544.5,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C542.4,119.3,544.5,117,544.5,114.3z"/>
+</g>
+<g id="p">
+	<path class="background" d="M589.5,87v31.4c0,2.8-2.2,5-5,5H552c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3c0,0,0,0,0-0.1
+		c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C587.3,82,589.5,84.2,589.5,87z"/>
+	<path class="upper-shadow" d="M547.5,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5H552c-2.8,0-5-2.2-5-5V87c0-2.8,2.2-5,5-5
+		h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7H552C550,84,548.3,85.2,547.5,86.9z"/>
+	<path class="lower-shadow" d="M589.5,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5l32.5-0.1
+		C587.2,119.3,589.5,117,589.5,114.3z"/>
+</g>
+<g id="open-bracket">
+	<path class="background" d="M634.5,87v31.3c0,2.8-2.2,5-5,5H597c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3c0,0,0,0,0-0.1
+		c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C632.3,82,634.5,84.2,634.5,87z"/>
+	<path class="upper-shadow" d="M592.5,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5H597c-2.8,0-5-2.2-5-5V87c0-2.8,2.2-5,5-5
+		h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7H597C595,84,593.3,85.2,592.5,86.9z"/>
+	<path class="lower-shadow" d="M634.5,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C632.2,119.3,634.5,117,634.5,114.3z"/>
+</g>
+<g id="close-bracket">
+	<path class="background" d="M679.5,87v31.4c0,2.8-2.2,5-5,5H642c-2.8,0-5-2.2-5-5V87c0-0.1,0-0.2,0-0.3c0,0,0,0,0-0.1
+		c0.1-1.3,0.7-2.5,1.6-3.3c0.9-0.8,2.1-1.4,3.4-1.4h32.5C677.3,82,679.5,84.2,679.5,87z"/>
+	<path class="upper-shadow" d="M637.5,86.9l42,27.1l0,0v0.4c0,2.8-2.2,5-5,5H642c-2.8,0-5-2.2-5-5V87c0-2.8,2.2-5,5-5
+		h32.5c2.8,0,5,2.2,5,5v1.7c-0.2-2.6-2.3-4.7-5-4.7H642C640,84,638.3,85.2,637.5,86.9z"/>
+	<path class="lower-shadow" d="M679.5,114.3v4c0,2.8-2.2,5-5,5l-32.5,0.1c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5
+		l32.5-0.1C677.2,119.3,679.5,117,679.5,114.3z"/>
+</g>
+<g id="tab">
+	<path class="background" d="M139.5,87.1v31.3c0,2.8-2.2,5-5,5h-56c-2.8,0-5-2.2-5-5V87.1c0-2.8,2.2-5,5-5h56
+		C137.3,82.1,139.5,84.3,139.5,87.1z"/>
+	<path class="upper-shadow" d="M134.4,84H90.9l43.6,35.4H78.6c-2.8,0-5-2.2-5-5V87c0-2.8,2.2-5,5-5h55.9c2.8,0,5,2.2,5,5v2
+		C139.4,86.2,137.2,84,134.4,84z"/>
+	<path class="lower-shadow" d="M139.5,114.4v4c0,2.8-2.3,5-5.1,5H78.5c-2.8,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h55.9
+		C137.2,119.4,139.5,117.2,139.5,114.4z"/>
+</g>
+<g id="enter">
+	<path class="background" d="M726.4,162.3c0,1.2-0.5,2.4-1.2,3.3c-0.6,0.6-1.3,1.1-2.1,1.4c-0.5,0.2-1.1,0.3-1.7,0.3
+		l-21.1,0.1c-1.5,0-2.9-0.7-3.8-1.7l-0.1-0.1c-0.7-0.9-1.1-1.9-1.1-3.1l-0.1-33.4v-0.6c0-1.9-1.1-3.6-2.7-4.4
+		c-0.6-0.3-1.3-0.5-2-0.6l0,0c-0.1,0-0.2,0-0.3,0H687c-0.3,0-0.7,0-1-0.1c-0.6-0.1-1.2-0.4-1.8-0.7c-0.4-0.3-0.8-0.6-1.1-1l0,0
+		c-0.3-0.4-0.5-0.8-0.7-1.2c-0.1-0.1-0.1-0.3-0.2-0.5c0-0.1-0.1-0.2-0.1-0.4c-0.1-0.4-0.1-0.8-0.1-1.1V86.7c0,0,0,0,0-0.1
+		s0-0.1,0-0.2s0-0.2,0.1-0.4c0-0.1,0-0.1,0-0.2c0,0,0-0.1,0-0.2s0-0.1,0-0.2c0,0,0-0.1,0.1-0.1c0.2-0.6,0.5-1.1,0.9-1.6
+		c0.1-0.1,0.2-0.2,0.3-0.3c0-0.1,0.1-0.1,0.1-0.2c0,0,0.1,0,0.1-0.1c0,0,0,0,0.1-0.1s0.3-0.2,0.4-0.3c0.1-0.1,0.2-0.1,0.3-0.2
+		c0.7-0.5,1.6-0.7,2.5-0.7h34.3c0.4,0,0.7,0.1,1.1,0.1c1,0.2,1.8,0.7,2.5,1.4c0.2,0.2,0.4,0.4,0.5,0.6c0.6,0.8,0.9,1.8,0.9,3v31.4
+		C726.3,120.6,726.4,150.3,726.4,162.3z"/>
+	<path class="upper-shadow" d="M726.4,162.3c0,1.2-0.5,2.4-1.2,3.3h-28.7c-0.7-0.9-1.1-1.9-1.1-3.1l-0.1-33.4v-0.6
+		v-4.2c0-2.6-2.1-4.8-4.8-4.8H687l-0.1-0.1c-2.6,0-4.7-1.9-5-4.5c0-0.2,0-0.3,0-0.5V87c0-0.2,0-0.4,0-0.5s0-0.2,0.1-0.4
+		c0-0.1,0-0.1,0-0.2c0,0,0-0.1,0-0.2s0.1-0.2,0.1-0.3c0.3-0.8,0.8-1.5,1.4-2.1c0.9-0.8,2-1.2,3.3-1.2l34.3-0.1c2.8,0,5,2.2,5,5v2
+		c0-2.8-2.2-5-5-5L687,84l0,0c-0.5,0-1,0.1-1.4,0.2l3.1,1.6l37.6,20v12.6C726.3,120.6,726.4,150.3,726.4,162.3z"/>
+	<path class="lower-shadow" d="M695.3,124.2v4.2c0-2.7-2.1-4.8-4.7-5l0,0c-0.1,0-0.1,0-0.2,0H687c-0.3,0-0.7,0-1-0.1
+		c-0.6-0.1-1.2-0.4-1.8-0.7c-0.4-0.3-0.8-0.6-1.1-1l0,0c-0.3-0.4-0.5-0.8-0.7-1.2c-0.1-0.1-0.1-0.3-0.2-0.5c0-0.1-0.1-0.2-0.1-0.4
+		c-0.1-0.4-0.1-0.8-0.1-1.1v-4c0,2.8,2.2,5,5,5h3.5h0.1C693.2,119.4,695.3,121.6,695.3,124.2z"/>
+	<path class="lower-shadow" d="M726.5,158.4v4c0,2.8-2.2,5-5,5h-21.1c-2.7,0-5-2.2-5-5v-4c0,2.8,2.2,5,5,5h21.2
+		C724.3,163.4,726.5,161.1,726.5,158.4z"/>
+</g>
+</g>
+
+<g id="letters">
+    <g style="transform: translate(-3px, -1px) scale(1.16)">
+        <text transform="matrix(1 0 0 1 88 165)" class="edc-st1">~</text>
+        <text transform="matrix(1 0 0 1 90 180)" class="edc-st1">`</text>
+        <text transform="matrix(1 0 0 1 100.9088 75.4743)" class="edc-st1">Q</text>
+        <text transform="matrix(1 0 0 1 100.9088 93.4743)" class="edc-st1">q</text>
+        <text transform="matrix(1 0 0 1 145.3644 75.4744)" class="edc-st1">W</text>
+        <text transform="matrix(1 0 0 1 145.3644 93.4744)" class="edc-st1">w</text>
+        <text transform="matrix(1 0 0 1 190.5943 75.4744)" class="edc-st1">E</text>
+        <text transform="matrix(1 0 0 1 190.5943 93.4744)" class="edc-st1">e</text>
+        <text transform="matrix(1 0 0 1 236.9933 75.4743)" class="edc-st1">R</text>
+        <text transform="matrix(1 0 0 1 236.9933 93.4743)" class="edc-st1">r</text>
+        <text transform="matrix(1 0 0 1 280.6080 75.4744)" class="edc-st1">T</text>
+        <text transform="matrix(1 0 0 1 280.6080 93.4744)" class="edc-st1">t</text>
+        <text transform="matrix(1 0 0 1 326.5138 75.4744)" class="edc-st1">Y</text>
+        <text transform="matrix(1 0 0 1 326.5138 93.4744)" class="edc-st1">y</text>
+        <text transform="matrix(1 0 0 1 371.1386 75.4743)" class="edc-st1">U</text>
+        <text transform="matrix(1 0 0 1 371.1386 93.4743)" class="edc-st1">u</text>
+        <text transform="matrix(1 0 0 1 418.5557 75.4743)" class="edc-st1">I</text>
+        <text transform="matrix(1 0 0 1 418.5557 93.4743)" class="edc-st1">i</text>
+        <text transform="matrix(1 0 0 1 459.9639 75.4743)" class="edc-st1">O</text>
+        <text transform="matrix(1 0 0 1 459.9639 93.4743)" class="edc-st1">o</text>
+        <text transform="matrix(1 0 0 1 506.9335 75.4743)" class="edc-st1">P</text>
+        <text transform="matrix(1 0 0 1 506.9335 93.4743)" class="edc-st1">p</text>
+        <text transform="matrix(1 0 0 1 112.1346 120.3303)" class="edc-st1">A</text>
+        <text transform="matrix(1 0 0 1 112.1346 138.3303)" class="edc-st1">a</text>
+        <text transform="matrix(1 0 0 1 156.0135 120.3303)" class="edc-st1">S</text>
+        <text transform="matrix(1 0 0 1 156.0135 138.3303)" class="edc-st1">s</text>
+        <text transform="matrix(1 0 0 1 201.5241 120.3303)" class="edc-st1">D</text>
+        <text transform="matrix(1 0 0 1 201.5241 138.3303)" class="edc-st1">d</text>
+        <text transform="matrix(1 0 0 1 247.1121 120.3303)" class="edc-st1">F</text>
+        <text transform="matrix(1 0 0 1 247.1121 138.3303)" class="edc-st1">f</text>
+        <text transform="matrix(1 0 0 1 289.4753 120.3303)" class="edc-st1">G</text>
+        <text transform="matrix(1 0 0 1 289.4753 138.3303)" class="edc-st1">g</text>
+        <text transform="matrix(1 0 0 1 335.5886 120.3303)" class="edc-st1">H</text>
+        <text transform="matrix(1 0 0 1 335.5886 138.3303)" class="edc-st1">h</text>
+        <text transform="matrix(1 0 0 1 382.2692 120.3303)" class="edc-st1">J</text>
+        <text transform="matrix(1 0 0 1 382.2692 138.3303)" class="edc-st1">j</text>
+        <text transform="matrix(1 0 0 1 426.0182 120.3303)" class="edc-st1">K</text>
+        <text transform="matrix(1 0 0 1 426.0182 138.3303)" class="edc-st1">k</text>
+        <text transform="matrix(1 0 0 1 470.8706 120.3303)" class="edc-st1">L</text>
+        <text transform="matrix(1 0 0 1 470.8706 138.3303)" class="edc-st1">l</text>
+        <text transform="matrix(1 0 0 1 134.7896 163.7458)" class="edc-st1">Z</text>
+        <text transform="matrix(1 0 0 1 134.7896 181.7458)" class="edc-st1">z</text>
+        <text transform="matrix(1 0 0 1 179.2339 163.7458)" class="edc-st1">X</text>
+        <text transform="matrix(1 0 0 1 179.2339 181.7458)" class="edc-st1">x</text>
+        <text transform="matrix(1 0 0 1 222.5416 163.7458)" class="edc-st1">C</text>
+        <text transform="matrix(1 0 0 1 222.5416 181.7458)" class="edc-st1">c</text>
+        <text transform="matrix(1 0 0 1 269.3973 163.7458)" class="edc-st1">V</text>
+        <text transform="matrix(1 0 0 1 269.3973 181.7458)" class="edc-st1">v</text>
+        <text transform="matrix(1 0 0 1 314.0098 163.7458)" class="edc-st1">B</text>
+        <text transform="matrix(1 0 0 1 314.0098 181.7458)" class="edc-st1">b</text>
+        <text transform="matrix(1 0 0 1 358.4863 163.7458)" class="edc-st1">N</text>
+        <text transform="matrix(1 0 0 1 358.4863 181.7458)" class="edc-st1">n</text>
+        <text transform="matrix(1 0 0 1 401.6816 163.7458)" class="edc-st1">M</text>
+        <text transform="matrix(1 0 0 1 401.6816 181.7458)" class="edc-st1">m</text>
+        <text transform="matrix(1 0 0 1 519.074 136.7127)" class="edc-st1">;</text>
+        <text transform="matrix(1 0 0 1 519.074 119.3763)" class="edc-st1">:</text>
+        <text transform="matrix(1 0 0 1 451.3285 180.0409)" class="edc-st1">,</text>
+        <text transform="matrix(1 0 0 1 450.2827 164.3396)" class="edc-st1">&lt;</text>
+        <text transform="matrix(1 0 0 1 495.9731 181.0409)" class="edc-st1">.</text>
+        <text transform="matrix(1 0 0 1 494.9274 166)" class="edc-st1">&gt;</text>
+        <text transform="matrix(1 0 0 1 541 181.0408)" class="edc-st1">/</text>
+        <text transform="matrix(1 0 0 1 541.3276 166)" class="edc-st1">?</text>
+        <text transform="matrix(1 0 0 1 565.621 138.7127)" class="edc-st1">&apos;</text>
+        <text transform="matrix(1 0 0 1 565.621 120.3763)" class="edc-st1">&quot;</text>
+        <text transform="matrix(1 0 0 1 553.3923 94.426)" class="edc-st1">[</text>
+        <text transform="matrix(1 0 0 1 552.9709 79)" class="edc-st1">{</text>
+        <text transform="matrix(1 0 0 1 598.7657 94.426)" class="edc-st1">]</text>
+        <text transform="matrix(1 0 0 1 598.3443 74.7849)" class="edc-st1">}</text>
+        <text transform="matrix(1 0 0 1 608 140)" class="edc-st1">\</text>
+        <text transform="matrix(1 0 0 1 610 120)" class="edc-st1">|</text>
+    </g>
+    <g style="transform: translate(-2px, 0px) scale(1.16)">
+	    <text transform="matrix(1 0 0 1 33.4902 50.804)" class="edc-st1">§</text>
+        <text transform="matrix(1 0 0 1 78.626 50.4071)" class="edc-st1">1</text>
+        <text transform="matrix(1 0 0 1 123.299 51.1765)" class="edc-st1">2</text>
+        <text transform="matrix(1 0 0 1 169.6841 51.404)" class="edc-st1">3</text>
+        <text transform="matrix(1 0 0 1 213.0758 51.404)" class="edc-st1">4</text>
+        <text transform="matrix(1 0 0 1 257 50)" class="edc-st1">5</text>
+        <text transform="matrix(1 0 0 1 303.2822 51.0891)" class="edc-st1">6</text>
+        <text transform="matrix(1 0 0 1 349.5064 51.0891)" class="edc-st1">7</text>
+        <text transform="matrix(1 0 0 1 393.281 51.2157)" class="edc-st1">8</text>
+        <text transform="matrix(1 0 0 1 438.5742 51.2157)" class="edc-st1">9</text>
+        <text transform="matrix(1 0 0 1 483.4907 51.2157)" class="edc-st1">0</text>
+        <text transform="matrix(1 0 0 1 530.4011 50.4071)" class="edc-st1">-</text>
+        <text transform="matrix(1 0 0 1 573.5195 51.2157)" class="edc-st1">=</text>
+    </g>
+    <g style="transform: translate(-2px, 2px) scale(1.16)">
+    	<text transform="matrix(1 0 0 1 33.4902 31.804)" class="edc-st1">±</text>
+        <text transform="matrix(1 0 0 1 80.5513 31.7605)" class="edc-st1">!</text>
+        <text transform="matrix(1 0 0 1 119.8565 30.45)" class="edc-st1">@</text>
+        <text transform="matrix(1 0 0 1 169.6841 31.76)" class="edc-st1">#</text>
+        <text transform="matrix(1 0 0 1 213.0758 31.2171)" class="edc-st1">$</text>
+        <text transform="matrix(1 0 0 1 255.5748 30.8318)" class="edc-st1">%</text>
+        <text transform="matrix(1 0 0 1 303.9556 32.4427)" class="edc-st1">^</text>
+        <text transform="matrix(1 0 0 1 348.2554 31.76)" class="edc-st1">&amp;</text>
+        <text transform="matrix(1 0 0 1 394.5334 32.8236)" class="edc-st1">*</text>
+        <text transform="matrix(1 0 0 1 440.3076 30.6435)" class="edc-st1">(</text>
+        <text transform="matrix(1 0 0 1 485.1645 30.6435)" class="edc-st1">)</text>
+        <text transform="matrix(1 0 0 1 528.7588 25.5423)" class="edc-st1">_</text>
+        <text transform="matrix(1 0 0 1 573.5195 32.4422)" class="edc-st1">+</text>
+    </g>
+    <g style="transform: translate(-110px, -135px) scale(1.16);">
+        <text id="text-tab" transform="matrix(1 0 0 1 114.1797 206.9351)" class="t4">tab</text>
+        <text id="text-shift-left" transform="matrix(1 0 0 1 114.1801 295.1812)" class="t4">shift</text>
+        <text id="text-shift-right" transform="matrix(1 0 0 1 726.8587 295.1812)" class="t4">shift</text>
+        <text id="text-backspace" transform="matrix(1 0 0 1 700.0173 164.2681)" class="t4">backspace</text>
+        <text id="text-enter" transform="matrix(1 0 0 1 725.3914 195)" class="t4">enter</text>
+        <text id="text-caps-lock" transform="matrix(1 0 0 1 114.1797 250.8896)" class="t4">caps lock</text>
+        <text id="text-option-left" transform="matrix(1 0 0 1 220.7212 345.5731)" class="t4">alt</text>
+        <text id="text-space" transform="matrix(1 0 0 1 400.2044 345.5731)" class="t4">space</text>
+        <text id="text-option-right" transform="matrix(1 0 0 1 576.1799 345.5731)" class="t4">alt gr</text>
+    </g>
+</g>
+
+</svg>

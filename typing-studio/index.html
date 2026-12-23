@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Studio — Interactive Touch Typing Practice</title>
+  <meta name="description" content="Interactive touch typing studio with 691 progressive lessons, animated on-screen keyboards, hand guides, sound effects, and custom themes." />
+  <link rel="canonical" href="https://atawur-protfolio.github.io/" />
+  <meta property="og:url" content="https://atawur-protfolio.github.io/" />
+  <meta property="og:title" content="Typing Studio — Interactive Touch Typing Practice" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Crect x='10' y='18' width='44' height='28' rx='5' fill='%23eff6ff'/%3E%3Crect x='15' y='24' width='6' height='5' rx='1.2' fill='%232563eb'/%3E%3Crect x='24' y='24' width='6' height='5' rx='1.2' fill='%232563eb'/%3E%3Crect x='33' y='24' width='6' height='5' rx='1.2' fill='%232563eb'/%3E%3Crect x='42' y='24' width='7' height='5' rx='1.2' fill='%232563eb'/%3E%3Crect x='17' y='33' width='30' height='6' rx='2' fill='%231d4ed8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./assets/app.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header (Course Explorer View) -->
+    <header id="course-header" class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./" aria-label="Typing Studio Home">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="3" />
+              <path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 15h10" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Typing Studio</strong>
+            <small>Touch Typing Course</small>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <button type="button" id="btn-quick-settings" class="btn btn-secondary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.02 1.51 1H21a2 2 0 1 1 0 4h-.09c-.74-.02-1.25.4-1.51 1z" />
+            </svg>
+            <span>Keyboard &amp; Theme</span>
+          </button>
+
+          <button type="button" id="btn-dark-mode" class="btn btn-icon" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Course View -->
+    <main id="course-view" class="course-view">
+      <section class="hero-banner" aria-labelledby="course-title">
+        <img class="hero-backdrop" src="./static/static/course-backdrops/typing/winter.webp" alt="" loading="eager" />
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <span class="hero-eyebrow">Complete Touch Typing Curriculum</span>
+            <h1 id="course-title">Typing Jungle</h1>
+            <p id="course-subtitle">Master every key from home row to full-speed fluency with live hand guides, keyboard styles, and real-time accuracy feedback.</p>
+            <div class="hero-cta-row">
+              <button type="button" id="btn-continue" class="btn btn-primary btn-lg">Start Lesson 1</button>
+              <a class="btn btn-ghost" href="https://atawur-protfolio.github.io/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+            </div>
+          </div>
+
+          <div class="hero-stats-grid" aria-label="Your Progress Summary">
+            <div class="stat-card">
+              <span class="stat-label">Progress</span>
+              <strong class="stat-value" id="stat-progress">0 / 691</strong>
+              <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="stat-progress-bar"></div></div>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Stars Earned</span>
+              <strong class="stat-value" id="stat-stars">0</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Best Speed</span>
+              <strong class="stat-value" id="stat-wpm">0 WPM</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Total Score</span>
+              <strong class="stat-value" id="stat-score">0</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="Course filters">
+        <div class="toolbar-inner">
+          <label class="search-field">
+            <span class="sr-only">Search lessons</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="M21 21l-4.35-4.35" />
+            </svg>
+            <input id="lesson-search" type="search" placeholder="Search lessons (e.g. home row, shift, numbers)..." autocomplete="off" />
+          </label>
+
+          <label class="select-field">
+            <span class="sr-only">Jump to chapter</span>
+            <select id="chapter-select" aria-label="Jump to chapter">
+              <option value="all">All Chapters</option>
+            </select>
+          </label>
+
+          <div class="filter-pills" role="group" aria-label="Lesson status filter">
+            <button type="button" class="pill active" data-filter="all">All</button>
+            <button type="button" class="pill" data-filter="todo">Remaining</button>
+            <button type="button" class="pill" data-filter="done">Completed</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="curriculum-container" class="curriculum-container" aria-live="polite">
+        <div class="loading-state">Loading lessons...</div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <span>Typing Studio — Interactive Touch Typing Practice</span>
+          <a href="https://atawur-protfolio.github.io/" target="_blank" rel="noopener noreferrer">atawur-protfolio.github.io</a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Active Lesson Workspace -->
+    <section id="player-view" class="player-view" hidden aria-label="Typing Practice Workspace">
+      <header class="player-topbar">
+        <div class="player-topbar-left">
+          <button type="button" id="btn-back-course" class="btn btn-secondary btn-sm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+            <span>Lessons</span>
+          </button>
+          <div class="player-lesson-meta">
+            <span id="player-chapter-label" class="player-chapter">Chapter</span>
+            <h2 id="player-lesson-title" class="player-title">Lesson</h2>
+          </div>
+        </div>
+
+        <div class="player-topbar-right">
+          <button type="button" id="btn-prev-lesson" class="btn btn-ghost-dark btn-sm" title="Previous Lesson">Prev</button>
+          <button type="button" id="btn-restart-lesson" class="btn btn-ghost-dark btn-sm" title="Restart Lesson">Restart</button>
+          <button type="button" id="btn-next-lesson" class="btn btn-ghost-dark btn-sm" title="Next Lesson">Next</button>
+          <button type="button" id="btn-player-settings" class="btn btn-secondary btn-sm" title="Keyboard, Hand Guide &amp; Theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="6" width="20" height="12" rx="2" />
+              <path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8" />
+            </svg>
+            <span>Customize</span>
+          </button>
+          <button type="button" id="btn-player-dark" class="btn btn-icon btn-sm" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="player-frame-wrap">
+        <div id="player-loading" class="player-loading">
+          <div class="spinner" aria-hidden="true"></div>
+          <span>Starting typing lesson...</span>
+        </div>
+        <iframe
+          id="player-iframe"
+          class="player-iframe"
+          title="Interactive Typing Player"
+          allow="autoplay; fullscreen; clipboard-read"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <footer class="player-bottombar">
+        <div class="lesson-progress-track" aria-label="Lesson completion">
+          <div id="lesson-progress-fill" class="lesson-progress-fill"></div>
+        </div>
+        <span id="lesson-progress-text" class="lesson-progress-text">0%</span>
+      </footer>
+    </section>
+  </div>
+
+  <!-- Keyboard Style, Hand Guide & Theme Customization Dialog -->
+  <dialog id="settings-dialog" class="modal-dialog" aria-labelledby="settings-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="settings-title">Keyboard, Hands &amp; Theme</h2>
+          <p>Changes apply immediately to the live lesson.</p>
+        </div>
+        <button type="button" class="btn btn-icon btn-close-dialog" data-close="settings-dialog" aria-label="Close settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="setting-group">
+          <h3>On-Screen Guides</h3>
+          <div class="toggle-grid">
+            <label class="switch-row">
+              <span>Show On-Screen Keyboard</span>
+              <input type="checkbox" id="opt-show-keyboard" />
+            </label>
+            <label class="switch-row">
+              <span>Show Animated Hands</span>
+              <input type="checkbox" id="opt-show-hand" />
+            </label>
+            <label class="switch-row">
+              <span>Typing Sound Effects</span>
+              <input type="checkbox" id="opt-sound" />
+            </label>
+            <label class="switch-row">
+              <span>Show Live WPM &amp; Accuracy</span>
+              <input type="checkbox" id="opt-live-stats" />
+            </label>
+          </div>
+        </div>
+
+        <div class="setting-group">
+          <h3>Hand Mode</h3>
+          <div class="choice-row" id="hand-mode-choices">
+            <button type="button" class="choice-chip" data-hand="both">Both Hands</button>
+            <button type="button" class="choice-chip" data-hand="left">Left Hand Only</button>
+            <button type="button" class="choice-chip" data-hand="right">Right Hand Only</button>
+          </div>
+        </div>
+
+        <div class="setting-group">
+          <h3>Keyboard Style (8 SVG Themes)</h3>
+          <div class="kb-style-grid" id="kb-style-grid"></div>
+        </div>
+
+        <div class="setting-group">
+          <h3>Player Visual Theme (12 Themes)</h3>
+          <div class="theme-grid" id="theme-grid"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" id="btn-reset-progress" class="btn btn-danger-outline">Reset Saved Progress</button>
+        <button type="button" class="btn btn-primary" data-close="settings-dialog">Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Lesson Completion Result Dialog -->
+  <dialog id="result-dialog" class="modal-dialog" aria-labelledby="result-title">
+    <div class="modal-card result-card">
+      <div class="result-stars" id="result-stars" aria-label="Earned stars"></div>
+      <h2 id="result-title">Lesson Complete!</h2>
+      <p id="result-feedback" class="result-feedback"></p>
+
+      <div class="result-metrics">
+        <div class="metric-box">
+          <span class="metric-label">Speed</span>
+          <strong class="metric-val" id="res-wpm">0 WPM</strong>
+        </div>
+        <div class="metric-box">
+          <span class="metric-label">Accuracy</span>
+          <strong class="metric-val" id="res-acc">100%</strong>
+        </div>
+        <div class="metric-box">
+          <span class="metric-label">Real Accuracy</span>
+          <strong class="metric-val" id="res-real-acc">100%</strong>
+        </div>
+        <div class="metric-box">
+          <span class="metric-label">Score</span>
+          <strong class="metric-val" id="res-score">0</strong>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" id="btn-result-back" class="btn btn-secondary">All Lessons</button>
+        <button type="button" id="btn-result-retry" class="btn btn-secondary">Try Again</button>
+        <button type="button" id="btn-result-next" class="btn btn-primary">Next Lesson</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>
