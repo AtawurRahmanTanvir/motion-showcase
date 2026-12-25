@@ -233,11 +233,35 @@ class SoundFX {
   constructor() {
     this.tags = new Map();
     this.nextTagId = 1;
-    this.preloaded = new Map();
+    this.ctx = null;
+    this.buffers = new Map();
+    this.loading = new Map();
+    this.htmlAudio = new Map();
+    this._unlock = this._unlock.bind(this);
+    if (typeof window !== 'undefined') {
+      window.addEventListener('pointerdown', this._unlock, { passive: true, capture: true });
+      window.addEventListener('keydown', this._unlock, { passive: true, capture: true });
+    }
+  }
+
+  _ensureContext() {
+    if (!this.ctx && typeof window !== 'undefined') {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (Ctx) this.ctx = new Ctx();
+    }
+    if (this.ctx && this.ctx.state === 'suspended') {
+      this.ctx.resume().catch(() => {});
+    }
+    return this.ctx;
+  }
+
+  _unlock() {
+    this._ensureContext();
+    this.preload(['./player/assets/typewriter-CM9d8CiL.mp3', './player/assets/error-CNyHMUnE.mp3']);
   }
 
   resolveUrl(source) {
-    if (!source) return '';
+    if (typeof source !== 'string' || !source) return '';
     if (source.includes('typewriter-CM9d8CiL.mp3')) return './player/assets/typewriter-CM9d8CiL.mp3';
     if (source.includes('error-CNyHMUnE.mp3')) return './player/assets/error-CNyHMUnE.mp3';
     if (source.startsWith('http://') || source.startsWith('https://')) return source;
@@ -245,30 +269,69 @@ class SoundFX {
   }
 
   preload(source) {
-    const url = this.resolveUrl(source);
-    if (!url || this.preloaded.has(url)) return;
-    const audio = new Audio(url);
-    audio.preload = 'auto';
-    this.preloaded.set(url, audio);
+    const items = Array.isArray(source) ? source : [source];
+    for (const item of items) {
+      const url = this.resolveUrl(item);
+      if (!url) continue;
+      if (!this.htmlAudio.has(url)) {
+        const audio = new Audio(url);
+        audio.preload = 'auto';
+        this.htmlAudio.set(url, audio);
+      }
+      if (!this.buffers.has(url) && !this.loading.has(url)) {
+        const req = fetch(url)
+          .then((res) => (res.ok ? res.arrayBuffer() : null))
+          .then((buf) => {
+            if (!buf) return null;
+            const ctx = this._ensureContext();
+            return ctx ? ctx.decodeAudioData(buf) : null;
+          })
+          .then((decoded) => {
+            if (decoded) this.buffers.set(url, decoded);
+          })
+          .catch(() => {});
+        this.loading.set(url, req);
+      }
+    }
   }
 
   createTag(autoClean = false) {
     const tagId = this.nextTagId++;
-    this.tags.set(tagId, { autoClean, activeAudio: null, utterance: null });
+    this.tags.set(tagId, { autoClean, activeAudio: null, activeNode: null });
     return { tagId };
   }
 
   playAudio({ tagId, source, options }) {
     const url = this.resolveUrl(source);
     if (!url) return Promise.resolve(0);
+    this.preload(url);
+    const vol = typeof options?.volume === 'number' ? Math.max(0, Math.min(1, options.volume)) : 0.75;
+    const ctx = this._ensureContext();
+    const buffer = this.buffers.get(url);
+    if (ctx && buffer) {
+      try {
+        const srcNode = ctx.createBufferSource();
+        srcNode.buffer = buffer;
+        const gainNode = ctx.createGain();
+        gainNode.gain.value = vol;
+        srcNode.connect(gainNode);
+        gainNode.connect(ctx.destination);
+        srcNode.start(0);
+        const tag = this.tags.get(tagId);
+        if (tag) tag.activeNode = srcNode;
+        return Promise.resolve(buffer.duration || 0.15);
+      } catch {
+        // Fall through to HTMLAudio fallback
+      }
+    }
     try {
-      const base = this.preloaded.get(url) || new Audio(url);
-      if (!this.preloaded.has(url)) this.preloaded.set(url, base);
-      const clone = base.cloneNode();
-      clone.volume = typeof options?.volume === 'number' ? Math.max(0, Math.min(1, options.volume)) : 0.7;
+      const audio = this.htmlAudio.get(url) || new Audio(url);
+      if (!this.htmlAudio.has(url)) this.htmlAudio.set(url, audio);
+      audio.currentTime = 0;
+      audio.volume = vol;
       const tag = this.tags.get(tagId);
-      if (tag) tag.activeAudio = clone;
-      clone.play().catch(() => {});
+      if (tag) tag.activeAudio = audio;
+      audio.play().catch(() => {});
     } catch {
       // Ignore autoplay blocks
     }
@@ -291,6 +354,13 @@ class SoundFX {
 
   stop(tagId) {
     const tag = this.tags.get(tagId);
+    if (tag?.activeNode) {
+      try {
+        tag.activeNode.stop();
+      } catch {
+        // Ignore
+      }
+    }
     if (tag?.activeAudio) {
       try {
         tag.activeAudio.pause();
